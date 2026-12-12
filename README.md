@@ -1,0 +1,34 @@
+# LODES Explorer
+
+Commute lines from the Census LODES8 origin-destination data: one line per home block → work block pair, blue at home, fading in the middle, orange at the workplace. Lines add up as light (WebGL2, half-float buffer, tone-mapped), so busy job centres glow.
+
+Starts with California (2024, all jobs), projected to California Albers (EPSG:3310).
+
+## Data
+
+```powershell
+npm run prep -- ca
+```
+
+`scripts/prep_data.py` reads `Data/ca_od_main_JT00_2024.csv` (or downloads it), downloads the state's block crosswalk (block internal points) and the Census state outline into `Data/downloads/`, and writes `public/data/ca/`:
+
+| File | Contents |
+|---|---|
+| `meta.json` | projection, extent, counts, chunk list, simplified state outline |
+| `blocks.bin` | Uint16 x, y per block, quantized over the extent |
+| `lines-NNN.bin` | 1M lines each, 6 bytes a line: 20-bit home and work block indexes and the worker count |
+
+Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Same-block pairs and out-of-state homes (the aux file) are left out for now.
+
+Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
+
+## App
+
+```powershell
+npm install
+npm run dev
+```
+
+The look is in `src/config.js` and the copy in `src/strings.js`. On the dev server, the carto-dev-editor toolbar edits both live. A readout at the bottom left shows lines drawn, MB downloaded, and the GPU time of a frame (measured once the map settles).
+
+While the map moves it draws `motionLineShare` of the lines, brightened to match, and the full set once it settles.

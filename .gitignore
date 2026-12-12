@@ -1,0 +1,10 @@
+# Source data is too large for GitHub. Rebuild it with `npm run prep -- ca` (see README).
+/Data/
+# Built data (~100 MB a state) will live in an R2 bucket, not git.
+/public/data/
+
+node_modules/
+dist/
+*.log
+.DS_Store
+__pycache__/
