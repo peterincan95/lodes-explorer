@@ -25,12 +25,20 @@ Lines are shuffled once (fixed seed) before chunking, so the first N lines are a
 
 Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 
+The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
+
+```powershell
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12
+```
+
 ## App
 
 ```powershell
 npm install
 npm run dev
 ```
+
+Live: https://peterincan95.github.io/lodes-explorer/ (deployed from `main` by GitHub Actions).
 
 The look is in `src/config.js` and the copy in `src/strings.js`. On the dev server, the carto-dev-editor toolbar edits both live. A readout at the bottom left shows lines drawn, MB downloaded, and the GPU time of a frame (measured once the map settles).
 
