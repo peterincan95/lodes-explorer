@@ -41,6 +41,45 @@ body,
   pointer-events: none;
 }
 
+.view-toggle {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  padding: 3px;
+  gap: 2px;
+  background: rgb(30 30 30 / 85%);
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+}
+
+.view-toggle button {
+  min-height: 32px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 14px;
+  color: rgb(255 255 255 / 75%);
+  background: none;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.view-toggle button:hover {
+  color: #fff;
+  background: rgb(255 255 255 / 8%);
+}
+
+.view-toggle button[aria-pressed="true"] {
+  color: #111;
+  background: #e8e8e8;
+}
+
+.view-toggle button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+
 .error {
   position: absolute;
   top: 1rem;

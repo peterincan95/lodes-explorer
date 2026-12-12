@@ -9,13 +9,14 @@ Writes public/data/<state>/:
 
   meta.json      projection, extent, counts, chunk list and the state outline
   blocks.bin     Uint16 x, y per block, quantized over the extent (projected metres)
+  points.bin     Uint32 workers, then Uint32 residents, per block (all pairs, not a sample)
   lines-NNN.bin  CHUNK_SIZE lines each, 6 bytes a line (see pack_lines)
 
 Lines are shuffled once, with a fixed seed, before chunking, so any prefix of the
 chunks is a uniform random sample. The app culls by drawing the first N lines.
 
-Left out for now: pairs whose home is out of state (the aux file) and pairs whose home
-and work are the same block (they'd have no length).
+Left out for now: pairs whose home is out of state (the aux file). Pairs whose home and
+work are the same block have no line, but count towards the block's point totals.
 """
 
 import gzip
@@ -117,11 +118,8 @@ def main():
     od = read_csv(od_path, ["w_geocode", "h_geocode", "S000"],
                   {"w_geocode": pa.string(), "h_geocode": pa.string(), "S000": pa.int32()})
     stage(f"  {od.num_rows:,} pairs, {pc.sum(od['S000']).as_py():,} jobs")
-    same = pc.equal(od["w_geocode"], od["h_geocode"])
-    od = od.filter(pc.invert(same))
-    stage(f"  {od.num_rows:,} after dropping same-block pairs")
 
-    stage("2/6 indexing blocks")
+    stage("2/6 indexing blocks and totalling them")
     blocks = pc.unique(pa.chunked_array(od["w_geocode"].chunks + od["h_geocode"].chunks))
     if len(blocks) >= 1 << INDEX_BITS:
         raise SystemExit(f"{len(blocks):,} blocks won't fit in {INDEX_BITS}-bit indexes")
@@ -129,6 +127,13 @@ def main():
     work = pc.index_in(od["w_geocode"], value_set=blocks).to_numpy().astype(np.uint32)
     count = od["S000"].to_numpy().astype(np.uint32)
     stage(f"  {len(blocks):,} blocks")
+    workers = np.bincount(work, weights=count, minlength=len(blocks)).astype("<u4")
+    residents = np.bincount(home, weights=count, minlength=len(blocks)).astype("<u4")
+    np.concatenate([workers, residents]).tofile(out / "points.bin")
+    stage(f"  most workers in a block {workers.max():,}, most residents {residents.max():,}")
+    keep = home != work
+    home, work, count = home[keep], work[keep], count[keep]
+    stage(f"  {len(home):,} lines after dropping same-block pairs")
 
     stage("3/6 placing blocks")
     xwalk_path = download(f"{LODES}/{state}/{state}_xwalk.csv.gz", DOWNLOADS / state / f"{state}_xwalk.csv.gz")
@@ -196,6 +201,8 @@ def main():
         "lineCount": total,
         "jobCount": int(count.sum()),
         "maxCount": int(count.max()),
+        "maxWorkers": int(workers.max()),
+        "maxResidents": int(residents.max()),
         "chunkSize": CHUNK_SIZE,
         "chunks": chunks,
         "outline": rings,

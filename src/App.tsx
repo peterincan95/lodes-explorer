@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { CONFIG } from "./config.js";
-import { loadBlocks, loadChunk, loadMeta, type Lines, type Meta } from "./data";
+import { loadBlocks, loadChunk, loadMeta, loadPoints, type Lines, type Meta } from "./data";
 import { DevStats } from "./DevStats";
 import { PanZoom } from "./panZoom";
-import { Renderer, type FrameStats } from "./renderer";
+import { Renderer, type FrameStats, type View } from "./renderer";
 import { COPY } from "./strings.js";
 
 /** The loaded lines, grown a chunk at a time as the line budget asks for more. */
@@ -55,6 +55,10 @@ export function App() {
   const [loadedLines, setLoadedLines] = useState(0);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [error, setError] = useState(false);
+  const [view, setView] = useState<View>(CONFIG.view === "points" ? "points" : "lines");
+  /** What the data needs once meta and blocks are in: lines for the lines view, totals for points. */
+  const base = useRef<Promise<{ meta: Meta; blocks: Uint16Array }> | null>(null);
+  const pointsLoading = useRef(false);
 
   useEffect(() => {
     const r = new Renderer(canvasRef.current!, outlineRef.current!);
@@ -74,11 +78,9 @@ export function App() {
     });
     observer.observe(element);
 
-    let isCancelled = false;
-    (async () => {
+    base.current = (async () => {
       const m = await loadMeta(CONFIG.state);
       const blocks = await loadBlocks(CONFIG.state);
-      if (isCancelled) return;
       r.setMeta(m);
       panZoom.setLayout(element.clientWidth, element.clientHeight, r.fill);
       setMeta(m);
@@ -86,18 +88,37 @@ export function App() {
         r.setLines(lines);
         setLoadedLines(lines.length);
       });
-      await store.current.ensure(CONFIG.lineBudget);
-    })().catch((e) => {
+      return { meta: m, blocks };
+    })();
+    base.current.catch((e) => {
       console.error(e);
       setError(true);
     });
 
     return () => {
-      isCancelled = true;
       observer.disconnect();
       panZoom.destroy();
     };
   }, []);
+
+  // Each view loads its data the first time it shows: lines a chunk at a time, points at once.
+  useEffect(() => {
+    const r = renderer.current!;
+    r.view = view;
+    r.requestRender();
+    base.current
+      ?.then(async ({ meta: m, blocks }) => {
+        if (view === "lines") await store.current?.ensure(CONFIG.lineBudget);
+        else if (!pointsLoading.current) {
+          pointsLoading.current = true;
+          r.setPoints(await loadPoints(m.state, blocks));
+        }
+      })
+      .catch((e) => {
+        console.error(e);
+        setError(true);
+      });
+  }, [view]);
 
   // The dev editor (dev server only) edits copy and config, then calls refresh.
   useEffect(() => {
@@ -110,11 +131,19 @@ export function App() {
       unregister = editor.register("settings", {
         refresh: () => {
           document.title = COPY.pageTitle;
-          store.current?.ensure(CONFIG.lineBudget);
+          if (renderer.current?.view === "lines") store.current?.ensure(CONFIG.lineBudget);
           renderer.current?.resize();
         },
         fields: {
           "CONFIG.state": false,
+          "CONFIG.pointSize": { min: 0.25, max: 6, step: 0.05, unit: "px" },
+          "CONFIG.pointGrowth": { min: 0, max: 1, step: 0.05 },
+          "CONFIG.pointSizeMax": { min: 1, max: 30, step: 0.5, unit: "px" },
+          "CONFIG.pointOpacity": { min: 0.001, max: 1, step: 0.001 },
+          "CONFIG.pointCountPower": { min: 0, max: 1.5, step: 0.05 },
+          "CONFIG.pointZoomOpacityPower": { min: 0, max: 1, step: 0.05 },
+          "CONFIG.pointOpacityMax": { min: 0.1, max: 20, step: 0.1 },
+          "CONFIG.pointExposure": { min: 0.05, max: 10, step: 0.05 },
           "CONFIG.lineBudget": { min: 50000, max: 17000000, step: 50000 },
           "CONFIG.motionLineShare": { min: 0.05, max: 1, step: 0.05 },
           "CONFIG.settleMs": { min: 0, max: 1000, step: 10, unit: "ms" },
@@ -148,7 +177,11 @@ export function App() {
   const [gpuMs, setGpuMs] = useState<number | null>(null);
   useEffect(() => {
     if (!import.meta.env.DEV || !stats) return;
-    const id = setTimeout(() => setGpuMs(renderer.current?.measure(5) ?? null), 400);
+    // The better of two runs, as the first can catch the GPU still clocking up from idle.
+    const id = setTimeout(() => {
+      const r = renderer.current;
+      setGpuMs(r ? Math.min(r.measure(5), r.measure(5)) : null);
+    }, 400);
     return () => clearTimeout(id);
   }, [stats]);
   useEffect(() => {
@@ -167,6 +200,13 @@ export function App() {
       <div ref={mapRef} className="map" role="img" aria-label={COPY.mapLabel}>
         <canvas ref={canvasRef} className="layer" />
         <canvas ref={outlineRef} className="layer" />
+      </div>
+      <div className="view-toggle" role="group" aria-label={COPY.view.label}>
+        {(["lines", "points"] as const).map((v) => (
+          <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)}>
+            {COPY.view[v]}
+          </button>
+        ))}
       </div>
       {error && <p className="error">{COPY.loadError}</p>}
       {import.meta.env.DEV && <DevStats stats={stats} gpuMs={gpuMs} meta={meta} loadedLines={loadedLines} />}

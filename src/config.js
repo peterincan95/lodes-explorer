@@ -2,6 +2,7 @@
 export const CONFIG = {
   // Data
   state: "ca", // folder under data/
+  view: "lines", // lines or points; the view the map opens on
   lineBudget: 1000000, // lines drawn: the first this many of the shuffled pairs, a random sample
   motionLineShare: 0.35, // 0–1; share of those drawn while the map moves, for speed
   settleMs: 150, // ms after the map stops before all the lines are drawn again
@@ -20,6 +21,17 @@ export const CONFIG = {
   countOpacityPower: 0.75, // opacity grows as the worker count to this power (0 ignores the count)
   lineOpacityMax: 1, // 0–1; no line is more opaque than this
   zoomOpacityPower: 0.35, // zoomed in, lines grow more opaque as zoom to this power, as fewer overlap
+
+  // Points
+  // One per block. Colour blends homeColor and workColor by its share of residents and workers.
+  pointSize: 1, // CSS px at the home view; under a device pixel, points get fainter instead
+  pointGrowth: 0.5, // zoomed in, size grows as zoom to this power
+  pointSizeMax: 6.5, // CSS px
+  pointOpacity: 0.01, // 0–1; a block with one worker or resident, at the home view
+  pointCountPower: 0.65, // opacity grows as the block's workers + residents to this power
+  pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
+  pointOpacityMax: 4, // light a single point can add; above 1 lets the busiest blocks glow
+  pointExposure: 1.35, // brightness before the tone curve, for points
 
   // Glow
   // Lines add up as light, then a tone curve brings bright hubs back in range.

@@ -28,6 +28,13 @@ export interface Lines {
   length: number;
 }
 
+/** Per block: quantized x, y, then its worker and resident totals. */
+export interface Points {
+  positions: Uint16Array;
+  people: Float32Array;
+  length: number;
+}
+
 const BASE = import.meta.env.VITE_DATA_URL ?? "data/";
 
 /** Bytes downloaded so far, for the dev readout. */
@@ -51,6 +58,18 @@ export async function loadMeta(state: string): Promise<Meta> {
 
 export async function loadBlocks(state: string) {
   return new Uint16Array(await fetchBuffer(`${state}/blocks.bin`));
+}
+
+/** Loads each block's worker and resident totals (Uint32 workers, then residents) as points. */
+export async function loadPoints(state: string, blocks: Uint16Array): Promise<Points> {
+  const totals = new Uint32Array(await fetchBuffer(`${state}/points.bin`));
+  const length = totals.length / 2;
+  const people = new Float32Array(length * 2);
+  for (let i = 0; i < length; i++) {
+    people[i * 2] = totals[i]!;
+    people[i * 2 + 1] = totals[length + i]!;
+  }
+  return { positions: blocks, people, length };
 }
 
 /** Loads and unpacks one chunk of lines (three Uint16s a line; see pack_lines in prep). */

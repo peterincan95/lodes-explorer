@@ -16,9 +16,12 @@ npm run prep -- ca
 |---|---|
 | `meta.json` | projection, extent, counts, chunk list, simplified state outline |
 | `blocks.bin` | Uint16 x, y per block, quantized over the extent |
+| `points.bin` | Uint32 workers, then Uint32 residents, per block, over all pairs (not the sample) |
 | `lines-NNN.bin` | 1M lines each, 6 bytes a line: 20-bit home and work block indexes and the worker count |
 
-Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Same-block pairs and out-of-state homes (the aux file) are left out for now.
+The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown.
+
+Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Out-of-state homes (the aux file) are left out for now. Same-block pairs have no line, but count towards the points.
 
 Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 

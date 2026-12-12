@@ -17,6 +17,8 @@ export function DevStats({ stats, gpuMs, meta, loadedLines }: {
     <dl className="dev-stats">
       <dt>lines</dt>
       <dd>{n(stats?.linesDrawn ?? 0)} / {n(loadedLines)} loaded / {n(meta?.lineCount ?? 0)}</dd>
+      <dt>points</dt>
+      <dd>{n(stats?.pointsDrawn ?? 0)} / {n(meta?.blockCount ?? 0)}</dd>
       <dt>data</dt>
       <dd>{(loaded.bytes / 1e6).toFixed(1)} MB</dd>
       <dt>gpu</dt>

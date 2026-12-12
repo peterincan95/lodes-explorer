@@ -1,5 +1,5 @@
 /**
- * WebGL2 commute lines. Each OD pair is a quad from its home block to its
+ * WebGL2 commute lines, or the blocks as points (Renderer.view). Each OD pair is a quad from its home block to its
  * work block, coloured along its length: CONFIG.homeColor at home fading to
  * CONFIG.midOpacity in the middle, then rising into CONFIG.workColor at the workplace.
  *
@@ -9,7 +9,7 @@
  */
 import type { Camera } from "./camera";
 import { CONFIG } from "./config.js";
-import type { Lines, Meta } from "./data";
+import type { Lines, Meta, Points } from "./data";
 import { createPass, type Pass } from "./gl";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
@@ -82,6 +82,43 @@ void main() {
   color = vec4(c * (a * cover * v_alpha * u_thinness), 0.0);
 }`;
 
+// Points: one per block, at its internal point. Colour blends homeColor and workColor by
+// the block's share of residents and workers; opacity follows the two together.
+const POINT_VERTEX = `#version 300 es
+layout(location = 0) in vec2 a_position; // 0–1 over the quantized extent
+layout(location = 1) in vec2 a_people;   // workers, residents
+uniform vec2 u_toShare;
+uniform vec2 u_center;
+uniform vec2 u_scale;
+uniform float u_size;      // device px, as drawn (at least 1)
+uniform float u_alpha;     // includes the fade for points under a pixel
+uniform float u_countPower;
+uniform float u_alphaMax;
+uniform vec3 u_home;
+uniform vec3 u_work;
+out vec3 v_color;
+out float v_alpha;
+void main() {
+  float total = a_people.x + a_people.y;
+  gl_Position = vec4((a_position * u_toShare - u_center) * u_scale, 0.0, 1.0);
+  gl_PointSize = total > 0.0 ? u_size + 1.0 : 0.0;
+  v_color = mix(u_home, u_work, a_people.x / max(total, 1.0));
+  v_alpha = min(u_alphaMax, u_alpha * pow(total, u_countPower));
+}`;
+
+const POINT_FRAGMENT = `#version 300 es
+precision highp float;
+in vec3 v_color;
+in float v_alpha;
+uniform float u_size;
+out vec4 color;
+void main() {
+  // A round dot with a one-pixel soft edge (the sprite is a pixel wider than the dot).
+  float r = length(gl_PointCoord - 0.5) * (u_size + 1.0);
+  float cover = clamp(u_size * 0.5 + 0.5 - r, 0.0, 1.0);
+  color = vec4(v_color * (v_alpha * cover), 0.0);
+}`;
+
 const TONE_VERTEX = `#version 300 es
 out vec2 v_uv;
 void main() {
@@ -118,16 +155,20 @@ export function rgba(css: string): [number, number, number, number] {
   return [r! / 255, g! / 255, b! / 255, a! / 255];
 }
 
+export type View = "lines" | "points";
+
 export interface FrameStats {
   /** CPU time spent issuing the last frame, in ms. */
   cpuMs: number;
   linesDrawn: number;
+  pointsDrawn: number;
 }
 
 export class Renderer {
   camera: Camera = { zoom: 1, x: 0.5, y: 0.5 };
   fill: [number, number] = [1, 1];
-  stats: FrameStats = { cpuMs: 0, linesDrawn: 0 };
+  stats: FrameStats = { cpuMs: 0, linesDrawn: 0, pointsDrawn: 0 };
+  view: View = "lines";
   onStats?: (stats: FrameStats) => void;
 
   private gl: WebGL2RenderingContext;
@@ -138,6 +179,9 @@ export class Renderer {
   private endsTexture: WebGLTexture;
   private countTexture: WebGLTexture;
   private lineCount = 0;
+  private pointPass: Pass;
+  private pointVao: WebGLVertexArrayObject;
+  private pointCount = 0;
   private light: { texture: WebGLTexture; framebuffer: WebGLFramebuffer; width: number; height: number } | null = null;
   private lightFormat: number;
   private frame = 0;
@@ -160,12 +204,16 @@ export class Renderer {
       "u_ends", "u_counts", "u_toShare", "u_center", "u_scale", "u_viewport", "u_halfWidth", "u_alpha", "u_countPower", "u_alphaMax",
       "u_home", "u_work", "u_homeFadeTo", "u_workFadeFrom", "u_mid", "u_coreHalf", "u_thinness",
     ]);
+    this.pointPass = createPass(gl, POINT_VERTEX, POINT_FRAGMENT, [
+      "u_toShare", "u_center", "u_scale", "u_size", "u_alpha", "u_countPower", "u_alphaMax", "u_home", "u_work",
+    ]);
     this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_exposure", "u_saturation", "u_background"]);
 
     // An empty vertex array: the line shader reads everything from textures.
     this.lineVao = gl.createVertexArray()!;
     this.endsTexture = gl.createTexture()!;
     this.countTexture = gl.createTexture()!;
+    this.pointVao = gl.createVertexArray()!;
   }
 
   setMeta(meta: Meta) {
@@ -196,6 +244,25 @@ export class Renderer {
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
     }
     this.lineCount = lines.length;
+    this.requestRender();
+  }
+
+  /** Hands the GPU the block points. */
+  setPoints(points: Points) {
+    const gl = this.gl;
+    gl.bindVertexArray(this.pointVao);
+    const positions = gl.createBuffer()!;
+    gl.bindBuffer(gl.ARRAY_BUFFER, positions);
+    gl.bufferData(gl.ARRAY_BUFFER, points.positions, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.UNSIGNED_SHORT, true, 0, 0);
+    const people = gl.createBuffer()!;
+    gl.bindBuffer(gl.ARRAY_BUFFER, people);
+    gl.bufferData(gl.ARRAY_BUFFER, points.people, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(1);
+    gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 0, 0);
+    gl.bindVertexArray(null);
+    this.pointCount = points.length;
     this.requestRender();
   }
 
@@ -242,7 +309,8 @@ export class Renderer {
 
     // Light can gather at a lower resolution than the screen: thin lines cost about the
     // same per pixel of length however narrow they are, so this is the main speed lever.
-    const resolution = Math.min(1, Math.max(0.25, CONFIG.lightResolution));
+    // Points are few and small, so they gather at full resolution and stay crisp.
+    const resolution = this.view === "points" ? 1 : Math.min(1, Math.max(0.25, CONFIG.lightResolution));
     const lightWidth = Math.max(1, Math.round(width * resolution));
     const lightHeight = Math.max(1, Math.round(height * resolution));
     const light = this.lightTarget(lightWidth, lightHeight);
@@ -255,7 +323,9 @@ export class Renderer {
     // The lines are in random order, so any first share of them is a random sample;
     // it's brightened by the same share so the picture keeps its density.
     const share = this.isMoving ? Math.min(1, Math.max(0.01, CONFIG.motionLineShare)) : 1;
-    const count = Math.round(full * share);
+    const count = this.view === "lines" ? Math.round(full * share) : 0;
+    const points = this.view === "points" ? this.pointCount : 0;
+    if (points > 0) this.drawPoints(points, lightWidth / width);
     if (count > 0) {
       const dpr = window.devicePixelRatio || 1;
       const wanted = CONFIG.lineWidth * dpr * (lightWidth / width);
@@ -299,14 +369,41 @@ export class Renderer {
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, light.texture);
     gl.uniform1i(u.u_light!, 0);
-    gl.uniform1f(u.u_exposure!, CONFIG.exposure);
+    gl.uniform1f(u.u_exposure!, this.view === "points" ? CONFIG.pointExposure : CONFIG.exposure);
     gl.uniform1f(u.u_saturation!, CONFIG.saturation);
     gl.uniform3f(u.u_background!, ...rgba(CONFIG.background).slice(0, 3) as [number, number, number]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
 
     this.drawOutline();
-    this.stats = { ...this.stats, cpuMs: performance.now() - started, linesDrawn: count };
+    this.stats = { ...this.stats, cpuMs: performance.now() - started, linesDrawn: count, pointsDrawn: points };
     this.onStats?.(this.stats);
+  }
+
+  /** Draws the block points into the light buffer (bound). `scale` is light px per device px. */
+  private drawPoints(count: number, scale: number) {
+    const gl = this.gl;
+    const dpr = window.devicePixelRatio || 1;
+    const css = Math.min(CONFIG.pointSizeMax, CONFIG.pointSize * this.camera.zoom ** CONFIG.pointGrowth);
+    const wanted = css * dpr * scale;
+    const drawn = Math.max(wanted, 1);
+    const { program, uniforms: u } = this.pointPass;
+    gl.useProgram(program);
+    gl.uniform2f(u.u_toShare!, ...this.toShare);
+    gl.uniform2f(u.u_center!, this.camera.x, this.camera.y);
+    gl.uniform2f(u.u_scale!, 2 * this.fill[0] * this.camera.zoom, 2 * this.fill[1] * this.camera.zoom);
+    gl.uniform1f(u.u_size!, drawn);
+    // A point under a pixel wide fades by the share of the pixel it would cover.
+    gl.uniform1f(u.u_alpha!, CONFIG.pointOpacity * this.camera.zoom ** CONFIG.pointZoomOpacityPower * (wanted / drawn) ** 2);
+    gl.uniform1f(u.u_countPower!, CONFIG.pointCountPower);
+    gl.uniform1f(u.u_alphaMax!, CONFIG.pointOpacityMax);
+    gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
+    gl.uniform3f(u.u_work!, ...rgba(CONFIG.workColor).slice(0, 3) as [number, number, number]);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE);
+    gl.bindVertexArray(this.pointVao);
+    gl.drawArrays(gl.POINTS, 0, count);
+    gl.bindVertexArray(null);
+    gl.disable(gl.BLEND);
   }
 
   /**
