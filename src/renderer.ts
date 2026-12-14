@@ -626,24 +626,45 @@ export class Renderer {
     }
 
     // Likely employers, in italics, after the cities so a city keeps its place; they come
-    // in by jobs, later than the cities do.
+    // in by jobs, later than the cities do. Each label sits beside its workplace, not on it:
+    // the workplaces being labelled are kept clear first, then each label takes the first
+    // free side of right, left, below and above.
     const minJobs = CONFIG.employerLabelMinJobs / this.camera.zoom ** CONFIG.employerLabelZoomPower;
     const size = CONFIG.labelSize * CONFIG.employerLabelScale * dpr;
+    const offset = CONFIG.employerLabelOffset * dpr;
     ctx.font = `italic 500 ${size}px ${LABEL_FONT}`;
+    const dot = 3 * dpr; // half the clear square kept around each workplace
+    const shown: [string, number, number, number][] = []; // name, x, y, its square in placed
     for (const [name, qx, qy, jobs] of this.employers) {
       if (jobs < minJobs) break;
       const [px, py] = toScreen(qx, qy);
-      if (px < -200 || px > width + 200 || py < -50 || py > height + 50) continue;
-      const half = ctx.measureText(name).width / 2 + gap;
-      const box = [px - half, py - size / 2 - gap, px + half, py + size / 2 + gap];
-      let overlaps = false;
-      for (let k = 0; k < placed.length && !overlaps; k += 4) {
-        overlaps = box[0]! < placed[k + 2]! && box[2]! > placed[k]! && box[1]! < placed[k + 3]! && box[3]! > placed[k + 1]!;
+      if (px < -300 || px > width + 300 || py < -50 || py > height + 50) continue;
+      shown.push([name, px, py, placed.length]);
+      placed.push(px - dot, py - dot, px + dot, py + dot);
+    }
+    const overlapsPlaced = (box: number[], own: number) => {
+      for (let k = 0; k < placed.length; k += 4) {
+        if (k === own) continue;
+        if (box[0]! < placed[k + 2]! && box[2]! > placed[k]! && box[1]! < placed[k + 3]! && box[3]! > placed[k + 1]!) return true;
       }
-      if (overlaps) continue;
-      placed.push(...box);
-      ctx.strokeText(name, px, py);
-      ctx.fillText(name, px, py);
+      return false;
+    };
+    for (const [name, px, py, own] of shown) {
+      const w = ctx.measureText(name).width;
+      const sides: [number, number][] = [
+        [px + offset + w / 2, py], // right
+        [px - offset - w / 2, py], // left
+        [px, py + offset + size / 2], // below
+        [px, py - offset - size / 2], // above
+      ];
+      for (const [cx, cy] of sides) {
+        const box = [cx - w / 2 - gap, cy - size / 2 - gap, cx + w / 2 + gap, cy + size / 2 + gap];
+        if (overlapsPlaced(box, own)) continue;
+        placed.push(...box);
+        ctx.strokeText(name, cx, cy);
+        ctx.fillText(name, cx, cy);
+        break;
+      }
     }
   }
 }
