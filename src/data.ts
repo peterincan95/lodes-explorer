@@ -25,6 +25,8 @@ export interface Meta {
   outline: number[][];
   /** Cities and towns, most populous first: name, quantized x, y, 2024 population. */
   places: [string, number, number, number][];
+  /** Likely employers of the biggest workplaces, most jobs first; only where employer_labels.py has run. */
+  employers?: Employer[];
 }
 
 export interface Lines {
@@ -130,6 +132,9 @@ export async function loadSectors(state: string, meta: Meta): Promise<Sectors> {
   }
   return { offsets, jobs, sector, workers, group, top };
 }
+
+/** A likely employer at a big workplace: name, quantized x, y, jobs there (from employer_labels.py). */
+export type Employer = [string, number, number, number];
 
 /** Fetches bytes [start, end) of a file, refusing a server that sends the whole file instead. */
 async function fetchRange(path: string, start: number, end: number) {

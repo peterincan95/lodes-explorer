@@ -11,7 +11,7 @@
 # the file as it is, so it goes up uncompressed.
 #
 # Needs a one-time `npx wrangler login`. Run from the repo root:
-#   .\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-13
+#   .\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-14
 
 param(
   [Parameter(Mandatory = $true)][string]$Bucket,

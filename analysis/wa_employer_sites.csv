@@ -1,0 +1,166 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+66174,1,"Redmond city, WA","King County, WA",47.63717,-122.1284,Information 97%; Admin/support 1%; Food/lodging 1%,0.0,1.0,1.0,0.98,530330228031005
+46707,1,"Seattle city, WA","King County, WA",47.62262,-122.3365,Management of companies 93%; Professional services 4%; Admin/support 2%,0.0,1.0,1.0,0.86,530330073031008
+31926,1,"Everett city, WA","Snohomish County, WA",47.9212,-122.26667,Manufacturing 98%; Food/lodging 1%; Professional services 0%,0.0,0.99,1.0,0.97,530610419061000
+26967,1,"Seattle city, WA","King County, WA",47.655,-122.31731,Education 100%; Professional services 0%; Information 0%,1.0,0.43,0.64,0.9,530330053031002
+20645,1,"Seattle city, WA","King County, WA",47.60988,-122.33255,Admin/support 22%; Management of companies 15%; Professional services 13%,0.01,0.8,0.95,0.74,530330082001015
+15986,1,"SeaTac city, WA","King County, WA",47.4502,-122.30935,Transport/warehousing 91%; Food/lodging 6%; Public administration 1%,0.01,0.96,0.98,0.6,530330284024016
+12501,4,"Seattle city, WA","King County, WA",47.60563,-122.33523,Professional services 70%; Other services 8%; Finance 7%,0.01,0.78,0.96,0.91,530330081013014 530330081021017 530330081021021 530330081022009
+11784,1,"Renton city, WA","King County, WA",47.49119,-122.20133,Manufacturing 100%; Professional services 0%; Retail 0%,0.0,0.99,1.0,0.98,530330253031000
+11651,1,"Bellevue city, WA","King County, WA",47.61471,-122.20028,Management of companies 64%; Information 19%; Food/lodging 7%,0.0,0.88,0.93,0.94,530330238071004
+10883,1,"SeaTac city, WA","King County, WA",47.42711,-122.29393,Transport/warehousing 97%; Other services 1%; Arts/recreation 1%,0.0,0.98,0.99,0.67,530330288021003
+10837,2,"Seattle city, WA","King County, WA",47.60453,-122.32945,Public administration 77%; Utilities 17%; Professional services 5%,0.94,0.97,0.99,0.92,530330081022031 530330085001010
+10395,3,"Seattle city, WA","King County, WA",47.61032,-122.3339,Professional services 36%; Finance 11%; Wholesale 9%,0.07,0.76,0.93,0.87,530330081021000 530330082001010 530330082001013
+9662,3,"Seattle city, WA","King County, WA",47.60943,-122.33611,Finance 43%; Professional services 19%; Information 18%,0.01,0.81,0.95,0.92,530330081012006 530330081021012 530330082001004
+9495,1,"Seattle city, WA","King County, WA",47.66294,-122.28151,Health care 100%; Food/lodging 0%; Retail 0%,0.0,1.0,1.0,0.86,530330041022007
+9036,1,"Seattle city, WA","King County, WA",47.60871,-122.32096,Health care 99%; Professional services 1%; Admin/support 0%,0.0,1.0,1.0,0.84,530330084013007
+8962,1,"Olympia city, WA","Thurston County, WA",47.0376,-122.89891,Public administration 99%; Other services 1%; Wholesale 0%,0.99,0.98,0.98,0.94,530670101004000
+8573,2,"Seattle city, WA","King County, WA",47.59778,-122.32913,Transport/warehousing 56%; Professional services 9%; Arts/recreation 9%,0.42,0.6,0.95,0.74,530330093002000 530330093002002
+8493,1,"Seattle city, WA","King County, WA",47.60414,-122.32442,Health care 98%; Public administration 1%; Admin/support 0%,0.94,0.97,0.94,0.87,530330085003001
+8235,1,"Issaquah city, WA","King County, WA",47.54813,-122.0516,Management of companies 96%; Wholesale 1%; Retail 1%,0.0,1.0,1.0,0.85,530330322192016
+7678,1,"Seattle city, WA","King County, WA",47.62673,-122.34951,Education 100%,1.0,0.33,0.67,0.84,530330067021010
+7200,1,"Everett city, WA","Snohomish County, WA",47.909,-122.21959,Health care 66%; Admin/support 19%; Construction 3%,0.01,0.91,0.97,0.4,530610418052005
+7091,2,"Seattle city, WA","King County, WA",47.60541,-122.33334,Information 43%; Professional services 25%; Finance 10%,0.08,0.83,0.94,0.92,530330081021016 530330081021024
+6531,1,"Seattle city, WA","King County, WA",47.61727,-122.33857,Information 91%; Professional services 8%; Food/lodging 1%,0.0,0.97,0.99,0.99,530330072023014
+6469,1,"Spokane city, WA","Spokane County, WA",47.64888,-117.41245,Health care 100%; Other services 0%; Public administration 0%,0.0,1.0,1.0,0.75,530630032002001
+6350,1,"Lacey city, WA","Thurston County, WA",47.042,-122.82595,Health care 98%; Food/lodging 1%; Professional services 1%,0.0,0.97,0.97,0.39,530670112003029
+6314,1,"Bellevue city, WA","King County, WA",47.62659,-122.18444,Information 87%; Health care 9%; Manufacturing 2%,0.0,0.9,0.96,0.97,530330237021005
+6279,1,"Kirkland city, WA","King County, WA",47.67297,-122.19662,Information 96%; Manufacturing 3%; Admin/support 0%,0.0,0.99,1.0,0.99,530330225023002
+6131,1,"Kirkland city, WA","King County, WA",47.71558,-122.17806,Health care 99%; Professional services 0%; Food/lodging 0%,0.9,0.69,0.93,0.83,530330219032006
+6094,1,"Kent city, WA","King County, WA",47.40663,-122.23685,Manufacturing 93%; Admin/support 2%; Transport/warehousing 2%,0.0,0.98,0.07,0.98,530330292061057
+6056,1,"Bellevue city, WA","King County, WA",47.61647,-122.19764,Information 33%; Finance 32%; Wholesale 25%,0.0,0.89,0.86,0.95,530330238073003
+5995,1,"Auburn city, WA","King County, WA",47.28265,-122.23863,Manufacturing 72%; Transport/warehousing 25%; Admin/support 2%,0.0,0.98,0.98,0.83,530330308011006
+5986,1,"Bellevue city, WA","King County, WA",47.61834,-122.20038,Admin/support 41%; Professional services 21%; Finance 11%,0.0,0.82,0.93,0.86,530330238052002
+5967,1,"Pullman city, WA","Whitman County, WA",46.74128,-117.1728,Education 98%; Health care 1%; Food/lodging 0%,0.99,0.19,0.2,0.82,530750002011025
+5880,1,"Seattle city, WA","King County, WA",47.62876,-122.32967,Professional services 61%; Health care 37%; Food/lodging 1%,0.0,0.97,0.98,0.92,530330066001017
+5869,1,"Seattle city, WA","King County, WA",47.57978,-122.33596,Management of companies 84%; Manufacturing 5%; Retail 3%,0.0,0.98,0.99,0.6,530330093002048
+5730,1,"Redmond city, WA","King County, WA",47.70008,-122.15674,Manufacturing 35%; Information 32%; Professional services 9%,0.0,0.8,0.95,0.91,530330226053000
+5446,1,"Bellevue city, WA","King County, WA",47.61295,-122.19718,Admin/support 72%; Professional services 13%; Finance 7%,0.0,0.9,0.95,0.95,530330238083000
+5364,1,"Seattle city, WA","King County, WA",47.53257,-122.31189,Manufacturing 97%; Food/lodging 1%; Information 1%,0.0,1.0,1.0,0.97,530330109001017
+5300,1,"Bellevue city, WA","King County, WA",47.6146,-122.19493,Professional services 42%; Information 20%; Management of companies 10%,0.0,0.79,0.93,0.96,530330238073004
+5292,1,"Everett city, WA","Snohomish County, WA",47.9997,-122.2074,Health care 98%; Admin/support 2%,0.0,0.99,1.0,0.79,530610401001034
+5278,1,"Bellingham city, WA","Whatcom County, WA",48.77253,-122.46907,Health care 97%; Real estate 1%; Admin/support 1%,0.0,0.93,0.99,0.77,530730004013007
+5213,1,"Richland city, WA","Benton County, WA",46.28299,-119.28142,Health care 83%; Professional services 11%; Finance 5%,0.0,0.98,0.99,0.73,530050105001024
+5186,1,"Richland city, WA","Benton County, WA",46.24239,-119.26275,Professional services 100%; Health care 0%; Retail 0%,0.0,0.99,1.0,0.96,530050108191002
+5116,1,"Redmond city, WA","King County, WA",47.6716,-122.12295,Education 98%; Food/lodging 2%; Arts/recreation 0%,0.98,0.85,0.9,0.69,530330323312025
+4979,1,"Renton city, WA","King County, WA",47.44303,-122.21445,Health care 100%; Professional services 0%,0.91,0.93,1.0,0.87,530330258061007
+4941,1,"Bellevue city, WA","King County, WA",47.6128,-122.17697,Education 77%; Wholesale 4%; Other services 3%,0.77,0.53,0.91,0.74,530330236012011
+4909,1,"Tacoma city, WA","Pierce County, WA",47.25629,-122.44599,Education 100%,1.0,0.25,1.0,0.74,530530614002000
+4874,1,"Seattle city, WA","King County, WA",47.60454,-122.33072,Health care 32%; Professional services 26%; Information 14%,0.0,0.69,0.86,0.83,530330081022003
+4757,1,"Tacoma city, WA","Pierce County, WA",47.25941,-122.45272,Health care 91%; Admin/support 8%; Professional services 1%,0.0,0.91,0.96,0.77,530530615011005
+4712,1,"Spokane CCD (Spokane, WA)","Spokane County, WA",47.60209,-117.55146,Transport/warehousing 99%; Construction 0%; Retail 0%,0.0,0.99,0.98,0.57,530630137001079
+4626,1,"Bothell city, WA","Snohomish County, WA",47.80118,-122.19768,Professional services 40%; Manufacturing 25%; Finance 15%,0.0,0.91,0.97,0.93,530610519372002
+4586,1,"Seattle city, WA","King County, WA",47.60737,-122.28996,Information 99%; Education 1%; Professional services 0%,0.0,0.99,0.99,0.99,530330078002019
+4572,1,"Spokane city, WA","Spokane County, WA",47.65988,-117.41465,Education 100%; Food/lodging 0%; Admin/support 0%,1.0,0.35,0.35,0.68,530630035001015
+4475,1,"Tacoma city, WA","Pierce County, WA",47.25594,-122.44179,Public administration 100%; Finance 0%; Health care 0%,1.0,0.55,0.55,0.96,530530616012015
+4463,1,"Seattle city, WA","King County, WA",47.60686,-122.32518,Other services 100%,0.0,1.0,1.0,0.59,530330085001019
+4356,1,"Vancouver city, WA","Clark County, WA",45.62417,-122.58056,Health care 97%; Admin/support 3%; Food/lodging 0%,0.0,0.98,0.98,0.8,530110412053007
+4340,1,"Tacoma city, WA","Pierce County, WA",47.2167,-122.4687,Retail 39%; Admin/support 37%; Food/lodging 13%,0.0,0.87,0.94,0.42,530530626002055
+4334,1,"Tacoma city, WA","Pierce County, WA",47.24553,-122.44805,Health care 100%; Admin/support 0%; Professional services 0%,0.0,0.96,0.99,0.84,530530614003019
+4316,1,"Vancouver city, WA","Clark County, WA",45.64423,-122.62398,Education 99%; Health care 0%; Admin/support 0%,0.99,0.25,0.97,0.66,530110416001000
+4307,1,"Bellevue city, WA","King County, WA",47.61571,-122.20344,Retail 73%; Food/lodging 14%; Management of companies 5%,0.0,0.78,0.89,0.57,530330238071001
+4247,1,"Federal Way city, WA","King County, WA",47.30403,-122.32372,Education 90%; Finance 6%; Construction 2%,0.9,0.78,0.97,0.74,530330303141005
+4206,1,"Tacoma city, WA","Pierce County, WA",47.24051,-122.4792,Health care 83%; Retail 9%; Public administration 3%,0.03,0.87,0.92,0.71,530530611004000
+4185,1,"Seattle city, WA","King County, WA",47.56373,-122.30984,Health care 93%; Professional services 3%; Public administration 2%,0.88,0.63,0.99,0.92,530330100012000
+4151,1,"Bellevue city, WA","King County, WA",47.57693,-122.16856,Information 95%; Food/lodging 3%; Professional services 0%,0.0,0.96,0.98,0.93,530330248003004
+4040,1,"Puyallup city, WA","Pierce County, WA",47.19071,-122.2931,Education 100%; Professional services 0%; Health care 0%,0.99,0.12,0.17,0.76,530530734071031
+3987,1,"SeaTac city, WA","King County, WA",47.44006,-122.28972,Admin/support 43%; Construction 25%; Food/lodging 11%,0.0,0.93,0.99,0.78,530330284031000
+3886,1,"Seattle city, WA","King County, WA",47.60994,-122.32723,Health care 100%,0.0,1.0,1.0,0.85,530330083001004
+3804,1,"Yakima city, WA","Yakima County, WA",46.60832,-120.51203,Agriculture 100%; Construction 0%,0.0,0.82,0.9,0.23,530770001002004
+3796,1,"Kent city, WA","King County, WA",47.37113,-122.17976,Education 99%; Admin/support 1%,0.99,0.03,0.08,0.65,530330295071000
+3672,1,"Tukwila city, WA","King County, WA",47.51678,-122.29881,Manufacturing 99%; Food/lodging 1%; Professional services 0%,0.0,1.0,1.0,0.97,530330263001008
+3618,1,"Kennewick city, WA","Benton County, WA",46.20714,-119.13235,Education 96%; Retail 4%; Food/lodging 0%,0.96,0.9,0.98,0.55,530050112011013
+3598,1,"Tacoma city, WA","Pierce County, WA",47.23142,-122.46229,Public administration 88%; Wholesale 3%; Transport/warehousing 3%,0.88,0.35,0.95,0.87,530530626002020
+3592,1,"Everett city, WA","Snohomish County, WA",47.97723,-122.20646,Public administration 99%; Admin/support 1%; Other services 0%,0.99,0.93,1.0,0.95,530610407003000
+3561,1,"Bellevue city, WA","King County, WA",47.61978,-122.18623,Health care 99%; Food/lodging 0%; Admin/support 0%,0.0,0.97,0.99,0.81,530330237021007
+3555,1,"Olympia city, WA","Thurston County, WA",47.03439,-122.89816,Public administration 91%; Construction 3%; Management of companies 2%,0.91,0.65,0.86,0.95,530670101004001
+3485,1,"Lacey city, WA","Thurston County, WA",47.04442,-122.82835,Education 83%; Finance 6%; Health care 5%,0.82,0.55,0.83,0.6,530670112003011
+3484,1,"Spanaway CDP, WA","Pierce County, WA",47.09013,-122.42492,Education 99%; Utilities 0%; Information 0%,0.99,0.26,0.71,0.61,530530714171002
+3471,1,"Tumwater city, WA","Thurston County, WA",46.98355,-122.91429,Public administration 99%; Information 1%; Professional services 0%,0.99,0.1,0.61,0.92,530670108012013
+3428,1,"Seattle city, WA","King County, WA",47.62835,-122.36424,Information 96%; Wholesale 4%; Public administration 0%,0.0,0.99,0.99,0.99,530330069003031
+3420,1,"Redmond city, WA","King County, WA",47.67039,-122.08913,Transport/warehousing 47%; Manufacturing 34%; Retail 8%,0.0,0.89,0.97,0.69,530330323132006
+3401,1,"Bellevue city, WA","King County, WA",47.62017,-122.2004,Management of companies 75%; Professional services 9%; Education 5%,0.0,0.9,0.96,0.89,530330238052001
+3387,1,"Bothell city, WA","King County, WA",47.76123,-122.20848,Education 100%,1.0,0.8,1.0,0.67,530330218032001
+3382,1,"Bellevue city, WA","King County, WA",47.57853,-122.16525,Management of companies 50%; Information 39%; Health care 9%,0.0,0.91,0.99,0.94,530330248003003
+3361,1,"Vancouver city, WA","Clark County, WA",45.64189,-122.53447,Education 99%; Retail 1%; Construction 0%,0.99,0.08,0.65,0.61,530110413361000
+3336,1,"Kirkland city, WA","King County, WA",47.65489,-122.20568,Professional services 38%; Admin/support 18%; Information 13%,0.0,0.61,0.87,0.87,530330227012005
+3330,1,"Tumwater city, WA","Thurston County, WA",47.02048,-122.90538,Admin/support 30%; Professional services 26%; Information 14%,0.0,0.75,0.77,0.75,530670104002017
+3309,1,"Tukwila city, WA","King County, WA",47.45873,-122.25847,Retail 60%; Food/lodging 32%; Wholesale 2%,0.0,0.76,0.87,0.42,530330262001080
+3228,1,"Lynnwood city, WA","Snohomish County, WA",47.81543,-122.33131,Education 95%; Retail 3%; Health care 1%,0.95,0.81,0.88,0.63,530610515003002
+3184,1,"Olympia city, WA","Thurston County, WA",47.05278,-122.84716,Health care 99%; Admin/support 1%; Wholesale 0%,0.0,1.0,1.0,0.8,530670122231016
+3173,1,"Liberty Lake city, WA","Spokane County, WA",47.67519,-117.08395,Education 59%; Manufacturing 22%; Finance 6%,0.6,0.9,0.92,0.61,530630132031017
+3116,1,"Richland city, WA","Benton County, WA",46.32277,-119.28196,Admin/support 94%; Professional services 5%; Health care 1%,0.0,0.98,1.0,0.97,530050102031036
+3084,1,"Seattle city, WA","King County, WA",47.66301,-122.29934,Retail 51%; Food/lodging 25%; Health care 8%,0.0,0.64,0.76,0.55,530330043011010
+3078,1,"Puyallup city, WA","Pierce County, WA",47.176,-122.27635,Health care 99%; Education 1%; Construction 0%,0.0,0.94,0.95,0.77,530530734053000
+3049,1,"Wenatchee city, WA","Chelan County, WA",47.40674,-120.32169,Health care 90%; Admin/support 10%; Other services 0%,0.0,0.99,1.0,0.79,530079611021017
+3010,1,"Olympia city, WA","Thurston County, WA",47.04161,-122.90178,Professional services 29%; Education 25%; Admin/support 19%,0.06,0.72,0.69,0.55,530670101002009
+2972,1,"Bellingham city, WA","Whatcom County, WA",48.77355,-122.44908,Education 83%; Health care 11%; Finance 2%,0.81,0.28,0.94,0.58,530730008034016
+2930,1,"Seattle city, WA","King County, WA",47.61322,-122.34327,Public administration 83%; Real estate 14%; Food/lodging 1%,0.83,0.0,0.93,0.93,530330080023000
+2928,1,"Pullman city, WA","Whitman County, WA",46.75076,-117.1609,Manufacturing 93%; Professional services 6%; Health care 1%,0.0,0.99,0.99,0.93,530750006023010
+2899,1,"Issaquah city, WA","King County, WA",47.55423,-122.04644,Education 91%; Manufacturing 7%; Transport/warehousing 3%,0.91,1.0,1.0,0.69,530330322192020
+2840,1,"Burien city, WA","King County, WA",47.46122,-122.33764,Education 96%; Health care 3%; Retail 1%,0.94,0.03,0.76,0.78,530330279023009
+2821,1,"Bellevue city, WA","King County, WA",47.6359,-122.18909,Admin/support 63%; Professional services 22%; Health care 8%,0.0,0.63,0.94,0.72,530330237011004
+2817,1,"Seattle city, WA","King County, WA",47.60359,-122.33299,Utilities 54%; Professional services 13%; Other services 13%,0.65,0.37,0.97,0.9,530330081022007
+2801,1,"Tumwater city, WA","Thurston County, WA",46.98465,-122.90462,Public administration 99%; Food/lodging 0%; Professional services 0%,0.99,0.07,1.0,0.91,530670108024014
+2791,1,"Vancouver city, WA","Clark County, WA",45.614,-122.50029,Management of companies 74%; Retail 8%; Food/lodging 7%,0.0,0.98,0.99,0.75,530110413293008
+2699,1,"Auburn city, WA","King County, WA",47.31288,-122.2175,Education 97%; Public administration 1%; Health care 1%,0.98,0.02,0.47,0.65,530330306004000
+2650,1,"Seattle city, WA","King County, WA",47.6215,-122.35083,Arts/recreation 56%; Food/lodging 23%; Information 10%,0.0,0.39,0.97,0.46,530330071012001
+2633,1,"Tukwila city, WA","King County, WA",47.49428,-122.28485,Health care 67%; Transport/warehousing 28%; Other services 4%,0.26,1.0,1.0,0.83,530330272002012
+2630,1,"Spokane Valley city, WA","Spokane County, WA",47.69206,-117.16478,Transport/warehousing 74%; Manufacturing 17%; Wholesale 4%,0.0,0.77,0.95,0.7,530630114003001
+2619,1,"SeaTac city, WA","King County, WA",47.47409,-122.30655,Transport/warehousing 81%; Manufacturing 14%; Wholesale 2%,0.6,0.89,0.99,0.79,530330273003005
+2618,1,"Seattle city, WA","King County, WA",47.60573,-122.33495,Transport/warehousing 65%; Professional services 11%; Real estate 8%,0.09,0.78,0.97,0.82,530330081021023
+2617,1,"Mount Vista CDP, WA","Clark County, WA",45.71971,-122.64945,Health care 99%; Professional services 0%; Construction 0%,0.0,0.93,1.0,0.78,530110404112001
+2608,1,"Sumner city, WA","Pierce County, WA",47.22463,-122.24327,Transport/warehousing 44%; Manufacturing 29%; Admin/support 19%,0.0,0.78,0.98,0.67,530530733013029
+2606,1,"Vancouver city, WA","Clark County, WA",45.61472,-122.48673,Professional services 30%; Wholesale 16%; Food/lodging 13%,0.07,0.57,0.87,0.81,530110413293000
+2605,1,"Pasco city, WA","Franklin County, WA",46.22852,-119.10294,Education 99%; Food/lodging 1%; Retail 0%,0.99,0.0,0.33,0.65,530210202012018
+2603,1,"Tukwila city, WA","King County, WA",47.488,-122.27236,Finance 51%; Wholesale 15%; Retail 6%,0.0,0.88,0.98,0.85,530330272002007
+2596,1,"Renton city, WA","King County, WA",47.47485,-122.22698,Education 92%; Manufacturing 5%; Health care 2%,0.9,0.24,0.99,0.7,530330262001000
+2578,1,"Lakewood city, WA","Pierce County, WA",47.18038,-122.56242,Health care 100%,0.94,0.99,1.0,0.87,530530721053012
+2577,1,"Yakima city, WA","Yakima County, WA",46.59361,-120.5474,Health care 100%; Admin/support 0%,0.0,1.0,1.0,0.82,530770008003013
+2523,1,"Federal Way city, WA","King County, WA",47.29262,-122.32645,Health care 80%; Construction 5%; Wholesale 4%,0.01,0.84,0.5,0.74,530330303133012
+2517,1,"Seattle city, WA","King County, WA",47.61242,-122.33641,Retail 66%; Health care 17%; Management of companies 10%,0.0,0.81,0.89,0.71,530330082001003
+2446,1,"Spokane city, WA","Spokane County, WA",47.70832,-117.47832,Public administration 94%; Health care 5%; Other services 1%,0.94,0.19,0.21,0.89,530630009006009
+2410,1,"Seattle city, WA","King County, WA",47.60982,-122.31873,Education 78%; Health care 12%; Professional services 8%,0.0,0.86,0.93,0.84,530330086003001
+2392,1,"Tukwila city, WA","King County, WA",47.44797,-122.24761,Retail 40%; Admin/support 19%; Construction 15%,0.02,0.57,0.78,0.72,530330262001094
+2390,1,"Renton city, WA","King County, WA",47.46916,-122.2106,Health care 94%; Professional services 2%; Education 2%,0.0,0.97,1.0,0.28,530330253021044
+2349,1,"Yakima city, WA","Yakima County, WA",46.60211,-120.51578,Education 100%; Real estate 0%,1.0,0.89,0.89,0.63,530770001002064
+2346,1,"Kent city, WA","King County, WA",47.41408,-122.2536,Transport/warehousing 85%; Wholesale 5%; Food/lodging 5%,0.0,0.9,0.98,0.68,530330292061072
+2344,1,"Spokane Valley city, WA","Spokane County, WA",47.68875,-117.19511,Manufacturing 41%; Wholesale 19%; Transport/warehousing 13%,0.0,0.29,0.94,0.69,530630114003039
+2337,1,"Tacoma city, WA","Pierce County, WA",47.24167,-122.46434,Public administration 100%,1.0,,,0.95,530530617003006
+2326,1,"Bellevue city, WA","King County, WA",47.62718,-122.17891,Wholesale 25%; Transport/warehousing 19%; Management of companies 17%,0.14,0.89,0.91,0.67,530330237021012
+2287,1,"Tacoma city, WA","Pierce County, WA",47.25871,-122.4536,Admin/support 95%; Health care 5%; Professional services 0%,0.0,0.95,1.0,0.81,530530615011006
+2277,1,"Bellevue city, WA","King County, WA",47.61649,-122.20033,Food/lodging 31%; Management of companies 26%; Professional services 14%,0.0,0.82,0.94,0.66,530330238071000
+2255,1,"Seattle city, WA","King County, WA",47.62975,-122.34288,Information 77%; Admin/support 15%; Professional services 7%,0.0,0.79,0.8,0.94,530330067011000
+2248,1,"Tacoma city, WA","Pierce County, WA",47.24964,-122.44586,Health care 100%,0.0,1.0,1.0,0.45,530530614003000
+2238,1,"Everett city, WA","Snohomish County, WA",47.91191,-122.24281,Education 99%; Transport/warehousing 0%; Construction 0%,0.99,0.44,0.44,0.62,530610419042007
+2229,1,"Kent city, WA","King County, WA",47.40296,-122.23312,Manufacturing 37%; Transport/warehousing 27%; Construction 12%,0.0,0.78,0.95,0.8,530330292061043
+2217,1,"Seattle city, WA","King County, WA",47.62271,-122.3613,Transport/warehousing 91%; Public administration 7%; Other services 1%,0.08,0.65,0.99,0.22,530330071021006
+2216,1,"Spokane city, WA","Spokane County, WA",47.7097,-117.40721,Health care 100%; Retail 0%,0.0,0.97,1.0,0.74,530630004003013
+2214,1,"Redmond city, WA","King County, WA",47.65268,-122.14215,Professional services 99%; Retail 1%,0.0,0.99,0.99,0.97,530330228033008
+2183,1,"Seattle city, WA","King County, WA",47.6111,-122.34369,Professional services 44%; Manufacturing 40%; Wholesale 5%,0.0,0.85,0.97,0.77,530330080021003
+2167,1,"Brush Prairie CDP, WA","Clark County, WA",45.72966,-122.56514,Education 100%,1.0,0.0,1.0,0.6,530110407091002
+2167,1,"Seattle city, WA","King County, WA",47.71347,-122.33782,Health care 97%; Information 3%; Professional services 0%,0.9,0.73,0.97,0.87,530330006023000
+2143,1,"Kent city, WA","King County, WA",47.41999,-122.26243,Wholesale 71%; Retail 9%; Admin/support 8%,0.0,0.75,0.99,0.89,530330292061069
+2133,1,"Airway Heights city, WA","Spokane County, WA",47.65922,-117.56453,Arts/recreation 90%; Food/lodging 5%; Public administration 5%,0.98,0.04,0.76,0.71,530630104013002
+2132,1,"Fife city, WA","Pierce County, WA",47.24144,-122.3551,Arts/recreation 100%; Real estate 0%; Health care 0%,1.0,1.0,1.0,0.76,530539400024043
+2128,1,"Spokane city, WA","Spokane County, WA",47.66663,-117.40143,Education 86%; Food/lodging 13%; Finance 0%,0.0,0.99,1.0,0.67,530630025031018
+2119,1,"Wenatchee city, WA","Chelan County, WA",47.46094,-120.32522,Agriculture 95%; Wholesale 4%; Manufacturing 1%,0.0,0.75,0.69,0.46,530079607001004
+2116,1,"Silverdale CDP, WA","Kitsap County, WA",47.64688,-122.69656,Education 99%; Health care 0%; Professional services 0%,0.99,0.18,0.35,0.56,530350912011020
+2115,1,"Sumner city, WA","Pierce County, WA",47.22721,-122.23626,Transport/warehousing 60%; Construction 10%; Wholesale 10%,0.0,0.57,0.85,0.69,530530733013011
+2110,1,"Auburn city, WA","King County, WA",47.29364,-122.19951,Arts/recreation 100%; Construction 0%,1.0,0.12,0.38,0.91,530330311011001
+2101,1,"Renton city, WA","King County, WA",47.45945,-122.23062,Health care 90%; Manufacturing 9%; Finance 0%,0.0,1.0,1.0,0.91,530330262001114
+2097,1,"Spokane city, WA","Spokane County, WA",47.65192,-117.42347,Health care 99%; Admin/support 1%,0.0,1.0,1.0,0.77,530630032003004
+2085,1,"Tacoma city, WA","Pierce County, WA",47.23915,-122.41909,Admin/support 51%; Food/lodging 47%; Manufacturing 2%,0.0,0.99,1.0,0.23,530530602001192
+2079,1,"Seattle city, WA","King County, WA",47.61763,-122.35274,Transport/warehousing 97%; Food/lodging 2%; Health care 1%,0.84,0.89,0.91,0.83,530330080033008
+2069,1,"Marysville city, WA","Snohomish County, WA",48.06662,-122.1723,Education 85%; Retail 7%; Health care 2%,0.85,0.51,0.84,0.66,530610529053003
+2068,1,"Tulalip Reservation CCD (Snohomish, WA)","Snohomish County, WA",48.08823,-122.19285,Arts/recreation 99%; Finance 1%; Admin/support 0%,0.99,0.91,0.91,0.74,530619400015048
+2067,1,"Seattle city, WA","King County, WA",47.55655,-122.33164,Construction 97%; Professional services 2%; Wholesale 1%,0.0,0.99,0.99,0.95,530330093003131
+2056,1,"Vancouver city, WA","Clark County, WA",45.63783,-122.65683,Health care 99%; Other services 1%; Professional services 0%,0.67,0.36,1.0,0.85,530110426022008
+2055,1,"Camas city, WA","Clark County, WA",45.60447,-122.46555,Finance 100%; Health care 0%; Real estate 0%,0.0,0.99,1.0,0.96,530110413283001
+2054,1,"Kent city, WA","King County, WA",47.43702,-122.2211,Manufacturing 61%; Wholesale 16%; Retail 8%,0.0,0.77,0.83,0.83,530330292061001
+2044,1,"Fife city, WA","Pierce County, WA",47.23373,-122.34152,Wholesale 54%; Transport/warehousing 16%; Admin/support 8%,0.0,0.37,0.9,0.75,530539400123003
+2037,1,"Seattle city, WA","King County, WA",47.6129,-122.33367,Management of companies 87%; Food/lodging 3%; Health care 3%,0.0,0.93,0.97,0.73,530330082001001
+2024,1,"Mount Vernon city, WA","Skagit County, WA",48.41847,-122.3241,Health care 99%; Admin/support 1%; Food/lodging 0%,0.87,0.67,1.0,0.81,530579524011004
+2020,1,"Bremerton city, WA","Kitsap County, WA",47.5818,-122.6236,Health care 99%; Professional services 0%; Food/lodging 0%,0.0,0.97,0.99,0.81,530350803001006
+2014,1,"Bellingham city, WA","Whatcom County, WA",48.739,-122.48593,Education 100%,1.0,,,0.86,530730010003014
+2005,1,"Vancouver city, WA","Clark County, WA",45.64978,-122.72443,Transport/warehousing 48%; Manufacturing 29%; Wholesale 13%,0.07,0.78,1.0,0.62,530110410052036
