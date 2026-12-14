@@ -9,7 +9,8 @@
  */
 import type { Camera } from "./camera";
 import { CONFIG } from "./config.js";
-import type { Lines, Meta, Points } from "./data";
+import { NO_GROUP, type Lines, type Meta, type Points, type Sectors } from "./data";
+import { GROUPS } from "./sectors";
 import { createPass, type Pass } from "./gl";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
@@ -82,40 +83,52 @@ void main() {
   color = vec4(c * (a * cover * v_alpha * u_thinness), 0.0);
 }`;
 
-// Points: one per block, at its internal point. Colour blends homeColor and workColor by
-// the block's share of residents and workers; opacity follows the two together.
+// Points: one per block, at its internal point. By people (u_bySector 0), colour blends
+// homeColor and workColor by the block's share of residents and workers, and size follows
+// the two together. By sector, colour is the predominant sector group's and size follows
+// the block's jobs (from the WAC table); blocks with no jobs are left out.
 const POINT_VERTEX = `#version 300 es
 layout(location = 0) in vec2 a_position; // 0–1 over the quantized extent
 layout(location = 1) in vec2 a_people;   // workers, residents
+layout(location = 2) in vec2 a_sector;   // jobs, predominant group (255 for none)
+uniform bool u_bySector;
+uniform vec3 u_groups[8];
 uniform vec2 u_toShare;
 uniform vec2 u_center;
 uniform vec2 u_scale;
-uniform float u_size;      // device px, as drawn (at least 1)
-uniform float u_alpha;     // includes the fade for points under a pixel
-uniform float u_countPower;
-uniform float u_alphaMax;
+uniform float u_size;      // device px across for a block of u_sizeFor people
+uniform float u_sizeFor;
+uniform float u_sizePower; // size grows as people to this power (0.5 makes area follow people)
+uniform float u_sizeMax;   // device px
+uniform float u_alpha;
 uniform vec3 u_home;
 uniform vec3 u_work;
 out vec3 v_color;
 out float v_alpha;
+out float v_size;
 void main() {
-  float total = a_people.x + a_people.y;
+  float total = u_bySector ? a_sector.x : a_people.x + a_people.y;
+  float wanted = min(u_sizeMax, u_size * pow(total / u_sizeFor, u_sizePower));
+  // Under a pixel across, a point is drawn a pixel wide and fades by the share it would cover.
+  v_size = max(wanted, 1.0);
   gl_Position = vec4((a_position * u_toShare - u_center) * u_scale, 0.0, 1.0);
-  gl_PointSize = total > 0.0 ? u_size + 1.0 : 0.0;
-  v_color = mix(u_home, u_work, a_people.x / max(total, 1.0));
-  v_alpha = min(u_alphaMax, u_alpha * pow(total, u_countPower));
+  gl_PointSize = total > 0.0 ? v_size + 1.0 : 0.0;
+  v_color = u_bySector
+    ? u_groups[int(min(a_sector.y, 7.0))]
+    : mix(u_home, u_work, a_people.x / max(total, 1.0));
+  v_alpha = u_alpha * pow(wanted / v_size, 2.0);
 }`;
 
 const POINT_FRAGMENT = `#version 300 es
 precision highp float;
 in vec3 v_color;
 in float v_alpha;
-uniform float u_size;
+in float v_size;
 out vec4 color;
 void main() {
   // A round dot with a one-pixel soft edge (the sprite is a pixel wider than the dot).
-  float r = length(gl_PointCoord - 0.5) * (u_size + 1.0);
-  float cover = clamp(u_size * 0.5 + 0.5 - r, 0.0, 1.0);
+  float r = length(gl_PointCoord - 0.5) * (v_size + 1.0);
+  float cover = clamp(v_size * 0.5 + 0.5 - r, 0.0, 1.0);
   color = vec4(v_color * (v_alpha * cover), 0.0);
 }`;
 
@@ -157,6 +170,16 @@ export function rgba(css: string): [number, number, number, number] {
 
 export type View = "lines" | "points";
 
+const LABEL_FONT = "system-ui, sans-serif";
+
+interface LineTextures {
+  ends: WebGLTexture;
+  counts: WebGLTexture;
+  count: number;
+}
+/** What the points show: residents and workers, or the predominant sector of the jobs. */
+export type Symbology = "people" | "sector";
+
 export interface FrameStats {
   /** CPU time spent issuing the last frame, in ms. */
   cpuMs: number;
@@ -169,6 +192,9 @@ export class Renderer {
   fill: [number, number] = [1, 1];
   stats: FrameStats = { cpuMs: 0, linesDrawn: 0, pointsDrawn: 0 };
   view: View = "lines";
+  symbology: Symbology = "people";
+  /** City and town labels, switched by the Labels button. */
+  showLabels = CONFIG.showLabels;
   onStats?: (stats: FrameStats) => void;
 
   private gl: WebGL2RenderingContext;
@@ -176,8 +202,10 @@ export class Renderer {
   private linePass: Pass;
   private tonePass: Pass;
   private lineVao: WebGLVertexArrayObject;
-  private endsTexture: WebGLTexture;
-  private countTexture: WebGLTexture;
+  /** The line sample, and the one block's lines shown instead while a block is chosen. */
+  private sample: LineTextures;
+  private focus: LineTextures;
+  private isFocused = false;
   private lineCount = 0;
   private pointPass: Pass;
   private pointVao: WebGLVertexArrayObject;
@@ -189,7 +217,8 @@ export class Renderer {
   private isMoving = false;
   private settleTimer = 0;
   private meta: Meta | null = null;
-  private toShare: [number, number] = [1, 1];
+  /** Quantized 0–1 to the share of the data's width and height. */
+  toShare: [number, number] = [1, 1];
   private dataAspect = 1;
 
   constructor(private canvas: HTMLCanvasElement, outlineCanvas: HTMLCanvasElement) {
@@ -205,14 +234,15 @@ export class Renderer {
       "u_home", "u_work", "u_homeFadeTo", "u_workFadeFrom", "u_mid", "u_coreHalf", "u_thinness",
     ]);
     this.pointPass = createPass(gl, POINT_VERTEX, POINT_FRAGMENT, [
-      "u_toShare", "u_center", "u_scale", "u_size", "u_alpha", "u_countPower", "u_alphaMax", "u_home", "u_work",
+      "u_toShare", "u_center", "u_scale", "u_size", "u_sizeFor", "u_sizePower", "u_sizeMax", "u_alpha", "u_home", "u_work",
+      "u_bySector", "u_groups",
     ]);
     this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_exposure", "u_saturation", "u_background"]);
 
     // An empty vertex array: the line shader reads everything from textures.
     this.lineVao = gl.createVertexArray()!;
-    this.endsTexture = gl.createTexture()!;
-    this.countTexture = gl.createTexture()!;
+    this.sample = { ends: gl.createTexture()!, counts: gl.createTexture()!, count: 0 };
+    this.focus = { ends: gl.createTexture()!, counts: gl.createTexture()!, count: 0 };
     this.pointVao = gl.createVertexArray()!;
   }
 
@@ -226,6 +256,19 @@ export class Renderer {
 
   /** Hands the GPU the lines; later draws use the first CONFIG.lineBudget of them. */
   setLines(lines: Lines) {
+    this.upload(this.sample, lines);
+    this.lineCount = lines.length;
+    this.requestRender();
+  }
+
+  /** Shows only these lines (one block's) in the lines view, or the sample again with null. */
+  setFocus(lines: Lines | null) {
+    if (lines) this.upload(this.focus, lines);
+    this.isFocused = lines !== null;
+    this.requestRender();
+  }
+
+  private upload(target: LineTextures, lines: Lines) {
     const gl = this.gl;
     const width = Math.min(4096, gl.getParameter(gl.MAX_TEXTURE_SIZE) as number);
     const height = Math.ceil(lines.length / width);
@@ -235,16 +278,15 @@ export class Renderer {
     counts.set(lines.counts);
     gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
     for (const [texture, format, internal, type, data] of [
-      [this.endsTexture, gl.RGBA_INTEGER, gl.RGBA16UI, gl.UNSIGNED_SHORT, ends],
-      [this.countTexture, gl.RED_INTEGER, gl.R8UI, gl.UNSIGNED_BYTE, counts],
+      [target.ends, gl.RGBA_INTEGER, gl.RGBA16UI, gl.UNSIGNED_SHORT, ends],
+      [target.counts, gl.RED_INTEGER, gl.R8UI, gl.UNSIGNED_BYTE, counts],
     ] as const) {
       gl.bindTexture(gl.TEXTURE_2D, texture);
       gl.texImage2D(gl.TEXTURE_2D, 0, internal, width, height, 0, format, type, data);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
     }
-    this.lineCount = lines.length;
-    this.requestRender();
+    target.count = lines.length;
   }
 
   /** Hands the GPU the block points. */
@@ -264,6 +306,38 @@ export class Renderer {
     gl.bindVertexArray(null);
     this.pointCount = points.length;
     this.requestRender();
+  }
+
+  /** Hands the GPU each block's jobs and predominant sector group, for the sector symbology. */
+  setSectors(sectors: Sectors) {
+    const gl = this.gl;
+    const data = new Float32Array(sectors.workers.length * 2);
+    for (let i = 0; i < sectors.workers.length; i++) {
+      data[i * 2] = sectors.group[i] === NO_GROUP ? 0 : sectors.workers[i]!;
+      data[i * 2 + 1] = sectors.group[i]!;
+    }
+    gl.bindVertexArray(this.pointVao);
+    const buffer = gl.createBuffer()!;
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(2);
+    gl.vertexAttribPointer(2, 2, gl.FLOAT, false, 0, 0);
+    gl.bindVertexArray(null);
+    this.requestRender();
+  }
+
+  /**
+   * A point's diameter on screen, in CSS px, for a block of `people` (as the point
+   * shader works it out; at least a device pixel), or 0 when it isn't drawn.
+   */
+  pointDiameter(people: number) {
+    if (!(people > 0)) return 0;
+    const dpr = window.devicePixelRatio || 1;
+    const css = Math.min(
+      CONFIG.pointSizeMax,
+      CONFIG.pointSize * this.camera.zoom ** CONFIG.pointGrowth * (people / CONFIG.pointSizeFor) ** CONFIG.pointSizePower,
+    );
+    return Math.max(css, 1 / dpr);
   }
 
   /** Sizes the canvases to their element and works out the home view's fill. */
@@ -292,6 +366,18 @@ export class Renderer {
       this.requestRender();
     }, CONFIG.settleMs);
     this.requestRender();
+  }
+
+  /**
+   * Stops drawing. Once the canvas has left the page (another state was picked), also
+   * frees its GPU context; a hot reload keeps the canvas and makes a new renderer on it.
+   */
+  destroy() {
+    cancelAnimationFrame(this.frame);
+    this.frame = 0;
+    clearTimeout(this.settleTimer);
+    this.onStats = undefined;
+    if (!this.canvas.isConnected) this.gl.getExtension("WEBGL_lose_context")?.loseContext();
   }
 
   requestRender() {
@@ -323,7 +409,12 @@ export class Renderer {
     // The lines are in random order, so any first share of them is a random sample;
     // it's brightened by the same share so the picture keeps its density.
     const share = this.isMoving ? Math.min(1, Math.max(0.01, CONFIG.motionLineShare)) : 1;
-    const count = this.view === "lines" ? Math.round(full * share) : 0;
+    const lines = this.isFocused ? this.focus : this.sample;
+    // A block's lines are few, so they're all drawn, and at their own opacity.
+    const count = this.view !== "lines" ? 0 : this.isFocused ? this.focus.count : Math.round(full * share);
+    const alpha = this.isFocused
+      ? CONFIG.focusLineOpacity * this.camera.zoom ** CONFIG.zoomOpacityPower
+      : (CONFIG.lineOpacity * this.camera.zoom ** CONFIG.zoomOpacityPower) / (count / Math.max(1, full));
     const points = this.view === "points" ? this.pointCount : 0;
     if (points > 0) this.drawPoints(points, lightWidth / width);
     if (count > 0) {
@@ -333,9 +424,9 @@ export class Renderer {
       const { program, uniforms: u } = this.linePass;
       gl.useProgram(program);
       gl.activeTexture(gl.TEXTURE0);
-      gl.bindTexture(gl.TEXTURE_2D, this.endsTexture);
+      gl.bindTexture(gl.TEXTURE_2D, lines.ends);
       gl.activeTexture(gl.TEXTURE1);
-      gl.bindTexture(gl.TEXTURE_2D, this.countTexture);
+      gl.bindTexture(gl.TEXTURE_2D, lines.counts);
       gl.uniform1i(u.u_ends!, 0);
       gl.uniform1i(u.u_counts!, 1);
       gl.uniform2f(u.u_toShare!, ...this.toShare);
@@ -345,7 +436,7 @@ export class Renderer {
       gl.uniform1f(u.u_halfWidth!, drawn / 2 + CONFIG.lineSoftEdge);
       gl.uniform1f(u.u_coreHalf!, drawn / 2);
       gl.uniform1f(u.u_thinness!, wanted / drawn);
-      gl.uniform1f(u.u_alpha!, (CONFIG.lineOpacity * this.camera.zoom ** CONFIG.zoomOpacityPower) / (count / Math.max(1, full)));
+      gl.uniform1f(u.u_alpha!, alpha);
       gl.uniform1f(u.u_countPower!, CONFIG.countOpacityPower);
       gl.uniform1f(u.u_alphaMax!, CONFIG.lineOpacityMax);
       gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
@@ -369,12 +460,15 @@ export class Renderer {
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, light.texture);
     gl.uniform1i(u.u_light!, 0);
-    gl.uniform1f(u.u_exposure!, this.view === "points" ? CONFIG.pointExposure : CONFIG.exposure);
+    const exposure = this.view === "lines"
+      ? this.isFocused ? CONFIG.focusExposure : CONFIG.exposure
+      : this.symbology === "sector" ? CONFIG.sectorExposure : CONFIG.pointExposure;
+    gl.uniform1f(u.u_exposure!, exposure);
     gl.uniform1f(u.u_saturation!, CONFIG.saturation);
     gl.uniform3f(u.u_background!, ...rgba(CONFIG.background).slice(0, 3) as [number, number, number]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
 
-    this.drawOutline();
+    this.drawOverlay();
     this.stats = { ...this.stats, cpuMs: performance.now() - started, linesDrawn: count, pointsDrawn: points };
     this.onStats?.(this.stats);
   }
@@ -383,19 +477,19 @@ export class Renderer {
   private drawPoints(count: number, scale: number) {
     const gl = this.gl;
     const dpr = window.devicePixelRatio || 1;
-    const css = Math.min(CONFIG.pointSizeMax, CONFIG.pointSize * this.camera.zoom ** CONFIG.pointGrowth);
-    const wanted = css * dpr * scale;
-    const drawn = Math.max(wanted, 1);
+    const px = dpr * scale;
     const { program, uniforms: u } = this.pointPass;
     gl.useProgram(program);
     gl.uniform2f(u.u_toShare!, ...this.toShare);
     gl.uniform2f(u.u_center!, this.camera.x, this.camera.y);
     gl.uniform2f(u.u_scale!, 2 * this.fill[0] * this.camera.zoom, 2 * this.fill[1] * this.camera.zoom);
-    gl.uniform1f(u.u_size!, drawn);
-    // A point under a pixel wide fades by the share of the pixel it would cover.
-    gl.uniform1f(u.u_alpha!, CONFIG.pointOpacity * this.camera.zoom ** CONFIG.pointZoomOpacityPower * (wanted / drawn) ** 2);
-    gl.uniform1f(u.u_countPower!, CONFIG.pointCountPower);
-    gl.uniform1f(u.u_alphaMax!, CONFIG.pointOpacityMax);
+    gl.uniform1f(u.u_size!, CONFIG.pointSize * this.camera.zoom ** CONFIG.pointGrowth * px);
+    gl.uniform1f(u.u_sizeFor!, CONFIG.pointSizeFor);
+    gl.uniform1f(u.u_sizePower!, CONFIG.pointSizePower);
+    gl.uniform1f(u.u_sizeMax!, CONFIG.pointSizeMax * px);
+    gl.uniform1f(u.u_alpha!, CONFIG.pointOpacity * this.camera.zoom ** CONFIG.pointZoomOpacityPower);
+    gl.uniform1i(u.u_bySector!, this.symbology === "sector" ? 1 : 0);
+    gl.uniform3fv(u.u_groups!, GROUPS.flatMap((g) => rgba(CONFIG.sectorColors[g]).slice(0, 3)));
     gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
     gl.uniform3f(u.u_work!, ...rgba(CONFIG.workColor).slice(0, 3) as [number, number, number]);
     gl.enable(gl.BLEND);
@@ -456,29 +550,76 @@ export class Renderer {
     return this.light;
   }
 
-  private drawOutline() {
+  /** Draws the state boundary and the city and town labels over the map. */
+  private drawOverlay() {
     const ctx = this.outline;
     const { width, height } = ctx.canvas;
     ctx.clearRect(0, 0, width, height);
-    if (!CONFIG.showOutline || !this.meta) return;
+    if (!this.meta) return;
     const dpr = window.devicePixelRatio || 1;
     const { x, y, zoom } = this.camera;
     const [sx, sy] = this.toShare;
     const scaleX = this.fill[0] * zoom * width;
     const scaleY = this.fill[1] * zoom * height;
-    ctx.beginPath();
-    for (const ring of this.meta.outline) {
-      for (let i = 0; i < ring.length; i += 2) {
-        const px = width / 2 + ((ring[i]! / 65535) * sx - x) * scaleX;
-        const py = height / 2 - ((ring[i + 1]! / 65535) * sy - y) * scaleY;
-        if (i === 0) ctx.moveTo(px, py);
-        else ctx.lineTo(px, py);
+    const toScreen = (qx: number, qy: number) => [
+      width / 2 + ((qx / 65535) * sx - x) * scaleX,
+      height / 2 - ((qy / 65535) * sy - y) * scaleY,
+    ] as const;
+
+    if (CONFIG.showOutline) {
+      ctx.beginPath();
+      for (const ring of this.meta.outline) {
+        for (let i = 0; i < ring.length; i += 2) {
+          const [px, py] = toScreen(ring[i]!, ring[i + 1]!);
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
       }
-      ctx.closePath();
+      ctx.strokeStyle = CONFIG.outlineColor;
+      ctx.lineWidth = CONFIG.outlineWidth * dpr;
+      ctx.lineJoin = "round";
+      ctx.stroke();
     }
-    ctx.strokeStyle = CONFIG.outlineColor;
-    ctx.lineWidth = CONFIG.outlineWidth * dpr;
+
+    if (this.showLabels) this.drawLabels(ctx, toScreen, dpr);
+  }
+
+  /**
+   * Labels the cities and towns, most populous first, leaving out any that would overlap
+   * a label already placed or that fall under the population shown at this zoom.
+   */
+  private drawLabels(ctx: CanvasRenderingContext2D, toScreen: (qx: number, qy: number) => readonly [number, number], dpr: number) {
+    const { width, height } = ctx.canvas;
+    const largest = this.meta!.places[0]?.[3] ?? 0;
+    const minPopulation = (largest * CONFIG.labelMinShare) / this.camera.zoom ** CONFIG.labelZoomPower;
+    const gap = CONFIG.labelGap * dpr;
+    const placed: number[] = []; // left, top, right, bottom of each placed label
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
     ctx.lineJoin = "round";
-    ctx.stroke();
+    ctx.lineWidth = CONFIG.labelHaloWidth * dpr;
+    ctx.strokeStyle = CONFIG.labelHalo;
+    ctx.fillStyle = CONFIG.labelColor;
+    let font = "";
+    for (const [name, qx, qy, population] of this.meta!.places) {
+      if (population < minPopulation) break;
+      const [px, py] = toScreen(qx, qy);
+      if (px < -200 || px > width + 200 || py < -50 || py > height + 50) continue;
+      const tier = population >= 1_000_000 ? 2 : population >= 250_000 ? 1 : 0;
+      const size = CONFIG.labelSize * [1, 1.15, 1.35][tier]! * dpr;
+      const wanted = `${[500, 600, 700][tier]} ${size}px ${LABEL_FONT}`;
+      if (wanted !== font) ctx.font = font = wanted;
+      const half = ctx.measureText(name).width / 2 + gap;
+      const box = [px - half, py - size / 2 - gap, px + half, py + size / 2 + gap];
+      let overlaps = false;
+      for (let k = 0; k < placed.length && !overlaps; k += 4) {
+        overlaps = box[0]! < placed[k + 2]! && box[2]! > placed[k]! && box[1]! < placed[k + 3]! && box[3]! > placed[k + 1]!;
+      }
+      if (overlaps) continue;
+      placed.push(...box);
+      ctx.strokeText(name, px, py);
+      ctx.fillText(name, px, py);
+    }
   }
 }

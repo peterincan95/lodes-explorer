@@ -1,7 +1,8 @@
 // Everything that shapes the map. Read at draw time, so live edits show on the next frame.
 export const CONFIG = {
   // Data
-  state: "ca", // folder under data/
+  state: "ca", // the state shown first (a folder under data/), unless the URL names one
+  states: ["ca", "sc", "tx", "wa"], // the states in the menu, each with data from prep
   view: "lines", // lines or points; the view the map opens on
   lineBudget: 1000000, // lines drawn: the first this many of the shuffled pairs, a random sample
   motionLineShare: 0.35, // 0–1; share of those drawn while the map moves, for speed
@@ -9,29 +10,50 @@ export const CONFIG = {
 
   // Lines
   // Each line runs from home to workplace: homeColor fading out towards the middle, then workColor.
-  homeColor: "#261bff",
+  homeColor: "#4d82fe",
   workColor: "#ff5c0a",
-  homeFadeTo: 0.4, // 0–1 along the line; the home colour fades from full to midOpacity by here
-  workFadeFrom: 0.6, // 0–1 along the line; the work colour rises from midOpacity to full from here
+  homeFadeTo: 0.1, // 0–1 along the line; the home colour fades from full to midOpacity by here
+  workFadeFrom: 0.9, // 0–1 along the line; the work colour rises from midOpacity to full from here
   midOpacity: 0.1, // 0–1; the middle of each line, relative to its ends
 
   lineWidth: 0.6, // CSS px; under a device pixel, lines get fainter instead of thinner
   lineSoftEdge: 0, // device px of smoothing past each side of a line; 0 is fastest
-  lineOpacity: 0.02, // 0–1; a line carrying one worker
+  lineOpacity: 0.03, // 0–1; a line carrying one worker
   countOpacityPower: 0.75, // opacity grows as the worker count to this power (0 ignores the count)
   lineOpacityMax: 1, // 0–1; no line is more opaque than this
   zoomOpacityPower: 0.35, // zoomed in, lines grow more opaque as zoom to this power, as fewer overlap
+  focusLineOpacity: 0.05, // 0–1; a one-worker line when showing a single block's lines
+  focusExposure: 4, // brightness before the tone curve when showing a single block's lines
 
   // Points
-  // One per block. Colour blends homeColor and workColor by its share of residents and workers.
-  pointSize: 1, // CSS px at the home view; under a device pixel, points get fainter instead
+  // One per block. Colour blends homeColor and workColor by its share of residents and workers;
+  // size follows its residents + workers (median block 37 people, 99th percentile 871).
+  pointSize: 0.7, // CSS px across, at the home view, for a block of pointSizeFor people; under a device pixel, points get fainter instead
+  pointSizeFor: 100, // people
+  pointSizePower: 0.5, // size grows as people to this power (0.5 makes area follow people)
   pointGrowth: 0.5, // zoomed in, size grows as zoom to this power
-  pointSizeMax: 6.5, // CSS px
-  pointOpacity: 0.01, // 0–1; a block with one worker or resident, at the home view
-  pointCountPower: 0.65, // opacity grows as the block's workers + residents to this power
+  pointSizeMax: 24, // CSS px
+  pointOpacity: 0.1, // 0–1; every point, at the home view
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
-  pointOpacityMax: 4, // light a single point can add; above 1 lets the busiest blocks glow
   pointExposure: 1.35, // brightness before the tone curve, for points
+
+  // Sectors
+  // Points by sector take their predominant sector group's colour (groups in sectors.ts).
+  sectorColors: {
+    office: "#338ced",
+    retail: "#e76624",
+    health: "#00a888",
+    food: "#d28e05",
+    services: "#e24d8b",
+    education: "#0aac23",
+    government: "#9887ef",
+    industry: "#eb6263",
+  },
+  sectorExposure: 1.35, // brightness before the tone curve, for points by sector
+
+  // Hover and popup (points view)
+  pickRadius: 6, // CSS px; how far from a point's edge the pointer can be and still pick it
+  pickMinZoom: 20, // zoom (1 = whole state) from which hovering and clicking show a point's details
 
   // Glow
   // Lines add up as light, then a tone curve brings bright hubs back in range.
@@ -39,10 +61,21 @@ export const CONFIG = {
   exposure: 0.45, // brightness before the tone curve
   saturation: 1.2, // 0–2; colour after the tone curve (1 leaves it)
 
-  // State outline
-  showOutline: false,
-  outlineColor: "rgb(255 255 255 / 25%)",
+  // State boundary
+  showOutline: true,
+  outlineColor: "rgb(255 255 255 / 30%)",
   outlineWidth: 1, // CSS px
+
+  // City and town labels
+  // Placed most populous first, skipping any that would overlap one already placed.
+  showLabels: true, // whether the Labels button starts on
+  labelMinShare: 0.25, // at the home view, places under this share of the state's largest get no label
+  labelZoomPower: 1.1, // zoomed in, the minimum shrinks as zoom to this power
+  labelColor: "rgb(255 255 255 / 60%)",
+  labelHalo: "rgb(0 0 0 / 60%)",
+  labelHaloWidth: 3, // CSS px
+  labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger, bolder type
+  labelGap: 6, // CSS px kept clear around each label
 
   // View
   background: "#000000",

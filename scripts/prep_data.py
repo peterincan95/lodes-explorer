@@ -10,7 +10,12 @@ Writes public/data/<state>/:
   meta.json      projection, extent, counts, chunk list and the state outline
   blocks.bin     Uint16 x, y per block, quantized over the extent (projected metres)
   points.bin     Uint32 workers, then Uint32 residents, per block (all pairs, not a sample)
+  sectors.bin    each block's jobs by NAICS sector, from the WAC table, sparse:
+                 Uint32 offsets (blocks + 1), Uint32 jobs, then Uint8 sector (0–19 for CNS01–CNS20)
   lines-NNN.bin  CHUNK_SIZE lines each, 6 bytes a line (see pack_lines)
+  links.bin      every block's lines, for showing one block's: Uint32 offsets (blocks + 1),
+                 then a Uint32 per line end (see write_links). Read with Range requests,
+                 so it's uploaded without gzip.
 
 Lines are shuffled once, with a fixed seed, before chunking, so any prefix of the
 chunks is a uniform random sample. The app culls by drawing the first N lines.
@@ -19,6 +24,7 @@ Left out for now: pairs whose home is out of state (the aux file). Pairs whose h
 work are the same block have no line, but count towards the block's point totals.
 """
 
+import csv
 import gzip
 import io
 import json
@@ -42,11 +48,24 @@ OUT = ROOT / "public" / "data"
 
 LODES = "https://lehd.ces.census.gov/data/lodes/LODES8"
 STATE_OUTLINES = "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip"
+# TIGER/Line places (names and internal points) and the Census population estimates, whose
+# summary level 162 rows are the incorporated places: cities and towns.
+PLACES = "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_{fips}_place.zip"
+POPULATIONS = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{fips_number}.csv"
 
 # Each state's projection, chosen to suit its shape.
 STATES = {
-    "ca": {"fips": "06", "epsg": 3310, "year": 2024},  # California Albers
+    "ca": {"fips": "06", "crs": "EPSG:3310", "year": 2024},  # California Albers
+    "sc": {"fips": "45", "crs": "EPSG:32133", "year": 2024},  # South Carolina state plane (one zone)
+    "tx": {"fips": "48", "crs": "EPSG:3083", "year": 2024},  # Texas Centric Albers
+    # Washington's state plane has two zones, so a Lambert conic over both, its standard
+    # parallels those of the North and South zones' outer edges.
+    "wa": {"fips": "53", "year": 2024,
+           "crs": "+proj=lcc +lat_1=45.83333 +lat_2=48.73333 +lat_0=45.33333 +lon_0=-120.5 +datum=NAD83 +units=m +no_defs"},
 }
+
+# WAC job counts by 2-digit NAICS sector, CNS01–CNS20.
+SECTORS = [f"CNS{i:02d}" for i in range(1, 21)]
 
 CHUNK_SIZE = 1_000_000
 SEED = 20261212
@@ -77,6 +96,15 @@ def download(url, dest):
     return dest
 
 
+def find_wac(state, year):
+    """The workplace area characteristics (all jobs): in Data/ if the user left it there, or downloaded."""
+    name = f"{state}_wac_S000_JT00_{year}.csv"
+    for candidate in (RAW / name / name, RAW / name, RAW / f"{name}.gz"):
+        if candidate.is_file():
+            return candidate
+    return download(f"{LODES}/{state}/wac/{name}.gz", DOWNLOADS / state / f"{name}.gz")
+
+
 def find_od(state, year):
     """The main OD file: as the user left it in Data/ (a CSV, or a folder holding one), or downloaded."""
     name = f"{state}_od_main_JT00_{year}.csv"
@@ -92,6 +120,99 @@ def read_csv(path, columns, types):
         with gzip.open(path, "rb") as f:
             return pcsv.read_csv(f, convert_options=options)
     return pcsv.read_csv(path, convert_options=options)
+
+
+def write_sectors(wac, blocks, path):
+    """Each block's jobs by sector, sparse (see the module docstring). Returns the entry count."""
+    at = pc.index_in(wac["w_geocode"], value_set=blocks).to_numpy().astype(np.int64)
+    jobs = np.stack([wac[c].to_numpy() for c in SECTORS], axis=1).astype(np.uint32)
+    rows, sectors = np.nonzero(jobs)
+    block = at[rows]
+    order = np.lexsort((sectors, block))
+    block, sectors, counts = block[order], sectors[order], jobs[rows, sectors][order]
+    offsets = np.zeros(len(blocks) + 1, dtype="<u4")
+    np.add.at(offsets, block + 1, 1)
+    offsets = np.cumsum(offsets).astype("<u4")
+    with open(path, "wb") as f:
+        offsets.tofile(f)
+        counts.astype("<u4").tofile(f)
+        sectors.astype("u1").tofile(f)
+    return len(counts)
+
+
+def write_links(home, work, count, block_count, path):
+    """
+    Each block's lines, both ends, so the app can fetch one block's. A Uint32 per line end:
+    the other block's index (bits 0–19), 1 at bit 20 when this block is the home end, and
+    the count (bits 21–31, capped at 2047). Grouped by block, after an offset table.
+    """
+    block = np.concatenate([work, home])
+    other = np.concatenate([home, work]).astype(np.uint32)
+    is_home = np.concatenate([np.zeros(len(home), np.uint32), np.ones(len(home), np.uint32)])
+    both = np.concatenate([count, count]).astype(np.uint32)
+    entries = other | (is_home << INDEX_BITS) | (np.minimum(both, 2047) << (INDEX_BITS + 1))
+    order = np.argsort(block, kind="stable")
+    offsets = np.zeros(block_count + 1, dtype="<u4")
+    offsets[1:] = np.cumsum(np.bincount(block, minlength=block_count))
+    with open(path, "wb") as f:
+        offsets.tofile(f)
+        entries[order].astype("<u4").tofile(f)
+    return len(entries)
+
+
+def read_places(state, fips):
+    """
+    The state's cities and towns: TIGER/Line places joined to their 2024 population
+    estimates, as (GEOID, name, longitude, latitude of TIGER's internal point, population),
+    most populous first.
+    """
+    zip_path = download(PLACES.format(fips=fips), DOWNLOADS / state / f"tl_2024_{fips}_place.zip")
+    pop_path = download(POPULATIONS.format(fips_number=int(fips)), DOWNLOADS / state / f"sub-est2024_{int(fips)}.csv")
+    populations = {}
+    with open(pop_path, encoding="latin-1", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["SUMLEV"] == "162":
+                populations[row["STATE"] + row["PLACE"]] = int(row["POPESTIMATE2024"])
+    with zipfile.ZipFile(zip_path) as z:
+        dbf = next(n for n in z.namelist() if n.endswith(".dbf"))
+        reader = shapefile.Reader(dbf=io.BytesIO(z.read(dbf)))
+        rows = [(r["GEOID"], r["NAME"], float(r["INTPTLON"]), float(r["INTPTLAT"]), populations[r["GEOID"]])
+                for r in reader.iterRecords(fields=["NAME", "GEOID", "INTPTLAT", "INTPTLON"])
+                if r["GEOID"] in populations]
+    if len(rows) != len(populations):
+        stage(f"  warning: {len(populations) - len(rows)} cities and towns have no TIGER place")
+    rows.sort(key=lambda r: -r[4])
+    return rows
+
+
+def place_points(places, block_place, x, y, people, to_map):
+    """
+    Where to label each place, as (name, x, y, population) in map metres: the block nearest
+    its centre of population (blocks weighted by residents plus workers). TIGER's internal
+    point covers the place's water too, which puts some (San Francisco) out at sea; a block
+    is always on land, in the part where people are. Places with no blocks keep that point.
+    """
+    codes, inverse = np.unique(block_place, return_inverse=True)
+    weight = people.astype(np.float64)
+    total = np.bincount(inverse, weights=weight)
+    mean_x = np.bincount(inverse, weights=weight * x) / np.maximum(total, 1)
+    mean_y = np.bincount(inverse, weights=weight * y) / np.maximum(total, 1)
+    order = np.argsort(inverse, kind="stable")
+    starts = np.searchsorted(inverse[order], np.arange(len(codes) + 1))
+    where = {code: k for k, code in enumerate(codes)}
+    fallback = 0
+    for geoid, name, lon, lat, pop in places:
+        k = where.get(geoid)
+        if k is None or total[k] == 0:
+            fallback += 1
+            px, py = to_map.transform(lon, lat)
+            yield name, px, py, pop
+            continue
+        members = order[starts[k]:starts[k + 1]]
+        nearest = members[np.argmin((x[members] - mean_x[k]) ** 2 + (y[members] - mean_y[k]) ** 2)]
+        yield name, x[nearest], y[nearest], pop
+    if fallback:
+        stage(f"  {fallback} places have no blocks with people, so keep TIGER's internal point")
 
 
 def pack_lines(home, work, count):
@@ -113,14 +234,21 @@ def main():
     out = OUT / state
     out.mkdir(parents=True, exist_ok=True)
 
-    stage("1/6 reading OD pairs")
+    stage("1/7 reading OD pairs")
     od_path = find_od(state, year)
     od = read_csv(od_path, ["w_geocode", "h_geocode", "S000"],
                   {"w_geocode": pa.string(), "h_geocode": pa.string(), "S000": pa.int32()})
     stage(f"  {od.num_rows:,} pairs, {pc.sum(od['S000']).as_py():,} jobs")
 
-    stage("2/6 indexing blocks and totalling them")
+    stage("2/7 indexing blocks and totalling them")
     blocks = pc.unique(pa.chunked_array(od["w_geocode"].chunks + od["h_geocode"].chunks))
+    # Workplaces in the WAC table but in no in-state pair (all their workers live out of state)
+    # are added after the OD blocks, so the line indexes don't change.
+    wac = read_csv(find_wac(state, year), ["w_geocode"] + SECTORS,
+                   {"w_geocode": pa.string(), **{c: pa.int32() for c in SECTORS}})
+    extra = pc.filter(wac["w_geocode"], pc.invert(pc.is_in(wac["w_geocode"], value_set=blocks)))
+    blocks = pa.concat_arrays([blocks, extra.combine_chunks()])
+    stage(f"  {len(extra):,} WAC workplaces with no in-state pair added")
     if len(blocks) >= 1 << INDEX_BITS:
         raise SystemExit(f"{len(blocks):,} blocks won't fit in {INDEX_BITS}-bit indexes")
     home = pc.index_in(od["h_geocode"], value_set=blocks).to_numpy().astype(np.uint32)
@@ -131,24 +259,26 @@ def main():
     residents = np.bincount(home, weights=count, minlength=len(blocks)).astype("<u4")
     np.concatenate([workers, residents]).tofile(out / "points.bin")
     stage(f"  most workers in a block {workers.max():,}, most residents {residents.max():,}")
+    sector_entries = write_sectors(wac, blocks, out / "sectors.bin")
+    stage(f"  {sector_entries:,} block-sector entries, {wac.num_rows:,} WAC workplaces")
     keep = home != work
     home, work, count = home[keep], work[keep], count[keep]
     stage(f"  {len(home):,} lines after dropping same-block pairs")
 
-    stage("3/6 placing blocks")
+    stage("3/7 placing blocks")
     xwalk_path = download(f"{LODES}/{state}/{state}_xwalk.csv.gz", DOWNLOADS / state / f"{state}_xwalk.csv.gz")
-    xwalk = read_csv(xwalk_path, ["tabblk2020", "blklatdd", "blklondd"],
-                     {"tabblk2020": pa.string(), "blklatdd": pa.float64(), "blklondd": pa.float64()})
+    xwalk = read_csv(xwalk_path, ["tabblk2020", "blklatdd", "blklondd", "stplc"],
+                     {"tabblk2020": pa.string(), "blklatdd": pa.float64(), "blklondd": pa.float64(), "stplc": pa.string()})
     at = pc.index_in(blocks, value_set=xwalk["tabblk2020"])
     if at.null_count:
         raise SystemExit(f"{at.null_count:,} blocks are missing from the crosswalk")
     at = at.to_numpy().astype(np.int64)
     lat = xwalk["blklatdd"].to_numpy()[at]
     lon = xwalk["blklondd"].to_numpy()[at]
-    to_map = Transformer.from_crs("EPSG:4269", f"EPSG:{info['epsg']}", always_xy=True)
+    to_map = Transformer.from_crs("EPSG:4269", info["crs"], always_xy=True)
     x, y = to_map.transform(lon, lat)
 
-    stage("4/6 outline")
+    stage("4/7 outline, cities and towns")
     zip_path = download(STATE_OUTLINES, DOWNLOADS / "cb_2024_us_state_500k.zip")
     with zipfile.ZipFile(zip_path) as z:
         files = {n.rsplit(".", 1)[1]: io.BytesIO(z.read(n)) for n in z.namelist() if n.startswith("cb_2024_us_state_500k.")}
@@ -173,12 +303,20 @@ def main():
         if len(cx) < 4:
             continue
         rings.append(np.stack([quantize(cx, x0), quantize(cy, y0)], axis=1).ravel().tolist())
+    block_place = xwalk["stplc"].to_numpy(zero_copy_only=False)[at]
+    places = []
+    for name, px, py, pop in place_points(read_places(state, info["fips"]), block_place, x, y, workers + residents, to_map):
+        places.append([name, int(quantize(px, x0)), int(quantize(py, y0)), pop])
+    stage(f"  {len(places):,} cities and towns, largest {places[0][0]} ({places[0][3]:,})")
 
-    stage("5/6 shuffling")
+    stage("5/7 indexing each block's lines")
+    stage(f"  {write_links(home, work, count, len(blocks), out / 'links.bin'):,} line ends")
+
+    stage("6/7 shuffling")
     order = np.random.default_rng(SEED).permutation(len(home))
     home, work, count = home[order], work[order], count[order]
 
-    stage("6/6 writing chunks")
+    stage("7/7 writing chunks")
     for old in out.glob("lines-*.bin"):
         old.unlink()
     chunks = []
@@ -194,7 +332,7 @@ def main():
     meta = {
         "state": state,
         "year": year,
-        "epsg": info["epsg"],
+        "crs": info["crs"],
         # Quantized 0–65535 values map to x0 + q / 65535 * span (and the same for y).
         "extent": {"x0": x0, "y0": y0, "x1": x1, "y1": y1, "span": span},
         "blockCount": len(blocks),
@@ -203,9 +341,12 @@ def main():
         "maxCount": int(count.max()),
         "maxWorkers": int(workers.max()),
         "maxResidents": int(residents.max()),
+        "sectorEntries": sector_entries,
         "chunkSize": CHUNK_SIZE,
         "chunks": chunks,
         "outline": rings,
+        # Cities and towns, most populous first: name, quantized x, y, 2024 population.
+        "places": places,
     }
     (out / "meta.json").write_text(json.dumps(meta))
     size = sum(f.stat().st_size for f in out.iterdir())
