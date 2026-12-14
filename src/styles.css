@@ -62,7 +62,6 @@ body,
   border-radius: 8px;
 }
 
-.view-toggle button,
 .state-select {
   min-height: 40px;
   padding: 0 32px 0 14px;
@@ -92,6 +91,7 @@ body,
   background: #1e1e1e;
 }
 
+.view-toggle button,
 .map-button {
   min-height: 32px;
   padding: 0 14px;
