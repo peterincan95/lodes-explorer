@@ -71,16 +71,22 @@ export const CONFIG = {
   showLabels: true, // whether the Labels button starts on
   labelMinShare: 0.25, // at the home view, places under this share of the state's largest get no label
   labelZoomPower: 1.1, // zoomed in, the minimum shrinks as zoom to this power
-  labelColor: "rgb(255 255 255 / 60%)",
-  labelHalo: "rgb(0 0 0 / 60%)",
-  labelHaloWidth: 3, // CSS px
-  labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger, bolder type
+  labelColor: "rgb(0 0 0 / 60%)", // semibold caps
+  labelHalo: "rgb(255 255 255 / 35%)", // needed where the map is dark
+  labelHaloWidth: 3, // CSS px; 0 for none
+  labelTracking: 0.12, // letter spacing, relative to the size
+  labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger type
   labelGap: 6, // CSS px kept clear around each label
+  labelWrapChars: 16, // longer labels wrap onto more lines, at spaces
+  labelLineHeight: 1.1, // line spacing of wrapped labels, relative to their size
   // Likely employers at the biggest workplaces (where a state has guesses), in italics
   employerLabelMinJobs: 500000, // at the home view, workplaces with fewer jobs get no label
   employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
   employerLabelScale: 0.95, // size, relative to a town's label
   employerLabelOffset: 7, // CSS px between a workplace and its label
+  employerLabelColor: "rgb(255 255 255)", // bold italic
+  employerLabelHalo: "rgb(0 0 0 / 50%)",
+  employerLabelHaloWidth: 3, // CSS px
 
   // View
   background: "#000000",

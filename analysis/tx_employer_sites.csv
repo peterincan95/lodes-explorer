@@ -1,0 +1,783 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+44827,1,"Dallas city, TX","Dallas County, TX",32.81074,-96.83853,Health care 55%; Education 44%; Professional services 0%,0.78,0.95,0.97,0.84,481130100011009
+33509,1,"Houston city, TX","Harris County, TX",29.71016,-95.39919,Health care 95%; Professional services 3%; Real estate 1%,0.01,0.98,0.99,0.88,482013131021033
+27435,1,"Dallas city, TX","Dallas County, TX",32.79695,-96.78634,Education 100%; Information 0%; Real estate 0%,0.99,0.52,0.65,0.73,481130016021004
+26085,1,"Houston city, TX","Harris County, TX",29.75505,-95.3645,Public administration 80%; Construction 7%; Finance 7%,0.91,0.96,0.97,0.88,482011000011006
+25537,6,"Dallas city, TX","Dallas County, TX",32.78669,-96.79771,Professional services 61%; Finance 9%; Admin/support 8%,0.0,0.79,0.88,0.89,481130017051050 481130017051057 481130017051058 481130021001010 481130021001019 481130021001026
+25209,1,"Grapevine city, TX","Tarrant County, TX",32.89842,-97.03916,Transport/warehousing 95%; Food/lodging 1%; Admin/support 1%,0.0,0.97,0.98,0.83,484399800001056
+25132,2,"Houston city, TX","Harris County, TX",29.70657,-95.39834,Health care 98%; Admin/support 2%; Food/lodging 0%,0.91,0.89,0.91,0.92,482013131021044 482013131021045
+24776,1,"Houston city, TX","Harris County, TX",29.73463,-95.43934,Education 97%; Retail 2%; Information 0%,0.96,0.82,0.86,0.73,482014115061000
+24578,1,"Austin city, TX","Travis County, TX",30.28781,-97.73213,Education 100%; Professional services 0%; Admin/support 0%,0.99,0.49,0.64,0.73,484530004013008
+20528,1,"College Station city, TX","Brazos County, TX",30.61099,-96.35936,Education 96%; Public administration 4%; Professional services 0%,0.99,0.57,0.8,0.49,480410002072009
+19842,1,"Leon Valley city, TX","Bexar County, TX",29.4881,-98.60435,Education 98%; Retail 2%; Other services 0%,0.98,0.87,0.92,0.61,480291815063004
+19412,1,"San Antonio city, TX","Bexar County, TX",29.42559,-98.49341,Public administration 81%; Arts/recreation 6%; Admin/support 5%,0.99,0.58,0.82,0.79,480291101002024
+18971,1,"Houston city, TX","Harris County, TX",29.98821,-95.32847,Transport/warehousing 80%; Food/lodging 14%; Admin/support 4%,0.0,0.93,0.92,0.68,482019801001001
+18794,1,"San Antonio city, TX","Bexar County, TX",29.53548,-98.57399,Finance 97%; Food/lodging 1%; Admin/support 1%,0.0,0.97,0.98,0.94,480291813032003
+18562,1,"Fort Worth city, TX","Tarrant County, TX",32.7656,-97.44783,Manufacturing 99%; Professional services 0%; Construction 0%,0.0,0.99,0.99,0.98,484391006024000
+18317,1,"Lubbock city, TX","Lubbock County, TX",33.57327,-101.90067,Education 90%; Health care 10%; Food/lodging 0%,0.9,0.95,0.96,0.56,483030016022011
+17374,1,"Galveston city, TX","Galveston County, TX",29.31054,-94.77577,Education 93%; Food/lodging 4%; Admin/support 3%,0.92,0.57,0.96,0.77,481677243001006
+17264,1,"Houston city, TX","Harris County, TX",29.92058,-95.58424,Education 100%; Other services 0%; Arts/recreation 0%,0.99,0.49,0.65,0.6,482015517051013
+17067,1,"Houston city, TX","Harris County, TX",29.78212,-95.54504,Health care 93%; Finance 2%; Management of companies 2%,0.01,0.93,0.98,0.79,482014308003000
+15562,4,"Austin city, TX","Travis County, TX",30.26944,-97.74152,Professional services 41%; Information 11%; Finance 8%,0.08,0.64,0.74,0.75,484530011011015 484530011011018 484530011012037 484530011012044
+15477,1,"Round Rock city, TX","Williamson County, TX",30.48272,-97.6723,Wholesale 52%; Manufacturing 28%; Retail 6%,0.0,0.93,0.97,0.89,484910207091014
+15325,1,"Dallas city, TX","Dallas County, TX",32.84623,-96.84948,Management of companies 61%; Manufacturing 22%; Transport/warehousing 8%,0.0,0.93,0.94,0.9,481139801001001
+14878,1,"Austin city, TX","Travis County, TX",30.27189,-97.75679,Education 99%; Management of companies 1%; Finance 0%,0.97,0.34,0.78,0.71,484530012005001
+14607,2,"Houston city, TX","Harris County, TX",29.71292,-95.39683,Health care 87%; Food/lodging 5%; Admin/support 3%,0.05,0.94,0.98,0.76,482013131021029 482013131021030
+14338,1,"Katy city, TX","Fort Bend County, TX",29.78027,-95.83215,Education 100%; Construction 0%; Information 0%,0.99,0.51,0.65,0.59,481576731083018
+13679,1,"Dallas city, TX","Dallas County, TX",32.77674,-96.79491,Public administration 59%; Construction 13%; Arts/recreation 11%,0.98,0.68,0.82,0.94,481130204021052
+13576,1,"Austin city, TX","Travis County, TX",30.43213,-97.73623,Management of companies 95%; Admin/support 4%; Information 1%,0.0,0.99,0.99,0.91,484530316001006
+13501,1,"Fort Worth city, TX","Tarrant County, TX",32.76013,-97.35996,Education 96%; Retail 2%; Health care 2%,0.95,0.42,0.96,0.69,484391020001017
+13101,1,"West Brazos CCD (Brazos, TX)","Brazos County, TX",30.57834,-96.41193,Education 50%; Food/lodging 30%; Public administration 15%,0.66,0.89,0.96,0.31,480410002072119
+13052,1,"Frisco city, TX","Collin County, TX",33.12865,-96.80105,Education 97%; Retail 1%; Food/lodging 0%,0.63,0.93,0.98,0.48,480850304052021
+13011,1,"San Antonio city, TX","Bexar County, TX",29.5055,-98.57703,Health care 99%; Food/lodging 0%; Admin/support 0%,0.98,0.64,0.75,0.87,480291814021003
+12996,2,"Fort Worth city, TX","Tarrant County, TX",32.73673,-97.34046,Health care 100%; Finance 0%; Food/lodging 0%,0.01,0.99,0.99,0.81,484391237003002 484391237003004
+12835,1,"Addison town, TX","Dallas County, TX",32.95837,-96.82314,Health care 27%; Professional services 22%; Manufacturing 15%,0.0,0.84,0.9,0.86,481130136284011
+12801,3,"Richardson city, TX","Collin County, TX",33.00194,-96.70061,Finance 98%; Food/lodging 1%; Admin/support 0%,0.0,0.97,0.98,0.91,480850319032004 480850319043002 480850319043006
+12715,1,"Houston city, TX","Harris County, TX",29.68698,-95.38699,Health care 100%; Education 0%; Professional services 0%,0.99,0.42,0.53,0.81,482013139012018
+12607,1,"Houston city, TX","Harris County, TX",29.71082,-95.39504,Education 94%; Health care 5%; Professional services 0%,0.02,0.99,1.0,0.85,482013131021028
+12573,1,"Conroe city, TX","Montgomery County, TX",30.32027,-95.48644,Education 99%; Finance 0%; Health care 0%,0.98,0.45,0.62,0.58,483396936002009
+12404,4,"Houston city, TX","Harris County, TX",29.75949,-95.36418,Professional services 50%; Finance 11%; Transport/warehousing 10%,0.0,0.81,0.91,0.9,482019807001063 482019807001065 482019807001070 482019807001074
+12356,1,"Temple city, TX","Bell County, TX",31.07844,-97.36482,Health care 95%; Admin/support 2%; Food/lodging 1%,0.01,0.99,0.99,0.77,480270210004002
+12190,1,"San Antonio city, TX","Bexar County, TX",29.48827,-98.53885,Health care 78%; Professional services 7%; Admin/support 6%,0.01,0.4,0.54,0.21,480291809011009
+11496,1,"Dallas city, TX","Dallas County, TX",32.93012,-96.81957,Management of companies 31%; Professional services 25%; Finance 23%,0.0,0.92,0.93,0.69,481130136285030
+11448,1,"Dallas city, TX","Dallas County, TX",32.78981,-96.78008,Health care 91%; Food/lodging 6%; Other services 2%,0.01,0.95,0.99,0.77,481130022001004
+11103,1,"Houston CCD (Harris, TX)","Harris County, TX",29.93453,-95.35308,Education 99%; Real estate 0%; Wholesale 0%,0.99,0.62,0.9,0.65,482012227022022
+10993,2,"Austin city, TX","Travis County, TX",30.26719,-97.74176,Admin/support 46%; Professional services 24%; Finance 11%,0.0,0.78,0.87,0.79,484530011011036 484530011032008
+10972,1,"Sugar Land city, TX","Fort Bend County, TX",29.59082,-95.6182,Education 98%; Other services 1%; Health care 0%,0.96,0.65,0.77,0.63,481576740022023
+10922,4,"Austin city, TX","Travis County, TX",30.27851,-97.73825,Public administration 99%; Health care 0%; Professional services 0%,0.99,0.07,0.69,0.94,484530007001035 484530007001036 484530007001041 484530007001064
+10852,1,"Houston city, TX","Harris County, TX",29.70112,-95.40538,Education 100%; Professional services 0%; Real estate 0%,0.99,0.56,0.76,0.84,482013144011000
+10806,1,"Westlake town, TX","Tarrant County, TX",32.98431,-97.18802,Finance 65%; Professional services 28%; Admin/support 3%,0.0,0.96,0.98,0.94,484391139542008
+10785,1,"Garland city, TX","Dallas County, TX",32.90679,-96.69018,Education 93%; Admin/support 2%; Construction 2%,0.93,0.32,0.84,0.64,481130185063000
+10780,1,"Huntsville city, TX","Walker County, TX",30.7162,-95.5765,Public administration 100%; Real estate 0%; Health care 0%,1.0,0.41,0.91,0.83,484717903011004
+10606,1,"Addison town, TX","Dallas County, TX",32.94522,-96.82469,Professional services 27%; Admin/support 19%; Finance 11%,0.0,0.74,0.89,0.77,481130136285010
+10374,1,"Arlington city, TX","Tarrant County, TX",32.71034,-97.12782,Education 100%; Finance 0%; Admin/support 0%,0.99,0.53,0.76,0.67,484391227022012
+10285,1,"Denton city, TX","Denton County, TX",33.21417,-97.14954,Education 100%; Admin/support 0%; Information 0%,0.99,0.52,0.63,0.34,481210210002004
+10252,1,"Northwest Harris CCD (Harris, TX)","Harris County, TX",30.10145,-95.45166,Mining 65%; Professional services 24%; Transport/warehousing 5%,0.0,0.96,0.92,0.98,482015552004003
+10193,1,"San Antonio city, TX","Bexar County, TX",29.5209,-98.45477,Education 89%; Health care 6%; Admin/support 3%,0.88,0.72,0.42,0.59,480291210005013
+9992,1,"Northwest Harris CCD (Harris, TX)","Harris County, TX",30.05245,-95.53785,Education 99%; Professional services 1%; Admin/support 0%,0.98,0.34,0.83,0.61,482015549051015
+9908,1,"San Antonio city, TX","Bexar County, TX",29.26038,-98.53734,Manufacturing 85%; Transport/warehousing 5%; Admin/support 4%,0.0,0.93,0.99,0.85,480291520001052
+9836,1,"El Paso East CCD (El Paso, TX)","El Paso County, TX",31.68732,-106.2582,Education 73%; Transport/warehousing 26%; Retail 1%,0.72,0.98,0.99,0.5,481410103624014
+9451,1,"Irving city, TX","Dallas County, TX",32.90006,-96.94909,Finance 94%; Professional services 5%; Construction 0%,0.0,0.98,0.99,0.97,481130141431032
+9438,1,"San Antonio city, TX","Bexar County, TX",29.41776,-98.48708,Education 100%; Food/lodging 0%; Information 0%,0.99,0.35,0.51,0.59,480291103001000
+9428,1,"Dallas city, TX","Dallas County, TX",32.93188,-96.7479,Manufacturing 100%; Construction 0%; Health care 0%,0.0,0.99,1.0,0.98,481130190405005
+9391,1,"Plano city, TX","Collin County, TX",33.01772,-96.74992,Education 97%; Health care 3%; Food/lodging 0%,0.95,0.84,0.86,0.64,480850318073008
+9267,1,"Austin city, TX","Travis County, TX",30.3051,-97.74631,Health care 96%; Admin/support 4%; Other services 0%,0.01,0.98,0.98,0.85,484530002043025
+9084,1,"San Antonio city, TX","Bexar County, TX",29.50832,-98.57191,Health care 96%; Admin/support 2%; Food/lodging 1%,0.01,0.95,0.99,0.64,480291814021004
+9076,3,"Austin city, TX","Travis County, TX",30.26462,-97.74368,Professional services 48%; Information 18%; Real estate 8%,0.0,0.8,0.81,0.91,484530011022010 484530011032019 484530011032026
+8991,1,"Richardson city, TX","Collin County, TX",32.98854,-96.7485,Education 100%; Construction 0%; Admin/support 0%,0.99,0.41,0.65,0.45,480850318131024
+8967,1,"El Paso city, TX","El Paso County, TX",31.79356,-106.40092,Education 98%; Admin/support 1%; Health care 0%,0.97,0.31,0.71,0.56,481410034024047
+8966,1,"Houston city, TX","Harris County, TX",29.73284,-95.43188,Mining 29%; Professional services 20%; Utilities 20%,0.0,0.81,0.93,0.85,482014115042005
+8843,1,"San Antonio city, TX","Bexar County, TX",29.51094,-98.57715,Education 95%; Food/lodging 2%; Management of companies 2%,0.94,0.72,0.89,0.75,480291814021002
+8840,1,"Leander city, TX","Williamson County, TX",30.57375,-97.85261,Education 90%; Retail 8%; Food/lodging 1%,0.89,0.75,0.92,0.61,484910203322001
+8773,1,"Plano city, TX","Collin County, TX",33.06811,-96.8316,Professional services 94%; Admin/support 1%; Finance 1%,0.0,0.88,0.96,0.94,480850316703021
+8750,1,"Houston city, TX","Harris County, TX",29.75588,-95.3677,Public administration 100%; Professional services 0%; Health care 0%,1.0,0.33,0.0,0.93,482019807001093
+8512,1,"Houston city, TX","Harris County, TX",29.73922,-95.46365,Retail 33%; Food/lodging 16%; Professional services 12%,0.0,0.7,0.83,0.61,482014319021002
+8490,1,"Pasadena city, TX","Harris County, TX",29.67787,-95.19008,Education 100%,0.99,0.57,0.76,0.57,482013238011012
+8411,2,"Houston city, TX","Harris County, TX",29.75536,-95.37177,Mining 87%; Food/lodging 6%; Transport/warehousing 3%,0.0,0.99,1.0,0.95,482011000011030 482011000011037
+8322,1,"Humble city, TX","Harris County, TX",30.01249,-95.26294,Education 86%; Retail 6%; Food/lodging 5%,0.85,0.81,0.94,0.6,482012507012020
+8316,1,"El Paso city, TX","El Paso County, TX",31.76149,-106.35673,Education 98%; Retail 2%; Food/lodging 1%,0.97,0.7,0.96,0.55,481410043172005
+8304,1,"Flower Mound town, TX","Denton County, TX",33.04495,-97.05655,Education 96%; Admin/support 4%,0.95,0.9,0.92,0.71,481210217221000
+8252,1,"Arlington city, TX","Tarrant County, TX",32.76258,-97.0713,Admin/support 91%; Finance 3%; Professional services 2%,0.01,0.94,0.98,0.37,484391131092010
+8223,1,"Dallas city, TX","Dallas County, TX",32.84198,-96.84833,Transport/warehousing 97%; Retail 2%; Food/lodging 1%,0.0,0.99,0.99,0.92,481139801001011
+8196,1,"Plano city, TX","Collin County, TX",33.08671,-96.83048,Finance 97%; Food/lodging 1%; Information 0%,0.0,0.99,0.99,0.94,480850316701002
+8194,1,"Houston city, TX","Harris County, TX",29.78255,-95.53368,Admin/support 22%; Finance 16%; Mining 12%,0.0,0.74,0.94,0.64,482014307004003
+8152,1,"Round Rock city, TX","Williamson County, TX",30.50953,-97.69776,Education 98%; Professional services 1%; Health care 1%,0.96,0.64,0.82,0.66,484910205034000
+8011,1,"Fort Worth city, TX","Tarrant County, TX",32.82066,-97.05394,Retail 98%; Admin/support 1%; Professional services 0%,0.0,0.99,0.99,0.37,484391065184004
+7896,1,"Dallas city, TX","Dallas County, TX",32.91206,-96.87731,Professional services 91%; Admin/support 6%; Finance 1%,0.0,0.85,0.92,0.91,481130096051017
+7833,1,"Irving city, TX","Dallas County, TX",32.87104,-96.94355,Professional services 24%; Admin/support 19%; Finance 18%,0.0,0.76,0.8,0.81,481130142071009
+7811,1,"Houston city, TX","Harris County, TX",29.7109,-95.59989,Education 100%; Other services 0%; Finance 0%,0.99,0.71,0.8,0.63,482014525012008
+7773,1,"Houston city, TX","Harris County, TX",29.79896,-95.44901,Manufacturing 99%; Food/lodging 1%; Retail 0%,0.0,0.99,1.0,0.68,482015110012002
+7725,1,"Houston city, TX","Harris County, TX",29.73004,-95.43185,Education 41%; Admin/support 20%; Construction 12%,0.02,0.9,0.96,0.63,482014115042003
+7653,1,"El Paso city, TX","El Paso County, TX",31.80533,-106.36884,Transport/warehousing 56%; Wholesale 16%; Manufacturing 12%,0.12,0.72,0.96,0.65,481419800001005
+7608,2,"Houston city, TX","Harris County, TX",29.7595,-95.36738,Utilities 36%; Mining 15%; Public administration 12%,0.45,0.92,0.97,0.92,482019807001078 482019807001079
+7543,1,"Houston city, TX","Harris County, TX",29.72109,-95.34062,Education 98%; Food/lodging 1%; Retail 1%,0.97,0.86,0.9,0.47,482019804001000
+7460,1,"Fort Worth city, TX","Tarrant County, TX",32.82211,-97.04911,Finance 50%; Transport/warehousing 38%; Wholesale 4%,0.0,0.96,0.96,0.75,484391065186030
+7459,1,"League City city, TX","Galveston County, TX",29.51662,-95.08049,Education 97%; Food/lodging 3%; Retail 0%,0.96,0.18,0.55,0.58,481677213012000
+7413,1,"Houston city, TX","Harris County, TX",29.71877,-95.32965,Education 94%; Wholesale 5%; Retail 0%,0.94,0.17,0.93,0.65,482013119002011
+7366,1,"The Woodlands CDP, TX","Montgomery County, TX",30.20177,-95.5129,Education 99%; Real estate 1%; Professional services 0%,0.99,0.53,0.6,0.43,483396909001011
+7306,1,"Austin city, TX","Travis County, TX",30.27002,-97.7388,Public administration 98%; Professional services 2%; Admin/support 0%,0.98,0.91,0.97,0.9,484530011011010
+7270,1,"Rosenberg city, TX","Fort Bend County, TX",29.55902,-95.78594,Education 98%; Health care 1%; Finance 0%,0.97,0.25,0.78,0.61,481576750001007
+7268,1,"Houston city, TX","Harris County, TX",29.73309,-95.43101,Professional services 24%; Finance 23%; Management of companies 20%,0.0,0.78,0.91,0.87,482014115041010
+7184,1,"Dallas city, TX","Dallas County, TX",32.90976,-96.77029,Health care 96%; Professional services 2%; Real estate 1%,0.0,0.87,0.94,0.71,481130132023002
+6993,1,"Grapevine city, TX","Tarrant County, TX",32.90382,-97.04156,Transport/warehousing 76%; Food/lodging 14%; Admin/support 3%,0.0,0.89,0.93,0.54,484399800001072
+6982,1,"Brownsville city, TX","Cameron County, TX",25.93845,-97.49586,Education 90%; Retail 4%; Health care 1%,0.89,0.54,0.91,0.48,480610130023003
+6979,1,"Richardson city, TX","Collin County, TX",32.98839,-96.70683,Finance 100%; Admin/support 0%; Professional services 0%,0.0,0.99,0.99,0.95,480850318162012
+6924,1,"Houston city, TX","Harris County, TX",29.70565,-95.38845,Health care 99%; Admin/support 1%; Other services 1%,0.96,0.19,0.76,0.94,482013140012001
+6910,1,"Fort Worth city, TX","Tarrant County, TX",32.72714,-97.32759,Health care 93%; Admin/support 6%; Food/lodging 1%,0.76,0.9,0.96,0.82,484391236001021
+6897,1,"Laredo city, TX","Webb County, TX",27.5745,-99.47807,Education 100%; Real estate 0%,1.0,0.4,0.4,0.56,484790017211006
+6883,1,"San Marcos city, TX","Hays County, TX",29.88813,-97.93659,Education 96%; Admin/support 3%; Retail 0%,0.95,0.88,0.94,0.67,482090102002000
+6785,1,"Richardson city, TX","Dallas County, TX",32.94469,-96.73332,Education 100%,0.99,0.51,0.71,0.7,481130191011048
+6731,1,"Dallas city, TX","Dallas County, TX",32.91121,-96.74133,Admin/support 62%; Retail 10%; Health care 7%,0.0,0.8,0.36,0.28,481130078103007
+6712,1,"Dallas city, TX","Dallas County, TX",32.86853,-96.77109,Retail 80%; Food/lodging 13%; Finance 4%,0.0,0.9,0.96,0.37,481130078011015
+6680,1,"Austin city, TX","Travis County, TX",30.31728,-97.73392,Public administration 100%; Food/lodging 0%; Admin/support 0%,1.0,0.11,0.22,0.88,484530002032001
+6550,1,"Plano city, TX","Collin County, TX",33.08182,-96.84007,Finance 64%; Management of companies 33%; Food/lodging 2%,0.0,0.98,0.99,0.97,480850316701009
+6520,1,"Corpus Christi city, TX","Nueces County, TX",27.79582,-97.39912,Education 100%; Food/lodging 0%,0.99,0.68,0.89,0.58,483550064003017
+6511,1,"Arlington city, TX","Tarrant County, TX",32.73533,-97.06641,Manufacturing 94%; Admin/support 3%; Transport/warehousing 1%,0.0,0.98,1.0,0.88,484391221001004
+6498,1,"Plano city, TX","Collin County, TX",33.07125,-96.83589,Finance 97%; Real estate 1%; Professional services 1%,0.0,0.98,0.99,0.96,480850316704005
+6488,1,"Houston city, TX","Harris County, TX",29.81119,-95.42569,Admin/support 38%; Professional services 13%; Health care 9%,0.04,0.6,0.87,0.56,482015111001001
+6467,1,"Austin city, TX","Travis County, TX",30.39684,-97.71173,Finance 49%; Professional services 37%; Wholesale 6%,0.0,0.89,0.94,0.94,484530453002003
+6452,1,"Austin city, TX","Travis County, TX",30.39114,-97.71106,Health care 89%; Manufacturing 2%; Wholesale 2%,0.01,0.93,0.11,0.48,484530453002007
+6406,1,"Houston city, TX","Harris County, TX",29.75976,-95.39509,Finance 37%; Professional services 26%; Transport/warehousing 17%,0.0,0.82,0.95,0.89,482014102011004
+6396,1,"Pharr city, TX","Hidalgo County, TX",26.19074,-98.17579,Education 100%,1.0,0.81,0.73,0.6,482150214011003
+6358,1,"Fort Worth city, TX","Tarrant County, TX",32.75048,-97.3308,Public administration 80%; Arts/recreation 6%; Professional services 5%,0.97,0.79,0.87,0.87,484391233021047
+6356,1,"Edinburg city, TX","Hidalgo County, TX",26.25498,-98.20561,Health care 95%; Professional services 3%; Manufacturing 1%,0.02,0.81,0.95,0.59,482150239061030
+6347,1,"The Woodlands CDP, TX","Montgomery County, TX",30.17252,-95.4691,Professional services 35%; Mining 16%; Admin/support 11%,0.0,0.71,0.76,0.81,483396917001006
+6294,1,"Dallas city, TX","Dallas County, TX",32.78042,-96.80596,Education 98%; Health care 1%; Professional services 1%,0.97,0.65,0.69,0.68,481130031021006
+6262,1,"Addison town, TX","Dallas County, TX",32.95114,-96.8269,Professional services 93%; Information 2%; Real estate 2%,0.0,0.84,0.94,0.91,481130136285005
+6260,1,"Mesquite city, TX","Dallas County, TX",32.7662,-96.59182,Education 100%,0.99,0.56,0.65,0.62,481130174003008
+6258,1,"Dallas city, TX","Dallas County, TX",32.69548,-96.79376,Health care 100%; Public administration 0%; Construction 0%,0.98,0.41,0.52,0.95,481130087041003
+6258,1,"Dallas city, TX","Dallas County, TX",32.90799,-96.80563,Retail 89%; Food/lodging 6%; Finance 2%,0.0,0.95,0.98,0.26,481130134001007
+6239,1,"San Antonio city, TX","Bexar County, TX",29.54077,-98.57395,Finance 97%; Food/lodging 1%; Education 1%,0.0,0.99,0.99,0.91,480291813032000
+6212,1,"Houston city, TX","Harris County, TX",29.72289,-95.51691,Admin/support 96%; Wholesale 2%; Other services 1%,0.0,0.92,0.96,0.1,482014326002022
+6206,1,"Dallas city, TX","Dallas County, TX",32.92251,-96.81696,Professional services 29%; Real estate 22%; Finance 14%,0.0,0.8,0.93,0.9,481130096043011
+6158,1,"Houston city, TX","Harris County, TX",29.72114,-95.39986,Education 99%; Food/lodging 1%; Wholesale 0%,0.02,0.98,0.99,0.5,482019803001000
+6151,1,"Tyler city, TX","Smith County, TX",32.34268,-95.29128,Health care 91%; Admin/support 8%; Professional services 1%,0.01,0.99,0.99,0.23,484230009003012
+6134,1,"Deer Park city, TX","Harris County, TX",29.70714,-95.13409,Other services 34%; Manufacturing 24%; Professional services 16%,0.0,0.8,0.93,0.81,482013425002007
+6131,1,"San Antonio city, TX","Bexar County, TX",29.50592,-98.58063,Health care 98%; Other services 1%; Professional services 0%,0.97,0.67,0.83,0.95,480291814021008
+6097,1,"Houston city, TX","Harris County, TX",29.7662,-95.37168,Public administration 100%; Other services 0%; Information 0%,1.0,0.15,0.69,0.93,482015101001036
+6086,1,"Hedwig Village city, TX","Harris County, TX",29.78237,-95.51453,Education 99%; Health care 1%; Management of companies 0%,0.98,0.19,0.28,0.63,482014305002012
+5998,1,"Denton city, TX","Denton County, TX",33.22558,-97.13289,Education 100%; Admin/support 0%; Information 0%,0.99,0.66,0.76,0.68,481210206012016
+5996,1,"Plano city, TX","Collin County, TX",33.08101,-96.83173,Management of companies 74%; Wholesale 16%; Professional services 5%,0.0,0.98,0.99,0.83,480850316703011
+5985,1,"Austin city, TX","Travis County, TX",30.30784,-97.73845,Health care 87%; Retail 11%; Other services 1%,0.69,0.82,0.93,0.79,484530002031000
+5952,1,"Houston city, TX","Harris County, TX",29.74546,-95.46261,Finance 31%; Management of companies 23%; Utilities 14%,0.0,0.75,0.85,0.88,482014318041009
+5938,1,"Fort Worth city, TX","Tarrant County, TX",32.75699,-97.33228,Public administration 94%; Construction 4%; Admin/support 1%,0.98,0.9,0.96,0.93,484391233022027
+5933,1,"Houston city, TX","Harris County, TX",29.7575,-95.37062,Wholesale 21%; Transport/warehousing 19%; Professional services 13%,0.0,0.76,0.89,0.92,482011000011025
+5890,1,"New Braunfels city, TX","Comal County, TX",29.71309,-98.08067,Education 84%; Retail 5%; Food/lodging 3%,0.83,0.63,0.78,0.6,480913105023002
+5872,1,"Houston city, TX","Harris County, TX",29.7505,-95.46214,Professional services 21%; Food/lodging 20%; Finance 15%,0.0,0.75,0.91,0.87,482014318043004
+5849,1,"Austin city, TX","Travis County, TX",30.25104,-97.86292,Professional services 97%; Wholesale 1%; Information 1%,0.0,0.93,0.96,0.97,484530019151022
+5829,1,"San Antonio city, TX","Bexar County, TX",29.41818,-98.49654,Management of companies 98%; Retail 2%; Professional services 0%,0.0,0.99,1.0,0.55,480291921001005
+5817,1,"Dallas city, TX","Dallas County, TX",32.93271,-96.98312,Admin/support 29%; Professional services 27%; Finance 17%,0.0,0.88,0.93,0.78,481130141571000
+5806,1,"El Paso city, TX","El Paso County, TX",31.77167,-106.43436,Health care 100%; Real estate 0%; Food/lodging 0%,0.84,0.96,0.97,0.87,481410030002034
+5756,1,"Dallas city, TX","Dallas County, TX",32.9345,-96.81915,Professional services 62%; Information 11%; Admin/support 8%,0.0,0.92,0.94,0.69,481130136262005
+5756,2,"Houston city, TX","Harris County, TX",29.75768,-95.36836,Professional services 56%; Finance 15%; Mining 8%,0.0,0.8,0.9,0.86,482019807001088 482019807001092
+5719,1,"Arlington city, TX","Tarrant County, TX",32.75978,-97.05766,Health care 94%; Manufacturing 4%; Wholesale 1%,0.01,0.97,0.96,0.87,484391130051021
+5712,1,"Irving city, TX","Dallas County, TX",32.89557,-96.96814,Professional services 46%; Real estate 30%; Finance 12%,0.0,0.95,0.97,0.96,481130141512022
+5695,1,"Plano city, TX","Collin County, TX",33.08437,-96.80629,Finance 48%; Management of companies 36%; Information 5%,0.0,0.98,0.99,0.95,480850316572008
+5695,1,"Waco city, TX","McLennan County, TX",31.5498,-97.11659,Education 100%; Management of companies 0%; Admin/support 0%,0.18,1.0,1.0,0.77,483090003001019
+5673,1,"Austin city, TX","Travis County, TX",30.37626,-97.63001,Manufacturing 89%; Construction 8%; Wholesale 3%,0.0,0.92,0.99,0.97,484530449002022
+5638,1,"Austin city, TX","Travis County, TX",30.2174,-97.74927,Professional services 88%; Public administration 11%; Construction 0%,0.12,0.92,0.95,0.5,484530023072008
+5600,1,"Dallas city, TX","Dallas County, TX",32.82198,-96.87322,Health care 26%; Retail 23%; Admin/support 13%,0.08,0.71,0.85,0.52,481130100032016
+5583,1,"Houston city, TX","Harris County, TX",29.73319,-95.46476,Construction 37%; Admin/support 13%; Professional services 13%,0.0,0.75,0.87,0.85,482014319022002
+5553,1,"Houston city, TX","Harris County, TX",29.78938,-95.61147,Wholesale 38%; Mining 28%; Management of companies 13%,0.0,0.98,0.99,0.98,482015432022020
+5533,1,"Houston city, TX","Harris County, TX",29.78574,-95.59182,Admin/support 33%; Professional services 22%; Finance 14%,0.0,0.77,0.93,0.73,482015432022043
+5505,1,"Lubbock city, TX","Lubbock County, TX",33.58866,-101.88968,Health care 99%; Admin/support 1%; Food/lodging 0%,0.98,0.67,0.71,0.67,483030005011049
+5469,1,"San Antonio city, TX","Bexar County, TX",29.54693,-98.59378,Health care 57%; Information 20%; Admin/support 10%,0.01,0.91,0.98,0.61,480291818152005
+5462,2,"Houston city, TX","Harris County, TX",29.75524,-95.36117,Professional services 54%; Finance 18%; Management of companies 11%,0.0,0.86,0.97,0.9,482011000011002 482011000011011
+5384,1,"Amarillo city, TX","Potter County, TX",35.18955,-101.91368,Education 84%; Health care 6%; Professional services 2%,0.84,0.33,0.83,0.55,483750117001040
+5371,1,"Dallas city, TX","Dallas County, TX",32.79474,-96.80453,Finance 45%; Professional services 18%; Food/lodging 15%,0.0,0.61,0.81,0.87,481130018021021
+5349,1,"Edinburg city, TX","Hidalgo County, TX",26.30564,-98.16677,Education 99%; Public administration 1%; Management of companies 0%,1.0,0.45,0.55,0.58,482150240011035
+5347,1,"Round Rock city, TX","Williamson County, TX",30.54416,-97.64701,Finance 93%; Professional services 6%; Construction 1%,0.0,0.98,0.94,0.9,484910215061009
+5344,1,"Pflugerville city, TX","Travis County, TX",30.44325,-97.63592,Education 91%; Food/lodging 6%; Health care 1%,0.9,0.75,0.78,0.63,484530445002000
+5269,1,"Dallas city, TX","Dallas County, TX",32.76217,-96.82355,Health care 85%; Management of companies 13%; Professional services 1%,0.01,0.93,0.98,0.74,481130042011019
+5258,1,"Austin city, TX","Travis County, TX",30.32344,-97.7123,Education 97%; Other services 2%; Food/lodging 1%,0.96,0.5,0.73,0.58,484530015034027
+5257,1,"Houston city, TX","Harris County, TX",29.75926,-95.37336,Professional services 59%; Transport/warehousing 16%; Mining 9%,0.0,0.88,0.95,0.93,482011000011026
+5255,1,"Austin city, TX","Travis County, TX",30.2737,-97.73324,Health care 97%; Finance 2%; Other services 1%,0.03,0.98,0.98,0.85,484530007001072
+5252,1,"San Antonio city, TX","Bexar County, TX",29.47452,-98.70594,Finance 98%; Manufacturing 2%,0.0,0.99,0.99,0.83,480291719181004
+5240,1,"Irving city, TX","Dallas County, TX",32.87689,-96.95232,Information 74%; Management of companies 25%; Professional services 1%,0.0,0.97,0.98,0.97,481130143131002
+5199,1,"El Paso city, TX","El Paso County, TX",31.77282,-106.37641,Food/lodging 31%; Transport/warehousing 21%; Retail 20%,0.14,0.82,0.89,0.26,481410034045017
+5153,1,"Austin city, TX","Travis County, TX",30.33501,-97.61712,Manufacturing 98%; Admin/support 1%; Professional services 0%,0.0,0.99,1.0,0.97,484530424002045
+5147,1,"Northwest Harris CCD (Harris, TX)","Harris County, TX",30.00314,-95.44982,Education 96%; Retail 1%; Admin/support 1%,0.95,0.49,0.88,0.6,482015503072000
+5139,1,"Houston city, TX","Harris County, TX",29.769,-95.36875,Public administration 100%; Professional services 0%,1.0,0.0,0.5,0.93,482015101001022
+5119,1,"Greenville city, TX","Hunt County, TX",33.07336,-96.07527,Manufacturing 97%; Professional services 2%; Information 1%,0.0,0.99,1.0,0.96,482319611022017
+5116,1,"Lubbock city, TX","Lubbock County, TX",33.57836,-101.85385,Education 98%; Public administration 2%; Real estate 0%,0.99,0.72,0.83,0.6,483030007001205
+5101,1,"Alvin city, TX","Brazoria County, TX",29.41954,-95.24117,Education 100%; Construction 0%; Finance 0%,0.99,0.61,0.61,0.64,480396612002006
+5089,1,"Houston city, TX","Harris County, TX",29.6656,-95.55782,Health care 42%; Admin/support 13%; Food/lodging 11%,0.0,0.45,0.76,0.51,482014336011003
+5048,1,"Houston city, TX","Harris County, TX",29.75455,-95.45134,Admin/support 46%; Professional services 17%; Finance 9%,0.0,0.66,0.82,0.58,482014113011007
+5022,1,"Edinburg city, TX","Hidalgo County, TX",26.30594,-98.17305,Education 100%; Retail 0%; Food/lodging 0%,0.99,0.71,0.76,0.68,482150240011029
+5018,1,"Freeport city, TX","Brazoria County, TX",28.9815,-95.37941,Manufacturing 85%; Professional services 8%; Transport/warehousing 5%,0.0,0.98,0.74,0.96,480396643003003
+5017,1,"Houston city, TX","Harris County, TX",29.65899,-95.26846,Transport/warehousing 95%; Food/lodging 4%; Wholesale 0%,0.0,0.97,0.99,0.88,482013332032012
+5014,1,"Houston city, TX","Harris County, TX",29.94082,-95.39282,Professional services 32%; Admin/support 30%; Construction 9%,0.04,0.43,0.68,0.66,482012401011010
+5011,1,"Austin city, TX","Travis County, TX",30.39399,-97.72334,Manufacturing 61%; Information 23%; Finance 8%,0.0,0.96,0.85,0.93,484530454003004
+4933,1,"Grand Prairie city, TX","Dallas County, TX",32.70728,-96.99266,Education 98%; Retail 2%; Food/lodging 0%,0.97,0.71,0.94,0.61,481130164071003
+4913,1,"Austin city, TX","Travis County, TX",30.32058,-97.73432,Public administration 98%; Information 2%,0.98,0.95,0.97,0.91,484530002032000
+4908,1,"Houston city, TX","Harris County, TX",29.80195,-95.45101,Professional services 20%; Admin/support 17%; Education 16%,0.14,0.57,0.58,0.76,482015301022010
+4896,1,"McAllen city, TX","Hidalgo County, TX",26.20705,-98.23448,Admin/support 99%; Food/lodging 0%; Transport/warehousing 0%,0.0,0.98,0.07,0.58,482150211002015
+4896,1,"Haltom City city, TX","Tarrant County, TX",32.8072,-97.25271,Education 100%; Professional services 0%; Admin/support 0%,0.68,0.98,0.99,0.42,484391101021004
+4893,1,"San Antonio city, TX","Bexar County, TX",29.64421,-98.4604,Finance 62%; Retail 14%; Information 14%,0.0,0.92,0.95,0.79,480291918194001
+4867,1,"Dallas city, TX","Dallas County, TX",32.79131,-96.80208,Professional services 71%; Real estate 10%; Health care 5%,0.0,0.75,0.85,0.91,481130017051025
+4861,1,"Houston city, TX","Harris County, TX",29.80387,-95.56768,Wholesale 16%; Construction 16%; Retail 15%,0.0,0.49,0.75,0.7,482015432011001
+4853,1,"Fort Worth city, TX","Denton County, TX",33.02957,-97.31948,Education 100%; Admin/support 0%; Management of companies 0%,0.98,0.53,0.74,0.69,481210203207001
+4806,1,"Plano city, TX","Collin County, TX",33.01438,-96.80107,Manufacturing 76%; Construction 8%; Health care 5%,0.0,0.85,0.92,0.9,480850316491024
+4797,1,"Austin city, TX","Travis County, TX",30.29408,-97.74687,Public administration 87%; Arts/recreation 5%; Construction 5%,0.95,0.15,0.24,0.86,484530006053000
+4789,1,"Fort Worth city, TX","Tarrant County, TX",32.74719,-97.32783,Education 100%,0.99,0.5,0.63,0.55,484391233021066
+4756,1,"San Antonio city, TX","Bexar County, TX",29.37584,-98.44926,Food/lodging 99%; Finance 0%; Retail 0%,0.0,0.99,0.99,0.14,480291410001001
+4727,1,"Carrollton city, TX","Dallas County, TX",32.9573,-96.90349,Education 99%; Construction 0%; Real estate 0%,0.98,0.4,0.71,0.65,481130137172002
+4725,1,"Houston city, TX","Harris County, TX",29.93838,-95.34157,Manufacturing 64%; Mining 26%; Professional services 6%,0.0,0.96,0.96,0.97,482012227022018
+4712,1,"Plano city, TX","Collin County, TX",33.0938,-96.80569,Professional services 33%; Food/lodging 16%; Real estate 13%,0.0,0.61,0.64,0.75,480850316572003
+4710,1,"San Antonio city, TX","Bexar County, TX",29.47165,-98.68338,Finance 65%; Admin/support 19%; Retail 9%,0.0,0.97,0.97,0.68,480291719123016
+4704,1,"San Antonio city, TX","Bexar County, TX",29.47475,-98.40351,Transport/warehousing 98%; Admin/support 2%,0.0,0.99,0.99,0.49,480291214043001
+4677,1,"Houston city, TX","Harris County, TX",29.74441,-95.46095,Food/lodging 21%; Professional services 19%; Real estate 15%,0.0,0.55,0.67,0.65,482014318041004
+4666,1,"Mansfield city, TX","Tarrant County, TX",32.56562,-97.13756,Education 100%; Other services 0%; Arts/recreation 0%,0.99,0.44,0.65,0.7,484391113081027
+4666,1,"Abilene city, TX","Taylor County, TX",32.47157,-99.733,Health care 98%; Admin/support 2%; Real estate 0%,0.02,0.95,0.98,0.66,484410102002035
+4662,1,"Dallas city, TX","Dallas County, TX",32.78175,-96.8073,Professional services 92%; Finance 3%; Admin/support 2%,0.0,0.88,0.91,0.94,481130021001092
+4652,1,"Live Oak city, TX","Bexar County, TX",29.55323,-98.32729,Education 98%; Health care 2%; Real estate 0%,0.97,0.28,0.19,0.66,480291216052002
+4628,1,"Fort Worth city, TX","Tarrant County, TX",32.83534,-97.04912,Transport/warehousing 99%; Professional services 1%; Wholesale 0%,0.0,0.99,0.99,0.83,484391065186003
+4613,1,"San Antonio city, TX","Bexar County, TX",29.62557,-98.48725,Health care 51%; Wholesale 19%; Professional services 10%,0.01,0.65,0.77,0.65,480291918182000
+4598,1,"Addison town, TX","Dallas County, TX",32.94102,-96.83896,Finance 87%; Professional services 10%; Information 1%,0.0,0.92,0.94,0.87,481130138061022
+4594,1,"Amarillo city, TX","Potter County, TX",35.19725,-101.91938,Health care 91%; Food/lodging 6%; Retail 2%,0.01,0.95,0.99,0.6,483750117001012
+4588,1,"Austin city, TX","Travis County, TX",30.28945,-97.72559,Health care 98%; Admin/support 1%; Professional services 0%,0.01,0.97,0.98,0.74,484530004013013
+4535,1,"Keller city, TX","Tarrant County, TX",32.93315,-97.248,Education 99%; Health care 0%; Food/lodging 0%,0.98,0.68,0.81,0.63,484391139511007
+4529,1,"Irving city, TX","Dallas County, TX",32.82165,-96.95118,Education 97%; Health care 2%; Real estate 1%,0.96,0.24,0.76,0.63,481130145023000
+4504,1,"Dallas city, TX","Dallas County, TX",32.88198,-96.76162,Health care 96%; Admin/support 3%; Professional services 1%,0.0,0.84,0.99,0.78,481130078221001
+4476,1,"Plano city, TX","Collin County, TX",33.08967,-96.82002,Professional services 39%; Finance 11%; Wholesale 8%,0.0,0.69,0.64,0.78,480850316572017
+4475,1,"Houston city, TX","Harris County, TX",29.57063,-95.09249,Public administration 78%; Professional services 11%; Admin/support 9%,0.78,0.83,0.98,0.92,482013413041008
+4461,1,"Westlake town, TX","Denton County, TX",32.99434,-97.21271,Finance 97%; Construction 3%; Professional services 0%,0.0,0.95,0.99,0.95,481210203112051
+4455,2,"Farmers Branch city, TX","Dallas County, TX",32.93267,-96.90681,Construction 71%; Wholesale 11%; Admin/support 7%,0.01,0.81,0.93,0.82,481130140021073 481130140021074
+4446,1,"Fort Worth city, TX","Tarrant County, TX",32.75051,-97.33452,Finance 44%; Professional services 38%; Public administration 12%,0.12,0.87,0.98,0.92,484391233013002
+4436,1,"Houston city, TX","Harris County, TX",29.77678,-95.54329,Professional services 15%; Other services 15%; Transport/warehousing 12%,0.01,0.53,0.79,0.88,482014307002000
+4418,1,"Houston city, TX","Harris County, TX",29.75951,-95.46073,Professional services 25%; Real estate 18%; Finance 14%,0.0,0.67,0.75,0.76,482014317012001
+4389,1,"Fort Worth city, TX","Tarrant County, TX",32.66516,-97.31735,Manufacturing 94%; Food/lodging 3%; Real estate 2%,0.0,0.99,0.99,0.89,484391060022000
+4384,1,"Houston city, TX","Harris County, TX",29.7814,-95.61962,Management of companies 62%; Transport/warehousing 25%; Professional services 9%,0.0,0.98,0.99,0.95,482014504021006
+4373,1,"Bryan city, TX","Brazos County, TX",30.65624,-96.34703,Health care 99%; Professional services 1%; Retail 0%,0.01,0.97,0.99,0.71,480410011011003
+4366,1,"Frisco city, TX","Collin County, TX",33.11046,-96.8291,Management of companies 29%; Food/lodging 18%; Finance 13%,0.0,0.71,0.92,0.79,480850305042018
+4349,1,"McKinney city, TX","Collin County, TX",33.20732,-96.63301,Education 100%; Other services 0%,0.99,0.51,0.64,0.64,480850307025001
+4335,1,"Farmers Branch city, TX","Dallas County, TX",32.9086,-96.91713,Admin/support 45%; Professional services 22%; Wholesale 13%,0.0,0.76,0.97,0.69,481130140021157
+4331,1,"Houston city, TX","Harris County, TX",29.78108,-95.62897,Mining 71%; Management of companies 21%; Food/lodging 4%,0.0,0.99,1.0,0.95,482014505001016
+4323,1,"Houston city, TX","Harris County, TX",29.74743,-95.47364,Professional services 35%; Management of companies 24%; Information 17%,0.0,0.74,0.92,0.87,482014318012001
+4318,1,"Houston city, TX","Harris County, TX",29.75602,-95.36247,Management of companies 46%; Professional services 26%; Manufacturing 16%,0.0,0.88,0.94,0.91,482011000011001
+4298,1,"Deer Park city, TX","Harris County, TX",29.70601,-95.13953,Construction 45%; Wholesale 10%; Manufacturing 10%,0.01,0.68,0.67,0.79,482013425002006
+4280,1,"Dallas city, TX","Dallas County, TX",32.77953,-96.79888,Information 86%; Retail 13%; Admin/support 0%,0.0,0.96,0.97,0.94,481130031031031
+4272,1,"Corpus Christi CCD (Nueces, TX)","Nueces County, TX",27.80669,-97.47816,Construction 100%,0.02,0.99,0.99,0.62,483550063001180
+4269,1,"Plano city, TX","Collin County, TX",33.02322,-96.76407,Health care 92%; Admin/support 6%; Construction 1%,0.0,0.94,0.97,0.72,480850316241004
+4260,1,"Prosper town, TX","Collin County, TX",33.24118,-96.79518,Education 94%; Food/lodging 4%; Health care 2%,0.92,0.65,0.76,0.76,480850303043007
+4215,1,"Fort Worth city, TX","Tarrant County, TX",32.82564,-97.05056,Finance 59%; Admin/support 18%; Construction 13%,0.0,0.9,0.99,0.9,484391065186011
+4211,1,"Arlington city, TX","Tarrant County, TX",32.7284,-97.12568,Education 99%; Transport/warehousing 0%; Professional services 0%,0.98,0.45,0.59,0.76,484391224021006
+4202,1,"Austin city, TX","Travis County, TX",30.27524,-97.74128,Public administration 94%; Other services 2%; Admin/support 2%,0.94,0.92,0.55,0.88,484530007001068
+4199,1,"Fort Worth city, TX","Tarrant County, TX",32.84485,-97.29412,Professional services 86%; Finance 4%; Health care 3%,0.0,0.89,0.94,0.93,484391050071002
+4196,1,"Odessa city, TX","Ector County, TX",31.85044,-102.37394,Education 100%,1.0,0.67,0.75,0.6,481350031001042
+4174,1,"Fort Worth city, TX","Tarrant County, TX",32.84403,-97.03996,Transport/warehousing 94%; Wholesale 2%; Retail 2%,0.0,0.99,0.99,0.62,484399800001178
+4167,1,"Austin city, TX","Travis County, TX",30.38556,-97.73745,Professional services 32%; Information 27%; Construction 18%,0.0,0.93,0.91,0.93,484530324001020
+4123,1,"McKinney city, TX","Collin County, TX",33.16212,-96.64156,Education 90%; Food/lodging 5%; Retail 4%,0.89,0.9,0.82,0.48,480850308013005
+4113,1,"San Antonio city, TX","Bexar County, TX",29.41624,-98.49729,Education 100%,0.99,0.46,0.66,0.63,480291921001023
+4113,1,"Houston city, TX","Harris County, TX",29.74221,-95.37725,Education 100%; Management of companies 0%,0.99,0.61,0.78,0.53,482014106011050
+4106,1,"Austin CCD (Travis, TX)","Travis County, TX",30.27894,-97.82948,Professional services 46%; Construction 32%; Finance 10%,0.0,0.8,0.95,0.93,484530019172000
+4097,1,"Baytown city, TX","Harris County, TX",29.80307,-94.9905,Education 97%; Food/lodging 3%; Finance 0%,0.96,0.88,0.92,0.55,482012532021001
+4081,1,"Panhandle CCD (Carson, TX)","Carson County, TX",35.31038,-101.56124,Manufacturing 100%,0.0,1.0,1.0,0.99,480659502002294
+4073,1,"Irving city, TX","Dallas County, TX",32.88019,-97.01531,Transport/warehousing 84%; Education 14%; Other services 1%,0.6,0.98,0.98,0.74,481139800001035
+4069,1,"Houston city, TX","Harris County, TX",29.75355,-95.36568,Professional services 97%; Public administration 2%; Real estate 0%,0.02,0.93,0.96,0.97,482011000011018
+4010,1,"Arlington city, TX","Tarrant County, TX",32.66938,-97.06799,Transport/warehousing 94%; Wholesale 5%; Professional services 1%,0.0,0.97,0.99,0.5,484391115132011
+4007,1,"Dallas city, TX","Dallas County, TX",32.78525,-96.80274,Admin/support 25%; Health care 25%; Public administration 19%,0.19,0.89,0.92,0.88,481130021001042
+4000,1,"Dallas city, TX","Dallas County, TX",32.88386,-96.88148,Transport/warehousing 96%; Manufacturing 1%; Food/lodging 1%,0.0,0.98,0.98,0.53,481130097012013
+3999,1,"Irving city, TX","Dallas County, TX",32.86346,-96.9415,Other services 60%; Finance 35%; Health care 3%,0.0,0.95,0.97,0.93,481130142051012
+3998,1,"Irving city, TX","Dallas County, TX",32.87072,-96.93874,Admin/support 45%; Professional services 28%; Finance 9%,0.0,0.83,0.71,0.85,481130142071024
+3993,1,"Houston city, TX","Harris County, TX",29.94112,-95.39762,Manufacturing 31%; Construction 19%; Health care 12%,0.0,0.59,0.57,0.82,482012401011016
+3990,1,"Bedford city, TX","Tarrant County, TX",32.83719,-97.13897,Education 100%; Information 0%,0.99,0.38,0.69,0.62,484391136293011
+3976,1,"San Antonio city, TX","Bexar County, TX",29.50787,-98.58598,Health care 79%; Education 17%; Food/lodging 2%,0.02,0.93,0.97,0.21,480291814022007
+3973,1,"Addison town, TX","Dallas County, TX",32.96131,-96.82324,Professional services 42%; Admin/support 31%; Health care 10%,0.0,0.88,0.95,0.75,481130136283003
+3973,1,"Austin city, TX","Travis County, TX",30.2662,-97.74911,Information 46%; Professional services 41%; Arts/recreation 4%,0.0,0.89,0.95,0.92,484530011023003
+3937,1,"Farmers Branch city, TX","Dallas County, TX",32.92776,-96.82274,Admin/support 24%; Professional services 24%; Mining 12%,0.0,0.74,0.9,0.83,481130138061070
+3915,1,"Grand Prairie city, TX","Dallas County, TX",32.71559,-97.02986,Manufacturing 99%; Admin/support 1%; Food/lodging 0%,0.0,0.99,1.0,0.97,481130161005001
+3903,1,"Austin city, TX","Travis County, TX",30.40148,-97.66742,Professional services 100%; Information 0%; Management of companies 0%,0.0,0.92,0.95,0.97,484530440002000
+3901,1,"San Antonio West CCD (Bexar, TX)","Bexar County, TX",29.41424,-98.77868,Finance 93%; Admin/support 6%; Health care 1%,0.0,0.99,0.99,0.8,480291720024034
+3874,1,"San Antonio city, TX","Bexar County, TX",29.58274,-98.62477,Education 97%; Food/lodging 3%; Admin/support 0%,0.96,0.88,0.91,0.77,480291818201017
+3874,1,"Houston city, TX","Harris County, TX",29.77809,-95.55927,Professional services 41%; Food/lodging 14%; Admin/support 11%,0.0,0.7,0.83,0.7,482014308002009
+3865,1,"Laredo city, TX","Webb County, TX",27.50755,-99.51279,Education 100%; Admin/support 0%,1.0,0.8,0.4,0.56,484790019001016
+3862,1,"Frisco city, TX","Collin County, TX",33.11514,-96.81935,Information 73%; Professional services 9%; Admin/support 8%,0.0,0.81,0.9,0.88,480850305051017
+3859,1,"Houston city, TX","Harris County, TX",29.73939,-95.48285,Admin/support 39%; Professional services 30%; Education 8%,0.01,0.59,0.83,0.43,482014314012001
+3841,1,"Fort Worth city, TX","Tarrant County, TX",32.70514,-97.35604,Education 98%; Professional services 2%; Health care 0%,0.02,0.98,1.0,0.73,484391043012033
+3832,1,"Dallas city, TX","Dallas County, TX",32.96526,-96.82198,Professional services 37%; Wholesale 29%; Information 15%,0.0,0.72,0.85,0.89,481130136282003
+3826,1,"San Antonio city, TX","Bexar County, TX",29.43235,-98.4858,Utilities 94%; Transport/warehousing 5%; Finance 0%,0.93,0.95,0.98,0.98,480291101001027
+3824,1,"Cactus city, TX","Moore County, TX",36.05008,-102.01289,Manufacturing 98%; Admin/support 1%; Food/lodging 1%,0.0,0.99,1.0,0.84,483419502013017
+3811,1,"Austin city, TX","Travis County, TX",30.32695,-97.72342,Public administration 97%; Admin/support 3%,0.97,0.98,0.98,0.91,484530015033021
+3804,1,"Pearland city, TX","Brazoria County, TX",29.57729,-95.28884,Education 94%; Manufacturing 2%; Arts/recreation 1%,0.93,0.3,0.85,0.6,480396605033007
+3790,1,"Houston city, TX","Harris County, TX",29.67967,-95.42127,Health care 52%; Admin/support 37%; Professional services 4%,0.0,0.36,0.86,0.22,482013143021001
+3788,1,"Temple city, TX","Bell County, TX",31.07727,-97.3451,Health care 99%; Public administration 1%; Admin/support 0%,0.94,0.2,0.78,0.9,480270209002004
+3785,1,"Plano city, TX","Collin County, TX",33.01772,-96.83453,Finance 56%; Admin/support 15%; Professional services 12%,0.0,0.81,0.96,0.84,480850316492042
+3785,1,"Houston city, TX","Harris County, TX",29.79205,-95.16061,Education 99%; Health care 1%; Food/lodging 0%,0.98,0.48,0.89,0.56,482012523041015
+3785,1,"Austin city, TX","Travis County, TX",30.42515,-97.7428,Information 51%; Professional services 22%; Other services 11%,0.0,0.81,0.94,0.91,484530316001008
+3772,1,"Austin city, TX","Travis County, TX",30.37832,-97.72289,Transport/warehousing 42%; Information 22%; Health care 11%,0.0,0.78,0.92,0.84,484530454003032
+3770,1,"Dallas city, TX","Dallas County, TX",32.78477,-96.78505,Health care 91%; Education 3%; Other services 2%,0.01,0.95,0.96,0.77,481130204011003
+3755,1,"Denton city, TX","Denton County, TX",33.19132,-97.11828,Manufacturing 97%; Real estate 2%; Food/lodging 0%,0.0,0.99,1.0,0.95,481210213052005
+3734,1,"Irving city, TX","Dallas County, TX",32.89939,-96.96098,Admin/support 37%; Health care 32%; Management of companies 12%,0.0,0.88,0.95,0.72,481130141522003
+3722,1,"Plano city, TX","Collin County, TX",33.08685,-96.82024,Professional services 38%; Admin/support 33%; Finance 8%,0.0,0.69,0.75,0.76,480850316572030
+3717,1,"San Antonio city, TX","Bexar County, TX",29.43366,-98.49258,Health care 100%; Real estate 0%; Professional services 0%,0.01,0.96,0.96,0.69,480291101001020
+3701,1,"Houston city, TX","Harris County, TX",29.67692,-95.26794,Construction 45%; Health care 27%; Admin/support 20%,0.01,0.96,0.98,0.53,482013206012015
+3655,1,"Keene city, TX","Johnson County, TX",32.39587,-97.30515,Mining 97%; Transport/warehousing 2%; Construction 0%,0.0,0.96,0.99,0.7,482511303031024
+3647,1,"Midland city, TX","Midland County, TX",31.99582,-102.08112,Education 99%; Other services 1%; Health care 0%,0.92,0.83,0.98,0.64,483290102002112
+3640,1,"Fort Worth city, TX","Tarrant County, TX",32.82973,-97.29937,Transport/warehousing 39%; Wholesale 37%; Other services 10%,0.0,0.86,0.97,0.77,484391050094014
+3626,1,"San Antonio city, TX","Bexar County, TX",29.41698,-98.47785,Admin/support 94%; Food/lodging 4%; Arts/recreation 1%,0.0,0.93,0.94,0.08,480291103003003
+3617,1,"Dallas city, TX","Dallas County, TX",32.78196,-96.79863,Finance 46%; Professional services 16%; Admin/support 15%,0.0,0.72,0.89,0.85,481130031031006
+3612,1,"Austin city, TX","Travis County, TX",30.34212,-97.7562,Admin/support 41%; Professional services 20%; Health care 13%,0.0,0.39,0.31,0.57,484530306004012
+3609,1,"Dallas city, TX","Dallas County, TX",32.80805,-96.84628,Education 33%; Admin/support 28%; Professional services 25%,0.02,0.89,0.91,0.6,481130100032153
+3604,1,"Sugar Land city, TX","Fort Bend County, TX",29.59497,-95.63168,Retail 50%; Health care 11%; Food/lodging 11%,0.01,0.59,0.83,0.41,481576739021009
+3604,1,"Austin city, TX","Travis County, TX",30.42895,-97.75536,Manufacturing 76%; Admin/support 11%; Professional services 9%,0.0,0.97,0.98,0.84,484530342003004
+3599,1,"Dallas city, TX","Dallas County, TX",32.93388,-96.80841,Professional services 47%; Health care 32%; Finance 11%,0.01,0.76,0.82,0.65,481130136152000
+3594,1,"Tomball city, TX","Harris County, TX",30.09523,-95.61544,Education 100%,0.99,0.74,0.82,0.62,482015554043015
+3586,1,"Austin city, TX","Travis County, TX",30.40489,-97.71897,Professional services 38%; Finance 22%; Information 15%,0.0,0.85,0.95,0.88,484530454002002
+3581,1,"San Antonio city, TX","Bexar County, TX",29.36627,-98.57075,Manufacturing 95%; Admin/support 1%; Wholesale 1%,0.0,0.98,0.98,0.97,480299801001033
+3571,1,"Austin city, TX","Travis County, TX",30.25722,-97.74469,Construction 93%; Professional services 3%; Information 2%,0.91,0.54,0.48,0.95,484530014012000
+3566,1,"McAllen city, TX","Hidalgo County, TX",26.22402,-98.23929,Education 100%,0.99,0.59,0.73,0.58,482150208053014
+3555,1,"Carrollton city, TX","Denton County, TX",33.02314,-96.84627,Professional services 44%; Education 14%; Admin/support 14%,0.01,0.6,0.85,0.74,481210216323012
+3544,1,"Carrollton city, TX","Dallas County, TX",32.97474,-96.84497,Professional services 44%; Admin/support 14%; Wholesale 11%,0.0,0.73,0.92,0.86,481130137221016
+3524,1,"La Joya city, TX","Hidalgo County, TX",26.2543,-98.47938,Education 100%; Finance 0%; Real estate 0%,1.0,0.65,0.82,0.64,482150242081013
+3513,1,"Houston city, TX","Harris County, TX",29.73664,-95.46121,Management of companies 36%; Finance 19%; Professional services 14%,0.0,0.75,0.88,0.91,482014319021006
+3509,1,"Dallas city, TX","Dallas County, TX",32.8642,-96.81,Real estate 36%; Professional services 29%; Finance 18%,0.0,0.72,0.8,0.87,481130073012008
+3507,1,"Plano city, TX","Collin County, TX",33.07013,-96.82058,Professional services 34%; Food/lodging 23%; Finance 15%,0.0,0.6,0.92,0.68,480850316712000
+3505,1,"Irving city, TX","Dallas County, TX",32.86009,-96.93314,Admin/support 21%; Professional services 15%; Wholesale 15%,0.0,0.64,0.83,0.82,481130142081012
+3493,1,"Corpus Christi city, TX","Nueces County, TX",27.74835,-97.38602,Health care 99%; Professional services 0%; Information 0%,0.02,0.98,0.99,0.84,483550021011001
+3492,1,"Weslaco city, TX","Hidalgo County, TX",26.15751,-97.99374,Education 88%; Health care 11%; Professional services 1%,0.88,0.93,0.98,0.58,482150223011017
+3482,1,"Fort Worth city, TX","Tarrant County, TX",32.97446,-97.25686,Manufacturing 47%; Wholesale 24%; Transport/warehousing 21%,0.0,0.99,0.99,0.83,484391139432009
+3480,1,"Amarillo CCD (Potter, TX)","Potter County, TX",35.25301,-101.64884,Manufacturing 97%; Transport/warehousing 3%,0.0,1.0,1.0,0.71,483750144012003
+3476,1,"El Paso city, TX","El Paso County, TX",31.77722,-106.38583,Retail 79%; Food/lodging 17%; Information 2%,0.0,0.96,0.97,0.23,481410034035011
+3470,1,"Southeast Montgomery CCD (Montgomery, TX)","Montgomery County, TX",30.12975,-95.22371,Education 100%; Health care 0%; Construction 0%,0.99,0.45,0.79,0.62,483396925012029
+3469,1,"Waco city, TX","McLennan County, TX",31.4903,-97.201,Manufacturing 88%; Admin/support 9%; Wholesale 1%,0.0,0.91,0.98,0.86,483090037113046
+3452,1,"Austin city, TX","Travis County, TX",30.19729,-97.66742,Transport/warehousing 73%; Admin/support 10%; Food/lodging 7%,0.16,0.89,0.89,0.66,484539800001003
+3451,1,"San Antonio city, TX","Bexar County, TX",29.60232,-98.6016,Retail 54%; Food/lodging 32%; Management of companies 6%,0.0,0.82,0.87,0.34,480291819012009
+3437,1,"Allen city, TX","Collin County, TX",33.08482,-96.66482,Education 99%; Admin/support 1%,0.98,0.76,0.87,0.69,480850314222005
+3436,1,"Houston city, TX","Harris County, TX",29.78324,-95.59456,Professional services 20%; Retail 17%; Mining 17%,0.0,0.39,0.66,0.77,482014503021003
+3435,1,"Houston city, TX","Harris County, TX",29.79766,-95.7506,Management of companies 95%; Transport/warehousing 4%; Wholesale 0%,0.0,1.0,1.0,0.36,482015424022003
+3431,1,"Plano city, TX","Collin County, TX",33.06567,-96.69121,Wholesale 54%; Professional services 15%; Food/lodging 10%,0.0,0.79,0.86,0.82,480850316354002
+3423,1,"Houston city, TX","Montgomery County, TX",30.12499,-95.44619,Construction 28%; Mining 21%; Health care 9%,0.0,0.62,0.74,0.75,483396914031001
+3408,1,"Plano city, TX","Collin County, TX",33.06715,-96.80199,Wholesale 37%; Professional services 35%; Management of companies 18%,0.0,0.96,0.98,0.57,480850316721003
+3404,1,"Austin city, TX","Travis County, TX",30.3595,-97.79793,Professional services 55%; Wholesale 17%; Finance 11%,0.0,0.8,0.86,0.88,484530329001016
+3397,1,"Dallas city, TX","Dallas County, TX",32.80307,-96.82494,Wholesale 20%; Information 19%; Finance 17%,0.0,0.69,0.94,0.86,481130100014008
+3393,1,"Plano city, TX","Collin County, TX",33.02413,-96.71481,Professional services 90%; Information 3%; Health care 2%,0.0,0.83,0.93,0.9,480850316232028
+3392,1,"Houston city, TX","Harris County, TX",29.78102,-95.56055,Professional services 24%; Food/lodging 18%; Arts/recreation 14%,0.0,0.67,0.77,0.6,482014308002005
+3388,1,"Tyler city, TX","Smith County, TX",32.32855,-95.31173,Education 100%; Admin/support 0%,0.99,0.64,0.77,0.58,484230010001009
+3381,1,"Farmers Branch city, TX","Dallas County, TX",32.92673,-96.84173,Health care 46%; Admin/support 31%; Professional services 9%,0.0,0.61,0.67,0.76,481130138061062
+3368,1,"Houston city, TX","Harris County, TX",29.99031,-95.57665,Manufacturing 88%; Wholesale 10%; Food/lodging 1%,0.0,0.92,0.98,0.96,482015543013024
+3364,1,"Dallas city, TX","Dallas County, TX",32.7892,-96.81173,Professional services 82%; Other services 13%; Real estate 4%,0.0,0.92,0.84,0.95,481130019022007
+3358,1,"Addison town, TX","Dallas County, TX",32.95193,-96.82386,Admin/support 47%; Professional services 15%; Wholesale 12%,0.0,0.66,0.76,0.62,481130136285001
+3354,1,"El Paso city, TX","El Paso County, TX",31.768,-106.50444,Education 95%; Food/lodging 4%; Professional services 0%,0.94,0.89,0.94,0.64,481410015024016
+3350,1,"Richardson city, TX","Collin County, TX",33.00002,-96.72248,Manufacturing 90%; Construction 6%; Professional services 2%,0.0,0.97,0.99,0.97,480850318101014
+3347,1,"Mount Pleasant city, TX","Titus County, TX",33.13654,-94.98623,Manufacturing 99%; Food/lodging 1%; Other services 1%,0.0,1.0,1.0,0.46,484499503021028
+3344,1,"Plano city, TX","Collin County, TX",33.07612,-96.81098,Information 62%; Professional services 19%; Manufacturing 18%,0.0,0.92,0.93,0.95,480850316722000
+3336,1,"Corpus Christi city, TX","Nueces County, TX",27.71653,-97.33669,Education 96%; Admin/support 4%; Information 0%,0.95,0.86,0.93,0.39,483550027053018
+3327,1,"Dallas city, TX","Dallas County, TX",32.78161,-96.7965,Professional services 52%; Finance 31%; Real estate 7%,0.0,0.58,0.71,0.91,481130031031007
+3321,1,"Saginaw city, TX","Tarrant County, TX",32.87356,-97.38843,Education 100%; Professional services 0%,0.99,0.63,0.71,0.62,484391140144008
+3310,1,"San Antonio city, TX","Bexar County, TX",29.51722,-98.46436,Construction 32%; Wholesale 20%; Admin/support 19%,0.01,0.58,0.89,0.72,480291210005001
+3310,1,"Austin city, TX","Travis County, TX",30.34679,-97.71244,Admin/support 67%; Professional services 14%; Health care 8%,0.0,0.62,0.87,0.44,484530400002005
+3309,1,"Houston city, TX","Harris County, TX",29.82054,-95.56799,Manufacturing 40%; Wholesale 21%; Admin/support 11%,0.0,0.71,0.94,0.84,482015402001010
+3307,1,"Houston city, TX","Harris County, TX",29.96847,-95.55419,Health care 98%; Food/lodging 1%; Admin/support 1%,0.01,0.91,0.97,0.79,482015527012004
+3295,1,"Houston city, TX","Harris County, TX",29.94616,-95.40793,Professional services 41%; Health care 14%; Wholesale 12%,0.01,0.68,0.84,0.7,482012401022018
+3285,1,"Farmers Branch city, TX","Dallas County, TX",32.93959,-96.82617,Admin/support 64%; Professional services 22%; Finance 7%,0.0,0.84,0.82,0.68,481130138061018
+3282,1,"The Woodlands CDP, TX","Montgomery County, TX",30.16774,-95.45176,Retail 63%; Food/lodging 24%; Finance 7%,0.0,0.88,0.92,0.29,483396917001044
+3272,1,"Houston city, TX","Harris County, TX",29.78642,-95.53591,Finance 42%; Retail 35%; Food/lodging 12%,0.0,0.88,0.93,0.57,482015223022001
+3271,1,"Dallas city, TX","Dallas County, TX",32.78096,-96.80707,Transport/warehousing 98%; Food/lodging 1%; Retail 0%,0.96,0.49,0.58,0.95,481130021001095
+3269,1,"Fort Worth city, TX","Tarrant County, TX",32.65208,-97.31874,Manufacturing 51%; Wholesale 34%; Transport/warehousing 6%,0.0,0.88,0.96,0.77,484391060021000
+3260,1,"Mansfield city, TX","Tarrant County, TX",32.58001,-97.13999,Wholesale 93%; Food/lodging 3%; Retail 2%,0.0,0.96,0.98,0.86,484391113072001
+3253,1,"Houston city, TX","Harris County, TX",29.54203,-95.14833,Retail 49%; Food/lodging 34%; Other services 5%,0.0,0.7,0.78,0.24,482013506011022
+3240,1,"Lubbock city, TX","Lubbock County, TX",33.57688,-101.8921,Health care 99%; Retail 1%; Real estate 0%,0.01,0.93,0.99,0.69,483030016021001
+3225,1,"Belton city, TX","Bell County, TX",31.05887,-97.46012,Education 100%,0.99,0.74,0.91,0.58,480270216012015
+3220,1,"Dallas city, TX","Dallas County, TX",32.81275,-96.78907,Admin/support 60%; Real estate 19%; Professional services 7%,0.05,0.81,0.89,0.53,481130008021000
+3219,1,"Mission city, TX","Hidalgo County, TX",26.21801,-98.31006,Education 100%; Health care 0%,1.0,0.89,0.67,0.54,482150203061005
+3212,1,"Webster city, TX","Harris County, TX",29.54174,-95.127,Health care 89%; Admin/support 5%; Food/lodging 5%,0.01,0.95,0.97,0.64,482013411011008
+3203,1,"Fort Worth city, TX","Tarrant County, TX",32.72926,-97.34685,Health care 90%; Admin/support 9%; Real estate 1%,0.0,0.96,0.97,0.75,484391237005000
+3199,1,"Houston city, TX","Harris County, TX",29.77676,-95.64471,Mining 35%; Professional services 17%; Retail 15%,0.0,0.6,0.86,0.77,482014544001009
+3197,1,"San Antonio city, TX","Bexar County, TX",29.51419,-98.57642,Health care 95%; Professional services 2%; Retail 1%,0.01,0.89,0.98,0.65,480291814021001
+3197,1,"Austin city, TX","Travis County, TX",30.30963,-97.75818,Public administration 99%; Real estate 0%; Health care 0%,0.99,0.59,0.72,0.85,484530001022021
+3194,1,"Austin city, TX","Travis County, TX",30.41158,-97.70638,Health care 97%; Admin/support 2%; Food/lodging 1%,0.01,0.88,0.99,0.68,484530422001005
+3192,1,"Dallas city, TX","Dallas County, TX",32.86662,-96.76832,Professional services 19%; Other services 15%; Admin/support 13%,0.0,0.55,0.77,0.79,481130078222020
+3189,1,"Houston city, TX","Harris County, TX",29.94721,-95.42281,Mining 65%; Finance 24%; Transport/warehousing 6%,0.0,0.96,0.97,0.92,482015501022002
+3188,1,"Austin city, TX","Travis County, TX",30.20236,-97.74218,Wholesale 25%; Transport/warehousing 14%; Construction 13%,0.0,0.73,0.78,0.76,484530024111019
+3185,1,"Plano city, TX","Collin County, TX",33.02227,-96.83246,Retail 37%; Professional services 33%; Finance 14%,0.0,0.86,0.72,0.75,480850316492005
+3181,1,"McAllen city, TX","Hidalgo County, TX",26.19708,-98.23506,Public administration 61%; Arts/recreation 14%; Utilities 8%,0.99,0.68,0.73,0.64,482150211002106
+3180,1,"Farmers Branch city, TX","Dallas County, TX",32.93632,-96.82305,Retail 28%; Professional services 19%; Information 16%,0.0,0.85,0.91,0.88,481130136285020
+3180,1,"Houston CCD (Harris, TX)","Harris County, TX",29.88117,-95.40741,Transport/warehousing 90%; Construction 9%; Professional services 1%,0.0,0.89,0.95,0.55,482012216023027
+3172,1,"Houston city, TX","Harris County, TX",29.74714,-95.48343,Mining 26%; Retail 15%; Finance 15%,0.0,0.66,0.81,0.74,482014314011001
+3163,1,"Houston city, TX","Harris County, TX",29.83813,-95.53945,Transport/warehousing 81%; Manufacturing 16%; Other services 3%,0.0,0.96,0.99,0.39,482015216001024
+3151,1,"Sugar Land city, TX","Fort Bend County, TX",29.64976,-95.60167,Health care 76%; Wholesale 14%; Professional services 6%,0.01,0.92,0.92,0.58,481576720031000
+3150,1,"San Antonio city, TX","Bexar County, TX",29.58642,-98.59815,Management of companies 94%; Health care 2%; Food/lodging 2%,0.0,0.99,0.99,0.93,480291818201012
+3149,1,"Waco city, TX","McLennan County, TX",31.51229,-97.19696,Health care 75%; Wholesale 23%; Food/lodging 2%,0.01,0.91,0.98,0.64,483090025032018
+3148,1,"Dallas city, TX","Dallas County, TX",32.76491,-96.88897,Retail 39%; Transport/warehousing 37%; Finance 7%,0.0,0.88,0.92,0.54,481130107014002
+3147,1,"Irving city, TX","Dallas County, TX",32.91742,-96.9853,Admin/support 85%; Health care 6%; Construction 5%,0.0,0.89,0.97,0.24,481130141243027
+3141,1,"El Paso city, TX","El Paso County, TX",31.75271,-106.34031,Retail 36%; Food/lodging 19%; Admin/support 17%,0.03,0.8,0.95,0.22,481410043124003
+3139,1,"San Antonio city, TX","Bexar County, TX",29.44287,-98.61929,Professional services 96%; Retail 2%; Food/lodging 2%,0.0,0.91,0.97,0.88,480291717006000
+3127,1,"Mission city, TX","Hidalgo County, TX",26.21677,-98.2807,Education 59%; Health care 31%; Food/lodging 3%,0.6,0.43,0.62,0.38,482150203052005
+3126,1,"Houston city, TX","Harris County, TX",29.74451,-95.45772,Wholesale 24%; Admin/support 23%; Professional services 20%,0.0,0.81,0.9,0.58,482014318041005
+3125,1,"Donna city, TX","Hidalgo County, TX",26.17241,-98.05218,Education 100%,1.0,0.86,1.0,0.59,482150221081026
+3122,1,"Harlingen city, TX","Cameron County, TX",26.15903,-97.6735,Health care 93%; Professional services 5%; Transport/warehousing 1%,0.01,0.91,0.99,0.67,480610118013015
+3121,1,"Harlingen city, TX","Cameron County, TX",26.19993,-97.67847,Admin/support 79%; Health care 20%; Food/lodging 1%,0.0,0.77,0.79,0.09,480610108012004
+3110,1,"Dallas city, TX","Dallas County, TX",32.78009,-96.80374,Professional services 43%; Finance 42%; Real estate 6%,0.0,0.64,0.92,0.86,481130031021013
+3104,1,"Richardson city, TX","Collin County, TX",32.99938,-96.7533,Finance 75%; Health care 23%; Wholesale 1%,0.0,0.98,0.99,0.81,480850318131001
+3090,1,"Austin city, TX","Williamson County, TX",30.46549,-97.73908,Retail 38%; Finance 28%; Information 25%,0.0,0.97,0.98,0.92,484910204111001
+3086,1,"Arlington city, TX","Tarrant County, TX",32.74796,-97.083,Arts/recreation 57%; Food/lodging 43%; Professional services 0%,0.0,0.96,0.99,0.23,484391217022021
+3077,1,"Houston city, TX","Harris County, TX",29.74798,-95.47193,Mining 34%; Professional services 26%; Finance 17%,0.0,0.68,0.84,0.92,482014318011002
+3070,1,"Austin city, TX","Travis County, TX",30.26334,-97.79445,Manufacturing 53%; Finance 39%; Wholesale 3%,0.0,0.96,0.98,0.74,484530019103000
+3068,1,"Houston city, TX","Harris County, TX",29.73701,-95.45997,Admin/support 40%; Professional services 29%; Retail 23%,0.0,0.94,0.97,0.79,482014319021001
+3067,1,"Houston city, TX","Harris County, TX",29.67647,-95.55314,Health care 59%; Admin/support 24%; Food/lodging 6%,0.0,0.08,0.69,0.17,482014335042001
+3064,1,"Austin city, TX","Travis County, TX",30.34176,-97.67331,Admin/support 44%; Health care 27%; Construction 13%,0.01,0.88,0.91,0.76,484530436002000
+3063,1,"Dallas city, TX","Dallas County, TX",32.94909,-96.80497,Information 32%; Professional services 21%; Wholesale 19%,0.0,0.79,0.95,0.9,481130136222001
+3046,1,"Harlingen city, TX","Cameron County, TX",26.19017,-97.68629,Education 99%; Finance 1%,0.98,0.48,0.98,0.55,480610112001004
+3040,1,"Dallas city, TX","Dallas County, TX",32.98682,-96.82864,Professional services 22%; Admin/support 14%; Manufacturing 13%,0.0,0.29,0.72,0.69,481130136271000
+3036,1,"Plano city, TX","Collin County, TX",33.0142,-96.68024,Professional services 36%; Wholesale 23%; Manufacturing 19%,0.0,0.68,0.93,0.85,480850319011007
+3033,1,"Copperas Cove city, TX","Coryell County, TX",31.13326,-97.93002,Education 99%; Utilities 0%; Construction 0%,0.99,0.6,0.77,0.52,480990107013000
+3028,1,"San Antonio city, TX","Bexar County, TX",29.51184,-98.58338,Health care 88%; Professional services 8%; Admin/support 2%,0.2,0.78,0.9,0.54,480291814022003
+3021,1,"Coppell city, TX","Dallas County, TX",32.94177,-97.00606,Health care 79%; Manufacturing 9%; Other services 6%,0.0,0.97,0.98,0.63,481130141263029
+3021,1,"Austin city, TX","Travis County, TX",30.24134,-97.84667,Professional services 38%; Finance 15%; Construction 13%,0.0,0.65,0.73,0.83,484530019151012
+3006,1,"Dallas city, TX","Dallas County, TX",32.93837,-96.97641,Information 34%; Management of companies 18%; Wholesale 13%,0.0,0.7,0.79,0.86,481130141572002
+2994,1,"Dallas city, TX","Dallas County, TX",32.77873,-96.80274,Public administration 94%; Admin/support 3%; Construction 2%,0.94,0.88,0.98,0.96,481130031021028
+2993,1,"San Antonio city, TX","Bexar County, TX",29.45349,-98.62363,Finance 65%; Retail 9%; Admin/support 7%,0.0,0.83,0.96,0.74,480291816021012
+2987,1,"Houston city, TX","Harris County, TX",29.73549,-95.56455,Professional services 54%; Admin/support 16%; Manufacturing 14%,0.0,0.75,0.95,0.86,482014522043000
+2983,1,"Houston city, TX","Harris County, TX",29.6148,-95.21239,Professional services 30%; Admin/support 28%; Construction 23%,0.0,0.92,0.98,0.9,482013211012014
+2972,1,"Plano city, TX","Collin County, TX",33.07579,-96.83272,Manufacturing 83%; Information 7%; Food/lodging 6%,0.0,0.97,0.99,0.95,480850316704001
+2971,1,"Dallas city, TX","Dallas County, TX",32.92248,-96.77068,Finance 32%; Management of companies 21%; Professional services 15%,0.0,0.87,0.87,0.85,481130132021011
+2964,1,"Tyler city, TX","Smith County, TX",32.29113,-95.25165,Wholesale 84%; Manufacturing 8%; Transport/warehousing 5%,0.0,0.87,0.94,0.74,484230020101008
+2954,1,"Frisco city, TX","Collin County, TX",33.1044,-96.82472,Professional services 34%; Wholesale 24%; Finance 12%,0.0,0.66,0.72,0.89,480850305041000
+2954,1,"McAllen city, TX","Hidalgo County, TX",26.18491,-98.23325,Retail 72%; Food/lodging 17%; Health care 6%,0.0,0.82,0.89,0.24,482150205131017
+2951,1,"Houston city, TX","Harris County, TX",29.7146,-95.54836,Finance 43%; Professional services 27%; Health care 15%,0.0,0.77,0.84,0.55,482014330051007
+2947,1,"Austin city, TX","Travis County, TX",30.35262,-97.80806,Professional services 51%; Finance 18%; Information 10%,0.0,0.71,0.81,0.85,484530329001017
+2944,1,"San Antonio West CCD (Bexar, TX)","Bexar County, TX",29.31537,-98.67409,Education 98%; Manufacturing 1%; Other services 0%,0.98,0.72,0.78,0.66,480291619011002
+2944,1,"Irving city, TX","Dallas County, TX",32.85805,-96.92876,Admin/support 49%; Finance 30%; Management of companies 7%,0.0,0.87,0.83,0.45,481130142091010
+2928,1,"Houston city, TX","Harris County, TX",29.72882,-95.54129,Health care 56%; Finance 11%; Admin/support 11%,0.0,0.54,0.95,0.36,482014323011001
+2925,1,"McAllen city, TX","Hidalgo County, TX",26.18752,-98.20853,Admin/support 52%; Retail 27%; Health care 14%,0.0,0.87,0.95,0.36,482150212042004
+2922,1,"San Antonio city, TX","Bexar County, TX",29.6137,-98.48642,Construction 66%; Health care 14%; Finance 8%,0.03,0.71,0.87,0.75,480291918181011
+2921,1,"Irving city, TX","Dallas County, TX",32.92433,-96.98838,Management of companies 97%; Food/lodging 1%; Professional services 1%,0.0,0.98,0.98,0.59,481130141501016
+2918,1,"Houston CCD (Harris, TX)","Harris County, TX",29.91008,-95.20657,Construction 85%; Manufacturing 4%; Professional services 4%,0.01,0.93,0.95,0.74,482012323032015
+2911,1,"Plano city, TX","Collin County, TX",33.02502,-96.79187,Professional services 45%; Finance 13%; Food/lodging 9%,0.0,0.6,0.83,0.73,480850316211002
+2910,1,"Pflugerville city, TX","Travis County, TX",30.43997,-97.61006,Transport/warehousing 72%; Retail 16%; Health care 3%,0.0,0.9,0.94,0.5,484530470001005
+2907,1,"Austin city, TX","Travis County, TX",30.24086,-97.87719,Manufacturing 86%; Information 9%; Wholesale 2%,0.0,0.97,0.92,0.96,484530019202006
+2905,1,"Austin city, TX","Travis County, TX",30.25824,-97.75242,Utilities 56%; Public administration 16%; Professional services 11%,0.71,0.4,0.52,0.88,484530013111009
+2904,1,"San Antonio city, TX","Bexar County, TX",29.51972,-98.56983,Finance 34%; Health care 27%; Admin/support 17%,0.0,0.7,0.79,0.57,480291810031006
+2891,1,"Live Oak city, TX","Bexar County, TX",29.57122,-98.34487,Finance 78%; Food/lodging 7%; Wholesale 6%,0.0,0.96,0.98,0.79,480291218021002
+2891,1,"Houston city, TX","Harris County, TX",29.78543,-95.66303,Management of companies 28%; Professional services 23%; Transport/warehousing 16%,0.0,0.48,0.83,0.84,482015417022009
+2888,1,"Houston city, TX","Harris County, TX",29.72644,-95.55534,Admin/support 52%; Professional services 20%; Finance 8%,0.01,0.76,0.91,0.8,482014324022003
+2888,1,"Austin city, TX","Travis County, TX",30.23495,-97.79176,Construction 76%; Food/lodging 8%; Retail 6%,0.01,0.74,0.93,0.76,484530020043000
+2886,1,"Dallas city, TX","Dallas County, TX",32.63734,-96.76588,Transport/warehousing 93%; Wholesale 5%; Manufacturing 2%,0.0,0.99,0.98,0.31,481130167091031
+2881,1,"Grapevine city, TX","Tarrant County, TX",32.89441,-97.04088,Transport/warehousing 92%; Admin/support 6%; Retail 2%,0.0,0.97,0.97,0.7,484399800001117
+2869,1,"Victoria city, TX","Victoria County, TX",28.80551,-96.97927,Education 99%; Manufacturing 1%; Retail 0%,0.98,0.13,0.78,0.51,484690002023005
+2866,1,"Waco city, TX","McLennan County, TX",31.55594,-97.13182,Education 99%; Food/lodging 1%; Admin/support 0%,0.98,0.26,0.76,0.6,483090001002026
+2863,1,"Houston city, TX","Harris County, TX",29.74949,-95.45736,Professional services 60%; Real estate 11%; Admin/support 7%,0.0,0.66,0.83,0.91,482014318041000
+2860,1,"Wylie city, TX","Collin County, TX",33.00074,-96.52574,Education 98%; Professional services 1%; Construction 1%,0.97,0.19,0.52,0.58,480850313232001
+2858,1,"Irving city, TX","Dallas County, TX",32.89839,-96.97171,Wholesale 89%; Professional services 5%; Admin/support 2%,0.0,0.96,0.97,0.96,481130141512015
+2847,1,"Austin city, TX","Travis County, TX",30.25501,-97.79975,Professional services 31%; Information 13%; Finance 13%,0.0,0.45,0.73,0.85,484530019111005
+2844,1,"Addison town, TX","Dallas County, TX",32.95554,-96.82471,Health care 38%; Finance 30%; Professional services 14%,0.0,0.81,0.85,0.79,481130136284013
+2831,1,"Baytown CCD (Harris, TX)","Harris County, TX",29.77772,-95.01531,Transport/warehousing 91%; Wholesale 9%,0.0,0.99,0.99,0.96,482012535023019
+2830,1,"Stephenville city, TX","Erath County, TX",32.21454,-98.21989,Education 99%; Food/lodging 1%; Admin/support 0%,0.99,0.83,0.86,0.43,481439504012006
+2828,1,"Arlington city, TX","Tarrant County, TX",32.68329,-97.13214,Retail 61%; Food/lodging 17%; Arts/recreation 8%,0.0,0.86,0.91,0.22,484391115256014
+2827,1,"Sugar Land city, TX","Fort Bend County, TX",29.58962,-95.63031,Health care 98%; Food/lodging 1%; Professional services 0%,0.01,0.96,0.99,0.79,481576740022019
+2819,1,"Deer Park city, TX","Harris County, TX",29.71062,-95.11888,Education 100%; Utilities 0%; Professional services 0%,1.0,0.31,0.62,0.55,482013427001004
+2817,1,"Magnolia city, TX","Montgomery County, TX",30.21127,-95.75518,Education 97%; Food/lodging 2%; Retail 1%,0.96,0.32,0.41,0.59,483396902042001
+2805,1,"San Antonio city, TX","Bexar County, TX",29.51759,-98.46143,Admin/support 51%; Health care 25%; Professional services 8%,0.01,0.43,0.85,0.4,480291210005009
+2805,1,"El Paso city, TX","El Paso County, TX",31.90356,-106.57317,Professional services 83%; Construction 16%; Admin/support 0%,0.0,0.95,0.98,0.81,481410102262007
+2802,1,"Abilene city, TX","Taylor County, TX",32.46001,-99.75842,Education 95%; Health care 4%; Food/lodging 0%,0.89,0.98,0.99,0.5,484410113001000
+2800,1,"Hutchins city, TX","Dallas County, TX",32.66394,-96.69829,Transport/warehousing 87%; Real estate 10%; Other services 2%,0.0,0.96,0.98,0.28,481130169022001
+2798,1,"Austin city, TX","Travis County, TX",30.38638,-97.7155,Health care 54%; Wholesale 11%; Transport/warehousing 6%,0.58,0.46,0.64,0.81,484530408003002
+2792,1,"Fort Worth city, TX","Tarrant County, TX",32.75316,-97.32969,Utilities 34%; Professional services 23%; Finance 22%,0.0,0.7,0.87,0.92,484391233022084
+2791,1,"Houston city, TX","Harris County, TX",29.7431,-95.56001,Professional services 34%; Finance 25%; Mining 16%,0.0,0.84,0.83,0.96,482014509001017
+2791,1,"Fort Worth city, TX","Tarrant County, TX",32.58495,-97.31815,Health care 95%; Professional services 3%; Admin/support 1%,0.01,0.98,0.98,0.63,484391112033025
+2772,1,"Houston city, TX","Harris County, TX",29.71462,-95.50546,Health care 37%; Admin/support 27%; Wholesale 8%,0.01,0.57,0.63,0.22,482014328042016
+2771,1,"University Park city, TX","Dallas County, TX",32.8423,-96.78566,Education 98%; Food/lodging 2%; Information 0%,0.02,0.99,0.99,0.8,481130193021025
+2769,1,"Houston city, TX","Harris County, TX",29.75318,-95.37238,Construction 82%; Other services 9%; Admin/support 6%,0.01,0.88,0.98,0.84,482011000011038
+2766,1,"Irving city, TX","Dallas County, TX",32.88865,-96.97322,Information 39%; Professional services 36%; Admin/support 8%,0.0,0.63,0.82,0.79,481130141592046
+2765,1,"Rockwall city, TX","Rockwall County, TX",32.93188,-96.44465,Education 94%; Other services 2%; Health care 2%,0.93,0.53,0.36,0.6,483970403052006
+2761,1,"San Antonio city, TX","Bexar County, TX",29.52166,-98.4892,Health care 30%; Finance 30%; Food/lodging 17%,0.13,0.74,0.92,0.72,480291913041039
+2760,1,"Plano city, TX","Collin County, TX",33.0638,-96.80733,Construction 31%; Health care 23%; Admin/support 10%,0.0,0.7,0.84,0.82,480850316722013
+2752,1,"Houston city, TX","Harris County, TX",29.84604,-95.50292,Management of companies 29%; Wholesale 19%; Professional services 17%,0.0,0.5,0.69,0.77,482015217023001
+2747,1,"The Woodlands CDP, TX","Montgomery County, TX",30.12754,-95.45673,Finance 49%; Construction 37%; Health care 4%,0.01,0.86,0.91,0.73,483396915002004
+2741,1,"Dallas city, TX","Dallas County, TX",32.79044,-96.80262,Finance 89%; Food/lodging 4%; Real estate 4%,0.0,0.93,0.99,0.94,481130017051030
+2739,1,"Houston city, TX","Harris County, TX",29.83581,-95.56849,Wholesale 19%; Manufacturing 18%; Professional services 13%,0.0,0.61,0.91,0.82,482015401013024
+2738,1,"Conroe city, TX","Montgomery County, TX",30.33583,-95.44831,Public administration 70%; Admin/support 20%; Health care 10%,0.7,0.86,0.89,0.84,483396939041000
+2726,1,"Farmers Branch city, TX","Dallas County, TX",32.93001,-96.91098,Wholesale 62%; Information 14%; Retail 8%,0.0,0.77,0.92,0.83,481130140021066
+2723,1,"Houston city, TX","Harris County, TX",29.78571,-95.44722,Health care 69%; Wholesale 10%; Professional services 5%,0.04,0.87,0.96,0.35,482015109022022
+2712,1,"San Antonio city, TX","Bexar County, TX",29.43221,-98.35287,Transport/warehousing 66%; Professional services 18%; Manufacturing 15%,0.0,0.88,0.89,0.53,480291318021006
+2712,1,"Dallas city, TX","Dallas County, TX",32.80415,-96.81583,Food/lodging 59%; Finance 17%; Real estate 6%,0.0,0.72,0.83,0.67,481130005022017
+2702,1,"El Paso city, TX","El Paso County, TX",31.77029,-106.50101,Health care 88%; Admin/support 6%; Food/lodging 4%,0.01,0.98,0.99,0.62,481410015024009
+2702,1,"Nassau Bay city, TX","Harris County, TX",29.55002,-95.08743,Health care 57%; Professional services 24%; Manufacturing 12%,0.0,0.8,0.89,0.81,482013412042002
+2697,1,"Austin city, TX","Travis County, TX",30.42713,-97.74936,Finance 62%; Professional services 22%; Wholesale 5%,0.0,0.94,0.97,0.97,484530316001026
+2695,1,"Grand Prairie city, TX","Dallas County, TX",32.72495,-97.02784,Manufacturing 89%; Transport/warehousing 11%; Wholesale 0%,0.0,1.0,1.0,0.82,481130161005000
+2691,1,"San Marcos city, TX","Hays County, TX",29.92726,-97.87609,Transport/warehousing 69%; Manufacturing 22%; Wholesale 4%,0.03,0.81,0.97,0.59,482090103061002
+2688,1,"San Antonio city, TX","Bexar County, TX",29.48589,-98.35984,Transport/warehousing 87%; Construction 4%; Wholesale 2%,0.0,0.92,0.95,0.57,480291316151008
+2688,1,"San Antonio city, TX","Bexar County, TX",29.51943,-98.48793,Admin/support 28%; Professional services 27%; Food/lodging 22%,0.0,0.77,0.8,0.52,480291909021002
+2682,1,"Houston city, TX","Harris County, TX",29.93476,-95.42749,Transport/warehousing 82%; Wholesale 17%; Construction 2%,0.0,0.98,0.99,0.4,482015337013010
+2676,1,"Houston city, TX","Harris County, TX",29.78614,-95.68418,Professional services 73%; Construction 7%; Mining 5%,0.0,0.93,0.96,0.91,482015417022003
+2671,1,"Houston city, TX","Harris County, TX",29.55656,-95.08118,Professional services 81%; Admin/support 7%; Management of companies 6%,0.0,0.8,0.98,0.93,482013413041014
+2664,1,"Fort Worth city, TX","Tarrant County, TX",32.80684,-97.16085,Manufacturing 94%; Admin/support 3%; Retail 2%,0.0,0.98,0.99,0.94,484391065093012
+2661,1,"Coppell city, TX","Dallas County, TX",32.94546,-97.00037,Transport/warehousing 35%; Manufacturing 22%; Management of companies 15%,0.0,0.6,0.92,0.64,481130141263025
+2661,1,"Pasadena city, TX","Harris County, TX",29.67692,-95.15611,Construction 100%,0.01,0.99,0.99,0.84,482013239001000
+2660,1,"Dallas city, TX","Dallas County, TX",32.92775,-96.8147,Admin/support 24%; Management of companies 21%; Information 14%,0.0,0.8,0.92,0.67,481130136285041
+2656,1,"Rockwall city, TX","Rockwall County, TX",32.90422,-96.45805,Food/lodging 38%; Retail 35%; Construction 8%,0.0,0.52,0.86,0.36,483970403041006
+2655,1,"Bryan city, TX","Brazos County, TX",30.67379,-96.36948,Education 100%; Professional services 0%,1.0,0.23,0.62,0.63,480410006031042
+2649,1,"Houston city, TX","Harris County, TX",29.75723,-95.35517,Arts/recreation 53%; Food/lodging 39%; Admin/support 7%,0.0,0.97,0.98,0.23,482011000012059
+2648,1,"Austin city, TX","Travis County, TX",30.27064,-97.75356,Admin/support 84%; Retail 14%; Wholesale 1%,0.0,0.96,0.96,0.88,484530012004001
+2647,1,"Austin city, TX","Travis County, TX",30.39113,-97.74917,Professional services 33%; Finance 18%; Food/lodging 16%,0.0,0.77,0.89,0.79,484530308002009
+2643,1,"Houston city, TX","Harris County, TX",29.70614,-95.50201,Education 99%; Health care 1%; Professional services 0%,0.02,1.0,1.0,0.82,482014213021010
+2643,1,"Austin city, TX","Travis County, TX",30.27309,-97.74418,Public administration 96%; Health care 4%; Information 0%,1.0,1.0,1.0,0.87,484530011012013
+2641,1,"Flower Mound town, TX","Denton County, TX",32.99199,-97.04087,Admin/support 85%; Transport/warehousing 6%; Manufacturing 5%,0.0,0.92,0.96,0.55,481210217272037
+2640,1,"McKinney city, TX","Collin County, TX",33.24888,-96.63409,Public administration 93%; Construction 5%; Health care 1%,0.98,0.08,0.39,0.84,480850306042001
+2637,1,"Houston city, TX","Harris County, TX",29.71544,-95.56175,Professional services 46%; Health care 37%; Admin/support 13%,0.0,0.85,0.96,0.82,482014523001016
+2633,1,"Fort Worth city, TX","Tarrant County, TX",32.82432,-97.30967,Public administration 91%; Finance 9%; Admin/support 0%,0.91,0.5,1.0,0.97,484391050094032
+2632,1,"Houston city, TX","Harris County, TX",29.75868,-95.37055,Management of companies 44%; Finance 30%; Information 12%,0.0,0.93,0.98,0.94,482019807001083
+2632,1,"Austin city, TX","Travis County, TX",30.40329,-97.72816,Wholesale 49%; Professional services 26%; Finance 15%,0.0,0.82,0.82,0.92,484530325002009
+2626,1,"San Antonio city, TX","Bexar County, TX",29.52131,-98.55546,Health care 41%; Professional services 16%; Wholesale 10%,0.01,0.73,0.92,0.74,480291810042000
+2624,1,"McKinney city, TX","Collin County, TX",33.21839,-96.6094,Construction 52%; Wholesale 16%; Manufacturing 9%,0.0,0.22,0.73,0.79,480850309011005
+2622,1,"Fort Worth city, TX","Tarrant County, TX",32.72247,-97.38841,Health care 80%; Admin/support 7%; Professional services 5%,0.71,0.56,0.8,0.7,484391026011008
+2620,1,"San Antonio city, TX","Bexar County, TX",29.60794,-98.39331,Finance 36%; Construction 19%; Manufacturing 11%,0.0,0.65,0.87,0.74,480291219101002
+2620,1,"San Antonio city, TX","Bexar County, TX",29.53581,-98.56483,Education 26%; Food/lodging 23%; Finance 16%,0.01,0.59,0.88,0.54,480291813022008
+2616,1,"Houston city, TX","Harris County, TX",29.77746,-95.3934,Health care 76%; Other services 12%; Construction 4%,0.03,0.02,0.32,0.11,482015104002014
+2612,1,"Austin CCD (Travis, TX)","Travis County, TX",30.18033,-97.60732,Education 100%; Health care 0%,0.99,0.42,0.65,0.68,484530024531005
+2610,1,"Austin city, TX","Travis County, TX",30.2681,-97.74483,Wholesale 38%; Education 32%; Finance 12%,0.03,0.82,0.93,0.87,484530011022001
+2605,1,"Houston city, TX","Fort Bend County, TX",29.73636,-95.81247,Transport/warehousing 82%; Food/lodging 9%; Retail 3%,0.0,0.91,0.92,0.3,481576731124009
+2605,1,"Austin city, TX","Travis County, TX",30.25436,-97.87091,Wholesale 27%; Professional services 21%; Admin/support 20%,0.0,0.62,0.58,0.73,484530019202002
+2595,1,"College Station city, TX","Brazos County, TX",30.59011,-96.32751,Education 98%; Manufacturing 2%; Food/lodging 0%,0.97,0.09,0.94,0.49,480410016045004
+2593,1,"Southeast Harris CCD (Harris, TX)","Harris County, TX",29.64048,-95.08441,Manufacturing 89%; Transport/warehousing 5%; Admin/support 5%,0.0,0.94,0.97,0.95,482013437003080
+2593,1,"San Angelo city, TX","Tom Green County, TX",31.43269,-100.45489,Education 90%; Food/lodging 10%,0.89,0.32,0.48,0.51,484510013016027
+2590,1,"Huntsville city, TX","Walker County, TX",30.71541,-95.54844,Education 100%; Professional services 0%; Health care 0%,0.99,0.61,0.61,0.75,484717908001000
+2587,1,"Irving city, TX","Dallas County, TX",32.89574,-96.97692,Professional services 36%; Finance 32%; Admin/support 18%,0.0,0.79,0.8,0.71,481130141592026
+2587,1,"Fort Worth city, TX","Denton County, TX",32.99949,-97.30981,Transport/warehousing 67%; Manufacturing 18%; Wholesale 9%,0.0,0.77,0.91,0.47,481210203206003
+2576,1,"Mission city, TX","Hidalgo County, TX",26.22485,-98.29291,Health care 99%; Finance 1%; Wholesale 0%,0.01,0.96,0.97,0.04,482150203051015
+2575,1,"Schertz city, TX","Guadalupe County, TX",29.60025,-98.28642,Transport/warehousing 84%; Professional services 5%; Wholesale 5%,0.0,0.96,0.99,0.42,481872107093002
+2571,1,"Dallas city, TX","Dallas County, TX",32.92647,-96.76521,Health care 42%; Admin/support 15%; Professional services 13%,0.0,0.43,0.63,0.38,481130192084001
+2571,1,"Crowley city, TX","Tarrant County, TX",32.57699,-97.37691,Education 100%; Health care 0%,0.99,0.71,0.79,0.75,484391110221007
+2569,1,"Alvin-Pearland CCD (Brazoria, TX)","Brazoria County, TX",29.23648,-95.18401,Construction 100%; Manufacturing 0%,0.02,0.99,0.99,0.74,480396617001120
+2567,1,"Dallas city, TX","Dallas County, TX",32.92062,-96.81822,Admin/support 79%; Health care 7%; Wholesale 5%,0.0,0.89,0.96,0.48,481130096041007
+2563,1,"Bryan city, TX","Brazos County, TX",30.65283,-96.33785,Education 81%; Professional services 6%; Finance 4%,0.8,0.39,0.76,0.58,480410011012000
+2561,1,"Plano city, TX","Collin County, TX",33.04201,-96.83543,Health care 95%; Admin/support 4%; Education 1%,0.01,0.79,0.91,0.75,480850316472000
+2560,1,"San Antonio city, TX","Bexar County, TX",29.52011,-98.4978,Retail 68%; Food/lodging 20%; Construction 8%,0.0,0.85,0.91,0.31,480291909012003
+2558,1,"Austin city, TX","Travis County, TX",30.26518,-97.7606,Arts/recreation 87%; Food/lodging 12%; Professional services 1%,0.79,0.59,0.92,0.76,484530013091003
+2555,1,"Deer Park city, TX","Harris County, TX",29.68237,-95.09033,Construction 86%; Admin/support 5%; Manufacturing 5%,0.01,0.85,0.98,0.74,482013428021018
+2551,1,"Dallas city, TX","Dallas County, TX",32.91618,-96.77086,Finance 38%; Professional services 21%; Admin/support 14%,0.0,0.61,0.86,0.86,481130132022003
+2534,1,"Dallas city, TX","Dallas County, TX",32.83729,-96.77736,Finance 31%; Real estate 21%; Transport/warehousing 12%,0.0,0.68,0.67,0.78,481130079142026
+2532,1,"Wichita Falls city, TX","Wichita County, TX",33.9044,-98.49652,Education 100%; Professional services 0%,0.99,0.9,0.9,0.6,484850102001056
+2530,1,"Bellaire city, TX","Harris County, TX",29.69935,-95.46153,Health care 98%; Finance 1%; Other services 0%,0.01,0.95,0.99,0.07,482014209002000
+2530,1,"Austin city, TX","Travis County, TX",30.23631,-97.74167,Health care 89%; Construction 9%; Information 1%,0.01,0.97,0.91,0.9,484530014023005
+2529,1,"Irving city, TX","Dallas County, TX",32.8885,-96.96852,Professional services 27%; Admin/support 20%; Wholesale 15%,0.0,0.61,0.81,0.81,481130141592045
+2527,1,"Houston city, TX","Harris County, TX",29.74012,-95.56212,Finance 34%; Admin/support 18%; Management of companies 15%,0.0,0.86,0.9,0.78,482014509001005
+2522,1,"El Paso city, TX","El Paso County, TX",31.78324,-106.46068,Public administration 100%; Information 0%,1.0,0.0,0.0,0.75,481410026005014
+2522,1,"Houston city, TX","Harris County, TX",29.78685,-95.60082,Professional services 27%; Admin/support 27%; Management of companies 16%,0.0,0.6,0.87,0.89,482015432022029
+2519,1,"Dallas city, TX","Dallas County, TX",32.815,-96.80052,Food/lodging 17%; Admin/support 16%; Professional services 14%,0.0,0.48,0.55,0.67,481130006061016
+2514,1,"Bee Cave city, TX","Travis County, TX",30.31798,-97.9512,Education 79%; Retail 13%; Food/lodging 4%,0.78,0.65,0.65,0.57,484530370002006
+2512,1,"Dallas city, TX","Dallas County, TX",32.64752,-96.87735,Health care 100%; Admin/support 0%; Education 0%,0.01,0.98,0.99,0.74,481130166353012
+2508,1,"Tyler city, TX","Smith County, TX",32.32676,-95.29192,Health care 100%,0.01,0.99,0.99,0.67,484230011012006
+2508,1,"Austin city, TX","Travis County, TX",30.19614,-97.71917,Public administration 56%; Retail 11%; Wholesale 9%,0.56,0.8,0.91,0.8,484530024483001
+2505,1,"Midland city, TX","Midland County, TX",31.99906,-102.18481,Mining 47%; Transport/warehousing 14%; Construction 12%,0.01,0.38,0.49,0.89,483290101261039
+2504,1,"Carrollton city, TX","Dallas County, TX",32.94418,-96.91162,Manufacturing 32%; Transport/warehousing 23%; Wholesale 22%,0.0,0.86,0.89,0.65,481130140021047
+2504,1,"Beaumont city, TX","Jefferson County, TX",30.08846,-94.13766,Education 100%,1.0,0.8,0.9,0.54,482450004003016
+2499,1,"Grapevine city, TX","Tarrant County, TX",32.92281,-97.11267,Education 100%,0.99,0.76,0.79,0.64,484391137131054
+2486,1,"Houston city, TX","Harris County, TX",29.72606,-95.45979,Construction 55%; Professional services 18%; Health care 12%,0.01,0.76,0.85,0.84,482014117003004
+2481,1,"Stafford city, TX","Fort Bend County, TX",29.6202,-95.55938,Transport/warehousing 67%; Construction 17%; Wholesale 12%,0.0,0.72,0.96,0.64,481576718002078
+2479,1,"Austin city, TX","Travis County, TX",30.39294,-97.84793,Professional services 75%; Retail 11%; Construction 5%,0.0,0.68,0.97,0.92,484530350001010
+2472,1,"San Antonio city, TX","Bexar County, TX",29.34957,-98.48691,Education 100%,1.0,0.75,0.88,0.56,480291515002008
+2472,1,"Georgetown city, TX","Williamson County, TX",30.63703,-97.67755,Public administration 86%; Construction 11%; Health care 3%,1.0,0.0,0.5,0.91,484910214022034
+2471,1,"Denison city, TX","Grayson County, TX",33.71541,-96.58329,Health care 100%; Wholesale 0%; Finance 0%,0.01,0.96,0.97,0.67,481810009011016
+2463,1,"Cleveland city, TX","Liberty County, TX",30.33798,-95.08843,Education 100%; Admin/support 0%; Professional services 0%,1.0,0.45,0.82,0.61,482917003032015
+2463,1,"The Woodlands CDP, TX","Montgomery County, TX",30.1639,-95.46427,Retail 38%; Food/lodging 31%; Finance 7%,0.0,0.67,0.78,0.42,483396917001040
+2461,1,"El Paso city, TX","El Paso County, TX",31.7797,-106.41201,Health care 40%; Admin/support 19%; Professional services 13%,0.11,0.62,0.86,0.53,481410034023012
+2458,1,"Richardson city, TX","Collin County, TX",32.99523,-96.66176,Professional services 49%; Manufacturing 41%; Management of companies 5%,0.0,0.91,0.96,0.59,480850320192016
+2457,1,"Aldine CDP, TX","Harris County, TX",29.92341,-95.36579,Construction 82%; Manufacturing 16%; Wholesale 1%,0.01,0.79,0.99,0.89,482012228001012
+2453,1,"Angleton CCD (Brazoria, TX)","Brazoria County, TX",29.41847,-95.43417,Construction 100%; Mining 0%,0.01,0.99,0.99,0.87,480396619021109
+2451,1,"Grapevine city, TX","Tarrant County, TX",32.93152,-97.1018,Retail 40%; Transport/warehousing 22%; Manufacturing 11%,0.0,0.78,0.88,0.55,484391137131018
+2447,1,"Houston city, TX","Harris County, TX",29.78094,-95.54055,Retail 76%; Food/lodging 13%; Other services 4%,0.0,0.82,0.91,0.22,482014307004005
+2443,1,"Houston city, TX","Harris County, TX",29.78764,-95.66276,Professional services 27%; Utilities 23%; Health care 22%,0.0,0.33,0.91,0.67,482015417022007
+2442,1,"Midland city, TX","Midland County, TX",31.99785,-102.10077,Health care 99%; Admin/support 1%; Professional services 0%,0.92,0.49,0.72,0.68,483290005001052
+2438,1,"Houston CCD (Harris, TX)","Harris County, TX",29.87436,-95.59171,Manufacturing 48%; Management of companies 22%; Admin/support 14%,0.0,0.73,0.9,0.9,482015401022000
+2438,1,"McAllen city, TX","Hidalgo County, TX",26.1863,-98.2258,Health care 97%; Food/lodging 3%; Professional services 0%,0.01,0.68,0.91,0.52,482150212041002
+2437,1,"Fort Worth city, TX","Tarrant County, TX",32.7563,-97.33181,Finance 30%; Professional services 23%; Admin/support 21%,0.0,0.56,0.93,0.9,484391233022031
+2435,1,"Austin city, TX","Travis County, TX",30.26149,-97.74186,Professional services 29%; Food/lodging 27%; Information 10%,0.0,0.5,0.67,0.8,484530011031008
+2432,1,"Dallas city, TX","Dallas County, TX",32.92228,-96.77582,Finance 42%; Professional services 21%; Admin/support 13%,0.0,0.68,0.91,0.84,481130132021013
+2431,1,"Plano city, TX","Collin County, TX",33.01398,-96.79069,Health care 90%; Admin/support 5%; Other services 1%,0.0,0.92,0.97,0.79,480850316215003
+2431,1,"El Paso city, TX","El Paso County, TX",31.70128,-106.28587,Transport/warehousing 77%; Admin/support 12%; Real estate 4%,0.0,0.95,0.99,0.64,481410040081012
+2430,1,"El Paso city, TX","El Paso County, TX",31.76328,-106.48363,Public administration 97%; Information 3%,0.97,1.0,0.99,0.74,481410021001023
+2429,1,"Fort Worth city, TX","Tarrant County, TX",32.84187,-97.30929,Wholesale 43%; Admin/support 28%; Construction 10%,0.0,0.84,0.9,0.69,484391050071014
+2426,1,"Carrollton city, TX","Dallas County, TX",32.93894,-96.92593,Construction 93%; Wholesale 4%; Manufacturing 1%,0.02,0.87,0.96,0.85,481130140021089
+2424,1,"Houston city, TX","Harris County, TX",29.85874,-95.51297,Admin/support 50%; Wholesale 34%; Construction 6%,0.0,0.87,0.98,0.57,482015323012005
+2419,1,"Austin city, TX","Travis County, TX",30.22019,-97.82658,Wholesale 77%; Retail 21%; Professional services 1%,0.0,0.95,0.94,0.84,484530321001012
+2413,1,"Mont Belvieu CCD (Chambers, TX)","Chambers County, TX",29.7281,-94.88866,Transport/warehousing 59%; Wholesale 22%; Other services 9%,0.0,0.88,0.95,0.51,480717102021050
+2412,1,"Dallas city, TX","Dallas County, TX",32.76568,-96.9093,Transport/warehousing 90%; Wholesale 5%; Construction 4%,0.0,0.94,0.95,0.43,481130107011003
+2410,1,"Cedar Hill city, TX","Dallas County, TX",32.59453,-96.94584,Education 38%; Retail 25%; Public administration 19%,0.57,0.7,0.76,0.56,481130165221024
+2408,1,"Texarkana city, TX","Bowie County, TX",33.46522,-94.07477,Health care 91%; Admin/support 8%; Real estate 1%,0.01,0.95,0.97,0.35,480370109032022
+2407,1,"Commerce city, TX","Hunt County, TX",33.24415,-95.90159,Education 100%; Finance 0%,0.99,0.78,0.83,0.38,482319606002016
+2402,1,"Austin city, TX","Travis County, TX",30.36015,-97.7925,Information 65%; Admin/support 35%,0.0,0.67,0.71,0.76,484530305003008
+2401,1,"Houston city, TX","Fort Bend County, TX",29.73606,-95.77319,Food/lodging 33%; Retail 31%; Professional services 8%,0.0,0.55,0.67,0.34,481576731062004
+2400,1,"San Antonio city, TX","Bexar County, TX",29.47562,-98.53951,Admin/support 69%; Retail 24%; Wholesale 3%,0.0,0.96,0.99,0.18,480291802022000
+2397,1,"Plano city, TX","Collin County, TX",33.07936,-96.81247,Information 33%; Professional services 22%; Finance 17%,0.0,0.71,0.85,0.85,480850316572020
+2395,1,"Austin city, TX","Travis County, TX",30.26239,-97.75661,Public administration 100%; Other services 0%,1.0,0.09,1.0,0.86,484530013091009
+2390,1,"Sugar Land city, TX","Fort Bend County, TX",29.63022,-95.59632,Mining 32%; Professional services 20%; Construction 17%,0.0,0.88,0.94,0.9,481576720031046
+2388,1,"San Antonio city, TX","Bexar County, TX",29.52636,-98.4996,Finance 64%; Retail 21%; Admin/support 8%,0.0,0.74,0.92,0.77,480291912022009
+2381,1,"San Angelo city, TX","Tom Green County, TX",31.46554,-100.43395,Health care 100%; Finance 0%; Admin/support 0%,0.02,1.0,1.0,0.64,484510018001017
+2380,1,"The Woodlands CDP, TX","Montgomery County, TX",30.15991,-95.45319,Transport/warehousing 45%; Professional services 13%; Real estate 11%,0.0,0.69,0.92,0.91,483396917001050
+2378,1,"Denton city, TX","Denton County, TX",33.19957,-97.08784,Public administration 83%; Retail 8%; Management of companies 5%,0.83,0.54,0.99,0.88,481210212041006
+2376,1,"San Antonio city, TX","Bexar County, TX",29.47946,-98.60866,Education 64%; Food/lodging 14%; Retail 11%,0.01,0.89,0.96,0.56,480291817053012
+2375,1,"Irving city, TX","Dallas County, TX",32.87893,-96.95933,Health care 50%; Management of companies 49%; Real estate 0%,0.0,0.99,0.99,0.88,481130143132029
+2374,1,"Edinburg city, TX","Hidalgo County, TX",26.30785,-98.18296,Public administration 99%; Health care 1%; Real estate 0%,0.99,0.0,0.27,0.47,482150240023001
+2373,1,"Round Rock city, TX","Williamson County, TX",30.5059,-97.62597,Admin/support 100%; Professional services 0%; Food/lodging 0%,0.0,0.97,0.98,0.42,484910207112009
+2372,1,"Houston city, TX","Harris County, TX",29.7522,-95.4569,Food/lodging 62%; Finance 16%; Admin/support 5%,0.0,0.82,0.55,0.57,482014318042001
+2370,1,"Temple city, TX","Bell County, TX",31.14992,-97.36516,Transport/warehousing 59%; Retail 41%; Other services 0%,0.0,0.99,0.99,0.37,480270204011035
+2363,1,"Webster city, TX","Harris County, TX",29.55173,-95.11339,Professional services 50%; Manufacturing 33%; Health care 9%,0.0,0.72,0.63,0.89,482013413021012
+2362,1,"Corpus Christi city, TX","Nueces County, TX",27.77669,-97.39464,Health care 84%; Admin/support 12%; Professional services 2%,0.01,0.87,0.92,0.3,483550012022001
+2358,1,"Pearland city, TX","Brazoria County, TX",29.54942,-95.3939,Food/lodging 37%; Retail 34%; Health care 13%,0.0,0.59,0.72,0.25,480396606122003
+2356,1,"Houston city, TX","Harris County, TX",29.72853,-95.56219,Professional services 61%; Education 24%; Health care 8%,0.03,0.77,0.85,0.78,482014522031001
+2355,1,"North Richland Hills city, TX","Tarrant County, TX",32.84522,-97.24454,Admin/support 90%; Food/lodging 9%; Management of companies 0%,0.0,0.92,0.98,0.87,484391138111001
+2351,1,"League City city, TX","Galveston County, TX",29.53995,-95.06436,Other services 42%; Finance 35%; Manufacturing 7%,0.0,0.83,0.63,0.74,481677215013002
+2346,1,"San Antonio city, TX","Bexar County, TX",29.56187,-98.591,Admin/support 33%; Retail 29%; Food/lodging 20%,0.0,0.67,0.6,0.48,480291818152000
+2346,1,"Irving city, TX","Dallas County, TX",32.87226,-96.97881,Manufacturing 64%; Wholesale 20%; Professional services 4%,0.0,0.86,0.92,0.9,481130141581001
+2339,1,"Houston city, TX","Harris County, TX",29.74355,-95.37488,Health care 100%; Real estate 0%; Admin/support 0%,0.98,0.5,0.5,0.9,482013125012024
+2339,1,"Houston city, TX","Harris County, TX",29.7248,-95.55881,Professional services 79%; Construction 7%; Finance 5%,0.0,0.77,0.93,0.89,482014522021001
+2339,1,"Beaumont city, TX","Jefferson County, TX",30.0692,-94.11986,Health care 98%; Admin/support 2%; Retail 0%,0.01,0.95,0.97,0.72,482450012002073
+2335,1,"Dallas city, TX","Dallas County, TX",32.95407,-96.81968,Admin/support 64%; Food/lodging 15%; Retail 6%,0.0,0.7,0.9,0.54,481130136201019
+2334,1,"Houston city, TX","Harris County, TX",29.7398,-95.38148,Construction 100%,0.01,0.99,0.99,0.87,482014106011042
+2333,1,"Irving city, TX","Dallas County, TX",32.91193,-96.99904,Management of companies 61%; Admin/support 25%; Manufacturing 10%,0.0,0.98,0.98,0.72,481130141243051
+2333,1,"Friona CCD (Parmer, TX)","Parmer County, TX",34.61026,-102.76041,Manufacturing 99%; Wholesale 0%; Admin/support 0%,0.0,0.99,1.0,0.85,483699502004231
+2327,1,"Pasadena city, TX","Harris County, TX",29.69463,-95.19863,Health care 38%; Public administration 35%; Arts/recreation 6%,0.57,0.91,0.94,0.48,482013230004004
+2323,1,"Houston city, TX","Harris County, TX",29.70404,-95.51823,Admin/support 78%; Professional services 8%; Food/lodging 4%,0.0,0.77,0.87,0.34,482014328052006
+2322,1,"Houston city, TX","Harris County, TX",29.80439,-95.77178,Construction 30%; Professional services 28%; Food/lodging 22%,0.01,0.76,0.81,0.61,482015429014002
+2319,1,"Spring Valley Village city, TX","Harris County, TX",29.78719,-95.49777,Health care 29%; Admin/support 26%; Retail 11%,0.02,0.62,0.79,0.52,482015225003006
+2313,1,"Dallas city, TX","Dallas County, TX",32.82352,-96.86666,Health care 35%; Management of companies 25%; Professional services 11%,0.0,0.6,0.74,0.72,481130100012038
+2313,1,"Beaumont city, TX","Jefferson County, TX",30.08527,-94.09739,Admin/support 26%; Construction 19%; Professional services 14%,0.08,0.67,0.89,0.77,482450117002032
+2310,1,"Lewisville city, TX","Denton County, TX",32.99367,-96.9664,Finance 62%; Management of companies 27%; Professional services 5%,0.0,0.85,0.96,0.91,481210217381022
+2300,1,"Houston city, TX","Harris County, TX",29.6932,-95.40352,Health care 88%; Admin/support 5%; Food/lodging 5%,0.01,0.88,0.87,0.67,482013144011005
+2300,1,"Houston city, TX","Harris County, TX",29.78557,-95.69422,Health care 97%; Admin/support 3%; Food/lodging 0%,0.01,0.93,0.97,0.78,482015418022004
+2299,1,"Austin city, TX","Travis County, TX",30.26754,-97.73521,Public administration 100%; Finance 0%,1.0,1.0,1.0,0.87,484530011011030
+2298,1,"Corpus Christi city, TX","Nueces County, TX",27.69413,-97.34324,Health care 92%; Admin/support 5%; Food/lodging 1%,0.01,0.92,0.99,0.63,483550032051012
+2296,1,"Baytown city, TX","Harris County, TX",29.76598,-94.97756,Health care 90%; Professional services 5%; Food/lodging 2%,0.01,0.86,0.94,0.73,482012536012012
+2288,1,"San Antonio city, TX","Bexar County, TX",29.42804,-98.49883,Health care 90%; Admin/support 8%; Real estate 2%,0.01,0.99,0.99,0.32,480291101003022
+2283,1,"Farmers Branch city, TX","Dallas County, TX",32.95049,-96.83613,Food/lodging 58%; Admin/support 31%; Information 3%,0.0,0.64,0.9,0.45,481130138061005
+2282,1,"Longview city, TX","Gregg County, TX",32.48772,-94.71286,Education 67%; Manufacturing 24%; Construction 5%,0.67,0.78,0.99,0.65,481830011004066
+2282,1,"Round Rock city, TX","Williamson County, TX",30.5643,-97.68486,Health care 92%; Admin/support 5%; Food/lodging 2%,0.01,0.98,0.98,0.72,484910215103014
+2277,1,"Irving city, TX","Dallas County, TX",32.92389,-97.02167,Finance 68%; Manufacturing 13%; Wholesale 7%,0.0,0.79,0.85,0.88,481139800001024
+2276,1,"Dallas city, TX","Dallas County, TX",32.9164,-96.7674,Admin/support 55%; Professional services 21%; Finance 5%,0.0,0.79,0.93,0.56,481130132022000
+2268,1,"Houston city, TX","Harris County, TX",29.93744,-95.38828,Transport/warehousing 24%; Construction 23%; Wholesale 15%,0.0,0.55,0.85,0.63,482012226012004
+2266,1,"Point Comfort city, TX","Calhoun County, TX",28.6765,-96.55389,Manufacturing 100%; Mining 0%; Construction 0%,0.0,1.0,1.0,0.98,480570003002041
+2266,1,"Sugar Land city, TX","Fort Bend County, TX",29.62206,-95.60272,Construction 70%; Health care 27%; Finance 2%,0.01,0.96,0.97,0.88,481576721003040
+2263,1,"Horizon City city, TX","El Paso County, TX",31.69886,-106.18156,Education 96%; Retail 2%; Construction 1%,0.96,0.2,0.41,0.56,481410103713001
+2262,1,"Longview city, TX","Gregg County, TX",32.5005,-94.73029,Health care 69%; Admin/support 30%; Management of companies 1%,0.01,0.98,0.99,0.24,481830011004009
+2259,1,"San Antonio city, TX","Bexar County, TX",29.45847,-98.47939,Utilities 97%; Food/lodging 2%; Professional services 1%,0.96,0.33,0.52,0.95,480291920001032
+2258,1,"Houston city, TX","Harris County, TX",29.75706,-95.36419,Admin/support 50%; Professional services 24%; Other services 15%,0.0,0.77,0.84,0.63,482019807001098
+2255,1,"Plano city, TX","Collin County, TX",33.03774,-96.83141,Professional services 30%; Information 17%; Finance 14%,0.0,0.58,0.79,0.81,480850316473004
+2253,1,"Grapevine city, TX","Tarrant County, TX",32.92961,-97.07043,Transport/warehousing 34%; Wholesale 24%; Manufacturing 17%,0.0,0.53,0.78,0.79,484391137121001
+2251,1,"Houston city, TX","Harris County, TX",29.80517,-95.45072,Finance 31%; Admin/support 26%; Food/lodging 12%,0.0,0.83,0.77,0.76,482015301022012
+2248,1,"Mesquite city, TX","Dallas County, TX",32.78678,-96.66214,Transport/warehousing 72%; Construction 12%; Utilities 5%,0.0,0.83,0.93,0.58,481130178051005
+2248,1,"Southeast Harris CCD (Harris, TX)","Harris County, TX",29.70555,-95.05896,Construction 79%; Wholesale 13%; Professional services 8%,0.01,0.99,1.0,0.78,482013436011079
+2243,1,"Canyon city, TX","Randall County, TX",34.97832,-101.92693,Education 100%; Other services 0%,0.99,0.36,0.71,0.52,483810218032077
+2238,1,"Houston city, TX","Harris County, TX",29.76931,-95.34513,Admin/support 99%; Transport/warehousing 1%; Professional services 0%,0.0,0.98,0.99,0.11,482019802001006
+2238,1,"Georgetown city, TX","Williamson County, TX",30.67164,-97.68929,Education 100%; Professional services 0%,0.99,0.61,0.61,0.61,484910201141014
+2237,1,"San Antonio city, TX","Bexar County, TX",29.60871,-98.60225,Food/lodging 45%; Retail 25%; Information 8%,0.0,0.65,0.72,0.27,480291918072020
+2237,1,"Arlington city, TX","Tarrant County, TX",32.74898,-97.07135,Professional services 73%; Finance 9%; Public administration 4%,0.05,0.78,0.85,0.91,484391217024017
+2233,1,"Round Rock city, TX","Williamson County, TX",30.56402,-97.68955,Retail 56%; Food/lodging 13%; Construction 13%,0.0,0.66,0.75,0.32,484910215103017
+2232,1,"Grapevine city, TX","Tarrant County, TX",32.96155,-97.03377,Transport/warehousing 80%; Admin/support 10%; Professional services 5%,0.0,0.83,0.97,0.45,484391137153061
+2231,1,"Houston city, TX","Harris County, TX",29.75866,-95.62056,Professional services 98%; Wholesale 1%; Admin/support 0%,0.0,0.93,0.96,0.96,482014515013002
+2229,1,"San Antonio city, TX","Bexar County, TX",29.56647,-98.59335,Retail 59%; Food/lodging 25%; Arts/recreation 4%,0.0,0.66,0.76,0.34,480291818192000
+2222,1,"Westlake town, TX","Tarrant County, TX",32.98105,-97.16679,Finance 60%; Professional services 20%; Public administration 8%,0.08,0.77,0.86,0.86,484391139063033
+2221,1,"Ingleside city, TX","San Patricio County, TX",27.85394,-97.2201,Construction 99%; Professional services 1%; Wholesale 0%,0.03,0.98,0.99,0.89,484090103022018
+2219,1,"Canyon city, TX","Randall County, TX",34.98088,-101.91582,Education 100%; Public administration 0%; Admin/support 0%,1.0,0.71,0.71,0.41,483810218022014
+2217,1,"Houston city, TX","Harris County, TX",29.78079,-95.60894,Professional services 30%; Mining 14%; Health care 12%,0.0,0.44,0.88,0.73,482014504022004
+2215,1,"Frisco city, TX","Collin County, TX",33.10018,-96.82826,Finance 40%; Professional services 36%; Admin/support 7%,0.0,0.69,0.89,0.9,480850305041027
+2215,1,"Dallas city, TX","Dallas County, TX",32.71927,-96.9154,Transport/warehousing 99%; Wholesale 1%; Retail 0%,0.0,0.99,0.99,0.87,481130165331001
+2214,1,"Addison town, TX","Dallas County, TX",32.96732,-96.82381,Finance 96%; Professional services 2%; Other services 1%,0.0,0.97,0.99,0.95,481130136282001
+2210,1,"Austin city, TX","Travis County, TX",30.31604,-97.73088,Health care 97%; Food/lodging 3%,0.93,0.07,0.85,0.83,484530003052002
+2208,1,"Fort Worth city, TX","Tarrant County, TX",32.84444,-97.33302,Transport/warehousing 84%; Manufacturing 13%; Retail 2%,0.0,0.85,0.99,0.42,484391050085018
+2206,1,"Bastrop city, TX","Bastrop County, TX",30.11327,-97.31634,Education 98%; Admin/support 2%,0.97,0.81,0.95,0.64,480219504011044
+2204,1,"Arlington city, TX","Tarrant County, TX",32.74796,-97.09347,Food/lodging 61%; Admin/support 29%; Arts/recreation 6%,0.0,0.92,0.99,0.21,484391217022017
+2201,1,"Jersey Village city, TX","Harris County, TX",29.89293,-95.57722,Construction 89%; Real estate 4%; Admin/support 4%,0.01,0.94,0.98,0.82,482015518001007
+2199,1,"Houston city, TX","Harris County, TX",29.84144,-95.56355,Manufacturing 27%; Health care 24%; Information 11%,0.0,0.89,0.92,0.88,482015218001019
+2198,1,"San Antonio city, TX","Bexar County, TX",29.5215,-98.47308,Transport/warehousing 75%; Food/lodging 11%; Admin/support 8%,0.02,0.92,0.94,0.59,480299800041026
+2195,1,"Addison town, TX","Dallas County, TX",32.9556,-96.84348,Admin/support 61%; Finance 33%; Real estate 3%,0.0,0.92,0.68,0.42,481130137271007
+2194,1,"San Antonio city, TX","Bexar County, TX",29.47179,-98.61768,Retail 85%; Health care 5%; Food/lodging 4%,0.0,0.87,0.92,0.28,480291817053026
+2192,1,"Dallas city, TX","Dallas County, TX",32.86181,-96.80531,Finance 37%; Real estate 17%; Professional services 12%,0.02,0.63,0.85,0.81,481130073012026
+2190,1,"Coppell city, TX","Dallas County, TX",32.95793,-97.02776,Transport/warehousing 84%; Wholesale 3%; Admin/support 3%,0.0,0.93,0.95,0.44,481130141263018
+2187,1,"Seagoville city, TX","Dallas County, TX",32.64488,-96.56764,Transport/warehousing 45%; Public administration 38%; Agriculture 7%,0.38,0.71,0.9,0.66,481130170062006
+2187,1,"Beaumont city, TX","Jefferson County, TX",30.08659,-94.13153,Health care 86%; Admin/support 11%; Professional services 2%,0.01,0.98,0.98,0.29,482450011002020
+2185,1,"San Antonio city, TX","Bexar County, TX",29.42578,-98.49416,Finance 84%; Professional services 15%; Real estate 1%,0.0,0.98,0.98,0.93,480291101003045
+2184,1,"Robstown city, TX","Nueces County, TX",27.7879,-97.65788,Health care 100%; Manufacturing 0%,0.01,0.99,1.0,0.03,483550056061018
+2182,1,"Lewisville city, TX","Denton County, TX",33.04655,-96.98183,Construction 81%; Manufacturing 9%; Real estate 4%,0.0,0.79,0.99,0.76,481210215023017
+2181,1,"Houston city, TX","Montgomery County, TX",30.04887,-95.24999,Management of companies 71%; Admin/support 12%; Professional services 11%,0.0,0.98,0.99,0.94,483396924021016
+2180,1,"Austin city, TX","Travis County, TX",30.24765,-97.76547,Admin/support 53%; Professional services 38%; Management of companies 3%,0.0,0.89,0.93,0.55,484530013121007
+2178,1,"Irving city, TX","Dallas County, TX",32.88595,-96.98045,Admin/support 45%; Construction 22%; Other services 21%,0.0,0.87,0.93,0.64,481130141592053
+2177,1,"Farmers Branch city, TX","Dallas County, TX",32.93485,-96.83901,Admin/support 48%; Manufacturing 33%; Health care 5%,0.0,0.91,0.5,0.53,481130138061042
+2175,1,"Plano city, TX","Collin County, TX",33.081,-96.82276,Admin/support 36%; Finance 17%; Professional services 16%,0.0,0.88,0.93,0.85,480850316571005
+2175,1,"El Paso city, TX","El Paso County, TX",31.794,-106.3991,Public administration 100%; Professional services 0%; Management of companies 0%,1.0,0.0,0.0,0.52,481410034024046
+2174,1,"Pasadena city, TX","Harris County, TX",29.65186,-95.14512,Transport/warehousing 89%; Education 5%; Health care 3%,0.0,0.9,0.94,0.47,482013421002021
+2174,1,"Houston city, TX","Harris County, TX",29.91339,-95.55395,Construction 74%; Wholesale 18%; Transport/warehousing 4%,0.01,0.93,0.98,0.73,482015342011030
+2174,1,"Houston CCD (Harris, TX)","Harris County, TX",29.82465,-95.76992,Transport/warehousing 82%; Retail 11%; Food/lodging 4%,0.0,0.85,0.84,0.33,482015429022127
+2172,1,"Channelview CDP, TX","Harris County, TX",29.7974,-95.13428,Education 96%; Transport/warehousing 2%; Public administration 1%,0.97,0.61,0.7,0.55,482012523062000
+2171,1,"Houston city, TX","Harris County, TX",29.78825,-95.54646,Food/lodging 34%; Professional services 31%; Finance 16%,0.0,0.6,0.49,0.46,482015224014000
+2170,1,"Irving city, TX","Dallas County, TX",32.91921,-97.02015,Transport/warehousing 96%; Food/lodging 2%; Information 1%,0.0,0.98,0.99,0.35,481139800001033
+2168,1,"San Antonio city, TX","Bexar County, TX",29.48802,-98.70346,Food/lodging 92%; Retail 3%; Health care 2%,0.0,0.94,0.96,0.22,480291719123005
+2168,1,"Houston city, TX","Harris County, TX",29.75962,-95.36476,Finance 50%; Admin/support 37%; Professional services 8%,0.0,0.92,0.92,0.92,482019807001064
+2167,1,"Clute city, TX","Brazoria County, TX",29.02825,-95.40678,Education 100%,1.0,0.83,0.67,0.59,480396638003000
+2167,1,"Dallas city, TX","Dallas County, TX",32.95403,-96.81481,Retail 97%; Health care 3%,0.0,0.97,0.97,0.15,481130136201020
+2162,1,"San Antonio city, TX","Bexar County, TX",29.55254,-98.46569,Information 99%; Retail 0%; Other services 0%,0.01,0.96,0.97,0.8,480291211193015
+2152,1,"Seguin city, TX","Guadalupe County, TX",29.57456,-98.00042,Manufacturing 87%; Admin/support 11%; Food/lodging 1%,0.0,0.98,0.99,0.79,481872108053001
+2151,1,"Houston city, TX","Harris County, TX",29.83162,-95.48213,Transport/warehousing 52%; Finance 39%; Admin/support 4%,0.0,0.88,0.95,0.6,482015205023000
+2148,1,"Sugar Land city, TX","Fort Bend County, TX",29.64659,-95.60859,Transport/warehousing 41%; Health care 39%; Professional services 12%,0.01,0.55,0.75,0.31,481576720031060
+2147,1,"San Antonio city, TX","Bexar County, TX",29.50654,-98.55105,Professional services 36%; Finance 29%; Health care 13%,0.0,0.58,0.84,0.79,480291810051000
+2147,1,"Fort Worth city, TX","Tarrant County, TX",32.82917,-97.06374,Transport/warehousing 59%; Finance 32%; Food/lodging 5%,0.0,0.69,0.99,0.83,484391065234005
+2147,1,"Haslet city, TX","Tarrant County, TX",32.97275,-97.32994,Transport/warehousing 92%; Management of companies 8%; Retail 0%,0.0,0.99,0.99,0.41,484391139323006
+2142,1,"Los Fresnos city, TX","Cameron County, TX",26.07479,-97.48447,Education 100%,0.99,0.92,0.84,0.55,480610124024031
+2142,1,"Dallas city, TX","Dallas County, TX",32.79173,-96.80633,Professional services 32%; Admin/support 29%; Finance 15%,0.0,0.46,0.63,0.77,481130019013017
+2139,1,"Cibolo city, TX","Guadalupe County, TX",29.56749,-98.24626,Mining 39%; Food/lodging 27%; Admin/support 9%,0.0,0.68,0.77,0.7,481872107172000
+2134,1,"San Antonio city, TX","Bexar County, TX",29.50214,-98.48168,Construction 31%; Health care 24%; Retail 15%,0.01,0.54,0.94,0.79,480291207024004
+2133,1,"Schertz city, TX","Guadalupe County, TX",29.56202,-98.26444,Education 100%; Finance 0%,0.99,0.6,0.84,0.69,481872107051014
+2131,1,"San Antonio city, TX","Bexar County, TX",29.46672,-98.47095,Education 94%; Food/lodging 4%; Admin/support 1%,0.02,0.99,0.99,0.64,480291920001003
+2129,1,"San Antonio city, TX","Bexar County, TX",29.5598,-98.58633,Retail 33%; Food/lodging 29%; Health care 14%,0.0,0.68,0.82,0.44,480291818133000
+2127,1,"Northwest Harris CCD (Harris, TX)","Harris County, TX",29.94424,-95.45406,Manufacturing 100%; Construction 0%; Professional services 0%,0.0,0.98,0.99,0.96,482015505003008
+2123,1,"Dallas city, TX","Dallas County, TX",32.8771,-96.76541,Retail 48%; Education 26%; Finance 8%,0.02,0.84,0.84,0.45,481130078222016
+2122,1,"Houston city, TX","Harris County, TX",30.04529,-95.23479,Admin/support 63%; Food/lodging 9%; Health care 8%,0.0,0.83,0.91,0.21,482012511003000
+2118,1,"Dallas city, TX","Dallas County, TX",32.78801,-96.80537,Professional services 47%; Admin/support 15%; Finance 14%,0.0,0.84,0.89,0.8,481130019013028
+2118,1,"Austin city, TX","Travis County, TX",30.33961,-97.69615,Health care 65%; Admin/support 32%; Public administration 1%,0.02,0.93,0.97,0.39,484530403003021
+2115,1,"Plano city, TX","Collin County, TX",33.07685,-96.82268,Wholesale 40%; Professional services 32%; Finance 6%,0.0,0.75,0.87,0.89,480850316711001
+2115,1,"Austin city, TX","Travis County, TX",30.38425,-97.74391,Finance 22%; Information 17%; Professional services 14%,0.01,0.46,0.59,0.72,484530301003017
+2112,1,"Houston city, TX","Harris County, TX",29.76166,-95.36439,Utilities 62%; Professional services 20%; Finance 7%,0.0,0.79,0.97,0.96,482019807001058
+2106,1,"Houston city, TX","Harris County, TX",29.75102,-95.48455,Admin/support 61%; Finance 15%; Real estate 7%,0.02,0.78,0.91,0.83,482014315051000
+2106,1,"Edinburg city, TX","Hidalgo County, TX",26.26145,-98.19762,Health care 86%; Construction 3%; Retail 3%,0.01,0.53,0.78,0.18,482150239061019
+2105,1,"Longview CCD (Gregg, TX)","Gregg County, TX",32.42718,-94.70955,Manufacturing 98%; Finance 1%; Food/lodging 1%,0.0,1.0,1.0,0.87,481830014001012
+2103,1,"Fort Worth city, TX","Tarrant County, TX",32.73833,-97.35541,Construction 28%; Food/lodging 25%; Finance 18%,0.0,0.42,0.86,0.66,484391233011018
+2102,1,"Dallas city, TX","Dallas County, TX",32.78959,-96.80319,Admin/support 38%; Professional services 21%; Real estate 12%,0.0,0.67,0.41,0.56,481130017051031
+2100,1,"Wichita Falls city, TX","Wichita County, TX",33.90258,-98.5022,Health care 99%; Admin/support 1%,0.01,0.86,0.99,0.86,484850102001063
+2099,1,"Irving city, TX","Dallas County, TX",32.89578,-96.94046,Food/lodging 83%; Professional services 6%; Construction 4%,0.0,0.91,0.98,0.43,481130141443000
+2096,1,"Austin city, TX","Travis County, TX",30.29023,-97.82787,Professional services 27%; Finance 23%; Food/lodging 12%,0.0,0.4,0.72,0.75,484530019182015
+2090,1,"Longview city, TX","Gregg County, TX",32.53355,-94.73046,Health care 99%; Food/lodging 1%,0.01,0.96,0.97,0.63,481830003001009
+2090,1,"Bellaire city, TX","Harris County, TX",29.71197,-95.4615,Health care 77%; Professional services 15%; Mining 6%,0.0,0.72,0.67,0.87,482014210002000
+2090,1,"Houston city, TX","Harris County, TX",29.95849,-95.54244,Retail 37%; Food/lodging 24%; Professional services 11%,0.0,0.61,0.73,0.35,482015514004021
+2090,1,"The Woodlands CDP, TX","Montgomery County, TX",30.16088,-95.45612,Wholesale 34%; Manufacturing 22%; Management of companies 21%,0.0,0.87,0.98,0.93,483396917001051
+2089,1,"Houston city, TX","Harris County, TX",29.67301,-95.54516,Admin/support 37%; Health care 23%; Retail 22%,0.0,0.62,0.73,0.38,482014231001021
+2089,1,"Houston city, TX","Harris County, TX",29.74711,-95.56339,Health care 46%; Construction 37%; Professional services 5%,0.01,0.89,0.59,0.87,482014509001003
+2088,1,"San Antonio city, TX","Bexar County, TX",29.35455,-98.44395,Retail 56%; Food/lodging 34%; Health care 4%,0.0,0.88,0.93,0.31,480291411012000
+2088,1,"Sugar Land city, TX","Fort Bend County, TX",29.64251,-95.60204,Manufacturing 42%; Wholesale 22%; Mining 15%,0.0,0.61,0.85,0.78,481576720031007
+2086,1,"Dallas city, TX","Dallas County, TX",32.93078,-96.75509,Manufacturing 74%; Wholesale 22%; Food/lodging 1%,0.0,0.99,1.0,0.97,481130190405012
+2083,1,"San Marcos city, TX","Hays County, TX",29.82444,-97.98088,Retail 87%; Admin/support 5%; Food/lodging 4%,0.0,0.93,0.96,0.25,482090104023008
+2082,1,"Buda city, TX","Hays County, TX",30.08613,-97.83873,Education 100%; Professional services 0%; Admin/support 0%,0.11,0.99,1.0,0.86,482090109133055
+2081,1,"Plano city, TX","Collin County, TX",33.00848,-96.75941,Information 88%; Retail 11%; Professional services 0%,0.0,0.96,0.97,0.96,480850318071018
+2080,1,"Carrollton city, TX","Dallas County, TX",32.96793,-96.8464,Manufacturing 58%; Wholesale 11%; Other services 9%,0.0,0.62,0.93,0.73,481130137251001
+2079,1,"Houston city, TX","Harris County, TX",29.7261,-95.54767,Construction 24%; Finance 18%; Food/lodging 17%,0.0,0.49,0.79,0.63,482014324022000
+2079,1,"Liberty Hill city, TX","Williamson County, TX",30.67011,-97.92014,Education 84%; Food/lodging 5%; Professional services 3%,0.82,0.13,0.62,0.58,484910203301043
+2077,1,"Kingsville city, TX","Kleberg County, TX",27.52383,-97.8834,Education 91%; Food/lodging 6%; Admin/support 3%,0.91,0.98,0.98,0.28,482730203021015
+2077,1,"Lubbock city, TX","Lubbock County, TX",33.62584,-101.87948,Health care 52%; Retail 23%; Manufacturing 22%,0.51,0.55,0.98,0.78,483030002012010
+2075,1,"Coppell city, TX","Dallas County, TX",32.93399,-97.00056,Manufacturing 43%; Professional services 17%; Wholesale 16%,0.0,0.81,0.97,0.79,481130141263033
+2072,1,"Fort Worth city, TX","Tarrant County, TX",32.65766,-97.42066,Health care 91%; Admin/support 9%; Finance 0%,0.01,0.96,0.98,0.7,484391055182010
+2071,1,"Katy city, TX","Harris County, TX",29.77912,-95.80809,Retail 78%; Food/lodging 13%; Arts/recreation 5%,0.0,0.85,0.91,0.16,482014553001033
+2071,1,"Rio Grande City CCD (Starr, TX)","Starr County, TX",26.40806,-98.74365,Education 99%; Construction 1%,0.99,0.15,0.85,0.45,484279501082008
+2070,1,"San Antonio city, TX","Bexar County, TX",29.48647,-98.57842,Admin/support 46%; Health care 21%; Food/lodging 13%,0.11,0.59,0.71,0.44,480291806031023
+2068,1,"San Antonio city, TX","Bexar County, TX",29.44071,-98.49072,Health care 96%; Admin/support 3%; Food/lodging 0%,0.01,0.97,0.99,0.63,480291111001012
+2066,1,"Fort Worth city, TX","Tarrant County, TX",32.83437,-97.06401,Transport/warehousing 100%; Wholesale 0%; Retail 0%,0.0,0.99,0.99,0.77,484391065234001
+2065,1,"Eidson Road CDP, TX","Maverick County, TX",28.68922,-100.48952,Education 99%; Health care 1%,0.98,0.06,0.19,0.51,483239502042000
+2062,1,"Lufkin city, TX","Angelina County, TX",31.32638,-94.71951,Education 85%; Construction 8%; Public administration 3%,0.88,0.1,0.78,0.63,480050008002000
+2062,1,"Farmers Branch city, TX","Dallas County, TX",32.92736,-96.82693,Admin/support 24%; Professional services 22%; Health care 14%,0.0,0.19,0.59,0.69,481130138061065
+2060,1,"San Antonio city, TX","Bexar County, TX",29.57899,-98.5749,Construction 43%; Admin/support 29%; Professional services 6%,0.01,0.18,0.65,0.66,480291915032003
+2060,1,"Denton city, TX","Denton County, TX",33.21736,-97.16544,Health care 93%; Admin/support 5%; Construction 2%,0.01,0.79,0.96,0.72,481210207003004
+2059,1,"Austin city, TX","Travis County, TX",30.21008,-97.74039,Construction 59%; Admin/support 26%; Manufacturing 11%,0.79,0.39,0.73,0.86,484530024111017
+2057,1,"Dallas city, TX","Dallas County, TX",32.78749,-96.7976,Finance 45%; Professional services 31%; Real estate 10%,0.0,0.65,0.97,0.93,481130021001012
+2056,1,"Lewisville city, TX","Denton County, TX",32.99064,-96.98309,Finance 52%; Professional services 13%; Admin/support 13%,0.0,0.69,0.88,0.86,481210217373008
+2055,1,"Austin city, TX","Travis County, TX",30.43134,-97.75953,Manufacturing 63%; Finance 15%; Admin/support 9%,0.0,0.77,0.96,0.92,484530342003006
+2054,1,"Fort Worth city, TX","Tarrant County, TX",32.70948,-97.40085,Food/lodging 22%; Health care 21%; Professional services 17%,0.0,0.61,0.68,0.61,484391054051012
+2051,1,"Irving city, TX","Dallas County, TX",32.91431,-96.99215,Information 53%; Professional services 34%; Wholesale 4%,0.0,0.86,0.94,0.89,481130141243046
+2049,1,"Flower Mound town, TX","Denton County, TX",32.99511,-97.05113,Wholesale 45%; Manufacturing 16%; Information 11%,0.0,0.61,0.83,0.75,481210217271020
+2047,1,"Dallas city, TX","Dallas County, TX",32.67423,-96.97129,Manufacturing 52%; Transport/warehousing 43%; Wholesale 5%,0.0,0.98,0.78,0.7,481130165212049
+2045,1,"Baytown city, TX","Harris County, TX",29.75394,-94.99214,Manufacturing 65%; Finance 16%; Professional services 15%,0.0,0.99,0.98,0.94,482012536022015
+2040,1,"Arlington city, TX","Tarrant County, TX",32.74889,-97.11561,Health care 96%; Arts/recreation 3%; Professional services 1%,0.01,0.88,0.9,0.7,484391217032008
+2039,1,"Fort Worth city, TX","Denton County, TX",33.00436,-97.29806,Transport/warehousing 88%; Professional services 6%; Wholesale 4%,0.0,0.92,0.98,0.48,481210203205028
+2038,1,"Central Gardens CDP, TX","Jefferson County, TX",30.00081,-94.02571,Construction 97%; Real estate 1%; Management of companies 1%,0.01,0.98,0.99,0.84,482450112051098
+2036,1,"Houston city, TX","Harris County, TX",29.99708,-95.75648,Retail 88%; Food/lodging 7%; Wholesale 4%,0.0,0.88,0.93,0.21,482015557034009
+2035,1,"Farmers Branch city, TX","Dallas County, TX",32.91248,-96.88744,Professional services 37%; Health care 37%; Construction 8%,0.01,0.35,0.62,0.63,481130140011080
+2035,1,"El Paso city, TX","El Paso County, TX",31.77851,-106.48112,Health care 87%; Admin/support 9%; Food/lodging 4%,0.01,0.91,0.92,0.58,481410022011015
+2034,1,"Dallas city, TX","Dallas County, TX",32.91602,-96.77241,Health care 54%; Professional services 32%; Finance 6%,0.0,0.67,0.82,0.83,481130132022004
+2032,1,"Austin city, TX","Travis County, TX",30.22615,-97.7752,Health care 97%; Admin/support 3%; Food/lodging 0%,0.01,0.93,0.97,0.75,484530020031002
+2029,1,"Humble city, TX","Harris County, TX",29.99449,-95.27619,Health care 94%; Admin/support 5%; Food/lodging 1%,0.01,0.88,0.96,0.73,482012415013005
+2025,1,"Irving city, TX","Dallas County, TX",32.83985,-96.99862,Retail 63%; Food/lodging 19%; Admin/support 8%,0.0,0.9,0.95,0.29,481130141532005
+2019,1,"Sherman city, TX","Grayson County, TX",33.66433,-96.5997,Education 94%; Health care 3%; Retail 3%,0.93,0.43,0.59,0.62,481810009031018
+2018,1,"Arlington city, TX","Tarrant County, TX",32.75346,-97.04236,Manufacturing 62%; Retail 17%; Transport/warehousing 15%,0.0,0.83,0.52,0.77,484391130051050
+2017,1,"Greenville city, TX","Hunt County, TX",33.12186,-96.12224,Health care 92%; Professional services 5%; Admin/support 2%,0.84,0.56,0.91,0.65,482319613004053
+2016,1,"Coppell city, TX","Dallas County, TX",32.98463,-97.027,Professional services 49%; Wholesale 37%; Manufacturing 8%,0.0,0.93,0.97,0.92,481130200001056
+2014,1,"Port Arthur CCD (Jefferson, TX)","Jefferson County, TX",29.88498,-93.9515,Manufacturing 93%; Admin/support 5%; Wholesale 1%,0.0,0.99,0.99,0.98,482450069001078
+2014,1,"Wolfforth city, TX","Lubbock County, TX",33.5008,-102.02002,Education 98%; Retail 1%; Health care 0%,0.98,0.21,0.48,0.62,483030104042009
+2013,1,"Houston city, TX","Harris County, TX",29.75167,-95.504,Health care 49%; Admin/support 17%; Construction 15%,0.01,0.76,0.93,0.62,482014312042002
+2011,1,"San Antonio city, TX","Bexar County, TX",29.56962,-98.60062,Professional services 43%; Construction 19%; Admin/support 10%,0.02,0.68,0.76,0.72,480291818192001
+2011,1,"Plano city, TX","Collin County, TX",33.00902,-96.74128,Finance 30%; Construction 24%; Health care 21%,0.0,0.81,0.95,0.87,480850318074006
+2011,1,"Southeast Harris CCD (Harris, TX)","Harris County, TX",29.60817,-95.01511,Transport/warehousing 85%; Professional services 15%; Construction 0%,0.15,0.73,0.82,0.56,482013416002021
+2011,1,"Houston city, TX","Montgomery County, TX",30.05,-95.255,Health care 86%; Admin/support 8%; Food/lodging 7%,0.0,0.91,0.94,0.6,483396923033030
+2010,1,"Dallas city, TX","Dallas County, TX",32.80504,-96.81416,Admin/support 86%; Transport/warehousing 7%; Other services 4%,0.0,0.86,0.87,0.43,481130005022016
+2010,1,"Austin city, TX","Travis County, TX",30.36897,-97.74089,Finance 32%; Professional services 23%; Construction 14%,0.0,0.8,0.96,0.84,484530302001015
+2009,1,"Farmers Branch city, TX","Dallas County, TX",32.91119,-96.88562,Admin/support 31%; Professional services 27%; Construction 24%,0.0,0.47,0.65,0.57,481130140011084
+2003,1,"San Antonio city, TX","Bexar County, TX",29.47154,-98.67844,Finance 99%; Professional services 1%; Admin/support 0%,0.0,0.99,1.0,0.96,480291719123028
+2001,1,"Lewisville city, TX","Denton County, TX",33.02396,-96.97608,Manufacturing 43%; Education 27%; Construction 15%,0.02,0.74,0.94,0.72,481210216191026
+2000,1,"Irving city, TX","Dallas County, TX",32.92512,-97.00651,Finance 30%; Food/lodging 18%; Health care 14%,0.0,0.6,0.86,0.73,481130141243013

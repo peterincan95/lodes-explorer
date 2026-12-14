@@ -1,0 +1,902 @@
+# rank|guess 1|guess 2|confidence (high, medium, low, mixed)|note
+1|||mixed|Financial District towers
+2|County of Los Angeles||high|Hall of Administration; county health staff reported here too
+3|Entertainment Partners||medium|film crew payroll company by Burbank airport; low-paid production jobs
+4|UCLA||high|Westwood campus
+5|20th Century Studios (Fox lot)||medium|studio lot in Century City; low pay fits production crews
+6|NBCUniversal (Universal Studios)||high|Universal City
+7|Apple (Apple Park)||high|Cupertino headquarters
+8|Walt Disney Studios||high|Burbank studio lot
+9|||mixed|LAX: airlines and airport services
+10|||mixed|Downtown LA office core
+11|Disneyland Resort||high|Anaheim parks
+12|Warner Bros. Studios||high|Burbank studio lot
+13|||mixed|Century City offices
+14|Meta (Menlo Park)||high|Meta headquarters
+15|Tesla (Fremont factory)||high|car plant
+16|County of San Diego||high|County Operations Center, Kearny Mesa
+17|UC San Diego||high|La Jolla campus
+18|City and County of San Francisco|SFMTA|high|Civic Center; includes the transit agency and SFPUC
+19|Cast & Crew||medium|production payroll company in Burbank
+20|University of Southern California||high|University Park campus
+21|Stanford Health Care||high|Stanford Hospital
+22|County of Santa Clara||low|north San Jose; county health and administration
+23|UC Irvine||high|campus
+24|State of California||high|Capitol area agencies
+25|UCSF||high|Parnassus campus
+26|Stanford University||high|campus
+27|Home care agency (unidentified)||low|low-paid health care at one Culver City office
+28|UCLA Health (Ronald Reagan Medical Center)||high|Westwood
+29|Cedars-Sinai Medical Center||high|
+30|San Francisco Dept. of Public Health||high|Civic Center
+31|UC Berkeley||high|campus
+32|UC Davis||high|campus
+33|||mixed|Financial District finance towers
+34|City of Los Angeles||high|City Hall
+35|Los Angeles Unified School District||medium|Beaudry Ave headquarters
+36|UCSF Health||high|Parnassus medical center
+37|City of San Diego||high|City Administration Building
+38|State of California||high|Capitol area agencies
+39|UC San Diego Health (Hillcrest)||high|
+40|Staffing agency (unidentified)||low|low-paid admin and support in north Fresno
+41|UC Davis Medical Center||high|Sacramento
+42|Google (Sunnyvale)|Lockheed Martin Space|medium|Moffett Park
+43|Amazon (fulfilment centre)||medium|Moreno Valley warehouses
+44|United Airlines|SFO airport services|medium|SFO maintenance base and hub
+45|Apple (Culver City)||low|Culver City offices, high pay
+46|UC Irvine Medical Center||high|Orange
+47|Amazon (fulfilment centre)||medium|Tracy warehouses
+48|Illumina||medium|Torrey Pines mesa
+49|Amazon (fulfilment centre)||medium|by San Bernardino airport
+50|||mixed|South San Francisco biotech cluster
+51|County of Orange||medium|Santa Ana civic center
+52|Entertainment payroll company (unidentified)||low|low-paid professional services by Warner Bros.
+53|County of Ventura||high|Government Center
+54|Nvidia|Intel|medium|Santa Clara headquarters area
+55|Staffing agency (unidentified)||low|Sorrento Valley
+56|LA Department of Water and Power||high|John Ferraro Building
+57|Sharp Memorial Hospital||high|Kearny Mesa
+58|Lawrence Livermore National Laboratory||high|
+59|Cisco||medium|Tasman Drive campus
+60|VA Greater Los Angeles||medium|West LA medical center
+61|U.S. federal agencies|City of Los Angeles|low|by the Roybal Federal Building
+62|Amazon (fulfilment centre)||low|Eastvale warehouses
+63|Children's Hospital of Orange County|St. Joseph Hospital|medium|Orange
+64|Paramount Pictures||high|Melrose studio lot
+65|||mixed|SoMa offices
+66|Staffing agency (unidentified)||low|low-paid admin and support, Harbor Gateway
+67|||mixed|Kearny Mesa
+68|County of San Bernardino||high|downtown
+69|Home care agency (unidentified)||low|very low pay health care, San Jose
+70|Qualcomm||medium|Sorrento Valley
+71|Genentech||high|South San Francisco campus
+72|County of Orange|Orange County Superior Court|medium|Santa Ana civic center
+73|County of Fresno|City of Fresno|medium|downtown
+74|County of Santa Clara||high|County Government Center
+75|||mixed|Irvine Business Complex
+76|Sony Pictures||medium|Culver City studio area
+77|||mixed|Irvine offices
+78|||mixed|El Segundo
+79|County of San Joaquin||medium|Stockton
+80|County of San Bernardino||low|north San Bernardino
+81|Entertainment payroll company (unidentified)||low|Burbank airport area
+82|County of Riverside||high|downtown
+83|SpaceX||high|Hawthorne
+84|Kaiser Permanente Oakland Medical Center||high|
+85|||mixed|Irvine
+86|Community Regional Medical Center||high|downtown Fresno
+87|Sutter Roseville Medical Center||medium|
+88|||mixed|Downtown LA
+89|LA County Dept. of Mental Health||medium|Vermont Ave headquarters
+90|County of Alameda|City of Oakland|medium|downtown Oakland
+91|Apple (Sunnyvale offices)||low|
+92|Oracle||medium|Redwood Shores
+93|||mixed|Fremont industrial
+94|San Diego State University||medium|
+95|Arrowhead Regional Medical Center||high|Colton
+96|||mixed|Downtown LA
+97|Scripps Health|Scripps Research|medium|La Jolla
+98|Loma Linda University Medical Center||high|
+99|Adobe||high|downtown San Jose headquarters
+100|Applied Materials||medium|Bowers Ave
+101|||mixed|South Coast Plaza
+102|||mixed|Port of Los Angeles terminals
+103|City of Hope||high|Duarte
+104|Amgen||high|Thousand Oaks headquarters
+105|||mixed|Emeryville
+106|||mixed|Burbank media district
+107|||mixed|Torrance
+108|||mixed|Financial District
+109|LAC+USC Medical Center||high|
+110|Sacramento State||medium|
+111|UPS|Ontario airport services|low|Ontario airport
+112|||mixed|Burbank
+113|Gilead Sciences|Visa|medium|Foster City
+114|Children's Hospital Los Angeles|Kaiser Permanente|medium|Sunset Blvd medical district
+115|County of Sacramento||medium|downtown
+116|IRS (Fresno campus)||medium|downtown Fresno
+117|||low|Palo Alto tech offices, unclear
+118|||mixed|Long Beach port terminals
+119|LA County arts and parks||low|Music Center area
+120|Amazon (fulfilment centre)||low|Rialto warehouses
+121|Boeing (satellites)|Raytheon|low|El Segundo aerospace
+122|Workday||medium|Pleasanton headquarters
+123|Staffing agency (unidentified)||low|Compton
+124|Intel (Folsom)||medium|
+125|City of Long Beach||medium|Civic Center
+126|Kaiser Permanente South Sacramento||high|
+127|Staffing agency (unidentified)||low|Burlingame by SFO
+128|||mixed|Carlsbad
+129|||mixed|Rancho Bernardo
+130|Kaiser Permanente Fontana||high|
+131|UC Riverside||high|
+132|Yaamava' Resort & Casino (San Manuel)||high|tribal casino in the foothills
+133|Amazon (fulfilment centre)|BNSF|low|San Bernardino
+134|||mixed|SoMa
+135|Lockheed Martin (Skunk Works)|Northrop Grumman|medium|Palmdale Plant 42
+136|Kaiser Permanente Los Angeles Medical Center||medium|Sunset Blvd
+137|||mixed|Rialto warehouses
+138|Edwards Lifesciences||medium|Irvine headquarters
+139|||mixed|Koreatown
+140|Home care agency (unidentified)||low|low-paid health care, north Sacramento
+141|SCAN Health Plan|Molina Healthcare|low|Long Beach airport offices
+142|San Bernardino City Unified School District||medium|
+143|Google||low|Mountain View
+144|||mixed|San Diego
+145|||mixed|Rancho Bernardo
+146|||mixed|Irvine Spectrum
+147|Kaiser Permanente Santa Clara||high|
+148|||mixed|San Diego
+149|Kaiser Permanente Walnut Creek|John Muir Medical Center|medium|
+150|||mixed|Sorrento Valley
+151|||mixed|Irvine Spectrum
+152|State Compensation Insurance Fund||low|public finance in Rancho Cucamonga
+153|Kaweah Health Medical Center||high|public hospital district, Visalia
+154|Westfield Century City retailers||mixed|mall
+155|Kaiser Permanente Sacramento (Morse Ave)||medium|
+156|Port of Oakland|BART|medium|public transport at Jack London Square; Port and BART headquarters
+157|||mixed|Financial District finance
+158|Uber||medium|Mission Bay headquarters, high pay; coded as transport
+159|Salesforce||low|Financial District tech towers
+160|||mixed|Westwood offices
+161|NASA Jet Propulsion Laboratory||high|run by Caltech, La Cañada edge of Pasadena
+162|||mixed|Kearny Mesa
+163|Eisenhower Health||high|Rancho Mirage
+164|PG&E||medium|Oakland headquarters
+165|Kaiser Permanente San Leandro||high|
+166|State of California (Rancho Cordova offices)||medium|
+167|Long Beach Memorial Medical Center (MemorialCare)||high|
+168|Santa Anita Park and Westfield Santa Anita||mixed|racetrack and mall
+169|Los Angeles Unified School District (Northridge)|CSUN|low|education in Northridge
+170|Salesforce|Meta (Rincon Center)|low|South Beach tech offices
+171|Kaiser Permanente San Francisco Medical Center||high|Geary Blvd
+172|||mixed|Encino/Sherman Oaks
+173|Boeing (Long Beach)||low|aircraft and aerospace by Long Beach airport
+174|Hoag Hospital Newport Beach||high|
+175|Crypto.com Arena and L.A. Live||medium|AEG venues downtown
+176|Lockheed Martin (Skunk Works)||medium|Palmdale Plant 42
+177|Clovis Unified School District||medium|
+178|San Diego airport services|Southwest Airlines|low|San Diego airport
+179|Northrop Grumman (Space Park)||high|Redondo Beach
+180|County of Riverside||low|west Riverside offices
+181|||low|Santa Clara professional services, unclear
+182|County of Tulare||high|Visalia civic center
+183|||mixed|Warner Center
+184|Qualcomm||high|headquarters, Morehouse Drive
+185|Glendale Galleria and Americana retailers||mixed|
+186|Torrance Memorial Medical Center||high|
+187|Northrop Grumman|Raytheon|medium|El Segundo aerospace
+188|||low|Hollywood media headquarters, unclear
+189|County of Monterey||high|Salinas civic center
+190|||mixed|Irvine Business Complex
+191|Kaiser Permanente San Jose||high|
+192|Staffing agency (unidentified)||low|Orange
+193|||mixed|Financial District
+194|VA San Diego Medical Center||high|La Jolla
+195|Kaiser Permanente Riverside||high|
+196|Google (headquarters)||high|Mountain View campus
+197|||mixed|Costa Mesa offices
+198|||low|Carmel Valley admin offices, unclear
+199|||mixed|Harbor Gateway
+200|||mixed|Downtown LA finance
+201|John Muir Medical Center||high|Walnut Creek
+202|||low|downtown San Jose admin offices, unclear
+203|Staffing agency (unidentified)||low|very low-paid admin, Santa Fe Springs
+204|Home care agency (unidentified)||low|very low-paid health care, Long Beach
+205|Cal State Long Beach||high|
+206|Kaiser Permanente Downey Medical Center||medium|Bellflower edge of Downey
+207|Kaiser Permanente Baldwin Park||high|
+208|San José State University||high|
+209|||mixed|Santa Clara tech offices
+210|||low|Santa Clara tech offices, information
+211|Contra Costa Regional Medical Center||high|county hospital, Martinez
+212|San Francisco State University||high|
+213|||mixed|Anaheim
+214|Home care agency (unidentified)||low|low-paid health care, Riverside
+215|Sutter Medical Center Sacramento||high|
+216|Farm labor contractor (unidentified)||low|agriculture and construction, Bakersfield outskirts
+217|||mixed|Kearny Mesa
+218|Knott's Berry Farm||high|
+219|Amazon (fulfilment centre)||low|Tracy warehouses
+220|Lawrence Berkeley National Laboratory||high|run by UC; professional and public
+221|||low|UTC offices, professional services
+222|Staffing agency (unidentified)||low|low-paid admin, Anaheim
+223|PIH Health Whittier Hospital||high|
+224|||mixed|LAX area
+225|Scripps Mercy Hospital||high|Hillcrest
+226|Westfield Valley Fair retailers||mixed|mall
+227|HP Inc.|VMware (Broadcom)|medium|Stanford Research Park
+228|||low|education, Mid-Wilshire, private and low pay
+229|||mixed|Warner Center finance
+230|Pechanga Resort Casino||high|tribal casino, Temecula
+231|||mixed|Santa Monica tech offices
+232|||low|Culver City manufacturing, unclear
+233|Huntington Hospital||high|Pasadena
+234|Staffing agency (unidentified)||low|Tustin
+235|||low|Irvine Spectrum manufacturing and headquarters
+236|||mixed|Irvine Spectrum
+237|Riverside University Health System Medical Center||high|county hospital
+238|||mixed|downtown Oakland
+239|Home care agency (unidentified)||low|low-paid health care, Corona
+240|Citadel Outlets retailers||mixed|Commerce
+241|||mixed|Rancho Bernardo
+242|||mixed|Orange
+243|Tesla|Lam Research|low|Fremont manufacturing
+244|City and County of San Francisco||medium|Civic Center
+245|Providence Little Company of Mary Torrance||medium|
+246|Lucid Motors||low|Newark headquarters
+247|PG&E||medium|San Francisco offices
+248|Sharp Grossmont Hospital||high|
+249|||mixed|Union Square
+250|San Diego Gas & Electric||medium|Kearny Mesa headquarters
+251|Irvine Spectrum Center retailers||mixed|
+252|Memorial Medical Center (Sutter)|Doctors Medical Center|medium|Modesto
+253|VMware (Broadcom)||medium|Hillview Ave campus
+254|||mixed|Newark warehouses
+255|Lockheed Martin Space||medium|Moffett Park, Sunnyvale side
+256|||mixed|Torrey Pines biotech
+257|||mixed|Mission Valley
+258|||mixed|Gaslamp Quarter
+259|Pomona Valley Hospital Medical Center||high|
+260|Kaiser Permanente Woodland Hills||medium|
+261|Loma Linda VA Medical Center||high|federal
+262|Kaiser Permanente Roseville||high|
+263|||mixed|Mission Valley
+264|County of San Mateo||high|Redwood City
+265|Cal State Fullerton||high|
+266|Google (Sunnyvale)||medium|Moffett Park
+267|||mixed|LAX area
+268|UPS (Ontario air hub)||medium|
+269|County of Kern||high|Bakersfield civic center
+270|||mixed|Torrey Pines
+271|PayPal||medium|North First Street, San Jose
+272|||low|Santa Monica media, unclear
+273|County of Kern||low|east Bakersfield offices
+274|UC Santa Barbara||high|
+275|||mixed|Redwood City
+276|||mixed|Irvine Spectrum
+277|Restaurant chain or caterer (unidentified)||low|very low-paid food service, Culver City
+278|Kaiser Permanente Vallejo||high|
+279|California State Prison, Corcoran|California Substance Abuse Treatment Facility|high|state prisons
+280|Amazon (fulfilment centre)||low|March ARB warehouses
+281|Staffing agency (unidentified)||low|Ontario
+282|State of California||high|Capitol area
+283|||mixed|east Pasadena
+284|Safeway (Albertsons)||medium|Pleasanton headquarters
+285|||mixed|SoMa
+286|||low|Newport Beach manufacturing
+287|Los Angeles Unified School District||low|downtown
+288|||mixed|Downtown LA finance
+289|||mixed|North San Jose
+290|BioMarin||low|Novato
+291|Sacramento International Airport||low|airport warehouses and services
+292|||mixed|Irvine
+293|||low|Poway finance
+294|VA Palo Alto Health Care System||high|
+295|||low|Escondido admin
+296|||mixed|SoMa
+297|||mixed|Tracy warehouses
+298|Placentia-Yorba Linda Unified School District||medium|
+299|Boeing (Seal Beach)||high|
+300|||mixed|Kearny Mesa health care
+301|Staffing agency (unidentified)||low|Norwalk
+302|||low|Milpitas professional services, high pay
+303|Boeing|Raytheon|medium|El Segundo aerospace
+304|UC Santa Cruz||high|
+305|General Dynamics NASSCO||high|shipyard, Barrio Logan
+306|Staffing agency (unidentified)||low|Riverside
+307|||mixed|Fountain Valley
+308|City of San José||high|City Hall
+309|||mixed|Warner Center
+310|||mixed|Warner Center
+311|Google|LinkedIn|low|Sunnyvale information
+312|||mixed|Pleasanton
+313|Caltech||high|Pasadena campus
+314|Scripps Memorial Hospital La Jolla||high|
+315|||mixed|Irvine
+316|||mixed|Financial District
+317|Desert Regional Medical Center||high|Palm Springs
+318|Enloe Medical Center||high|Chico
+319|||mixed|El Segundo
+320|Amazon (fulfilment centre)||low|Redlands warehouses
+321|Staffing agency (unidentified)||low|Bell
+322|Church of Jesus Christ of Latter-day Saints||low|religious organisation by the Los Angeles temple
+323|||low|downtown Long Beach headquarters
+324|Westfield/Fullerton retailers||mixed|
+325|Cal State San Bernardino||high|
+326|SMUD||high|Sacramento Municipal Utility District headquarters
+327|Antelope Valley Medical Center||high|hospital district
+328|Loma Linda University Health||medium|
+329|||mixed|Torrey Pines
+330|||mixed|SoMa and Mission Bay
+331|||mixed|North San Jose
+332|||low|Sunnyvale professional services, unclear
+333|||mixed|Brea
+334|Pacific Investment Management Co. (PIMCO)||medium|Newport Center finance
+335|Home care agency (unidentified)||low|low-paid health care, Stockton
+336|||mixed|Santa Ana
+337|||mixed|Brea
+338|Alameda Health System (Highland Hospital)||high|county hospital
+339|Dodger Stadium (Los Angeles Dodgers)||high|
+340|County of Solano||high|Fairfield civic center
+341|||mixed|Folsom
+342|County of Los Angeles|LA County Sheriff|medium|Monterey Park county offices
+343|Staffing agency (unidentified)||low|Ontario
+344|||mixed|Warner Center
+345|||low|Alhambra health care, low pay
+346|||mixed|Downtown LA
+347|||mixed|North San Jose
+348|||mixed|Irvine Spectrum
+349|Kaiser Permanente Fresno||medium|
+350|Taylor Farms|Dole|low|Salinas agriculture and packing
+351|||low|Santa Clara professional services, high pay
+352|||mixed|North San Jose
+353|Kaiser Permanente Vacaville||medium|
+354|County of Placer||high|Auburn
+355|||mixed|Santa Ana
+356|||mixed|Valencia industrial
+357|Memorial Medical Center (Sutter)||medium|Modesto
+358|||low|Sabre Springs information
+359|||mixed|Bishop Ranch
+360|Cal State Los Angeles||high|
+361|||low|Rancho Santa Margarita manufacturing
+362|||mixed|Bishop Ranch
+363|Stanislaus County|Doctors Medical Center|low|Ceres county offices
+364|Kaiser Permanente South Bay Medical Center||high|Harbor City
+365|Cal Poly Pomona||high|
+366|Chevron||high|San Ramon headquarters
+367|||low|Rancho Bernardo manufacturing
+368|||mixed|Jurupa Valley warehouses
+369|||low|San Jose education
+370|Clovis Community Medical Center||high|
+371|||low|SoMa admin, high pay
+372|El Camino Health||high|Mountain View hospital
+373|||mixed|Carson
+374|||mixed|Camarillo
+375|||mixed|San Bernardino airport warehouses
+376|||mixed|Burlingame
+377|||mixed|Kearny Mesa
+378|||mixed|Petaluma
+379|Oracle Park (San Francisco Giants)|Chase Center|medium|
+380|Mt. San Antonio College||high|Walnut
+381|Kaiser Permanente Moreno Valley/Riverside||low|
+382|Oakland Unified School District||low|other services and public, downtown Oakland
+383|||mixed|Orange
+384|State of California (West Sacramento)||medium|Caltrans and other agencies
+385|||mixed|downtown Oakland
+386|||mixed|Bishop Ranch
+387|||mixed|Brea
+388|Cottage Health (Santa Barbara Cottage Hospital)||high|
+389|||low|North San Jose headquarters
+390|Costco||low|San Jose retail, high pay
+391|||mixed|Costa Mesa
+392|||mixed|Anaheim Hills
+393|Providence Saint Joseph Medical Center||medium|Burbank
+394|||mixed|Chatsworth
+395|Providence Mission Hospital||high|Mission Viejo
+396|||mixed|south Fresno warehouses
+397|Fresno State||high|
+398|||mixed|UTC
+399|||low|Santa Clara professional services
+400|Staffing agency (unidentified)||low|Downtown LA
+401|||mixed|Carlsbad
+402|Norco College|California Rehabilitation Center|low|
+403|Farm labor contractor (unidentified)||low|very low-paid farm work, Madera
+404|San Francisco VA Medical Center||high|federal
+405|Google (headquarters)||high|Mountain View
+406|E. & J. Gallo Winery||high|Modesto
+407|Orange Coast College||low|
+408|||mixed|Newport Beach
+409|||mixed|El Segundo
+410|Valley Children's Hospital||high|Madera
+411|Mercy San Juan Medical Center (Dignity Health)||medium|Carmichael
+412|||low|UTC finance
+413|||mixed|north Sacramento
+414|Home care agency (unidentified)||low|very low-paid health care, Woodland Hills
+415|Kaiser Permanente Panorama City||high|
+416|Balboa Park museums|San Diego Zoo|medium|
+417|||mixed|Natomas
+418|||mixed|Irvine
+419|||mixed|Walnut Creek
+420|||mixed|Roseville
+421|||low|South Beach headquarters
+422|||mixed|Escondido
+423|Google (Playa Vista)||medium|high-paid information jobs
+424|||mixed|Sherman Oaks
+425|||mixed|West LA
+426|County of Riverside||low|west Riverside
+427|||mixed|north Long Beach
+428|||low|Burbank media headquarters
+429|Kaiser Permanente San Diego Medical Center||high|
+430|||mixed|Concord retail
+431|County of Contra Costa||high|Martinez
+432|Kaiser Permanente West Los Angeles||high|
+433|Glendale Adventist Medical Center|Glendale Memorial|medium|
+434|||mixed|Mission Valley
+435|||mixed|Downtown LA
+436|||mixed|UTC
+437|Legoland California||medium|Carlsbad
+438|||mixed|Ontario airport area
+439|Fresno Unified School District||medium|
+440|||low|Anaheim manufacturing
+441|Kaiser Permanente Ontario||medium|
+442|||mixed|West Sacramento
+443|||mixed|Pleasanton
+444|Stonewood Center retailers||mixed|Downey
+445|||mixed|Pleasanton
+446|Washington Hospital||medium|public hospital district, Fremont
+447|||mixed|Harbor Gateway
+448|Loyola Marymount University||high|
+449|AT&T||low|San Ramon
+450|Patton State Hospital||high|state psychiatric hospital
+451|||mixed|Irvine
+452|||mixed|Valencia
+453|||low|Santa Clara professional services
+454|Fashion Valley retailers||mixed|
+455|||mixed|Northridge medical
+456|||low|Sylmar construction and manufacturing
+457|||mixed|San Jose
+458|City of Riverside|Riverside Public Utilities|medium|
+459|||mixed|Downey retail
+460|Amazon|Meta|low|East Palo Alto offices
+461|||mixed|Miramar
+462|||low|private education with very low pay, Mission Viejo
+463|Coalinga State Hospital|Pleasant Valley State Prison|medium|
+464|||mixed|Anaheim
+465|||mixed|Westlake Village
+466|||mixed|Orange civic center area
+467|||mixed|Embarcadero
+468|||mixed|Irvine
+469|Kaiser Permanente Santa Rosa||high|
+470|St. Jude Medical Center (Providence)||high|Fullerton
+471|||mixed|Miramar industrial
+472|||mixed|Mountain View
+473|Downey Unified School District||low|
+474|Six Flags Magic Mountain||high|
+475|Staffing agency (unidentified)||low|Santa Ana
+476|||mixed|Downtown LA
+477|||mixed|Newport Beach
+478|Oakland International Airport (FedEx and airlines)||low|
+479|Brea Mall retailers||mixed|
+480|Cal Poly San Luis Obispo||high|
+481|||low|El Segundo aerospace and information
+482|Foster Farms||high|Livingston poultry plant
+483|Staffing agency (unidentified)||low|Ontario
+484|||mixed|Carmel Valley
+485|East Bay Municipal Utility District||high|Oakland headquarters
+486|||mixed|Temecula
+487|Graton Resort & Casino||high|tribal casino, Rohnert Park
+488|||mixed|North San Jose
+489|||low|Mid-Market tech offices
+490|||mixed|Bankers Hill
+491|||mixed|Huntington Beach
+492|||low|Boyle Heights health care
+493|||low|Sorrento Valley professional services
+494|Kern Medical Center|Memorial Hospital (Dignity Health)|low|Bakersfield
+495|||mixed|Newport Beach
+496|||mixed|Bakersfield
+497|||low|El Segundo headquarters
+498|Kaiser Permanente Fremont||medium|
+499|Los Angeles Metro||high|Union Station headquarters
+500|||mixed|Playa Vista
+501|||mixed|Anaheim Hills
+502|||low|SoMa information
+503|||mixed|Concord
+504|St. Joseph's Medical Center (Dignity Health)||high|Stockton
+505|||mixed|SoMa construction
+506|Palomar Medical Center||medium|public hospital district, Escondido
+507|||mixed|Alameda
+508|Google (Venice)|Snap|low|Venice tech
+509|||mixed|north Sacramento
+510|||mixed|SoMa
+511|County of Merced||high|
+512|San Diego Unified School District||low|
+513|County of Contra Costa||high|Martinez
+514|Cal State Dominguez Hills||medium|
+515|||mixed|Rancho Bernardo
+516|||low|Orange wholesale
+517|||mixed|Van Nuys
+518|||mixed|Cerritos
+519|||low|Stanford Research Park professional services
+520|||mixed|Canoga Park retail
+521|Farm labor contractor (unidentified)||low|low-paid farm work, Kerman
+522|Westfield Topanga retailers||mixed|
+523|||low|Irvine Spectrum information
+524|||mixed|Santa Clarita
+525|||mixed|Temecula
+526|Netflix||high|Los Gatos headquarters
+527|||mixed|Corona
+528|Visa||medium|Foster City headquarters
+529|||low|downtown San Diego other services, low pay
+530|San Diego Unified School District||low|
+531|||mixed|Costa Mesa
+532|||mixed|Irvine
+533|||mixed|Presidio offices
+534|||mixed|north Fresno
+535|||low|Torrey Pines professional services
+536|Google (headquarters)||high|Mountain View
+537|||mixed|Downtown LA
+538|||mixed|Miramar
+539|||mixed|Financial District
+540|||low|San Mateo information, high pay
+541|||mixed|Miramar
+542|Google||medium|Mountain View
+543|Staffing agency (unidentified)||low|south LA admin
+544|Grossmont Union High School District||low|El Cajon
+545|County of Imperial||high|El Centro
+546|||mixed|SoMa
+547|||mixed|Santa Monica tech
+548|||mixed|Kearny Mesa
+549|Loma Linda University||high|
+550|||mixed|downtown Sacramento
+551|||mixed|Orange
+552|Valero (Benicia refinery)||low|construction and manufacturing
+553|Santa Ana Unified School District||medium|
+554|||mixed|Irvine
+555|||mixed|Roseville
+556|||low|Stanford Research Park professional services
+557|||mixed|Camarillo farms
+558|||low|downtown Oakland education
+559|VA Sacramento Medical Center (Mather)||high|federal
+560|||mixed|Santa Clara
+561|||low|Riverside private education, low pay
+562|Esri||high|Redlands headquarters
+563|||mixed|Irvine
+564|Edison International (Southern California Edison)||high|Rosemead headquarters
+565|SeaWorld San Diego||high|
+566|||mixed|Goleta
+567|||low|Commerce food manufacturing, high pay
+568|||low|Commerce health care, low pay
+569|||mixed|Miramar
+570|San Antonio Regional Hospital||medium|Upland
+571|||mixed|Kearny Mesa
+572|Home care agency (unidentified)||low|very low-paid health care, Upland
+573|||mixed|Anaheim
+574|||mixed|LAX area
+575|||mixed|downtown Oakland
+576|Cal State San Marcos||high|
+577|Adventist Health Bakersfield||medium|
+578|||mixed|east Oakland
+579|Google||medium|Mountain View
+580|||mixed|Ontario
+581|Amazon (fulfilment centre)||low|Patterson warehouses
+582|||mixed|Aliso Viejo
+583|||mixed|Temecula civic center
+584|||mixed|Tracy warehouses
+585|||mixed|Lake Elsinore
+586|SpaceX (Starlink)||low|Hawthorne information, high pay
+587|||mixed|Thousand Oaks
+588|||mixed|Downtown LA
+589|Kaiser Permanente South San Francisco||high|
+590|||mixed|Financial District
+591|||mixed|LAX cargo
+592|Port of Oakland terminals||mixed|
+593|||mixed|Stockton warehouses
+594|Providence Saint John's Health Center|UCLA Santa Monica|medium|
+595|VSP Vision Care||medium|Rancho Cordova headquarters
+596|||mixed|Cerritos
+597|||mixed|San Rafael
+598|||mixed|Encino
+599|||mixed|Livermore
+600|||mixed|West Sacramento
+601|||mixed|Tustin
+602|||mixed|Santa Ana finance
+603|||mixed|South San Francisco
+604|Staffing or payroll company (unidentified)||low|very low-paid professional services, Santa Fe Springs
+605|East West Bank|Western Asset Management|low|Pasadena finance headquarters
+606|||mixed|SoMa
+607|||mixed|Novato
+608|||mixed|Stanford Research Park
+609|||low|South San Francisco finance
+610|||mixed|Glendale
+611|County of Marin||high|Civic Center, San Rafael
+612|Hollywood Burbank Airport services||mixed|
+613|||mixed|Irvine
+614|||mixed|San Jose
+615|||low|North San Jose manufacturing
+616|||low|south Sacramento manufacturing
+617|Providence Santa Rosa Memorial Hospital||high|
+618|Azusa Pacific University||high|
+619|||mixed|Tustin
+620|||low|Beverly Hills arts and entertainment
+621|Arden Fair retailers||mixed|
+622|||mixed|Alameda
+623|Farm labor contractor (unidentified)||low|south Bakersfield farm work
+624|||mixed|El Segundo
+625|Providence Mission Hospital|Kaiser Permanente|low|Rancho Mission Viejo
+626|||low|Brentwood private education, low pay
+627|||mixed|Mountain View
+628|Scripps Memorial Hospital Encinitas||high|
+629|||mixed|Palo Alto
+630|||mixed|Pleasanton
+631|||low|San Mateo information
+632|||mixed|Costa Mesa
+633|||mixed|Poway
+634|||low|Oxnard agriculture
+635|Home care agency (unidentified)||low|low-paid health care, Fullerton
+636|Capistrano Unified School District||high|district offices
+637|||mixed|North San Jose
+638|||mixed|Anaheim
+639|Home care agency (unidentified)||low|low-paid health care, Hillcrest
+640|Santa Monica College||high|
+641|||mixed|Garden Grove
+642|||low|Chatsworth manufacturing
+643|||mixed|west San Jose
+644|||mixed|Financial District
+645|||low|Van Nuys health care
+646|Kaiser Permanente (Reseda)|Northridge Hospital|low|
+647|Kaiser Permanente San Francisco||medium|
+648|Google||medium|Mountain View
+649|||low|Milpitas manufacturing
+650|||mixed|West Covina
+651|Santa Clara University||high|
+652|||mixed|Irvine Spectrum
+653|PG&E||low|Stockton utility offices
+654|||mixed|Beverly Hills
+655|||mixed|Torrance
+656|St. Jude Medical Center (Providence)||medium|Fullerton
+657|Sycuan Casino Resort||high|tribal casino
+658|State of California||high|Capitol area
+659|||mixed|south San Jose
+660|Kaiser Permanente Oakland||medium|
+661|||low|Rancho Cordova finance
+662|||mixed|Jurupa Valley
+663|Farm labor contractor (unidentified)||low|Salinas Valley farm work
+664|||mixed|Irvine
+665|||mixed|Irvine
+666|Elk Grove Unified School District||high|
+667|||mixed|Oceanside
+668|Fresno Yosemite International Airport|City of Fresno|low|
+669|||mixed|Roseville
+670|||low|Carlsbad manufacturing
+671|||mixed|North San Jose
+672|Mammoth Mountain Ski Area||high|
+673|||mixed|Mountain View
+674|||mixed|Sunnyvale
+675|Claremont Colleges||medium|
+676|Kaiser Permanente Oakland||medium|
+677|Farm labor contractor (unidentified)||low|Shafter farm work
+678|||mixed|Kearny Mesa
+679|University of San Diego||high|
+680|||low|Irvine manufacturing
+681|||mixed|Hayward
+682|||low|Oildale transport, low pay
+683|||mixed|Newport Beach
+684|||mixed|Huntington Beach
+685|University of the Pacific||high|
+686|||mixed|El Segundo
+687|||low|Anaheim resort food service
+688|LA California Temple|UCLA|low|public other services, Westwood
+689|Martin Luther King Jr. Community Hospital||medium|
+690|Chico State||high|
+691|University of San Francisco||high|
+692|Claremont Colleges||medium|
+693|Kaiser Permanente Panorama City||low|
+694|Northrop Grumman|Boeing|low|El Segundo aerospace by LAX
+695|Petco Park (San Diego Padres)||medium|
+696|Mills-Peninsula Medical Center (Sutter)||high|Burlingame
+697|Los Robles Regional Medical Center||high|
+698|||mixed|Fresno
+699|||low|Chatsworth construction
+700|Cache Creek Casino Resort||high|tribal casino
+701|||mixed|North San Jose
+702|||mixed|Rancho Dominguez
+703|||mixed|City of Industry warehouses
+704|||mixed|Natomas
+705|||mixed|Fremont
+706|||low|Moorpark finance
+707|||mixed|Vista
+708|||low|Carlsbad manufacturing
+709|||low|Arcadia manufacturing
+710|||mixed|Warner Center
+711|||mixed|San Bernardino
+712|||mixed|Sherman Oaks
+713|||mixed|Mission Valley
+714|||low|Salinas agriculture
+715|Loma Linda University Health||medium|
+716|||mixed|Glendale
+717|||mixed|Newport Beach
+718|||mixed|Anaheim
+719|||low|Riverside construction
+720|Pebble Beach Resorts||high|
+721|||mixed|Miracle Mile
+722|Fashion Island retailers||mixed|
+723|||mixed|Concord
+724|||low|West LA transport, low pay
+725|Oakland Coliseum and Oakland Arena||low|events staffing
+726|||mixed|Fontana
+727|Tesla (headquarters offices)|HP Inc.|low|Stanford Research Park management
+728|Cal State Long Beach|Long Beach Unified School District|low|
+729|||mixed|Pomona
+730|Westfield Culver City retailers||mixed|
+731|Stater Bros. Markets||medium|San Bernardino headquarters; store staff reported there
+732|||mixed|Sun Valley
+733|||mixed|Irvine Spectrum
+734|||mixed|Irvine
+735|Carlsbad Premium Outlets retailers||mixed|
+736|||mixed|Vista
+737|Staffing agency (unidentified)||low|Mid-City admin
+738|||mixed|Orange
+739|Dominican Hospital (Dignity Health)||high|Santa Cruz
+740|||mixed|Anaheim
+741|Sacramento Regional County Sanitation District|County of Sacramento|low|south Sacramento public and utility
+742|Staffing agency (unidentified)||low|Long Beach
+743|||low|Irvine Spectrum manufacturing
+744|||low|Irvine manufacturing, high pay
+745|Sharp Chula Vista Medical Center||high|
+746|MarinHealth Medical Center||high|public hospital district
+747|||mixed|Santa Ana
+748|||low|Sunnyvale professional services, small firms
+749|||mixed|Pasadena
+750|||low|San Dimas construction
+751|||mixed|Moorpark
+752|Marathon (Los Angeles refinery)||low|Carson; coded retail (fuel)
+753|Oakland International Airport (Southwest Airlines)||low|
+754|Union Pacific (LA yards)||low|
+755|||mixed|east San Jose
+756|Kaiser Permanente Vacaville|California Medical Facility|low|public health care
+757|||mixed|Ontario Mills area
+758|||mixed|Beverly Hills
+759|||low|Elk Grove arts and recreation
+760|||mixed|Valencia
+761|Thunder Valley Casino Resort||high|tribal casino
+762|Los Cerritos Center retailers||mixed|
+763|||mixed|Ontario
+764|Kaiser Permanente Sacramento Medical Center||medium|
+765|||mixed|Chino warehouses
+766|||low|Westlake Village finance
+767|||mixed|Clairemont
+768|Chapman University||high|
+769|Home care agency (unidentified)||low|low-paid health care, Concord
+770|||mixed|Carlsbad
+771|Good Samaritan Hospital (San Jose)||medium|
+772|Regional Medical Center of San Jose||medium|
+773|||mixed|Hillcrest
+774|||mixed|Redondo Beach aerospace
+775|||low|Hancock Park finance
+776|||low|Roseville headquarters
+777|State of California||high|Capitol area
+778|||mixed|Oakland airport area
+779|||mixed|El Segundo
+780|Southwestern College||low|Chula Vista
+781|||low|Corona wholesale, high pay
+782|Pasadena City College||high|
+783|||low|Irvine public education
+784|||mixed|Oxnard
+785|||mixed|Downtown LA
+786|||mixed|Temecula
+787|||low|Downtown LA food service
+788|Entertainment payroll company (unidentified)||low|low-paid professional services, Burbank
+789|City of Stockton|Port of Stockton|low|
+790|||mixed|UTC
+791|State of California||high|Capitol area
+792|||mixed|Fullerton
+793|||mixed|Monterey Park
+794|Community Memorial Hospital||medium|Ventura
+795|||low|south San Jose manufacturing
+796|||mixed|Bishop Ranch
+797|||mixed|City of Industry
+798|||low|Laguna Hills health care
+799|Amazon (fulfilment centre)||low|Chino
+800|||mixed|Temecula retail
+801|||mixed|Downtown LA
+802|||mixed|South San Francisco
+803|Bank of America (Concord technology center)||low|
+804|||mixed|Hayward
+805|Temecula Valley Hospital|Rancho Springs|low|
+806|Kern Medical||low|public hospital, east Bakersfield
+807|Westfield UTC retailers||mixed|
+808|||mixed|San Bernardino retail
+809|||mixed|Walnut Creek
+810|||low|Sunnyvale professional services
+811|||mixed|El Segundo
+812|||low|Anaheim manufacturing
+813|||mixed|Concord
+814|||mixed|Sherman Oaks
+815|Ohlone College||low|
+816|||mixed|Eastvale retail
+817|Ontario Mills retailers||mixed|
+818|||mixed|Dublin
+819|County of Riverside||low|Perris
+820|||mixed|Brea
+821|||low|Kearny Mesa headquarters
+822|||mixed|San Mateo
+823|||mixed|north Fresno
+824|State of California||high|Capitol area
+825|South Coast AQMD||low|Diamond Bar public offices
+826|||mixed|Lake Forest
+827|Amazon (fulfilment centre)||low|Perris warehouses
+828|||low|El Monte headquarters
+829|Bakersfield City School District||low|
+830|||mixed|Newport Beach
+831|||mixed|Thousand Oaks
+832|Chumash Casino Resort||high|tribal casino, Santa Ynez
+833|Fountain Valley Regional Hospital||high|
+834|||low|Mountain View health care
+835|Atascadero State Hospital||high|state psychiatric hospital
+836|||mixed|Murrieta
+837|||mixed|east Sacramento
+838|||mixed|Kearny Mesa
+839|Kaiser Permanente Downey Medical Center||high|
+840|||mixed|Kearny Mesa
+841|Palo Alto Medical Foundation (Sutter)||medium|
+842|||mixed|Temescal Valley
+843|Farm labor contractor (unidentified)||low|small firms, Bakersfield farm work
+844|||mixed|Riverside
+845|Desert Hills Premium Outlets retailers||mixed|Cabazon
+846|||mixed|Union Square
+847|||low|Orange headquarters
+848|||mixed|Koreatown health care
+849|Community Regional Medical Center||low|public health care, Fresno
+850|||mixed|Redondo Beach
+851|||mixed|Anaheim
+852|||mixed|Tustin
+853|Morongo Casino Resort||high|tribal casino
+854|SAP Center (San Jose Sharks)||medium|
+855|||mixed|San Leandro
+856|||mixed|Wildomar
+857|Walmart Global Tech|YouTube|low|San Bruno
+858|||mixed|downtown Sacramento
+859|||low|Irwindale utilities and information
+860|||mixed|south Sacramento
+861|||low|Rancho Bernardo manufacturing
+862|||mixed|east Pasadena
+863|||low|admin with high pay, unclear
+864|Kaiser Permanente Redwood City||medium|
+865|||mixed|Downtown LA
+866|Mule Creek State Prison||high|
+867|||mixed|Union Square
+868|||low|Irvine health care
+869|IBM (Almaden Research Center)||low|south San Jose professional services
+870|||mixed|Fountain Valley
+871|California Institution for Men||high|state prison, Chino
+872|||mixed|Old Town and Midway
+873|||mixed|Livermore
+874|||mixed|Brea
+875|||mixed|Rancho Cucamonga
+876|||mixed|Chatsworth
+877|||low|Santa Monica information
+878|Hoag Hospital Irvine||medium|
+879|Marian Regional Medical Center (Dignity Health)||high|Santa Maria
+880|||mixed|SFO catering and services
+881|||mixed|Miracle Mile
+882|||mixed|Garden Grove
+883|||mixed|Cannery Row
+884|||mixed|Downtown LA
+885|||low|Irvine headquarters
+886|||mixed|Harbor Gateway
+887|||mixed|Downtown LA
+888|||mixed|Aliso Viejo
+889|||mixed|Moreno Valley
+890|||low|Arden-Arcade health care
+891|Westfield Galleria at Roseville retailers||mixed|
+892|||mixed|Rancho Santa Margarita
+893|||mixed|Glendale
+894|U.S. Customs and Border Protection (Otay Mesa)||medium|federal public administration at the border
+895|||mixed|Long Beach
+896|California's Great America||high|Santa Clara amusement park
+897|||mixed|West LA
+898|||low|Irvine finance
+899|SoFi Stadium and Kia Forum||medium|Inglewood
+900|||mixed|Orange
+901|||mixed|downtown Oakland

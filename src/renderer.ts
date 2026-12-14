@@ -170,7 +170,7 @@ export function rgba(css: string): [number, number, number, number] {
 
 export type View = "lines" | "points";
 
-const LABEL_FONT = "system-ui, sans-serif";
+const LABEL_FONT = '"Roboto Variable", Roboto, system-ui, sans-serif';
 
 interface LineTextures {
   ends: WebGLTexture;
@@ -193,6 +193,8 @@ export class Renderer {
   stats: FrameStats = { cpuMs: 0, linesDrawn: 0, pointsDrawn: 0 };
   view: View = "lines";
   symbology: Symbology = "people";
+  /** Scratch canvas the label halos are drawn on before being laid down (paintLabels). */
+  private haloLayer: HTMLCanvasElement | null = null;
   /** City and town labels, switched by the Labels button. */
   showLabels = CONFIG.showLabels;
   /** Likely employers of the biggest workplaces, labelled with the cities: name, x, y, jobs. */
@@ -228,6 +230,10 @@ export class Renderer {
     if (!gl) throw new Error("WebGL2 is not available");
     this.gl = gl;
     this.outline = outlineCanvas.getContext("2d")!;
+    // The canvas draws labels with whatever font is loaded, so redraw once Roboto is in.
+    Promise.all([document.fonts.load(`600 12px ${LABEL_FONT}`), document.fonts.load(`italic 700 12px ${LABEL_FONT}`)])
+      .then(() => this.requestRender())
+      .catch(() => {});
     // Half floats need this to be rendered to; without it light clips at 1.
     this.lightFormat = gl.getExtension("EXT_color_buffer_float") ? gl.RGBA16F : gl.RGBA8;
 
@@ -598,12 +604,12 @@ export class Renderer {
     const minPopulation = (largest * CONFIG.labelMinShare) / this.camera.zoom ** CONFIG.labelZoomPower;
     const gap = CONFIG.labelGap * dpr;
     const placed: number[] = []; // left, top, right, bottom of each placed label
+    // Labels are placed first, then painted by paintLabels, a style at a time.
+    const cities: LabelDraw[] = [];
+    const employers: LabelDraw[] = [];
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.lineJoin = "round";
-    ctx.lineWidth = CONFIG.labelHaloWidth * dpr;
-    ctx.strokeStyle = CONFIG.labelHalo;
-    ctx.fillStyle = CONFIG.labelColor;
+    // Cities: semibold caps, tracked out.
     let font = "";
     for (const [name, qx, qy, population] of this.meta!.places) {
       if (population < minPopulation) break;
@@ -611,19 +617,25 @@ export class Renderer {
       if (px < -200 || px > width + 200 || py < -50 || py > height + 50) continue;
       const tier = population >= 1_000_000 ? 2 : population >= 250_000 ? 1 : 0;
       const size = CONFIG.labelSize * [1, 1.15, 1.35][tier]! * dpr;
-      const wanted = `${[500, 600, 700][tier]} ${size}px ${LABEL_FONT}`;
+      const wanted = `600 ${size}px ${LABEL_FONT}`;
       if (wanted !== font) ctx.font = font = wanted;
-      const half = ctx.measureText(name).width / 2 + gap;
-      const box = [px - half, py - size / 2 - gap, px + half, py + size / 2 + gap];
+      const tracking = CONFIG.labelTracking * size;
+      ctx.letterSpacing = `${tracking}px`;
+      const lines = wrapLabel(name.toUpperCase());
+      const lineHeight = size * CONFIG.labelLineHeight;
+      const half = linesWidth(ctx, lines) / 2 + gap;
+      const halfHeight = (size + (lines.length - 1) * lineHeight) / 2 + gap;
+      const box = [px - half, py - halfHeight, px + half, py + halfHeight];
       let overlaps = false;
       for (let k = 0; k < placed.length && !overlaps; k += 4) {
         overlaps = box[0]! < placed[k + 2]! && box[2]! > placed[k]! && box[1]! < placed[k + 3]! && box[3]! > placed[k + 1]!;
       }
       if (overlaps) continue;
       placed.push(...box);
-      ctx.strokeText(name, px, py);
-      ctx.fillText(name, px, py);
+      // Tracking also follows the last letter, so the centre moves by half of it.
+      cities.push({ lines, x: px + tracking / 2, y: py, lineHeight, font, tracking, align: "center" });
     }
+    ctx.letterSpacing = "0px";
 
     // Likely employers, in italics, after the cities so a city keeps its place; they come
     // in by jobs, later than the cities do. Each label sits beside its workplace, not on it:
@@ -632,7 +644,8 @@ export class Renderer {
     const minJobs = CONFIG.employerLabelMinJobs / this.camera.zoom ** CONFIG.employerLabelZoomPower;
     const size = CONFIG.labelSize * CONFIG.employerLabelScale * dpr;
     const offset = CONFIG.employerLabelOffset * dpr;
-    ctx.font = `italic 500 ${size}px ${LABEL_FONT}`;
+    const employerFont = `italic 700 ${size}px ${LABEL_FONT}`;
+    ctx.font = employerFont;
     const dot = 3 * dpr; // half the clear square kept around each workplace
     const shown: [string, number, number, number][] = []; // name, x, y, its square in placed
     for (const [name, qx, qy, jobs] of this.employers) {
@@ -649,22 +662,135 @@ export class Renderer {
       }
       return false;
     };
+    const lineHeight = size * CONFIG.labelLineHeight;
     for (const [name, px, py, own] of shown) {
-      const w = ctx.measureText(name).width;
-      const sides: [number, number][] = [
-        [px + offset + w / 2, py], // right
-        [px - offset - w / 2, py], // left
-        [px, py + offset + size / 2], // below
-        [px, py - offset - size / 2], // above
+      const lines = wrapLabel(name);
+      const w = linesWidth(ctx, lines);
+      const h = size + (lines.length - 1) * lineHeight;
+      // Centre of the text block on each side, and how its lines line up towards the point.
+      const sides: [number, number, CanvasTextAlign][] = [
+        [px + offset + w / 2, py, "left"], // right
+        [px - offset - w / 2, py, "right"], // left
+        [px, py + offset + h / 2, "center"], // below
+        [px, py - offset - h / 2, "center"], // above
       ];
-      for (const [cx, cy] of sides) {
-        const box = [cx - w / 2 - gap, cy - size / 2 - gap, cx + w / 2 + gap, cy + size / 2 + gap];
+      for (const [cx, cy, align] of sides) {
+        const box = [cx - w / 2 - gap, cy - h / 2 - gap, cx + w / 2 + gap, cy + h / 2 + gap];
         if (overlapsPlaced(box, own)) continue;
         placed.push(...box);
-        ctx.strokeText(name, cx, cy);
-        ctx.fillText(name, cx, cy);
+        const x = align === "left" ? cx - w / 2 : align === "right" ? cx + w / 2 : cx;
+        employers.push({ lines, x, y: cy, lineHeight, font: employerFont, tracking: 0, align });
         break;
       }
     }
+
+    this.paintLabels(ctx, cities, CONFIG.labelColor, CONFIG.labelHalo, CONFIG.labelHaloWidth * dpr);
+    this.paintLabels(ctx, employers, CONFIG.employerLabelColor, CONFIG.employerLabelHalo, CONFIG.employerLabelHaloWidth * dpr);
+    ctx.textAlign = "center";
   }
+
+  /**
+   * Paints labels of one style. The halos go on a layer of their own in the halo's colour at
+   * full strength, and that layer is laid down once at the halo's opacity: stroking a see-through
+   * halo letter by letter would darken it wherever neighbouring letters' halos overlap.
+   */
+  private paintLabels(ctx: CanvasRenderingContext2D, labels: LabelDraw[], fill: string, halo: string, haloWidth: number) {
+    if (!labels.length) return;
+    if (haloWidth > 0) {
+      const [solid, alpha] = splitAlpha(halo);
+      const layer = (this.haloLayer ??= document.createElement("canvas"));
+      if (layer.width !== ctx.canvas.width || layer.height !== ctx.canvas.height) {
+        layer.width = ctx.canvas.width;
+        layer.height = ctx.canvas.height;
+      }
+      const hctx = layer.getContext("2d")!;
+      hctx.clearRect(0, 0, layer.width, layer.height);
+      hctx.textBaseline = "middle";
+      hctx.lineJoin = "round";
+      hctx.lineWidth = haloWidth;
+      hctx.strokeStyle = solid;
+      hctx.fillStyle = solid;
+      for (const label of labels) {
+        hctx.font = label.font;
+        hctx.letterSpacing = `${label.tracking}px`;
+        hctx.textAlign = label.align;
+        eachLine(label, (line, x, y) => {
+          hctx.strokeText(line, x, y);
+          hctx.fillText(line, x, y);
+        });
+      }
+      ctx.globalAlpha = alpha;
+      ctx.drawImage(layer, 0, 0);
+      ctx.globalAlpha = 1;
+    }
+    ctx.fillStyle = fill;
+    for (const label of labels) {
+      ctx.font = label.font;
+      ctx.letterSpacing = `${label.tracking}px`;
+      ctx.textAlign = label.align;
+      eachLine(label, (line, x, y) => ctx.fillText(line, x, y));
+    }
+    ctx.letterSpacing = "0px";
+  }
+}
+
+/** A label's lines: words joined while a line stays within CONFIG.labelWrapChars characters. */
+const wrapped = new Map<string, string[]>();
+function wrapLabel(name: string): string[] {
+  const key = `${CONFIG.labelWrapChars}|${name}`;
+  let lines = wrapped.get(key);
+  if (!lines) {
+    lines = [];
+    let line = "";
+    for (const word of name.split(" ")) {
+      if (line && line.length + 1 + word.length > CONFIG.labelWrapChars) {
+        lines.push(line);
+        line = word;
+      } else {
+        line = line ? `${line} ${word}` : word;
+      }
+    }
+    lines.push(line);
+    wrapped.set(key, lines);
+  }
+  return lines;
+}
+
+/** The width of a label's widest line, in the context's current font. */
+function linesWidth(ctx: CanvasRenderingContext2D, lines: string[]): number {
+  let width = 0;
+  for (const line of lines) width = Math.max(width, ctx.measureText(line).width);
+  return width;
+}
+
+/** A placed label, ready to paint: its lines, anchor (centred vertically), font and alignment. */
+interface LabelDraw {
+  lines: string[];
+  x: number;
+  y: number;
+  lineHeight: number;
+  font: string;
+  tracking: number; // letter spacing, device px
+  align: CanvasTextAlign;
+}
+
+/** Calls draw for each line of a label, at its position. */
+function eachLine(label: LabelDraw, draw: (line: string, x: number, y: number) => void) {
+  const top = label.y - ((label.lines.length - 1) * label.lineHeight) / 2;
+  for (let k = 0; k < label.lines.length; k++) draw(label.lines[k]!, label.x, top + k * label.lineHeight);
+}
+
+/** A CSS colour as the same colour fully opaque, and its opacity. */
+const colorParts = new Map<string, [string, number]>();
+function splitAlpha(color: string): [string, number] {
+  let parts = colorParts.get(color);
+  if (!parts) {
+    const probe = document.createElement("canvas").getContext("2d")!;
+    probe.fillStyle = color;
+    const normal = String(probe.fillStyle); // "#rrggbb" when opaque, else "rgba(r, g, b, a)"
+    const match = normal.match(/^rgba\((\d+), (\d+), (\d+), ([\d.]+)\)$/);
+    parts = match ? [`rgb(${match[1]}, ${match[2]}, ${match[3]})`, Number(match[4])] : [normal, 1];
+    colorParts.set(color, parts);
+  }
+  return parts;
 }
