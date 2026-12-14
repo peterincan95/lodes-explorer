@@ -32,12 +32,22 @@ The map has two views, switched by the toggle at the top left: the lines, or the
 
 Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Out-of-state homes (the aux file) are left out for now. Same-block pairs have no line, but count towards the points.
 
+### Employer labels (Washington so far)
+
+Italic labels name the likely employer at the biggest workplaces. They are educated guesses, not data: LODES doesn't name employers.
+
+1. `python -P -u scripts/employer_sites.py wa` groups blocks with 2,000+ jobs into sites (blocks within 300 m sharing a top sector) and profiles each from the WAC tables: sector mix, public share, share at 500+ employee firms, pay. It writes `analysis/wa_employer_sites.csv`.
+2. The guesses (one or two employers per site, with a confidence of high, medium, low or mixed, and the reasoning) are in `analysis/wa_employer_guesses.csv`, with a readable list in `wa_employer_guesses.md`. They were made from each site's profile and location only.
+3. `python -P scripts/employer_labels.py wa` adds the high and medium confidence guesses to `meta.json` as `employers`. Run it again after `prep_data.py`, which rewrites `meta.json`.
+
+The labels are drawn after the city labels, which keep their place where they overlap, and come in by jobs as you zoom (`employerLabelMinJobs`, `employerLabelZoomPower`). Military bases aren't in LODES, so none appear.
+
 Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 
 The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
 
 ```powershell
-.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-13
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-14
 ```
 
 ## App

@@ -76,6 +76,10 @@ export const CONFIG = {
   labelHaloWidth: 3, // CSS px
   labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger, bolder type
   labelGap: 6, // CSS px kept clear around each label
+  // Likely employers at the biggest workplaces (where a state has guesses), in italics
+  employerLabelMinJobs: 500000, // at the home view, workplaces with fewer jobs get no label
+  employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
+  employerLabelScale: 0.95, // size, relative to a town's label
 
   // View
   background: "#000000",

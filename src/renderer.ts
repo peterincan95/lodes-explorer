@@ -9,7 +9,7 @@
  */
 import type { Camera } from "./camera";
 import { CONFIG } from "./config.js";
-import { NO_GROUP, type Lines, type Meta, type Points, type Sectors } from "./data";
+import { NO_GROUP, type Employer, type Lines, type Meta, type Points, type Sectors } from "./data";
 import { GROUPS } from "./sectors";
 import { createPass, type Pass } from "./gl";
 
@@ -195,6 +195,8 @@ export class Renderer {
   symbology: Symbology = "people";
   /** City and town labels, switched by the Labels button. */
   showLabels = CONFIG.showLabels;
+  /** Likely employers of the biggest workplaces, labelled with the cities: name, x, y, jobs. */
+  employers: Employer[] = [];
   onStats?: (stats: FrameStats) => void;
 
   private gl: WebGL2RenderingContext;
@@ -247,6 +249,7 @@ export class Renderer {
   }
 
   setMeta(meta: Meta) {
+    this.employers = meta.employers ?? [];
     this.meta = meta;
     const { x0, y0, x1, y1, span } = meta.extent;
     this.toShare = [span / (x1 - x0), span / (y1 - y0)];
@@ -610,6 +613,27 @@ export class Renderer {
       const size = CONFIG.labelSize * [1, 1.15, 1.35][tier]! * dpr;
       const wanted = `${[500, 600, 700][tier]} ${size}px ${LABEL_FONT}`;
       if (wanted !== font) ctx.font = font = wanted;
+      const half = ctx.measureText(name).width / 2 + gap;
+      const box = [px - half, py - size / 2 - gap, px + half, py + size / 2 + gap];
+      let overlaps = false;
+      for (let k = 0; k < placed.length && !overlaps; k += 4) {
+        overlaps = box[0]! < placed[k + 2]! && box[2]! > placed[k]! && box[1]! < placed[k + 3]! && box[3]! > placed[k + 1]!;
+      }
+      if (overlaps) continue;
+      placed.push(...box);
+      ctx.strokeText(name, px, py);
+      ctx.fillText(name, px, py);
+    }
+
+    // Likely employers, in italics, after the cities so a city keeps its place; they come
+    // in by jobs, later than the cities do.
+    const minJobs = CONFIG.employerLabelMinJobs / this.camera.zoom ** CONFIG.employerLabelZoomPower;
+    const size = CONFIG.labelSize * CONFIG.employerLabelScale * dpr;
+    ctx.font = `italic 500 ${size}px ${LABEL_FONT}`;
+    for (const [name, qx, qy, jobs] of this.employers) {
+      if (jobs < minJobs) break;
+      const [px, py] = toScreen(qx, qy);
+      if (px < -200 || px > width + 200 || py < -50 || py > height + 50) continue;
       const half = ctx.measureText(name).width / 2 + gap;
       const box = [px - half, py - size / 2 - gap, px + half, py + size / 2 + gap];
       let overlaps = false;
