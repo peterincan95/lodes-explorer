@@ -32,15 +32,16 @@ The map has two views, switched by the toggle at the top left: the lines, or the
 
 Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Out-of-state homes (the aux file) are left out for now. Same-block pairs have no line, but count towards the points.
 
-### Employer labels (Washington so far)
+### Employer labels (all four states)
 
 Italic labels name the likely employer at the biggest workplaces. They are educated guesses, not data: LODES doesn't name employers.
 
-1. `python -P -u scripts/employer_sites.py wa` groups blocks with 2,000+ jobs into sites (blocks within 300 m sharing a top sector) and profiles each from the WAC tables: sector mix, public share, share at 500+ employee firms, pay. It writes `analysis/wa_employer_sites.csv`.
-2. The guesses (one or two employers per site, with a confidence of high, medium, low or mixed, and the reasoning) are in `analysis/wa_employer_guesses.csv`, with a readable list in `wa_employer_guesses.md`. They were made from each site's profile and location only.
-3. `python -P scripts/employer_labels.py wa` adds the high and medium confidence guesses to `meta.json` as `employers`. Run it again after `prep_data.py`, which rewrites `meta.json`.
+1. `python -P -u scripts/employer_sites.py <state>` groups blocks with 2,000+ jobs into sites (blocks within 300 m sharing a top sector) and profiles each from the WAC tables: sector mix, public share, share at 500+ employee firms, pay. It writes `analysis/<state>_employer_sites.csv`.
+2. The guesses go in `analysis/guesses/<state>.txt`, one line per site in rank order: `rank|guess 1|guess 2|confidence|note`, with confidence high, medium, low or mixed (no single employer). They were made from each site's profile and location only.
+3. `python -P scripts/employer_guesses.py <state>` joins them to the profiles: `analysis/<state>_employer_guesses.csv`, and a readable list in `<state>_employer_guesses.md`. (Washington's guesses predate this step and live only in its CSV.)
+4. `python -P scripts/employer_labels.py <state>` adds the high and medium confidence guesses to `meta.json` as `employers`. Run it again after `prep_data.py`, which rewrites `meta.json`.
 
-The labels are drawn after the city labels, which keep their place where they overlap, and come in by jobs as you zoom (`employerLabelMinJobs`, `employerLabelZoomPower`). Military bases aren't in LODES, so none appear.
+The labels are drawn after the city labels, which keep their place where they overlap, and come in by jobs as you zoom (`employerLabelMinJobs`, `employerLabelZoomPower`). Each label sits beside its workplace, on the first free side of right, left, below and above. Military bases aren't in LODES, so none appear. Some sites are payroll, staffing or home care offices that report workers who work elsewhere; those are kept low confidence and unlabelled, except the two Burbank film payroll companies.
 
 Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 

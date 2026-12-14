@@ -1,7 +1,7 @@
 # LODES Explorer
 
 - Branches: `dev` is the default branch and `main` will be production (GitHub Pages). Never commit straight to `main`. Commit, push and open PRs only when asked. Repo: peterincan95/lodes-explorer (public).
-- Follow the release flow in `../nyc-311-calls/docs/building-a-311-app.md` (section 1). Live at https://peterincan95.github.io/lodes-explorer/; data in R2 bucket `lodes-explorer-data` at https://lodes-explorer-data.peteratwoodmaps.com/2026-12-14/ (upload with `scripts/upload_data.ps1`; new data goes in a new version folder, then update `VITE_DATA_URL` in the workflow).
+- Follow the release flow in `../nyc-311-calls/docs/building-a-311-app.md` (section 1). Live at https://peterincan95.github.io/lodes-explorer/; data in R2 bucket `lodes-explorer-data` at https://lodes-explorer-data.peteratwoodmaps.com/2026-12-14b/ (upload with `scripts/upload_data.ps1`; new data goes in a new version folder, then update `VITE_DATA_URL` in the workflow).
 - Never commit `Data/` (raw LODES files and downloads) or `public/data/` (built data, ~100 MB a state; it lives in R2).
 - Copy lives in `src/strings.js` (Claude wrote the first draft at Peter's request; he edits it); the map's look in `src/config.js`, read at draw time so the dev editor can change it live.
 - Peter expects Claude to download new states' data itself: `npm run prep -- <state>` fetches the OD and WAC files, crosswalk, outline, TIGER places and population estimates. Add the state's projection to `STATES` in `scripts/prep_data.py` first, then the state to `CONFIG.states` and its name to `COPY.states`.

@@ -1,0 +1,90 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,11609,Charleston,32.78491,-79.94824,MUSC (Medical University of South Carolina),,high,"medical district, Charleston",Health care 96%; Admin/support 3%; Food/lodging 1%,0.72,0.88,0.7,450190006001011 450190006001021
+2,9845,Woodfield,34.06796,-80.92089,BlueCross BlueShield of South Carolina,,high,Columbia headquarters campus,Finance 100%; Professional services 0%; Admin/support 0%,0.0,0.99,0.72,450790113043000
+3,9829,Columbia,33.99322,-81.04194,University of South Carolina,,high,Columbia campus,Education 97%; Finance 2%; Wholesale 0%,0.96,0.37,0.74,450790029001017
+4,9529,"Greer CCD (Spartanburg, SC)",34.89601,-82.17917,BMW (Plant Spartanburg),,high,Greer,Manufacturing 94%; Admin/support 3%; Wholesale 2%,0.0,0.99,0.94,450830232022084
+5,8834,North Charleston,32.87406,-80.02956,Boeing South Carolina,,high,787 plant by Charleston airport,Manufacturing 92%; Admin/support 2%; Food/lodging 1%,0.0,0.97,0.93,450190031111019
+6,8757,Greenville,34.81943,-82.41075,Prisma Health Greenville Memorial,,high,,Health care 94%; Food/lodging 3%; Admin/support 2%,0.63,0.97,0.64,450450021032003
+7,8129,"West Columbia-Cayce CCD (Lexington, SC)",34.00702,-81.11241,Lexington Medical Center,,high,West Columbia,Health care 100%; Finance 0%; Admin/support 0%,0.43,0.98,0.72,450630205063019
+8,7178,"Jackson CCD (Aiken, SC)",33.28799,-81.72856,Savannah River Site,,high,DOE site; contractors' admin and support jobs,Admin/support 100%; Professional services 0%; Real estate 0%,0.0,0.98,0.95,450039801001071
+9,7138,Clemson,34.6947,-82.84143,Clemson University,,high,,Education 100%; Professional services 0%; Public administration 0%,0.99,0.57,0.81,450770112041042
+10,7118,Conway,33.87511,-79.10352,Horry County Schools,Coastal Carolina University,medium,Conway,Education 83%; Admin/support 17%; Public administration 0%,0.81,0.94,0.6,450510707012035
+11,6358,Florence,34.19719,-79.75935,McLeod Regional Medical Center,,medium,Florence,Health care 78%; Management of companies 19%; Food/lodging 2%,0.73,0.96,0.54,450410007002008
+12,5323,Cayce,33.9505,-81.03981,Lexington School District Two,Midlands Technical College,low,Cayce,Education 91%; Utilities 9%; Other services 0%,0.9,0.95,0.72,450630201002023
+13,5240,Columbia,34.00771,-81.02173,State of South Carolina,,medium,Columbia,Public administration 99%; Health care 0%; Admin/support 0%,0.99,0.18,0.76,450790031001021 450790031001037
+14,5177,Charleston,32.79494,-80.03045,Charleston County School District,,low,West Ashley,Education 99%; Professional services 0%; Admin/support 0%,0.97,0.57,0.62,450190027011056
+15,4986,North Charleston,32.84378,-80.01529,Charleston County,,medium,North Charleston county offices,Public administration 60%; Education 19%; Manufacturing 5%,0.81,0.62,0.77,450190039002040
+16,4862,"Greenville CCD (Greenville, SC)",34.83043,-82.28217,Mixed (many employers),,mixed,Greenville east side,Manufacturing 49%; Retail 15%; Admin/support 15%,0.0,0.88,0.69,450450028191009
+17,4790,Forest Acres,34.05202,-80.95045,Richland School District One,,low,Forest Acres,Education 99%; Food/lodging 1%; Admin/support 0%,0.98,0.84,0.7,450790113061026
+18,4770,Columbia,34.02789,-81.03261,Prisma Health Richland Hospital,,high,Columbia,Health care 92%; Food/lodging 4%; Admin/support 3%,0.0,0.98,0.64,450790005002034
+19,4714,Columbia,34.00068,-81.03381,State of South Carolina,,high,Capitol complex,Public administration 64%; Professional services 13%; Finance 6%,0.64,0.48,0.75,450790031002038 450790031002044
+20,4420,North Charleston,32.84419,-80.02607,Mixed (many employers),,mixed,North Charleston,Admin/support 20%; Finance 17%; Manufacturing 15%,0.0,0.77,0.7,450190039003011
+21,4282,"Aiken CCD (Aiken, SC)",33.49949,-81.71275,Aiken County Public Schools,,low,,Education 73%; Admin/support 27%; Mining 1%,0.72,0.93,0.46,450030212052005
+22,4234,"West Columbia-Cayce CCD (Lexington, SC)",33.92221,-81.05795,Amazon (fulfilment centre),,medium,West Columbia,Transport/warehousing 99%; Admin/support 1%,0.0,0.99,0.34,450630206052016
+23,4219,Columbia,34.05899,-81.1021,SC Department of Corrections,,medium,Broad River Road,Public administration 100%; Admin/support 0%; Professional services 0%,1.0,0.71,0.87,450790104081007
+24,4178,North Charleston,32.97694,-80.07331,Trident Medical Center,,medium,North Charleston,Health care 83%; Wholesale 13%; Food/lodging 2%,0.05,0.94,0.68,450190031153008
+25,4000,Greenville,34.86826,-82.35103,Staffing agency (unidentified),,low,Greenville,Admin/support 84%; Retail 6%; Food/lodging 5%,0.0,0.89,0.55,450450018091011
+26,3869,Burton,32.40603,-80.71842,Beaufort County School District,,medium,Burton,Education 90%; Admin/support 10%; Finance 0%,0.89,0.94,0.82,450130005033020
+27,3863,"Jackson CCD (Aiken, SC)",33.29151,-81.64557,Savannah River Site (construction contractor),,medium,,Construction 100%; Mining 0%,0.0,0.97,0.95,450039801001063
+28,3746,"Greenville CCD (Greenville, SC)",34.85648,-82.24726,Mixed (many employers),,mixed,Greenville east side,Wholesale 30%; Manufacturing 18%; Information 15%,0.0,0.74,0.76,450450028202007
+29,3555,Charleston,32.78254,-79.95252,Ralph H. Johnson VA Medical Center,,medium,Charleston,Health care 92%; Food/lodging 4%; Admin/support 3%,0.91,0.77,0.9,450190006001026
+30,3546,"Pontiac CCD (Richland, SC)",34.09965,-80.92511,Mixed (many employers),,mixed,northeast Columbia,Admin/support 25%; Professional services 15%; Wholesale 11%,0.0,0.7,0.52,450790114113001
+31,3448,Fort Mill town,35.00838,-80.94096,Fort Mill School District,,medium,,Education 97%; Admin/support 1%; Finance 1%,0.95,0.7,0.67,450910611013018
+32,3235,"Fort Mill CCD (York, SC)",35.08001,-80.94179,Mixed (many employers),,mixed,Fort Mill warehouses,Transport/warehousing 71%; Admin/support 13%; Food/lodging 5%,0.0,0.89,0.34,450910610061012
+33,3198,Conway,33.83108,-79.04884,Horry County,,high,Conway,Public administration 100%; Professional services 0%; Admin/support 0%,1.0,0.2,0.72,450510703002057
+34,3190,Greenville,34.8233,-82.31201,,,low,Greenville finance,Finance 98%; Food/lodging 2%,0.0,0.97,0.84,450450028112000
+35,3161,Columbia,34.00437,-81.03582,Mixed (many employers),,mixed,downtown Columbia,Admin/support 49%; Professional services 23%; Finance 17%,0.09,0.79,0.55,450790031002028
+36,3129,Myrtle Beach,33.75731,-78.81976,Grand Strand Medical Center,,medium,Myrtle Beach,Health care 93%; Admin/support 4%; Food/lodging 2%,0.0,0.78,0.63,450510503031045
+37,3071,"Greenville CCD (Greenville, SC)",34.85154,-82.24161,Mixed (many employers),,mixed,Greenville east side,Wholesale 41%; Manufacturing 29%; Admin/support 7%,0.0,0.77,0.83,450450028202018
+38,3040,Columbia,33.97614,-80.95903,Dorn VA Medical Center,,high,Columbia,Health care 99%; Admin/support 1%; Professional services 0%,0.97,0.37,0.94,450790116043006
+39,3034,"Greenville CCD (Greenville, SC)",34.85977,-82.25849,Michelin North America,,medium,Greenville headquarters,Management of companies 90%; Food/lodging 4%; Admin/support 3%,0.0,0.92,0.88,450450028181008
+40,2991,"Cross CCD (Berkeley, SC)",33.13502,-80.25235,Volvo Cars (Ridgeville plant),,medium,,Manufacturing 98%; Professional services 1%; Retail 1%,0.0,0.99,0.82,450150201022043
+41,2981,Greenwood,34.1742,-82.15546,Self Regional Healthcare,,high,Greenwood,Health care 96%; Other services 3%; Food/lodging 1%,0.89,0.94,0.59,450479704013058
+42,2943,"Anderson CCD (Anderson, SC)",34.47465,-82.69547,,,low,Anderson manufacturing,Manufacturing 98%; Transport/warehousing 1%; Food/lodging 1%,0.0,1.0,0.86,450070120022031
+43,2904,Charleston,32.90394,-79.90285,Mixed (many employers),,mixed,Daniel Island,Professional services 39%; Transport/warehousing 38%; Construction 8%,0.0,0.8,0.79,450150204041026
+44,2883,Charleston,32.78722,-79.93088,City of Charleston,,medium,,Public administration 94%; Arts/recreation 4%; Health care 2%,0.96,0.01,0.82,450190051001014
+45,2832,Anderson,34.51162,-82.64654,AnMed Health Medical Center,,high,Anderson,Health care 98%; Real estate 1%; Professional services 1%,0.94,0.55,0.68,450070002002031
+46,2832,Greenville,34.83181,-82.29861,Mixed (many employers),,mixed,Greenville,Retail 27%; Professional services 19%; Admin/support 15%,0.0,0.62,0.52,450450028051043
+47,2793,North Charleston,32.95226,-80.10096,Mercedes-Benz Vans,,medium,Ladson,Manufacturing 60%; Transport/warehousing 23%; Admin/support 5%,0.0,0.75,0.75,450190031073052
+48,2784,"Fairmont Mills CCD (Spartanburg, SC)",34.90222,-82.08214,Mixed (many employers),,mixed,Spartanburg industrial,Manufacturing 52%; Transport/warehousing 29%; Arts/recreation 5%,0.03,0.8,0.77,450830234061001
+49,2782,"Lexington CCD (Lexington, SC)",33.93902,-81.28292,Michelin (Lexington plant),,medium,,Manufacturing 81%; Transport/warehousing 12%; Wholesale 5%,0.0,0.89,0.86,450630210401037
+50,2758,North Charleston,32.90893,-80.06718,Mixed (many employers),,mixed,North Charleston,Construction 30%; Wholesale 17%; Manufacturing 15%,0.0,0.4,0.71,450190031082000
+51,2750,Florence,34.1927,-79.76897,Florence School District One,,medium,,Education 98%; Food/lodging 2%; Retail 0%,0.97,0.18,0.63,450410010001021
+52,2720,St. Andrews,34.04507,-81.10927,Mixed (many employers),,mixed,St. Andrews,Admin/support 51%; Finance 21%; Health care 8%,0.0,0.89,0.5,450790104112000
+53,2698,"Van Wyck CCD (Lancaster, SC)",35.00376,-80.84843,Red Ventures,,low,Indian Land,Professional services 42%; Retail 25%; Food/lodging 12%,0.0,0.66,0.63,450570112061001
+54,2696,Spartanburg,34.93526,-81.9873,,,low,Spartanburg education,Education 73%; Food/lodging 13%; Retail 12%,0.73,0.78,0.5,450830206021005
+55,2647,Mount Pleasant town,32.8509,-79.88451,Mixed (many employers),,mixed,Mount Pleasant,Public administration 31%; Professional services 20%; Construction 13%,0.31,0.36,0.82,450190046143014
+56,2634,"West Columbia-Cayce CCD (Lexington, SC)",33.95323,-81.11918,,,low,West Columbia information,Information 66%; Health care 28%; Professional services 4%,0.01,0.97,0.71,450639801001000
+57,2632,Columbia,34.03718,-80.9996,State of South Carolina,,low,Columbia,Public administration 97%; Retail 2%; Education 0%,0.97,0.71,0.66,450790111013027
+58,2571,Rock Hill,34.92183,-81.02395,Rock Hill Schools,,low,,Education 87%; Construction 12%; Professional services 1%,0.85,0.93,0.74,450910603001011
+59,2559,Columbia,34.01306,-81.06971,Mixed (many employers),,mixed,Columbia,Admin/support 69%; Health care 24%; Professional services 5%,0.0,0.72,0.36,450790104032061
+60,2545,"Piedmont CCD (Greenville, SC)",34.7276,-82.37088,,,low,Piedmont manufacturing,Manufacturing 60%; Professional services 35%; Transport/warehousing 4%,0.0,0.96,0.9,450450033031000
+61,2522,Greenville,34.82422,-82.30346,Haywood Mall retailers,,mixed,,Retail 47%; Food/lodging 32%; Professional services 7%,0.0,0.74,0.25,450450028112003
+62,2488,Mauldin,34.80135,-82.27876,,,low,Mauldin information,Information 61%; Wholesale 16%; Transport/warehousing 7%,0.0,0.88,0.8,450450028121023
+63,2449,Florence,34.18981,-79.83276,Mixed (many employers),,mixed,Florence,Public administration 31%; Retail 29%; Health care 27%,0.31,0.83,0.34,450410002012057
+64,2437,Columbia,34.00353,-81.03361,Mixed (many employers),,mixed,downtown Columbia,Professional services 47%; Finance 30%; Admin/support 15%,0.0,0.82,0.74,450790031002032
+65,2425,Rock Hill,34.95674,-81.05082,Piedmont Medical Center,,high,Rock Hill,Health care 91%; Admin/support 6%; Food/lodging 3%,0.0,0.9,0.62,450910609092016
+66,2413,"Jackson CCD (Aiken, SC)",33.337,-81.73644,Savannah River National Laboratory,,medium,,Professional services 71%; Admin/support 29%; Arts/recreation 0%,0.0,0.94,0.95,450039801001051
+67,2401,Columbia,34.01268,-81.02858,Mixed (many employers),,mixed,Columbia,Health care 48%; Professional services 26%; Admin/support 12%,0.0,0.88,0.63,450790031001015
+68,2385,Fort Mill town,35.02291,-80.96415,LPL Financial,,low,Fort Mill,Management of companies 63%; Admin/support 20%; Finance 10%,0.0,0.86,0.87,450910610043002
+69,2384,Columbia,34.04786,-80.92874,,,low,"Columbia public, by Fort Jackson",Public administration 100%; Retail 0%,1.0,1.0,0.69,450799801001070
+70,2350,"West Columbia-Cayce CCD (Lexington, SC)",33.93,-81.08842,UPS (Columbia air hub),,low,by the airport,Transport/warehousing 96%; Manufacturing 2%; Professional services 1%,0.0,0.97,0.55,450630206051017
+71,2314,"Fountain Inn CCD (Greenville, SC)",34.69711,-82.24179,,,low,Fountain Inn manufacturing,Manufacturing 66%; Retail 20%; Admin/support 9%,0.0,0.92,0.75,450450031032002
+72,2305,Conway,33.8712,-79.10646,,,low,Conway education,Education 88%; Manufacturing 12%; Real estate 0%,0.86,0.95,0.72,450510707022002
+73,2301,"Pontiac CCD (Richland, SC)",34.09216,-80.88956,,,low,northeast Columbia health care,Health care 100%; Professional services 0%; Wholesale 0%,0.0,0.99,0.69,450790114134019
+74,2288,Greenville,34.84304,-82.42265,Bon Secours St. Francis,,medium,Greenville,Health care 91%; Admin/support 8%; Real estate 1%,0.0,0.96,0.62,450450021051004
+75,2281,Charleston,32.80896,-80.04163,Roper St. Francis (Bon Secours St. Francis Hospital),,medium,West Ashley,Health care 93%; Food/lodging 3%; Construction 2%,0.0,0.86,0.7,450190026141007
+76,2275,North Charleston,32.91906,-80.02581,Mixed (many employers),,mixed,North Charleston,Admin/support 30%; Retail 18%; Professional services 17%,0.0,0.56,0.56,450190031042038
+77,2258,Greenville,34.85013,-82.33341,Mixed (many employers),,mixed,Greenville retail,Retail 67%; Food/lodging 27%; Health care 2%,0.0,0.79,0.2,450450018081008
+78,2180,Valley Falls,35.01547,-81.95664,,,low,Valley Falls retail,Retail 99%; Food/lodging 1%; Finance 0%,0.0,0.98,0.26,450830218061002
+79,2175,Greenville,34.84339,-82.39492,Greenville County Schools,,medium,,Education 99%; Public administration 1%; Admin/support 0%,0.99,0.6,0.65,450450002002015
+80,2162,Seven Oaks,34.03628,-81.12077,Mixed (many employers),,mixed,Seven Oaks,Admin/support 45%; Finance 33%; Food/lodging 7%,0.01,0.91,0.46,450630205102014
+81,2142,"Simpsonville CCD (Greenville, SC)",34.75126,-82.28006,,,low,Simpsonville manufacturing,Manufacturing 94%; Admin/support 2%; Wholesale 2%,0.0,0.93,0.87,450450030052008
+82,2097,Greenville,34.8449,-82.33777,Mixed (many employers),,mixed,Greenville,Construction 41%; Professional services 40%; Admin/support 12%,0.0,0.9,0.89,450450018081021
+83,2095,"Blythewood CCD (Richland, SC)",34.12647,-80.97941,Mixed (many employers),,mixed,Blythewood,Manufacturing 77%; Admin/support 11%; Retail 11%,0.0,0.9,0.69,450790101051006
+84,2086,Cheraw town,34.68436,-79.88912,,,low,Cheraw manufacturing,Manufacturing 97%; Professional services 2%; Retail 0%,0.0,0.99,0.88,450259506023000
+85,2058,"West Columbia-Cayce CCD (Lexington, SC)",33.91324,-81.0781,Mixed (many employers),,mixed,West Columbia,Wholesale 36%; Transport/warehousing 18%; Construction 15%,0.0,0.88,0.69,450630206052045
+86,2050,Greenville,34.80224,-82.35796,,,low,Greenville manufacturing,Manufacturing 67%; Admin/support 16%; Professional services 7%,0.0,0.63,0.72,450450029011001
+87,2040,Greenville,34.85334,-82.39504,Mixed (many employers),,mixed,Greenville,Admin/support 56%; Professional services 32%; Finance 4%,0.0,0.75,0.75,450450002001001
+88,2029,North Charleston,32.9684,-80.09915,Mixed (many employers),,mixed,North Charleston,Management of companies 38%; Professional services 14%; Transport/warehousing 14%,0.0,0.6,0.72,450190031073031
+89,2005,Charleston,32.91386,-79.90466,Mixed (many employers),,mixed,North Charleston,Transport/warehousing 30%; Wholesale 29%; Manufacturing 10%,0.0,0.43,0.66,450150204041043

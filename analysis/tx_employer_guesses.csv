@@ -1,0 +1,783 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,44827,Dallas,32.81074,-96.83853,UT Southwestern Medical Center,Parkland Hospital,high,Dallas medical district,Health care 55%; Education 44%; Professional services 0%,0.78,0.95,0.84,481130100011009
+2,33509,Houston,29.71016,-95.39919,Houston Methodist Hospital,Memorial Hermann TMC,medium,Texas Medical Center,Health care 95%; Professional services 3%; Real estate 1%,0.01,0.98,0.88,482013131021033
+3,27435,Dallas,32.79695,-96.78634,Dallas ISD,,low,"public education, Dallas",Education 100%; Information 0%; Real estate 0%,0.99,0.52,0.73,481130016021004
+4,26085,Houston,29.75505,-95.3645,Harris County,City of Houston,medium,downtown Houston,Public administration 80%; Construction 7%; Finance 7%,0.91,0.96,0.88,482011000011006
+5,25537,Dallas,32.78669,-96.79771,Mixed (many employers),,mixed,Downtown Dallas,Professional services 61%; Finance 9%; Admin/support 8%,0.0,0.79,0.89,481130017051050 481130017051057 481130017051058 481130021001010 481130021001019 481130021001026
+6,25209,Grapevine,32.89842,-97.03916,American Airlines,,high,DFW Airport hub,Transport/warehousing 95%; Food/lodging 1%; Admin/support 1%,0.0,0.97,0.83,484399800001056
+7,25132,Houston,29.70657,-95.39834,MD Anderson Cancer Center,,high,Texas Medical Center,Health care 98%; Admin/support 2%; Food/lodging 0%,0.91,0.89,0.92,482013131021044 482013131021045
+8,24776,Houston,29.73463,-95.43934,Houston ISD,,low,"public education, Greenway",Education 97%; Retail 2%; Information 0%,0.96,0.82,0.73,482014115061000
+9,24578,Austin,30.28781,-97.73213,University of Texas at Austin,,high,,Education 100%; Professional services 0%; Admin/support 0%,0.99,0.49,0.73,484530004013008
+10,20528,College Station,30.61099,-96.35936,Texas A&M University,,high,College Station,Education 96%; Public administration 4%; Professional services 0%,0.99,0.57,0.49,480410002072009
+11,19842,Leon Valley,29.4881,-98.60435,Northside ISD,,medium,Leon Valley headquarters,Education 98%; Retail 2%; Other services 0%,0.98,0.87,0.61,480291815063004
+12,19412,San Antonio,29.42559,-98.49341,City of San Antonio,Bexar County,medium,downtown,Public administration 81%; Arts/recreation 6%; Admin/support 5%,0.99,0.58,0.79,480291101002024
+13,18971,Houston,29.98821,-95.32847,United Airlines,,medium,Houston IAH hub,Transport/warehousing 80%; Food/lodging 14%; Admin/support 4%,0.0,0.93,0.68,482019801001001
+14,18794,San Antonio,29.53548,-98.57399,USAA,,high,San Antonio headquarters,Finance 97%; Food/lodging 1%; Admin/support 1%,0.0,0.97,0.94,480291813032003
+15,18562,Fort Worth,32.7656,-97.44783,Lockheed Martin Aeronautics,,high,Fort Worth plant,Manufacturing 99%; Professional services 0%; Construction 0%,0.0,0.99,0.98,484391006024000
+16,18317,Lubbock,33.57327,-101.90067,Texas Tech University,,high,Lubbock,Education 90%; Health care 10%; Food/lodging 0%,0.9,0.95,0.56,483030016022011
+17,17374,Galveston,29.31054,-94.77577,UTMB (University of Texas Medical Branch),,high,Galveston,Education 93%; Food/lodging 4%; Admin/support 3%,0.92,0.57,0.77,481677243001006
+18,17264,Houston,29.92058,-95.58424,Cypress-Fairbanks ISD,,medium,,Education 100%; Other services 0%; Arts/recreation 0%,0.99,0.49,0.6,482015517051013
+19,17067,Houston,29.78212,-95.54504,Memorial Hermann Memorial City,,medium,,Health care 93%; Finance 2%; Management of companies 2%,0.01,0.93,0.79,482014308003000
+20,15562,Austin,30.26944,-97.74152,Mixed (many employers),,mixed,Downtown Austin,Professional services 41%; Information 11%; Finance 8%,0.08,0.64,0.75,484530011011015 484530011011018 484530011012037 484530011012044
+21,15477,Round Rock,30.48272,-97.6723,Dell Technologies,,high,Round Rock headquarters,Wholesale 52%; Manufacturing 28%; Retail 6%,0.0,0.93,0.89,484910207091014
+22,15325,Dallas,32.84623,-96.84948,Southwest Airlines (headquarters),,medium,Love Field,Management of companies 61%; Manufacturing 22%; Transport/warehousing 8%,0.0,0.93,0.9,481139801001001
+23,14878,Austin,30.27189,-97.75679,Austin ISD,,low,,Education 99%; Management of companies 1%; Finance 0%,0.97,0.34,0.71,484530012005001
+24,14607,Houston,29.71292,-95.39683,Texas Children's Hospital,,medium,Texas Medical Center,Health care 87%; Food/lodging 5%; Admin/support 3%,0.05,0.94,0.76,482013131021029 482013131021030
+25,14338,Katy,29.78027,-95.83215,Katy ISD,,medium,,Education 100%; Construction 0%; Information 0%,0.99,0.51,0.59,481576731083018
+26,13679,Dallas,32.77674,-96.79491,City of Dallas,,high,City Hall,Public administration 59%; Construction 13%; Arts/recreation 11%,0.98,0.68,0.94,481130204021052
+27,13576,Austin,30.43213,-97.73623,Apple (Austin campus),,medium,north Austin,Management of companies 95%; Admin/support 4%; Information 1%,0.0,0.99,0.91,484530316001006
+28,13501,Fort Worth,32.76013,-97.35996,Fort Worth ISD,,medium,,Education 96%; Retail 2%; Health care 2%,0.95,0.42,0.69,484391020001017
+29,13101,"West Brazos CCD (Brazos, TX)",30.57834,-96.41193,,,low,"Bryan education, food and public",Education 50%; Food/lodging 30%; Public administration 15%,0.66,0.89,0.31,480410002072119
+30,13052,Frisco,33.12865,-96.80105,Frisco ISD,,low,,Education 97%; Retail 1%; Food/lodging 0%,0.63,0.93,0.48,480850304052021
+31,13011,San Antonio,29.5055,-98.57703,University Health (University Hospital),,high,San Antonio medical center,Health care 99%; Food/lodging 0%; Admin/support 0%,0.98,0.64,0.87,480291814021003
+32,12996,Fort Worth,32.73673,-97.34046,Texas Health Harris Methodist Fort Worth,Cook Children's,medium,Fort Worth medical district,Health care 100%; Finance 0%; Food/lodging 0%,0.01,0.99,0.81,484391237003002 484391237003004
+33,12835,Addison town,32.95837,-96.82314,Mixed (many employers),,mixed,Addison,Health care 27%; Professional services 22%; Manufacturing 15%,0.0,0.84,0.86,481130136284011
+34,12801,Richardson,33.00194,-96.70061,State Farm,,medium,Richardson CityLine,Finance 98%; Food/lodging 1%; Admin/support 0%,0.0,0.97,0.91,480850319032004 480850319043002 480850319043006
+35,12715,Houston,29.68698,-95.38699,Michael E. DeBakey VA Medical Center,,high,,Health care 100%; Education 0%; Professional services 0%,0.99,0.42,0.81,482013139012018
+36,12607,Houston,29.71082,-95.39504,Baylor College of Medicine,,high,,Education 94%; Health care 5%; Professional services 0%,0.02,0.99,0.85,482013131021028
+37,12573,Conroe,30.32027,-95.48644,Conroe ISD,,medium,,Education 99%; Finance 0%; Health care 0%,0.98,0.45,0.58,483396936002009
+38,12404,Houston,29.75949,-95.36418,Mixed (many employers),,mixed,Downtown Houston,Professional services 50%; Finance 11%; Transport/warehousing 10%,0.0,0.81,0.9,482019807001063 482019807001065 482019807001070 482019807001074
+39,12356,Temple,31.07844,-97.36482,Baylor Scott & White Medical Center Temple,,high,,Health care 95%; Admin/support 2%; Food/lodging 1%,0.01,0.99,0.77,480270210004002
+40,12190,San Antonio,29.48827,-98.53885,Home care agency (unidentified),,low,"low-paid health care, San Antonio",Health care 78%; Professional services 7%; Admin/support 6%,0.01,0.4,0.21,480291809011009
+41,11496,Dallas,32.93012,-96.81957,Mixed (many employers),,mixed,North Dallas,Management of companies 31%; Professional services 25%; Finance 23%,0.0,0.92,0.69,481130136285030
+42,11448,Dallas,32.78981,-96.78008,Baylor University Medical Center (Baylor Scott & White),,high,Dallas,Health care 91%; Food/lodging 6%; Other services 2%,0.01,0.95,0.77,481130022001004
+43,11103,"Houston CCD (Harris, TX)",29.93453,-95.35308,Aldine ISD,,medium,,Education 99%; Real estate 0%; Wholesale 0%,0.99,0.62,0.65,482012227022022
+44,10993,Austin,30.26719,-97.74176,Mixed (many employers),,mixed,Downtown Austin,Admin/support 46%; Professional services 24%; Finance 11%,0.0,0.78,0.79,484530011011036 484530011032008
+45,10972,Sugar Land,29.59082,-95.6182,Fort Bend ISD,,medium,,Education 98%; Other services 1%; Health care 0%,0.96,0.65,0.63,481576740022023
+46,10922,Austin,30.27851,-97.73825,State of Texas,,high,Capitol complex,Public administration 99%; Health care 0%; Professional services 0%,0.99,0.07,0.94,484530007001035 484530007001036 484530007001041 484530007001064
+47,10852,Houston,29.70112,-95.40538,UTHealth Houston,,high,,Education 100%; Professional services 0%; Real estate 0%,0.99,0.56,0.84,482013144011000
+48,10806,Westlake town,32.98431,-97.18802,Charles Schwab,Fidelity Investments,medium,Westlake,Finance 65%; Professional services 28%; Admin/support 3%,0.0,0.96,0.94,484391139542008
+49,10785,Garland,32.90679,-96.69018,Garland ISD,,medium,,Education 93%; Admin/support 2%; Construction 2%,0.93,0.32,0.64,481130185063000
+50,10780,Huntsville,30.7162,-95.5765,Texas Department of Criminal Justice,,high,Huntsville prisons,Public administration 100%; Real estate 0%; Health care 0%,1.0,0.41,0.83,484717903011004
+51,10606,Addison town,32.94522,-96.82469,Mixed (many employers),,mixed,Addison,Professional services 27%; Admin/support 19%; Finance 11%,0.0,0.74,0.77,481130136285010
+52,10374,Arlington,32.71034,-97.12782,UT Arlington,,high,,Education 100%; Finance 0%; Admin/support 0%,0.99,0.53,0.67,484391227022012
+53,10285,Denton,33.21417,-97.14954,University of North Texas,,high,,Education 100%; Admin/support 0%; Information 0%,0.99,0.52,0.34,481210210002004
+54,10252,"Northwest Harris CCD (Harris, TX)",30.10145,-95.45166,ExxonMobil (Spring campus),,high,,Mining 65%; Professional services 24%; Transport/warehousing 5%,0.0,0.96,0.98,482015552004003
+55,10193,San Antonio,29.5209,-98.45477,North East ISD,,medium,San Antonio,Education 89%; Health care 6%; Admin/support 3%,0.88,0.72,0.59,480291210005013
+56,9992,"Northwest Harris CCD (Harris, TX)",30.05245,-95.53785,Klein ISD,,medium,,Education 99%; Professional services 1%; Admin/support 0%,0.98,0.34,0.61,482015549051015
+57,9908,San Antonio,29.26038,-98.53734,Toyota Motor Manufacturing Texas,,high,San Antonio,Manufacturing 85%; Transport/warehousing 5%; Admin/support 4%,0.0,0.93,0.85,480291520001052
+58,9836,"El Paso East CCD (El Paso, TX)",31.68732,-106.2582,Socorro ISD,,low,east El Paso,Education 73%; Transport/warehousing 26%; Retail 1%,0.72,0.98,0.5,481410103624014
+59,9451,Irving,32.90006,-96.94909,,,low,"Las Colinas finance, high pay",Finance 94%; Professional services 5%; Construction 0%,0.0,0.98,0.97,481130141431032
+60,9438,San Antonio,29.41776,-98.48708,San Antonio ISD,,medium,,Education 100%; Food/lodging 0%; Information 0%,0.99,0.35,0.59,480291103001000
+61,9428,Dallas,32.93188,-96.7479,Texas Instruments,,medium,Dallas headquarters,Manufacturing 100%; Construction 0%; Health care 0%,0.0,0.99,0.98,481130190405005
+62,9391,Plano,33.01772,-96.74992,Plano ISD,,medium,,Education 97%; Health care 3%; Food/lodging 0%,0.95,0.84,0.64,480850318073008
+63,9267,Austin,30.3051,-97.74631,Ascension Seton Medical Center,,medium,Austin,Health care 96%; Admin/support 4%; Other services 0%,0.01,0.98,0.85,484530002043025
+64,9084,San Antonio,29.50832,-98.57191,Methodist Hospital (San Antonio),,medium,,Health care 96%; Admin/support 2%; Food/lodging 1%,0.01,0.95,0.64,480291814021004
+65,9076,Austin,30.26462,-97.74368,Mixed (many employers),,mixed,Downtown Austin,Professional services 48%; Information 18%; Real estate 8%,0.0,0.8,0.91,484530011022010 484530011032019 484530011032026
+66,8991,Richardson,32.98854,-96.7485,UT Dallas,,high,Richardson,Education 100%; Construction 0%; Admin/support 0%,0.99,0.41,0.45,480850318131024
+67,8967,El Paso,31.79356,-106.40092,El Paso Community College,,low,,Education 98%; Admin/support 1%; Health care 0%,0.97,0.31,0.56,481410034024047
+68,8966,Houston,29.73284,-95.43188,Occidental Petroleum,,low,Greenway Plaza,Mining 29%; Professional services 20%; Utilities 20%,0.0,0.81,0.85,482014115042005
+69,8843,San Antonio,29.51094,-98.57715,UT Health San Antonio,,high,,Education 95%; Food/lodging 2%; Management of companies 2%,0.94,0.72,0.75,480291814021002
+70,8840,Leander,30.57375,-97.85261,Leander ISD,,medium,,Education 90%; Retail 8%; Food/lodging 1%,0.89,0.75,0.61,484910203322001
+71,8773,Plano,33.06811,-96.8316,,,low,"Legacy, Plano professional services",Professional services 94%; Admin/support 1%; Finance 1%,0.0,0.88,0.94,480850316703021
+72,8750,Houston,29.75588,-95.3677,Harris County,,low,downtown Houston,Public administration 100%; Professional services 0%; Health care 0%,1.0,0.33,0.93,482019807001093
+73,8512,Houston,29.73922,-95.46365,Galleria retailers,,mixed,Houston,Retail 33%; Food/lodging 16%; Professional services 12%,0.0,0.7,0.61,482014319021002
+74,8490,Pasadena,29.67787,-95.19008,Pasadena ISD,,medium,,Education 100%,0.99,0.57,0.57,482013238011012
+75,8411,Houston,29.75536,-95.37177,Chevron,,medium,downtown Houston,Mining 87%; Food/lodging 6%; Transport/warehousing 3%,0.0,0.99,0.95,482011000011030 482011000011037
+76,8322,Humble,30.01249,-95.26294,Humble ISD,,medium,,Education 86%; Retail 6%; Food/lodging 5%,0.85,0.81,0.6,482012507012020
+77,8316,El Paso,31.76149,-106.35673,Ysleta ISD,,medium,,Education 98%; Retail 2%; Food/lodging 1%,0.97,0.7,0.55,481410043172005
+78,8304,Flower Mound town,33.04495,-97.05655,Lewisville ISD,,medium,Flower Mound,Education 96%; Admin/support 4%,0.95,0.9,0.71,481210217221000
+79,8252,Arlington,32.76258,-97.0713,Staffing agency (unidentified),,low,Arlington entertainment district,Admin/support 91%; Finance 3%; Professional services 2%,0.01,0.94,0.37,484391131092010
+80,8223,Dallas,32.84198,-96.84833,Southwest Airlines,,high,Love Field operations,Transport/warehousing 97%; Retail 2%; Food/lodging 1%,0.0,0.99,0.92,481139801001011
+81,8196,Plano,33.08671,-96.83048,Capital One,,low,Plano finance,Finance 97%; Food/lodging 1%; Information 0%,0.0,0.99,0.94,480850316701002
+82,8194,Houston,29.78255,-95.53368,Mixed (many employers),,mixed,Houston,Admin/support 22%; Finance 16%; Mining 12%,0.0,0.74,0.64,482014307004003
+83,8152,Round Rock,30.50953,-97.69776,Round Rock ISD,,medium,,Education 98%; Professional services 1%; Health care 1%,0.96,0.64,0.66,484910205034000
+84,8011,Fort Worth,32.82066,-97.05394,,,low,east Fort Worth retail,Retail 98%; Admin/support 1%; Professional services 0%,0.0,0.99,0.37,484391065184004
+85,7896,Dallas,32.91206,-96.87731,,,low,North Dallas professional services,Professional services 91%; Admin/support 6%; Finance 1%,0.0,0.85,0.91,481130096051017
+86,7833,Irving,32.87104,-96.94355,Mixed (many employers),,mixed,Las Colinas,Professional services 24%; Admin/support 19%; Finance 18%,0.0,0.76,0.81,481130142071009
+87,7811,Houston,29.7109,-95.59989,Alief ISD,,medium,,Education 100%; Other services 0%; Finance 0%,0.99,0.71,0.63,482014525012008
+88,7773,Houston,29.79896,-95.44901,,,low,northwest Houston manufacturing,Manufacturing 99%; Food/lodging 1%; Retail 0%,0.0,0.99,0.68,482015110012002
+89,7725,Houston,29.73004,-95.43185,Mixed (many employers),,mixed,Greenway,Education 41%; Admin/support 20%; Construction 12%,0.02,0.9,0.63,482014115042003
+90,7653,El Paso,31.80533,-106.36884,Mixed (many employers),,mixed,El Paso airport,Transport/warehousing 56%; Wholesale 16%; Manufacturing 12%,0.12,0.72,0.65,481419800001005
+91,7608,Houston,29.7595,-95.36738,CenterPoint Energy,,low,downtown Houston utilities,Utilities 36%; Mining 15%; Public administration 12%,0.45,0.92,0.92,482019807001078 482019807001079
+92,7543,Houston,29.72109,-95.34062,University of Houston,,high,,Education 98%; Food/lodging 1%; Retail 1%,0.97,0.86,0.47,482019804001000
+93,7460,Fort Worth,32.82211,-97.04911,American Airlines (headquarters),,medium,"Skyview, Fort Worth",Finance 50%; Transport/warehousing 38%; Wholesale 4%,0.0,0.96,0.75,484391065186030
+94,7459,League City,29.51662,-95.08049,Clear Creek ISD,,medium,League City,Education 97%; Food/lodging 3%; Retail 0%,0.96,0.18,0.58,481677213012000
+95,7413,Houston,29.71877,-95.32965,Texas Southern University,,medium,,Education 94%; Wholesale 5%; Retail 0%,0.94,0.17,0.65,482013119002011
+96,7366,The Woodlands,30.20177,-95.5129,Conroe ISD,,low,The Woodlands,Education 99%; Real estate 1%; Professional services 0%,0.99,0.53,0.43,483396909001011
+97,7306,Austin,30.27002,-97.7388,State of Texas,,medium,Austin,Public administration 98%; Professional services 2%; Admin/support 0%,0.98,0.91,0.9,484530011011010
+98,7270,Rosenberg,29.55902,-95.78594,Lamar CISD,,medium,Rosenberg,Education 98%; Health care 1%; Finance 0%,0.97,0.25,0.61,481576750001007
+99,7268,Houston,29.73309,-95.43101,Mixed (many employers),,mixed,Greenway,Professional services 24%; Finance 23%; Management of companies 20%,0.0,0.78,0.87,482014115041010
+100,7184,Dallas,32.90976,-96.77029,Medical City Dallas,,high,,Health care 96%; Professional services 2%; Real estate 1%,0.0,0.87,0.71,481130132023002
+101,6993,Grapevine,32.90382,-97.04156,Mixed (many employers),,mixed,DFW Airport,Transport/warehousing 76%; Food/lodging 14%; Admin/support 3%,0.0,0.89,0.54,484399800001072
+102,6982,Brownsville,25.93845,-97.49586,Brownsville ISD,,medium,,Education 90%; Retail 4%; Health care 1%,0.89,0.54,0.48,480610130023003
+103,6979,Richardson,32.98839,-96.70683,State Farm,,low,Richardson finance,Finance 100%; Admin/support 0%; Professional services 0%,0.0,0.99,0.95,480850318162012
+104,6924,Houston,29.70565,-95.38845,MD Anderson Cancer Center,,medium,Texas Medical Center,Health care 99%; Admin/support 1%; Other services 1%,0.96,0.19,0.94,482013140012001
+105,6910,Fort Worth,32.72714,-97.32759,JPS Health Network,,high,Fort Worth county hospital,Health care 93%; Admin/support 6%; Food/lodging 1%,0.76,0.9,0.82,484391236001021
+106,6897,Laredo,27.5745,-99.47807,United ISD,,medium,Laredo,Education 100%; Real estate 0%,1.0,0.4,0.56,484790017211006
+107,6883,San Marcos,29.88813,-97.93659,Texas State University,,high,San Marcos,Education 96%; Admin/support 3%; Retail 0%,0.95,0.88,0.67,482090102002000
+108,6785,Richardson,32.94469,-96.73332,Richardson ISD,,medium,,Education 100%,0.99,0.51,0.7,481130191011048
+109,6731,Dallas,32.91121,-96.74133,Staffing agency (unidentified),,low,North Dallas,Admin/support 62%; Retail 10%; Health care 7%,0.0,0.8,0.28,481130078103007
+110,6712,Dallas,32.86853,-96.77109,NorthPark Center retailers,,mixed,,Retail 80%; Food/lodging 13%; Finance 4%,0.0,0.9,0.37,481130078011015
+111,6680,Austin,30.31728,-97.73392,Texas Health and Human Services,,medium,Austin,Public administration 100%; Food/lodging 0%; Admin/support 0%,1.0,0.11,0.88,484530002032001
+112,6550,Plano,33.08182,-96.84007,Toyota Motor North America,,medium,Plano headquarters,Finance 64%; Management of companies 33%; Food/lodging 2%,0.0,0.98,0.97,480850316701009
+113,6520,Corpus Christi,27.79582,-97.39912,Corpus Christi ISD,,medium,,Education 100%; Food/lodging 0%,0.99,0.68,0.58,483550064003017
+114,6511,Arlington,32.73533,-97.06641,General Motors (Arlington Assembly),,high,,Manufacturing 94%; Admin/support 3%; Transport/warehousing 1%,0.0,0.98,0.88,484391221001004
+115,6498,Plano,33.07125,-96.83589,JPMorgan Chase,,medium,"Legacy, Plano",Finance 97%; Real estate 1%; Professional services 1%,0.0,0.98,0.96,480850316704005
+116,6488,Houston,29.81119,-95.42569,Mixed (many employers),,mixed,Houston,Admin/support 38%; Professional services 13%; Health care 9%,0.04,0.6,0.56,482015111001001
+117,6467,Austin,30.39684,-97.71173,,,low,north Austin finance,Finance 49%; Professional services 37%; Wholesale 6%,0.0,0.89,0.94,484530453002003
+118,6452,Austin,30.39114,-97.71106,,,low,"north Austin health care, low pay",Health care 89%; Manufacturing 2%; Wholesale 2%,0.01,0.93,0.48,484530453002007
+119,6406,Houston,29.75976,-95.39509,Mixed (many employers),,mixed,Downtown Houston,Finance 37%; Professional services 26%; Transport/warehousing 17%,0.0,0.82,0.89,482014102011004
+120,6396,Pharr,26.19074,-98.17579,Pharr-San Juan-Alamo ISD,,medium,,Education 100%,1.0,0.81,0.6,482150214011003
+121,6358,Fort Worth,32.75048,-97.3308,City of Fort Worth,,medium,,Public administration 80%; Arts/recreation 6%; Professional services 5%,0.97,0.79,0.87,484391233021047
+122,6356,Edinburg,26.25498,-98.20561,DHR Health (Doctors Hospital at Renaissance),,medium,Edinburg,Health care 95%; Professional services 3%; Manufacturing 1%,0.02,0.81,0.59,482150239061030
+123,6347,The Woodlands,30.17252,-95.4691,Mixed (many employers),,mixed,The Woodlands,Professional services 35%; Mining 16%; Admin/support 11%,0.0,0.71,0.81,483396917001006
+124,6294,Dallas,32.78042,-96.80596,Dallas College,,low,,Education 98%; Health care 1%; Professional services 1%,0.97,0.65,0.68,481130031021006
+125,6262,Addison town,32.95114,-96.8269,,,low,Addison professional services,Professional services 93%; Information 2%; Real estate 2%,0.0,0.84,0.91,481130136285005
+126,6260,Mesquite,32.7662,-96.59182,Mesquite ISD,,medium,,Education 100%,0.99,0.56,0.62,481130174003008
+127,6258,Dallas,32.69548,-96.79376,VA North Texas (Dallas VA Medical Center),,high,,Health care 100%; Public administration 0%; Construction 0%,0.98,0.41,0.95,481130087041003
+128,6258,Dallas,32.90799,-96.80563,Galleria Dallas retailers,,mixed,,Retail 89%; Food/lodging 6%; Finance 2%,0.0,0.95,0.26,481130134001007
+129,6239,San Antonio,29.54077,-98.57395,USAA,,medium,San Antonio,Finance 97%; Food/lodging 1%; Education 1%,0.0,0.99,0.91,480291813032000
+130,6212,Houston,29.72289,-95.51691,Home care agency (unidentified),,low,"very low-paid admin, southwest Houston",Admin/support 96%; Wholesale 2%; Other services 1%,0.0,0.92,0.1,482014326002022
+131,6206,Dallas,32.92251,-96.81696,Mixed (many employers),,mixed,North Dallas,Professional services 29%; Real estate 22%; Finance 14%,0.0,0.8,0.9,481130096043011
+132,6158,Houston,29.72114,-95.39986,Rice University,,high,,Education 99%; Food/lodging 1%; Wholesale 0%,0.02,0.98,0.5,482019803001000
+133,6151,Tyler,32.34268,-95.29128,Home care agency (unidentified),,low,"low-paid health care, Tyler",Health care 91%; Admin/support 8%; Professional services 1%,0.01,0.99,0.23,484230009003012
+134,6134,Deer Park,29.70714,-95.13409,Mixed (many employers),,mixed,Deer Park refining,Other services 34%; Manufacturing 24%; Professional services 16%,0.0,0.8,0.81,482013425002007
+135,6131,San Antonio,29.50592,-98.58063,Audie L. Murphy VA Hospital,,high,San Antonio,Health care 98%; Other services 1%; Professional services 0%,0.97,0.67,0.95,480291814021008
+136,6097,Houston,29.7662,-95.37168,City of Houston,,medium,City Hall,Public administration 100%; Other services 0%; Information 0%,1.0,0.15,0.93,482015101001036
+137,6086,Hedwig Village,29.78237,-95.51453,Spring Branch ISD,,medium,,Education 99%; Health care 1%; Management of companies 0%,0.98,0.19,0.63,482014305002012
+138,5998,Denton,33.22558,-97.13289,Texas Woman's University,,high,Denton,Education 100%; Admin/support 0%; Information 0%,0.99,0.66,0.68,481210206012016
+139,5996,Plano,33.08101,-96.83173,Frito-Lay (PepsiCo),,medium,Plano headquarters,Management of companies 74%; Wholesale 16%; Professional services 5%,0.0,0.98,0.83,480850316703011
+140,5985,Austin,30.30784,-97.73845,,,low,central Austin health care,Health care 87%; Retail 11%; Other services 1%,0.69,0.82,0.79,484530002031000
+141,5952,Houston,29.74546,-95.46261,Mixed (many employers),,mixed,Galleria offices,Finance 31%; Management of companies 23%; Utilities 14%,0.0,0.75,0.88,482014318041009
+142,5938,Fort Worth,32.75699,-97.33228,Tarrant County,,medium,Fort Worth,Public administration 94%; Construction 4%; Admin/support 1%,0.98,0.9,0.93,484391233022027
+143,5933,Houston,29.7575,-95.37062,Mixed (many employers),,mixed,Downtown Houston,Wholesale 21%; Transport/warehousing 19%; Professional services 13%,0.0,0.76,0.92,482011000011025
+144,5890,New Braunfels,29.71309,-98.08067,Comal ISD,New Braunfels ISD,low,,Education 84%; Retail 5%; Food/lodging 3%,0.83,0.63,0.6,480913105023002
+145,5872,Houston,29.7505,-95.46214,Mixed (many employers),,mixed,Galleria offices,Professional services 21%; Food/lodging 20%; Finance 15%,0.0,0.75,0.87,482014318043004
+146,5849,Austin,30.25104,-97.86292,,,low,southwest Austin professional services,Professional services 97%; Wholesale 1%; Information 1%,0.0,0.93,0.97,484530019151022
+147,5829,San Antonio,29.41818,-98.49654,H-E-B,,high,San Antonio headquarters; store staff reported there,Management of companies 98%; Retail 2%; Professional services 0%,0.0,0.99,0.55,480291921001005
+148,5817,Dallas,32.93271,-96.98312,Mixed (many employers),,mixed,Las Colinas,Admin/support 29%; Professional services 27%; Finance 17%,0.0,0.88,0.78,481130141571000
+149,5806,El Paso,31.77167,-106.43436,University Medical Center of El Paso,,medium,,Health care 100%; Real estate 0%; Food/lodging 0%,0.84,0.96,0.87,481410030002034
+150,5756,Dallas,32.9345,-96.81915,Mixed (many employers),,mixed,North Dallas,Professional services 62%; Information 11%; Admin/support 8%,0.0,0.92,0.69,481130136262005
+151,5756,Houston,29.75768,-95.36836,Mixed (many employers),,mixed,Downtown Houston,Professional services 56%; Finance 15%; Mining 8%,0.0,0.8,0.86,482019807001088 482019807001092
+152,5719,Arlington,32.75978,-97.05766,Texas Health Arlington Memorial,,medium,,Health care 94%; Manufacturing 4%; Wholesale 1%,0.01,0.97,0.87,484391130051021
+153,5712,Irving,32.89557,-96.96814,Mixed (many employers),,mixed,Las Colinas,Professional services 46%; Real estate 30%; Finance 12%,0.0,0.95,0.96,481130141512022
+154,5695,Plano,33.08437,-96.80629,,,low,Plano finance headquarters,Finance 48%; Management of companies 36%; Information 5%,0.0,0.98,0.95,480850316572008
+155,5695,Waco,31.5498,-97.11659,Baylor University,,high,Waco,Education 100%; Management of companies 0%; Admin/support 0%,0.18,1.0,0.77,483090003001019
+156,5673,Austin,30.37626,-97.63001,Samsung Austin Semiconductor,,high,,Manufacturing 89%; Construction 8%; Wholesale 3%,0.0,0.92,0.97,484530449002022
+157,5638,Austin,30.2174,-97.74927,,,low,south Austin professional services,Professional services 88%; Public administration 11%; Construction 0%,0.12,0.92,0.5,484530023072008
+158,5600,Dallas,32.82198,-96.87322,Mixed (many employers),,mixed,Dallas,Health care 26%; Retail 23%; Admin/support 13%,0.08,0.71,0.52,481130100032016
+159,5583,Houston,29.73319,-95.46476,Mixed (many employers),,mixed,Galleria,Construction 37%; Admin/support 13%; Professional services 13%,0.0,0.75,0.85,482014319022002
+160,5553,Houston,29.78938,-95.61147,BP (Westlake campus),,low,Energy Corridor,Wholesale 38%; Mining 28%; Management of companies 13%,0.0,0.98,0.98,482015432022020
+161,5533,Houston,29.78574,-95.59182,Mixed (many employers),,mixed,Energy Corridor,Admin/support 33%; Professional services 22%; Finance 14%,0.0,0.77,0.73,482015432022043
+162,5505,Lubbock,33.58866,-101.88968,UMC Health System,,high,Lubbock,Health care 99%; Admin/support 1%; Food/lodging 0%,0.98,0.67,0.67,483030005011049
+163,5469,San Antonio,29.54693,-98.59378,Mixed (many employers),,mixed,San Antonio medical center,Health care 57%; Information 20%; Admin/support 10%,0.01,0.91,0.61,480291818152005
+164,5462,Houston,29.75524,-95.36117,Mixed (many employers),,mixed,Downtown Houston,Professional services 54%; Finance 18%; Management of companies 11%,0.0,0.86,0.9,482011000011002 482011000011011
+165,5384,Amarillo,35.18955,-101.91368,Amarillo ISD,,medium,,Education 84%; Health care 6%; Professional services 2%,0.84,0.33,0.55,483750117001040
+166,5371,Dallas,32.79474,-96.80453,Mixed (many employers),,mixed,Downtown Dallas,Finance 45%; Professional services 18%; Food/lodging 15%,0.0,0.61,0.87,481130018021021
+167,5349,Edinburg,26.30564,-98.16677,UT Rio Grande Valley,,high,Edinburg,Education 99%; Public administration 1%; Management of companies 0%,1.0,0.45,0.58,482150240011035
+168,5347,Round Rock,30.54416,-97.64701,,,low,Round Rock finance,Finance 93%; Professional services 6%; Construction 1%,0.0,0.98,0.9,484910215061009
+169,5344,Pflugerville,30.44325,-97.63592,Pflugerville ISD,,medium,,Education 91%; Food/lodging 6%; Health care 1%,0.9,0.75,0.63,484530445002000
+170,5269,Dallas,32.76217,-96.82355,Methodist Dallas Medical Center,,medium,,Health care 85%; Management of companies 13%; Professional services 1%,0.01,0.93,0.74,481130042011019
+171,5258,Austin,30.32344,-97.7123,,,low,Austin education,Education 97%; Other services 2%; Food/lodging 1%,0.96,0.5,0.58,484530015034027
+172,5257,Houston,29.75926,-95.37336,Mixed (many employers),,mixed,Downtown Houston,Professional services 59%; Transport/warehousing 16%; Mining 9%,0.0,0.88,0.93,482011000011026
+173,5255,Austin,30.2737,-97.73324,Dell Seton Medical Center,,high,Austin,Health care 97%; Finance 2%; Other services 1%,0.03,0.98,0.85,484530007001072
+174,5252,San Antonio,29.47452,-98.70594,,,low,west San Antonio finance,Finance 98%; Manufacturing 2%,0.0,0.99,0.83,480291719181004
+175,5240,Irving,32.87689,-96.95232,,,low,Las Colinas information,Information 74%; Management of companies 25%; Professional services 1%,0.0,0.97,0.97,481130143131002
+176,5199,El Paso,31.77282,-106.37641,Mixed (many employers),,mixed,El Paso,Food/lodging 31%; Transport/warehousing 21%; Retail 20%,0.14,0.82,0.26,481410034045017
+177,5153,Austin,30.33501,-97.61712,,,low,northeast Austin manufacturing,Manufacturing 98%; Admin/support 1%; Professional services 0%,0.0,0.99,0.97,484530424002045
+178,5147,"Northwest Harris CCD (Harris, TX)",30.00314,-95.44982,Spring ISD,,medium,,Education 96%; Retail 1%; Admin/support 1%,0.95,0.49,0.6,482015503072000
+179,5139,Houston,29.769,-95.36875,Harris County,,medium,downtown Houston,Public administration 100%; Professional services 0%,1.0,0.0,0.93,482015101001022
+180,5119,Greenville,33.07336,-96.07527,L3Harris,,high,Greenville,Manufacturing 97%; Professional services 2%; Information 1%,0.0,0.99,0.96,482319611022017
+181,5116,Lubbock,33.57836,-101.85385,Lubbock ISD,,medium,,Education 98%; Public administration 2%; Real estate 0%,0.99,0.72,0.6,483030007001205
+182,5101,Alvin,29.41954,-95.24117,Alvin ISD,,medium,,Education 100%; Construction 0%; Finance 0%,0.99,0.61,0.64,480396612002006
+183,5089,Houston,29.6656,-95.55782,Mixed (many employers),,mixed,southwest Houston,Health care 42%; Admin/support 13%; Food/lodging 11%,0.0,0.45,0.51,482014336011003
+184,5048,Houston,29.75455,-95.45134,Mixed (many employers),,mixed,Houston,Admin/support 46%; Professional services 17%; Finance 9%,0.0,0.66,0.58,482014113011007
+185,5022,Edinburg,26.30594,-98.17305,Edinburg CISD,,low,,Education 100%; Retail 0%; Food/lodging 0%,0.99,0.71,0.68,482150240011029
+186,5018,Freeport,28.9815,-95.37941,Dow Chemical (Texas Operations),,high,Freeport,Manufacturing 85%; Professional services 8%; Transport/warehousing 5%,0.0,0.98,0.96,480396643003003
+187,5017,Houston,29.65899,-95.26846,Southwest Airlines,,medium,Houston Hobby,Transport/warehousing 95%; Food/lodging 4%; Wholesale 0%,0.0,0.97,0.88,482013332032012
+188,5014,Houston,29.94082,-95.39282,Mixed (many employers),,mixed,north Houston,Professional services 32%; Admin/support 30%; Construction 9%,0.04,0.43,0.66,482012401011010
+189,5011,Austin,30.39399,-97.72334,IBM,,medium,north Austin,Manufacturing 61%; Information 23%; Finance 8%,0.0,0.96,0.93,484530454003004
+190,4933,Grand Prairie,32.70728,-96.99266,Grand Prairie ISD,,medium,,Education 98%; Retail 2%; Food/lodging 0%,0.97,0.71,0.61,481130164071003
+191,4913,Austin,30.32058,-97.73432,State of Texas,,medium,north Austin,Public administration 98%; Information 2%,0.98,0.95,0.91,484530002032000
+192,4908,Houston,29.80195,-95.45101,Mixed (many employers),,mixed,Houston,Professional services 20%; Admin/support 17%; Education 16%,0.14,0.57,0.76,482015301022010
+193,4896,McAllen,26.20705,-98.23448,Staffing agency (unidentified),,low,McAllen,Admin/support 99%; Food/lodging 0%; Transport/warehousing 0%,0.0,0.98,0.58,482150211002015
+194,4896,Haltom City,32.8072,-97.25271,Birdville ISD,,low,Haltom City,Education 100%; Professional services 0%; Admin/support 0%,0.68,0.98,0.42,484391101021004
+195,4893,San Antonio,29.64421,-98.4604,,,low,north San Antonio finance,Finance 62%; Retail 14%; Information 14%,0.0,0.92,0.79,480291918194001
+196,4867,Dallas,32.79131,-96.80208,Mixed (many employers),,mixed,Uptown Dallas,Professional services 71%; Real estate 10%; Health care 5%,0.0,0.75,0.91,481130017051025
+197,4861,Houston,29.80387,-95.56768,Mixed (many employers),,mixed,Houston,Wholesale 16%; Construction 16%; Retail 15%,0.0,0.49,0.7,482015432011001
+198,4853,Fort Worth,33.02957,-97.31948,Northwest ISD,,medium,,Education 100%; Admin/support 0%; Management of companies 0%,0.98,0.53,0.69,481210203207001
+199,4806,Plano,33.01438,-96.80107,,,low,Plano manufacturing,Manufacturing 76%; Construction 8%; Health care 5%,0.0,0.85,0.9,480850316491024
+200,4797,Austin,30.29408,-97.74687,City of Austin,,medium,,Public administration 87%; Arts/recreation 5%; Construction 5%,0.95,0.15,0.86,484530006053000
+201,4789,Fort Worth,32.74719,-97.32783,Tarrant County College,,low,downtown Fort Worth,Education 100%,0.99,0.5,0.55,484391233021066
+202,4756,San Antonio,29.37584,-98.44926,,,low,"San Antonio food service, very low pay",Food/lodging 99%; Finance 0%; Retail 0%,0.0,0.99,0.14,480291410001001
+203,4727,Carrollton,32.9573,-96.90349,Carrollton-Farmers Branch ISD,,medium,,Education 99%; Construction 0%; Real estate 0%,0.98,0.4,0.65,481130137172002
+204,4725,Houston,29.93838,-95.34157,,,low,north Houston manufacturing,Manufacturing 64%; Mining 26%; Professional services 6%,0.0,0.96,0.97,482012227022018
+205,4712,Plano,33.0938,-96.80569,Mixed (many employers),,mixed,Plano,Professional services 33%; Food/lodging 16%; Real estate 13%,0.0,0.61,0.75,480850316572003
+206,4710,San Antonio,29.47165,-98.68338,,,low,west San Antonio finance,Finance 65%; Admin/support 19%; Retail 9%,0.0,0.97,0.68,480291719123016
+207,4704,San Antonio,29.47475,-98.40351,,,low,San Antonio transport,Transport/warehousing 98%; Admin/support 2%,0.0,0.99,0.49,480291214043001
+208,4677,Houston,29.74441,-95.46095,Mixed (many employers),,mixed,Galleria,Food/lodging 21%; Professional services 19%; Real estate 15%,0.0,0.55,0.65,482014318041004
+209,4666,Mansfield,32.56562,-97.13756,Mansfield ISD,,medium,,Education 100%; Other services 0%; Arts/recreation 0%,0.99,0.44,0.7,484391113081027
+210,4666,Abilene,32.47157,-99.733,Hendrick Medical Center,,high,Abilene,Health care 98%; Admin/support 2%; Real estate 0%,0.02,0.95,0.66,484410102002035
+211,4662,Dallas,32.78175,-96.8073,,,low,Uptown Dallas professional services,Professional services 92%; Finance 3%; Admin/support 2%,0.0,0.88,0.94,481130021001092
+212,4652,Live Oak,29.55323,-98.32729,Judson ISD,,medium,Live Oak,Education 98%; Health care 2%; Real estate 0%,0.97,0.28,0.66,480291216052002
+213,4628,Fort Worth,32.83534,-97.04912,American Airlines,,medium,DFW maintenance,Transport/warehousing 99%; Professional services 1%; Wholesale 0%,0.0,0.99,0.83,484391065186003
+214,4613,San Antonio,29.62557,-98.48725,Mixed (many employers),,mixed,north San Antonio,Health care 51%; Wholesale 19%; Professional services 10%,0.01,0.65,0.65,480291918182000
+215,4598,Addison town,32.94102,-96.83896,,,low,Addison finance,Finance 87%; Professional services 10%; Information 1%,0.0,0.92,0.87,481130138061022
+216,4594,Amarillo,35.19725,-101.91938,Northwest Texas Hospital,,medium,Amarillo,Health care 91%; Food/lodging 6%; Retail 2%,0.01,0.95,0.6,483750117001012
+217,4588,Austin,30.28945,-97.72559,St. David's Medical Center,,high,Austin,Health care 98%; Admin/support 1%; Professional services 0%,0.01,0.97,0.74,484530004013013
+218,4535,Keller,32.93315,-97.248,Keller ISD,,medium,,Education 99%; Health care 0%; Food/lodging 0%,0.98,0.68,0.63,484391139511007
+219,4529,Irving,32.82165,-96.95118,Irving ISD,,medium,,Education 97%; Health care 2%; Real estate 1%,0.96,0.24,0.63,481130145023000
+220,4504,Dallas,32.88198,-96.76162,Texas Health Presbyterian Hospital Dallas,,high,,Health care 96%; Admin/support 3%; Professional services 1%,0.0,0.84,0.78,481130078221001
+221,4476,Plano,33.08967,-96.82002,Mixed (many employers),,mixed,Plano,Professional services 39%; Finance 11%; Wholesale 8%,0.0,0.69,0.78,480850316572017
+222,4475,Houston,29.57063,-95.09249,NASA Johnson Space Center,,high,,Public administration 78%; Professional services 11%; Admin/support 9%,0.78,0.83,0.92,482013413041008
+223,4461,Westlake town,32.99434,-97.21271,Fidelity Investments,,medium,Westlake,Finance 97%; Construction 3%; Professional services 0%,0.0,0.95,0.95,481210203112051
+224,4455,Farmers Branch,32.93267,-96.90681,,,low,Farmers Branch construction,Construction 71%; Wholesale 11%; Admin/support 7%,0.01,0.81,0.82,481130140021073 481130140021074
+225,4446,Fort Worth,32.75051,-97.33452,Mixed (many employers),,mixed,downtown Fort Worth,Finance 44%; Professional services 38%; Public administration 12%,0.12,0.87,0.92,484391233013002
+226,4436,Houston,29.77678,-95.54329,Mixed (many employers),,mixed,Memorial City,Professional services 15%; Other services 15%; Transport/warehousing 12%,0.01,0.53,0.88,482014307002000
+227,4418,Houston,29.75951,-95.46073,Mixed (many employers),,mixed,Galleria,Professional services 25%; Real estate 18%; Finance 14%,0.0,0.67,0.76,482014317012001
+228,4389,Fort Worth,32.66516,-97.31735,Alcon,,medium,Fort Worth,Manufacturing 94%; Food/lodging 3%; Real estate 2%,0.0,0.99,0.89,484391060022000
+229,4384,Houston,29.7814,-95.61962,,,low,Energy Corridor headquarters,Management of companies 62%; Transport/warehousing 25%; Professional services 9%,0.0,0.98,0.95,482014504021006
+230,4373,Bryan,30.65624,-96.34703,St. Joseph Regional Health Center,,medium,Bryan,Health care 99%; Professional services 1%; Retail 0%,0.01,0.97,0.71,480410011011003
+231,4366,Frisco,33.11046,-96.8291,Mixed (many employers),,mixed,Frisco,Management of companies 29%; Food/lodging 18%; Finance 13%,0.0,0.71,0.79,480850305042018
+232,4349,McKinney,33.20732,-96.63301,McKinney ISD,,medium,,Education 100%; Other services 0%,0.99,0.51,0.64,480850307025001
+233,4335,Farmers Branch,32.9086,-96.91713,Mixed (many employers),,mixed,Farmers Branch,Admin/support 45%; Professional services 22%; Wholesale 13%,0.0,0.76,0.69,481130140021157
+234,4331,Houston,29.78108,-95.62897,ConocoPhillips,,medium,Energy Corridor headquarters,Mining 71%; Management of companies 21%; Food/lodging 4%,0.0,0.99,0.95,482014505001016
+235,4323,Houston,29.74743,-95.47364,Mixed (many employers),,mixed,Galleria,Professional services 35%; Management of companies 24%; Information 17%,0.0,0.74,0.87,482014318012001
+236,4318,Houston,29.75602,-95.36247,Mixed (many employers),,mixed,Downtown Houston,Management of companies 46%; Professional services 26%; Manufacturing 16%,0.0,0.88,0.91,482011000011001
+237,4298,Deer Park,29.70601,-95.13953,Mixed (many employers),,mixed,Deer Park,Construction 45%; Wholesale 10%; Manufacturing 10%,0.01,0.68,0.79,482013425002006
+238,4280,Dallas,32.77953,-96.79888,AT&T,,high,Whitacre Tower headquarters,Information 86%; Retail 13%; Admin/support 0%,0.0,0.96,0.94,481130031031031
+239,4272,"Corpus Christi CCD (Nueces, TX)",27.80669,-97.47816,,,low,Corpus Christi construction,Construction 100%,0.02,0.99,0.62,483550063001180
+240,4269,Plano,33.02322,-96.76407,Medical City Plano,,high,,Health care 92%; Admin/support 6%; Construction 1%,0.0,0.94,0.72,480850316241004
+241,4260,Prosper town,33.24118,-96.79518,Prosper ISD,,medium,,Education 94%; Food/lodging 4%; Health care 2%,0.92,0.65,0.76,480850303043007
+242,4215,Fort Worth,32.82564,-97.05056,,,low,east Fort Worth finance,Finance 59%; Admin/support 18%; Construction 13%,0.0,0.9,0.9,484391065186011
+243,4211,Arlington,32.7284,-97.12568,Arlington ISD,,medium,,Education 99%; Transport/warehousing 0%; Professional services 0%,0.98,0.45,0.76,484391224021006
+244,4202,Austin,30.27524,-97.74128,State of Texas,,medium,Austin,Public administration 94%; Other services 2%; Admin/support 2%,0.94,0.92,0.88,484530007001068
+245,4199,Fort Worth,32.84485,-97.29412,,,low,north Fort Worth professional services,Professional services 86%; Finance 4%; Health care 3%,0.0,0.89,0.93,484391050071002
+246,4196,Odessa,31.85044,-102.37394,Ector County ISD,,medium,Odessa,Education 100%,1.0,0.67,0.6,481350031001042
+247,4174,Fort Worth,32.84403,-97.03996,Mixed (many employers),,mixed,DFW Airport cargo,Transport/warehousing 94%; Wholesale 2%; Retail 2%,0.0,0.99,0.62,484399800001178
+248,4167,Austin,30.38556,-97.73745,Mixed (many employers),,mixed,north Austin,Professional services 32%; Information 27%; Construction 18%,0.0,0.93,0.93,484530324001020
+249,4123,McKinney,33.16212,-96.64156,,,low,McKinney education,Education 90%; Food/lodging 5%; Retail 4%,0.89,0.9,0.48,480850308013005
+250,4113,San Antonio,29.41624,-98.49729,San Antonio ISD,,low,,Education 100%,0.99,0.46,0.63,480291921001023
+251,4113,Houston,29.74221,-95.37725,Houston Community College,,low,,Education 100%; Management of companies 0%,0.99,0.61,0.53,482014106011050
+252,4106,"Austin CCD (Travis, TX)",30.27894,-97.82948,Mixed (many employers),,mixed,west Austin,Professional services 46%; Construction 32%; Finance 10%,0.0,0.8,0.93,484530019172000
+253,4097,Baytown,29.80307,-94.9905,Goose Creek CISD,,medium,Baytown,Education 97%; Food/lodging 3%; Finance 0%,0.96,0.88,0.55,482012532021001
+254,4081,"Panhandle CCD (Carson, TX)",35.31038,-101.56124,Pantex Plant,,high,,Manufacturing 100%,0.0,1.0,0.99,480659502002294
+255,4073,Irving,32.88019,-97.01531,DFW International Airport,,medium,public transport jobs,Transport/warehousing 84%; Education 14%; Other services 1%,0.6,0.98,0.74,481139800001035
+256,4069,Houston,29.75355,-95.36568,,,low,Downtown Houston professional services,Professional services 97%; Public administration 2%; Real estate 0%,0.02,0.93,0.97,482011000011018
+257,4010,Arlington,32.66938,-97.06799,,,low,south Arlington transport,Transport/warehousing 94%; Wholesale 5%; Professional services 1%,0.0,0.97,0.5,484391115132011
+258,4007,Dallas,32.78525,-96.80274,Mixed (many employers),,mixed,Downtown Dallas,Admin/support 25%; Health care 25%; Public administration 19%,0.19,0.89,0.88,481130021001042
+259,4000,Dallas,32.88386,-96.88148,,,low,northwest Dallas transport,Transport/warehousing 96%; Manufacturing 1%; Food/lodging 1%,0.0,0.98,0.53,481130097012013
+260,3999,Irving,32.86346,-96.9415,,,low,Las Colinas other services,Other services 60%; Finance 35%; Health care 3%,0.0,0.95,0.93,481130142051012
+261,3998,Irving,32.87072,-96.93874,Mixed (many employers),,mixed,Las Colinas,Admin/support 45%; Professional services 28%; Finance 9%,0.0,0.83,0.85,481130142071024
+262,3993,Houston,29.94112,-95.39762,Mixed (many employers),,mixed,north Houston,Manufacturing 31%; Construction 19%; Health care 12%,0.0,0.59,0.82,482012401011016
+263,3990,Bedford,32.83719,-97.13897,Hurst-Euless-Bedford ISD,,medium,,Education 100%; Information 0%,0.99,0.38,0.62,484391136293011
+264,3976,San Antonio,29.50787,-98.58598,Home care agency (unidentified),,low,"low-paid health care, San Antonio",Health care 79%; Education 17%; Food/lodging 2%,0.02,0.93,0.21,480291814022007
+265,3973,Addison town,32.96131,-96.82324,Mixed (many employers),,mixed,Addison,Professional services 42%; Admin/support 31%; Health care 10%,0.0,0.88,0.75,481130136283003
+266,3973,Austin,30.2662,-97.74911,,,low,Downtown Austin tech,Information 46%; Professional services 41%; Arts/recreation 4%,0.0,0.89,0.92,484530011023003
+267,3937,Farmers Branch,32.92776,-96.82274,Mixed (many employers),,mixed,Farmers Branch,Admin/support 24%; Professional services 24%; Mining 12%,0.0,0.74,0.83,481130138061070
+268,3915,Grand Prairie,32.71559,-97.02986,Lockheed Martin Missiles and Fire Control,,medium,Grand Prairie,Manufacturing 99%; Admin/support 1%; Food/lodging 0%,0.0,0.99,0.97,481130161005001
+269,3903,Austin,30.40148,-97.66742,,,low,northeast Austin professional services,Professional services 100%; Information 0%; Management of companies 0%,0.0,0.92,0.97,484530440002000
+270,3901,"San Antonio West CCD (Bexar, TX)",29.41424,-98.77868,,,low,far west San Antonio finance,Finance 93%; Admin/support 6%; Health care 1%,0.0,0.99,0.8,480291720024034
+271,3874,San Antonio,29.58274,-98.62477,Northside ISD,,low,,Education 97%; Food/lodging 3%; Admin/support 0%,0.96,0.88,0.77,480291818201017
+272,3874,Houston,29.77809,-95.55927,Mixed (many employers),,mixed,Memorial City,Professional services 41%; Food/lodging 14%; Admin/support 11%,0.0,0.7,0.7,482014308002009
+273,3865,Laredo,27.50755,-99.51279,Laredo ISD,,medium,,Education 100%; Admin/support 0%,1.0,0.8,0.56,484790019001016
+274,3862,Frisco,33.11514,-96.81935,,,low,Frisco information,Information 73%; Professional services 9%; Admin/support 8%,0.0,0.81,0.88,480850305051017
+275,3859,Houston,29.73939,-95.48285,Mixed (many employers),,mixed,Westchase,Admin/support 39%; Professional services 30%; Education 8%,0.01,0.59,0.43,482014314012001
+276,3841,Fort Worth,32.70514,-97.35604,Texas Christian University,,high,,Education 98%; Professional services 2%; Health care 0%,0.02,0.98,0.73,484391043012033
+277,3832,Dallas,32.96526,-96.82198,Mixed (many employers),,mixed,North Dallas,Professional services 37%; Wholesale 29%; Information 15%,0.0,0.72,0.89,481130136282003
+278,3826,San Antonio,29.43235,-98.4858,CPS Energy,,high,San Antonio,Utilities 94%; Transport/warehousing 5%; Finance 0%,0.93,0.95,0.98,480291101001027
+279,3824,Cactus,36.05008,-102.01289,JBS (Cactus beef plant),,high,,Manufacturing 98%; Admin/support 1%; Food/lodging 1%,0.0,0.99,0.84,483419502013017
+280,3811,Austin,30.32695,-97.72342,State of Texas,,medium,Austin,Public administration 97%; Admin/support 3%,0.97,0.98,0.91,484530015033021
+281,3804,Pearland,29.57729,-95.28884,Pearland ISD,,medium,,Education 94%; Manufacturing 2%; Arts/recreation 1%,0.93,0.3,0.6,480396605033007
+282,3790,Houston,29.67967,-95.42127,,,low,"southwest Houston health care, low pay",Health care 52%; Admin/support 37%; Professional services 4%,0.0,0.36,0.22,482013143021001
+283,3788,Temple,31.07727,-97.3451,Central Texas VA (Temple),,high,,Health care 99%; Public administration 1%; Admin/support 0%,0.94,0.2,0.9,480270209002004
+284,3785,Plano,33.01772,-96.83453,Mixed (many employers),,mixed,Plano,Finance 56%; Admin/support 15%; Professional services 12%,0.0,0.81,0.84,480850316492042
+285,3785,Houston,29.79205,-95.16061,Galena Park ISD,,low,,Education 99%; Health care 1%; Food/lodging 0%,0.98,0.48,0.56,482012523041015
+286,3785,Austin,30.42515,-97.7428,Mixed (many employers),,mixed,north Austin,Information 51%; Professional services 22%; Other services 11%,0.0,0.81,0.91,484530316001008
+287,3772,Austin,30.37832,-97.72289,Mixed (many employers),,mixed,north Austin,Transport/warehousing 42%; Information 22%; Health care 11%,0.0,0.78,0.84,484530454003032
+288,3770,Dallas,32.78477,-96.78505,Baylor Scott & White (Dallas),,medium,,Health care 91%; Education 3%; Other services 2%,0.01,0.95,0.77,481130204011003
+289,3755,Denton,33.19132,-97.11828,Peterbilt Motors,,high,Denton,Manufacturing 97%; Real estate 2%; Food/lodging 0%,0.0,0.99,0.95,481210213052005
+290,3734,Irving,32.89939,-96.96098,Mixed (many employers),,mixed,Las Colinas,Admin/support 37%; Health care 32%; Management of companies 12%,0.0,0.88,0.72,481130141522003
+291,3722,Plano,33.08685,-96.82024,Mixed (many employers),,mixed,Plano,Professional services 38%; Admin/support 33%; Finance 8%,0.0,0.69,0.76,480850316572030
+292,3717,San Antonio,29.43366,-98.49258,Baptist Medical Center,,medium,downtown San Antonio,Health care 100%; Real estate 0%; Professional services 0%,0.01,0.96,0.69,480291101001020
+293,3701,Houston,29.67692,-95.26794,Mixed (many employers),,mixed,Pasadena,Construction 45%; Health care 27%; Admin/support 20%,0.01,0.96,0.53,482013206012015
+294,3655,Keene,32.39587,-97.30515,,,low,Keene oil and gas,Mining 97%; Transport/warehousing 2%; Construction 0%,0.0,0.96,0.7,482511303031024
+295,3647,Midland,31.99582,-102.08112,Midland ISD,,medium,,Education 99%; Other services 1%; Health care 0%,0.92,0.83,0.64,483290102002112
+296,3640,Fort Worth,32.82973,-97.29937,Mixed (many employers),,mixed,north Fort Worth,Transport/warehousing 39%; Wholesale 37%; Other services 10%,0.0,0.86,0.77,484391050094014
+297,3626,San Antonio,29.41698,-98.47785,Home care agency (unidentified),,low,"very low-paid admin, San Antonio",Admin/support 94%; Food/lodging 4%; Arts/recreation 1%,0.0,0.93,0.08,480291103003003
+298,3617,Dallas,32.78196,-96.79863,Mixed (many employers),,mixed,Downtown Dallas,Finance 46%; Professional services 16%; Admin/support 15%,0.0,0.72,0.85,481130031031006
+299,3612,Austin,30.34212,-97.7562,Mixed (many employers),,mixed,north Austin,Admin/support 41%; Professional services 20%; Health care 13%,0.0,0.39,0.57,484530306004012
+300,3609,Dallas,32.80805,-96.84628,Mixed (many employers),,mixed,Dallas,Education 33%; Admin/support 28%; Professional services 25%,0.02,0.89,0.6,481130100032153
+301,3604,Sugar Land,29.59497,-95.63168,Mixed (many employers),,mixed,Sugar Land retail,Retail 50%; Health care 11%; Food/lodging 11%,0.01,0.59,0.41,481576739021009
+302,3604,Austin,30.42895,-97.75536,,,low,northwest Austin manufacturing,Manufacturing 76%; Admin/support 11%; Professional services 9%,0.0,0.97,0.84,484530342003004
+303,3599,Dallas,32.93388,-96.80841,Mixed (many employers),,mixed,North Dallas,Professional services 47%; Health care 32%; Finance 11%,0.01,0.76,0.65,481130136152000
+304,3594,Tomball,30.09523,-95.61544,Tomball ISD,,medium,,Education 100%,0.99,0.74,0.62,482015554043015
+305,3586,Austin,30.40489,-97.71897,Mixed (many employers),,mixed,north Austin,Professional services 38%; Finance 22%; Information 15%,0.0,0.85,0.88,484530454002002
+306,3581,San Antonio,29.36627,-98.57075,,,low,southwest San Antonio manufacturing,Manufacturing 95%; Admin/support 1%; Wholesale 1%,0.0,0.98,0.97,480299801001033
+307,3571,Austin,30.25722,-97.74469,,,low,"public construction, Austin",Construction 93%; Professional services 3%; Information 2%,0.91,0.54,0.95,484530014012000
+308,3566,McAllen,26.22402,-98.23929,McAllen ISD,,medium,,Education 100%,0.99,0.59,0.58,482150208053014
+309,3555,Carrollton,33.02314,-96.84627,Mixed (many employers),,mixed,Carrollton,Professional services 44%; Education 14%; Admin/support 14%,0.01,0.6,0.74,481210216323012
+310,3544,Carrollton,32.97474,-96.84497,Mixed (many employers),,mixed,Carrollton,Professional services 44%; Admin/support 14%; Wholesale 11%,0.0,0.73,0.86,481130137221016
+311,3524,La Joya,26.2543,-98.47938,La Joya ISD,,medium,,Education 100%; Finance 0%; Real estate 0%,1.0,0.65,0.64,482150242081013
+312,3513,Houston,29.73664,-95.46121,Mixed (many employers),,mixed,Galleria,Management of companies 36%; Finance 19%; Professional services 14%,0.0,0.75,0.91,482014319021006
+313,3509,Dallas,32.8642,-96.81,Mixed (many employers),,mixed,Dallas,Real estate 36%; Professional services 29%; Finance 18%,0.0,0.72,0.87,481130073012008
+314,3507,Plano,33.07013,-96.82058,Mixed (many employers),,mixed,Plano,Professional services 34%; Food/lodging 23%; Finance 15%,0.0,0.6,0.68,480850316712000
+315,3505,Irving,32.86009,-96.93314,Mixed (many employers),,mixed,Las Colinas,Admin/support 21%; Professional services 15%; Wholesale 15%,0.0,0.64,0.82,481130142081012
+316,3493,Corpus Christi,27.74835,-97.38602,CHRISTUS Spohn Hospital Corpus Christi,,low,,Health care 99%; Professional services 0%; Information 0%,0.02,0.98,0.84,483550021011001
+317,3492,Weslaco,26.15751,-97.99374,Weslaco ISD,,medium,,Education 88%; Health care 11%; Professional services 1%,0.88,0.93,0.58,482150223011017
+318,3482,Fort Worth,32.97446,-97.25686,Mixed (many employers),,mixed,Alliance,Manufacturing 47%; Wholesale 24%; Transport/warehousing 21%,0.0,0.99,0.83,484391139432009
+319,3480,"Amarillo CCD (Potter, TX)",35.25301,-101.64884,Tyson Foods (Amarillo beef plant),,high,,Manufacturing 97%; Transport/warehousing 3%,0.0,1.0,0.71,483750144012003
+320,3476,El Paso,31.77722,-106.38583,Cielo Vista Mall retailers,,mixed,,Retail 79%; Food/lodging 17%; Information 2%,0.0,0.96,0.23,481410034035011
+321,3470,"Southeast Montgomery CCD (Montgomery, TX)",30.12975,-95.22371,New Caney ISD,,low,,Education 100%; Health care 0%; Construction 0%,0.99,0.45,0.62,483396925012029
+322,3469,Waco,31.4903,-97.201,,,low,Waco manufacturing,Manufacturing 88%; Admin/support 9%; Wholesale 1%,0.0,0.91,0.86,483090037113046
+323,3452,Austin,30.19729,-97.66742,Mixed (many employers),,mixed,Austin airport,Transport/warehousing 73%; Admin/support 10%; Food/lodging 7%,0.16,0.89,0.66,484539800001003
+324,3451,San Antonio,29.60232,-98.6016,Mixed (many employers),,mixed,San Antonio retail,Retail 54%; Food/lodging 32%; Management of companies 6%,0.0,0.82,0.34,480291819012009
+325,3437,Allen,33.08482,-96.66482,Allen ISD,,medium,,Education 99%; Admin/support 1%,0.98,0.76,0.69,480850314222005
+326,3436,Houston,29.78324,-95.59456,Mixed (many employers),,mixed,Houston,Professional services 20%; Retail 17%; Mining 17%,0.0,0.39,0.77,482014503021003
+327,3435,Houston,29.79766,-95.7506,Academy Sports + Outdoors,,medium,Katy headquarters,Management of companies 95%; Transport/warehousing 4%; Wholesale 0%,0.0,1.0,0.36,482015424022003
+328,3431,Plano,33.06567,-96.69121,Mixed (many employers),,mixed,Plano,Wholesale 54%; Professional services 15%; Food/lodging 10%,0.0,0.79,0.82,480850316354002
+329,3423,Houston,30.12499,-95.44619,Mixed (many employers),,mixed,north Houston,Construction 28%; Mining 21%; Health care 9%,0.0,0.62,0.75,483396914031001
+330,3408,Plano,33.06715,-96.80199,Mixed (many employers),,mixed,Plano,Wholesale 37%; Professional services 35%; Management of companies 18%,0.0,0.96,0.57,480850316721003
+331,3404,Austin,30.3595,-97.79793,Mixed (many employers),,mixed,west Austin,Professional services 55%; Wholesale 17%; Finance 11%,0.0,0.8,0.88,484530329001016
+332,3397,Dallas,32.80307,-96.82494,Mixed (many employers),,mixed,Dallas,Wholesale 20%; Information 19%; Finance 17%,0.0,0.69,0.86,481130100014008
+333,3393,Plano,33.02413,-96.71481,,,low,Plano professional services,Professional services 90%; Information 3%; Health care 2%,0.0,0.83,0.9,480850316232028
+334,3392,Houston,29.78102,-95.56055,Mixed (many employers),,mixed,Memorial City,Professional services 24%; Food/lodging 18%; Arts/recreation 14%,0.0,0.67,0.6,482014308002005
+335,3388,Tyler,32.32855,-95.31173,Tyler ISD,,medium,,Education 100%; Admin/support 0%,0.99,0.64,0.58,484230010001009
+336,3381,Farmers Branch,32.92673,-96.84173,Mixed (many employers),,mixed,Farmers Branch,Health care 46%; Admin/support 31%; Professional services 9%,0.0,0.61,0.76,481130138061062
+337,3368,Houston,29.99031,-95.57665,Hewlett Packard Enterprise,,medium,Houston campus,Manufacturing 88%; Wholesale 10%; Food/lodging 1%,0.0,0.92,0.96,482015543013024
+338,3364,Dallas,32.7892,-96.81173,Mixed (many employers),,mixed,Uptown Dallas,Professional services 82%; Other services 13%; Real estate 4%,0.0,0.92,0.95,481130019022007
+339,3358,Addison town,32.95193,-96.82386,Mixed (many employers),,mixed,Addison,Admin/support 47%; Professional services 15%; Wholesale 12%,0.0,0.66,0.62,481130136285001
+340,3354,El Paso,31.768,-106.50444,UTEP,,high,,Education 95%; Food/lodging 4%; Professional services 0%,0.94,0.89,0.64,481410015024016
+341,3350,Richardson,33.00002,-96.72248,,,low,Richardson manufacturing,Manufacturing 90%; Construction 6%; Professional services 2%,0.0,0.97,0.97,480850318101014
+342,3347,Mount Pleasant,33.13654,-94.98623,Pilgrim's Pride,,high,Mount Pleasant,Manufacturing 99%; Food/lodging 1%; Other services 1%,0.0,1.0,0.46,484499503021028
+343,3344,Plano,33.07612,-96.81098,,,low,Plano information,Information 62%; Professional services 19%; Manufacturing 18%,0.0,0.92,0.95,480850316722000
+344,3336,Corpus Christi,27.71653,-97.33669,Texas A&M Corpus Christi,,medium,,Education 96%; Admin/support 4%; Information 0%,0.95,0.86,0.39,483550027053018
+345,3327,Dallas,32.78161,-96.7965,Mixed (many employers),,mixed,Downtown Dallas,Professional services 52%; Finance 31%; Real estate 7%,0.0,0.58,0.91,481130031031007
+346,3321,Saginaw,32.87356,-97.38843,Eagle Mountain-Saginaw ISD,,medium,,Education 100%; Professional services 0%,0.99,0.63,0.62,484391140144008
+347,3310,San Antonio,29.51722,-98.46436,Mixed (many employers),,mixed,San Antonio,Construction 32%; Wholesale 20%; Admin/support 19%,0.01,0.58,0.72,480291210005001
+348,3310,Austin,30.34679,-97.71244,,,low,north Austin admin,Admin/support 67%; Professional services 14%; Health care 8%,0.0,0.62,0.44,484530400002005
+349,3309,Houston,29.82054,-95.56799,Mixed (many employers),,mixed,northwest Houston,Manufacturing 40%; Wholesale 21%; Admin/support 11%,0.0,0.71,0.84,482015402001010
+350,3307,Houston,29.96847,-95.55419,Houston Methodist Willowbrook,,medium,,Health care 98%; Food/lodging 1%; Admin/support 1%,0.01,0.91,0.79,482015527012004
+351,3295,Houston,29.94616,-95.40793,Mixed (many employers),,mixed,north Houston,Professional services 41%; Health care 14%; Wholesale 12%,0.01,0.68,0.7,482012401022018
+352,3285,Farmers Branch,32.93959,-96.82617,Mixed (many employers),,mixed,Farmers Branch,Admin/support 64%; Professional services 22%; Finance 7%,0.0,0.84,0.68,481130138061018
+353,3282,The Woodlands,30.16774,-95.45176,The Woodlands Mall retailers,,mixed,,Retail 63%; Food/lodging 24%; Finance 7%,0.0,0.88,0.29,483396917001044
+354,3272,Houston,29.78642,-95.53591,Mixed (many employers),,mixed,Memorial City,Finance 42%; Retail 35%; Food/lodging 12%,0.0,0.88,0.57,482015223022001
+355,3271,Dallas,32.78096,-96.80707,DART,,medium,Dallas transit,Transport/warehousing 98%; Food/lodging 1%; Retail 0%,0.96,0.49,0.95,481130021001095
+356,3269,Fort Worth,32.65208,-97.31874,Mixed (many employers),,mixed,south Fort Worth,Manufacturing 51%; Wholesale 34%; Transport/warehousing 6%,0.0,0.88,0.77,484391060021000
+357,3260,Mansfield,32.58001,-97.13999,,,low,Mansfield wholesale,Wholesale 93%; Food/lodging 3%; Retail 2%,0.0,0.96,0.86,484391113072001
+358,3253,Houston,29.54203,-95.14833,Baybrook Mall retailers,,mixed,,Retail 49%; Food/lodging 34%; Other services 5%,0.0,0.7,0.24,482013506011022
+359,3240,Lubbock,33.57688,-101.8921,Covenant Medical Center,,medium,Lubbock,Health care 99%; Retail 1%; Real estate 0%,0.01,0.93,0.69,483030016021001
+360,3225,Belton,31.05887,-97.46012,Belton ISD,,medium,,Education 100%,0.99,0.74,0.58,480270216012015
+361,3220,Dallas,32.81275,-96.78907,Mixed (many employers),,mixed,Dallas,Admin/support 60%; Real estate 19%; Professional services 7%,0.05,0.81,0.53,481130008021000
+362,3219,Mission,26.21801,-98.31006,Sharyland ISD,Mission CISD,low,,Education 100%; Health care 0%,1.0,0.89,0.54,482150203061005
+363,3212,Webster,29.54174,-95.127,HCA Houston Healthcare Clear Lake,,medium,Webster,Health care 89%; Admin/support 5%; Food/lodging 5%,0.01,0.95,0.64,482013411011008
+364,3203,Fort Worth,32.72926,-97.34685,Baylor Scott & White All Saints,,medium,Fort Worth,Health care 90%; Admin/support 9%; Real estate 1%,0.0,0.96,0.75,484391237005000
+365,3199,Houston,29.77676,-95.64471,Mixed (many employers),,mixed,Energy Corridor,Mining 35%; Professional services 17%; Retail 15%,0.0,0.6,0.77,482014544001009
+366,3197,San Antonio,29.51419,-98.57642,,,low,San Antonio medical center,Health care 95%; Professional services 2%; Retail 1%,0.01,0.89,0.65,480291814021001
+367,3197,Austin,30.30963,-97.75818,State of Texas,,low,Austin,Public administration 99%; Real estate 0%; Health care 0%,0.99,0.59,0.85,484530001022021
+368,3194,Austin,30.41158,-97.70638,St. David's North Austin Medical Center,,medium,,Health care 97%; Admin/support 2%; Food/lodging 1%,0.01,0.88,0.68,484530422001005
+369,3192,Dallas,32.86662,-96.76832,Mixed (many employers),,mixed,Dallas,Professional services 19%; Other services 15%; Admin/support 13%,0.0,0.55,0.79,481130078222020
+370,3189,Houston,29.94721,-95.42281,,,low,north Houston oil and gas,Mining 65%; Finance 24%; Transport/warehousing 6%,0.0,0.96,0.92,482015501022002
+371,3188,Austin,30.20236,-97.74218,Mixed (many employers),,mixed,south Austin,Wholesale 25%; Transport/warehousing 14%; Construction 13%,0.0,0.73,0.76,484530024111019
+372,3185,Plano,33.02227,-96.83246,Mixed (many employers),,mixed,Plano,Retail 37%; Professional services 33%; Finance 14%,0.0,0.86,0.75,480850316492005
+373,3181,McAllen,26.19708,-98.23506,City of McAllen,,medium,,Public administration 61%; Arts/recreation 14%; Utilities 8%,0.99,0.68,0.64,482150211002106
+374,3180,Farmers Branch,32.93632,-96.82305,Mixed (many employers),,mixed,Farmers Branch,Retail 28%; Professional services 19%; Information 16%,0.0,0.85,0.88,481130136285020
+375,3180,"Houston CCD (Harris, TX)",29.88117,-95.40741,,,low,north Houston transport,Transport/warehousing 90%; Construction 9%; Professional services 1%,0.0,0.89,0.55,482012216023027
+376,3172,Houston,29.74714,-95.48343,Mixed (many employers),,mixed,Westchase,Mining 26%; Retail 15%; Finance 15%,0.0,0.66,0.74,482014314011001
+377,3163,Houston,29.83813,-95.53945,,,low,northwest Houston transport,Transport/warehousing 81%; Manufacturing 16%; Other services 3%,0.0,0.96,0.39,482015216001024
+378,3151,Sugar Land,29.64976,-95.60167,Houston Methodist Sugar Land,,low,,Health care 76%; Wholesale 14%; Professional services 6%,0.01,0.92,0.58,481576720031000
+379,3150,San Antonio,29.58642,-98.59815,Valero Energy,,medium,San Antonio headquarters,Management of companies 94%; Health care 2%; Food/lodging 2%,0.0,0.99,0.93,480291818201012
+380,3149,Waco,31.51229,-97.19696,Baylor Scott & White Hillcrest,,medium,Waco,Health care 75%; Wholesale 23%; Food/lodging 2%,0.01,0.91,0.64,483090025032018
+381,3148,Dallas,32.76491,-96.88897,Mixed (many employers),,mixed,west Dallas,Retail 39%; Transport/warehousing 37%; Finance 7%,0.0,0.88,0.54,481130107014002
+382,3147,Irving,32.91742,-96.9853,Staffing agency (unidentified),,low,Irving,Admin/support 85%; Health care 6%; Construction 5%,0.0,0.89,0.24,481130141243027
+383,3141,El Paso,31.75271,-106.34031,Mixed (many employers),,mixed,El Paso,Retail 36%; Food/lodging 19%; Admin/support 17%,0.03,0.8,0.22,481410043124003
+384,3139,San Antonio,29.44287,-98.61929,,,low,west San Antonio professional services,Professional services 96%; Retail 2%; Food/lodging 2%,0.0,0.91,0.88,480291717006000
+385,3127,Mission,26.21677,-98.2807,Mixed (many employers),,mixed,Mission,Education 59%; Health care 31%; Food/lodging 3%,0.6,0.43,0.38,482150203052005
+386,3126,Houston,29.74451,-95.45772,Mixed (many employers),,mixed,Galleria,Wholesale 24%; Admin/support 23%; Professional services 20%,0.0,0.81,0.58,482014318041005
+387,3125,Donna,26.17241,-98.05218,Donna ISD,,medium,,Education 100%,1.0,0.86,0.59,482150221081026
+388,3122,Harlingen,26.15903,-97.6735,Valley Baptist Medical Center,,medium,Harlingen,Health care 93%; Professional services 5%; Transport/warehousing 1%,0.01,0.91,0.67,480610118013015
+389,3121,Harlingen,26.19993,-97.67847,Home care agency (unidentified),,low,"very low-paid admin, Harlingen",Admin/support 79%; Health care 20%; Food/lodging 1%,0.0,0.77,0.09,480610108012004
+390,3110,Dallas,32.78009,-96.80374,Mixed (many employers),,mixed,Downtown Dallas,Professional services 43%; Finance 42%; Real estate 6%,0.0,0.64,0.86,481130031021013
+391,3104,Richardson,32.99938,-96.7533,,,low,Richardson finance,Finance 75%; Health care 23%; Wholesale 1%,0.0,0.98,0.81,480850318131001
+392,3090,Austin,30.46549,-97.73908,Mixed (many employers),,mixed,north Austin,Retail 38%; Finance 28%; Information 25%,0.0,0.97,0.92,484910204111001
+393,3086,Arlington,32.74796,-97.083,Mixed (many employers),,mixed,Arlington stadiums,Arts/recreation 57%; Food/lodging 43%; Professional services 0%,0.0,0.96,0.23,484391217022021
+394,3077,Houston,29.74798,-95.47193,Mixed (many employers),,mixed,Galleria,Mining 34%; Professional services 26%; Finance 17%,0.0,0.68,0.92,482014318011002
+395,3070,Austin,30.26334,-97.79445,,,low,west Austin,Manufacturing 53%; Finance 39%; Wholesale 3%,0.0,0.96,0.74,484530019103000
+396,3068,Houston,29.73701,-95.45997,Mixed (many employers),,mixed,Galleria,Admin/support 40%; Professional services 29%; Retail 23%,0.0,0.94,0.79,482014319021001
+397,3067,Houston,29.67647,-95.55314,Home care agency (unidentified),,low,"very low-paid health care, southwest Houston",Health care 59%; Admin/support 24%; Food/lodging 6%,0.0,0.08,0.17,482014335042001
+398,3064,Austin,30.34176,-97.67331,Mixed (many employers),,mixed,northeast Austin,Admin/support 44%; Health care 27%; Construction 13%,0.01,0.88,0.76,484530436002000
+399,3063,Dallas,32.94909,-96.80497,Mixed (many employers),,mixed,North Dallas,Information 32%; Professional services 21%; Wholesale 19%,0.0,0.79,0.9,481130136222001
+400,3046,Harlingen,26.19017,-97.68629,Harlingen CISD,,medium,,Education 99%; Finance 1%,0.98,0.48,0.55,480610112001004
+401,3040,Dallas,32.98682,-96.82864,Mixed (many employers),,mixed,North Dallas,Professional services 22%; Admin/support 14%; Manufacturing 13%,0.0,0.29,0.69,481130136271000
+402,3036,Plano,33.0142,-96.68024,Mixed (many employers),,mixed,Plano,Professional services 36%; Wholesale 23%; Manufacturing 19%,0.0,0.68,0.85,480850319011007
+403,3033,Copperas Cove,31.13326,-97.93002,Copperas Cove ISD,,medium,,Education 99%; Utilities 0%; Construction 0%,0.99,0.6,0.52,480990107013000
+404,3028,San Antonio,29.51184,-98.58338,Mixed (many employers),,mixed,San Antonio medical center,Health care 88%; Professional services 8%; Admin/support 2%,0.2,0.78,0.54,480291814022003
+405,3021,Coppell,32.94177,-97.00606,,,low,Coppell health care,Health care 79%; Manufacturing 9%; Other services 6%,0.0,0.97,0.63,481130141263029
+406,3021,Austin,30.24134,-97.84667,Mixed (many employers),,mixed,southwest Austin,Professional services 38%; Finance 15%; Construction 13%,0.0,0.65,0.83,484530019151012
+407,3006,Dallas,32.93837,-96.97641,Mixed (many employers),,mixed,Dallas,Information 34%; Management of companies 18%; Wholesale 13%,0.0,0.7,0.86,481130141572002
+408,2994,Dallas,32.77873,-96.80274,Dallas County,,medium,downtown Dallas,Public administration 94%; Admin/support 3%; Construction 2%,0.94,0.88,0.96,481130031021028
+409,2993,San Antonio,29.45349,-98.62363,Mixed (many employers),,mixed,San Antonio,Finance 65%; Retail 9%; Admin/support 7%,0.0,0.83,0.74,480291816021012
+410,2987,Houston,29.73549,-95.56455,Mixed (many employers),,mixed,Westchase,Professional services 54%; Admin/support 16%; Manufacturing 14%,0.0,0.75,0.86,482014522043000
+411,2983,Houston,29.6148,-95.21239,Mixed (many employers),,mixed,Pasadena,Professional services 30%; Admin/support 28%; Construction 23%,0.0,0.92,0.9,482013211012014
+412,2972,Plano,33.07579,-96.83272,,,low,Plano manufacturing,Manufacturing 83%; Information 7%; Food/lodging 6%,0.0,0.97,0.95,480850316704001
+413,2971,Dallas,32.92248,-96.77068,Mixed (many employers),,mixed,North Dallas,Finance 32%; Management of companies 21%; Professional services 15%,0.0,0.87,0.85,481130132021011
+414,2964,Tyler,32.29113,-95.25165,Brookshire Grocery Company,,medium,Tyler,Wholesale 84%; Manufacturing 8%; Transport/warehousing 5%,0.0,0.87,0.74,484230020101008
+415,2954,Frisco,33.1044,-96.82472,Mixed (many employers),,mixed,Frisco,Professional services 34%; Wholesale 24%; Finance 12%,0.0,0.66,0.89,480850305041000
+416,2954,McAllen,26.18491,-98.23325,La Plaza Mall retailers,,mixed,McAllen,Retail 72%; Food/lodging 17%; Health care 6%,0.0,0.82,0.24,482150205131017
+417,2951,Houston,29.7146,-95.54836,Mixed (many employers),,mixed,southwest Houston,Finance 43%; Professional services 27%; Health care 15%,0.0,0.77,0.55,482014330051007
+418,2947,Austin,30.35262,-97.80806,Mixed (many employers),,mixed,west Austin,Professional services 51%; Finance 18%; Information 10%,0.0,0.71,0.85,484530329001017
+419,2944,"San Antonio West CCD (Bexar, TX)",29.31537,-98.67409,Southwest ISD,,low,San Antonio,Education 98%; Manufacturing 1%; Other services 0%,0.98,0.72,0.66,480291619011002
+420,2944,Irving,32.85805,-96.92876,Mixed (many employers),,mixed,Las Colinas,Admin/support 49%; Finance 30%; Management of companies 7%,0.0,0.87,0.45,481130142091010
+421,2928,Houston,29.72882,-95.54129,Mixed (many employers),,mixed,Houston,Health care 56%; Finance 11%; Admin/support 11%,0.0,0.54,0.36,482014323011001
+422,2925,McAllen,26.18752,-98.20853,Mixed (many employers),,mixed,McAllen,Admin/support 52%; Retail 27%; Health care 14%,0.0,0.87,0.36,482150212042004
+423,2922,San Antonio,29.6137,-98.48642,Mixed (many employers),,mixed,San Antonio,Construction 66%; Health care 14%; Finance 8%,0.03,0.71,0.75,480291918181011
+424,2921,Irving,32.92433,-96.98838,Michaels Companies,,medium,Irving headquarters; store staff reported there,Management of companies 97%; Food/lodging 1%; Professional services 1%,0.0,0.98,0.59,481130141501016
+425,2918,"Houston CCD (Harris, TX)",29.91008,-95.20657,,,low,"Houston construction, unidentified",Construction 85%; Manufacturing 4%; Professional services 4%,0.01,0.93,0.74,482012323032015
+426,2911,Plano,33.02502,-96.79187,Mixed (many employers),,mixed,Plano,Professional services 45%; Finance 13%; Food/lodging 9%,0.0,0.6,0.73,480850316211002
+427,2910,Pflugerville,30.43997,-97.61006,,,low,"Pflugerville transport/warehousing, unidentified",Transport/warehousing 72%; Retail 16%; Health care 3%,0.0,0.9,0.5,484530470001005
+428,2907,Austin,30.24086,-97.87719,NXP Semiconductors,,medium,"Oak Hill, Austin",Manufacturing 86%; Information 9%; Wholesale 2%,0.0,0.97,0.96,484530019202006
+429,2905,Austin,30.25824,-97.75242,Austin Energy,,medium,,Utilities 56%; Public administration 16%; Professional services 11%,0.71,0.4,0.88,484530013111009
+430,2904,San Antonio,29.51972,-98.56983,Mixed (many employers),,mixed,San Antonio,Finance 34%; Health care 27%; Admin/support 17%,0.0,0.7,0.57,480291810031006
+431,2891,Live Oak,29.57122,-98.34487,,,low,"Live Oak finance, unidentified",Finance 78%; Food/lodging 7%; Wholesale 6%,0.0,0.96,0.79,480291218021002
+432,2891,Houston,29.78543,-95.66303,Mixed (many employers),,mixed,Houston,Management of companies 28%; Professional services 23%; Transport/warehousing 16%,0.0,0.48,0.84,482015417022009
+433,2888,Houston,29.72644,-95.55534,Mixed (many employers),,mixed,Houston,Admin/support 52%; Professional services 20%; Finance 8%,0.01,0.76,0.8,482014324022003
+434,2888,Austin,30.23495,-97.79176,,,low,"Austin construction, unidentified",Construction 76%; Food/lodging 8%; Retail 6%,0.01,0.74,0.76,484530020043000
+435,2886,Dallas,32.63734,-96.76588,,,low,"Dallas transport/warehousing, unidentified",Transport/warehousing 93%; Wholesale 5%; Manufacturing 2%,0.0,0.99,0.31,481130167091031
+436,2881,Grapevine,32.89441,-97.04088,,,low,"Grapevine transport/warehousing, unidentified",Transport/warehousing 92%; Admin/support 6%; Retail 2%,0.0,0.97,0.7,484399800001117
+437,2869,Victoria,28.80551,-96.97927,Victoria ISD,,medium,,Education 99%; Manufacturing 1%; Retail 0%,0.98,0.13,0.51,484690002023005
+438,2866,Waco,31.55594,-97.13182,Waco ISD,,medium,,Education 99%; Food/lodging 1%; Admin/support 0%,0.98,0.26,0.6,483090001002026
+439,2863,Houston,29.74949,-95.45736,Mixed (many employers),,mixed,Houston,Professional services 60%; Real estate 11%; Admin/support 7%,0.0,0.66,0.91,482014318041000
+440,2860,Wylie,33.00074,-96.52574,Wylie ISD,,medium,,Education 98%; Professional services 1%; Construction 1%,0.97,0.19,0.58,480850313232001
+441,2858,Irving,32.89839,-96.97171,,,low,"Irving wholesale, unidentified",Wholesale 89%; Professional services 5%; Admin/support 2%,0.0,0.96,0.96,481130141512015
+442,2847,Austin,30.25501,-97.79975,Mixed (many employers),,mixed,Austin,Professional services 31%; Information 13%; Finance 13%,0.0,0.45,0.85,484530019111005
+443,2844,Addison town,32.95554,-96.82471,Mixed (many employers),,mixed,Addison town,Health care 38%; Finance 30%; Professional services 14%,0.0,0.81,0.79,481130136284013
+444,2831,"Baytown CCD (Harris, TX)",29.77772,-95.01531,,,low,"Baytown transport/warehousing, unidentified",Transport/warehousing 91%; Wholesale 9%,0.0,0.99,0.96,482012535023019
+445,2830,Stephenville,32.21454,-98.21989,Tarleton State University,,high,Stephenville,Education 99%; Food/lodging 1%; Admin/support 0%,0.99,0.83,0.43,481439504012006
+446,2828,Arlington,32.68329,-97.13214,Parks Mall retailers,,mixed,Arlington,Retail 61%; Food/lodging 17%; Arts/recreation 8%,0.0,0.86,0.22,484391115256014
+447,2827,Sugar Land,29.58962,-95.63031,,,low,"Sugar Land health care, unidentified",Health care 98%; Food/lodging 1%; Professional services 0%,0.01,0.96,0.79,481576740022019
+448,2819,Deer Park,29.71062,-95.11888,Deer Park ISD,,medium,,Education 100%; Utilities 0%; Professional services 0%,1.0,0.31,0.55,482013427001004
+449,2817,Magnolia,30.21127,-95.75518,Magnolia ISD,,medium,,Education 97%; Food/lodging 2%; Retail 1%,0.96,0.32,0.59,483396902042001
+450,2805,San Antonio,29.51759,-98.46143,Mixed (many employers),,mixed,San Antonio,Admin/support 51%; Health care 25%; Professional services 8%,0.01,0.43,0.4,480291210005009
+451,2805,El Paso,31.90356,-106.57317,,,low,"El Paso professional services, unidentified",Professional services 83%; Construction 16%; Admin/support 0%,0.0,0.95,0.81,481410102262007
+452,2802,Abilene,32.46001,-99.75842,Abilene ISD,,low,,Education 95%; Health care 4%; Food/lodging 0%,0.89,0.98,0.5,484410113001000
+453,2800,Hutchins,32.66394,-96.69829,,,low,"Hutchins transport/warehousing, unidentified",Transport/warehousing 87%; Real estate 10%; Other services 2%,0.0,0.96,0.28,481130169022001
+454,2798,Austin,30.38638,-97.7155,Mixed (many employers),,mixed,Austin,Health care 54%; Wholesale 11%; Transport/warehousing 6%,0.58,0.46,0.81,484530408003002
+455,2792,Fort Worth,32.75316,-97.32969,Mixed (many employers),,mixed,Fort Worth,Utilities 34%; Professional services 23%; Finance 22%,0.0,0.7,0.92,484391233022084
+456,2791,Houston,29.7431,-95.56001,Mixed (many employers),,mixed,Houston,Professional services 34%; Finance 25%; Mining 16%,0.0,0.84,0.96,482014509001017
+457,2791,Fort Worth,32.58495,-97.31815,Texas Health Huguley,,medium,south Fort Worth,Health care 95%; Professional services 3%; Admin/support 1%,0.01,0.98,0.63,484391112033025
+458,2772,Houston,29.71462,-95.50546,Mixed (many employers),,mixed,Houston,Health care 37%; Admin/support 27%; Wholesale 8%,0.01,0.57,0.22,482014328042016
+459,2771,University Park,32.8423,-96.78566,Southern Methodist University,,high,University Park,Education 98%; Food/lodging 2%; Information 0%,0.02,0.99,0.8,481130193021025
+460,2769,Houston,29.75318,-95.37238,,,low,"Houston construction, unidentified",Construction 82%; Other services 9%; Admin/support 6%,0.01,0.88,0.84,482011000011038
+461,2766,Irving,32.88865,-96.97322,Mixed (many employers),,mixed,Irving,Information 39%; Professional services 36%; Admin/support 8%,0.0,0.63,0.79,481130141592046
+462,2765,Rockwall,32.93188,-96.44465,Rockwall ISD,,medium,,Education 94%; Other services 2%; Health care 2%,0.93,0.53,0.6,483970403052006
+463,2761,San Antonio,29.52166,-98.4892,Mixed (many employers),,mixed,San Antonio,Health care 30%; Finance 30%; Food/lodging 17%,0.13,0.74,0.72,480291913041039
+464,2760,Plano,33.0638,-96.80733,Mixed (many employers),,mixed,Plano,Construction 31%; Health care 23%; Admin/support 10%,0.0,0.7,0.82,480850316722013
+465,2752,Houston,29.84604,-95.50292,Mixed (many employers),,mixed,Houston,Management of companies 29%; Wholesale 19%; Professional services 17%,0.0,0.5,0.77,482015217023001
+466,2747,The Woodlands,30.12754,-95.45673,Mixed (many employers),,mixed,The Woodlands,Finance 49%; Construction 37%; Health care 4%,0.01,0.86,0.73,483396915002004
+467,2741,Dallas,32.79044,-96.80262,,,low,"Dallas finance, unidentified",Finance 89%; Food/lodging 4%; Real estate 4%,0.0,0.93,0.94,481130017051030
+468,2739,Houston,29.83581,-95.56849,Mixed (many employers),,mixed,Houston,Wholesale 19%; Manufacturing 18%; Professional services 13%,0.0,0.61,0.82,482015401013024
+469,2738,Conroe,30.33583,-95.44831,Montgomery County,,medium,Conroe,Public administration 70%; Admin/support 20%; Health care 10%,0.7,0.86,0.84,483396939041000
+470,2726,Farmers Branch,32.93001,-96.91098,Mixed (many employers),,mixed,Farmers Branch,Wholesale 62%; Information 14%; Retail 8%,0.0,0.77,0.83,481130140021066
+471,2723,Houston,29.78571,-95.44722,Mixed (many employers),,mixed,Houston,Health care 69%; Wholesale 10%; Professional services 5%,0.04,0.87,0.35,482015109022022
+472,2712,San Antonio,29.43221,-98.35287,Mixed (many employers),,mixed,San Antonio,Transport/warehousing 66%; Professional services 18%; Manufacturing 15%,0.0,0.88,0.53,480291318021006
+473,2712,Dallas,32.80415,-96.81583,Mixed (many employers),,mixed,Dallas,Food/lodging 59%; Finance 17%; Real estate 6%,0.0,0.72,0.67,481130005022017
+474,2702,El Paso,31.77029,-106.50101,Las Palmas Medical Center,,low,El Paso,Health care 88%; Admin/support 6%; Food/lodging 4%,0.01,0.98,0.62,481410015024009
+475,2702,Nassau Bay,29.55002,-95.08743,Mixed (many employers),,mixed,Nassau Bay,Health care 57%; Professional services 24%; Manufacturing 12%,0.0,0.8,0.81,482013412042002
+476,2697,Austin,30.42713,-97.74936,Mixed (many employers),,mixed,Austin,Finance 62%; Professional services 22%; Wholesale 5%,0.0,0.94,0.97,484530316001026
+477,2695,Grand Prairie,32.72495,-97.02784,,,low,"Grand Prairie manufacturing, unidentified",Manufacturing 89%; Transport/warehousing 11%; Wholesale 0%,0.0,1.0,0.82,481130161005000
+478,2691,San Marcos,29.92726,-97.87609,Mixed (many employers),,mixed,San Marcos,Transport/warehousing 69%; Manufacturing 22%; Wholesale 4%,0.03,0.81,0.59,482090103061002
+479,2688,San Antonio,29.48589,-98.35984,,,low,"San Antonio transport/warehousing, unidentified",Transport/warehousing 87%; Construction 4%; Wholesale 2%,0.0,0.92,0.57,480291316151008
+480,2688,San Antonio,29.51943,-98.48793,Mixed (many employers),,mixed,San Antonio,Admin/support 28%; Professional services 27%; Food/lodging 22%,0.0,0.77,0.52,480291909021002
+481,2682,Houston,29.93476,-95.42749,,,low,"Houston transport/warehousing, unidentified",Transport/warehousing 82%; Wholesale 17%; Construction 2%,0.0,0.98,0.4,482015337013010
+482,2676,Houston,29.78614,-95.68418,,,low,"Houston professional services, unidentified",Professional services 73%; Construction 7%; Mining 5%,0.0,0.93,0.91,482015417022003
+483,2671,Houston,29.55656,-95.08118,,,low,"Houston professional services, unidentified",Professional services 81%; Admin/support 7%; Management of companies 6%,0.0,0.8,0.93,482013413041014
+484,2664,Fort Worth,32.80684,-97.16085,Bell Textron,,medium,Fort Worth,Manufacturing 94%; Admin/support 3%; Retail 2%,0.0,0.98,0.94,484391065093012
+485,2661,Coppell,32.94546,-97.00037,Mixed (many employers),,mixed,Coppell,Transport/warehousing 35%; Manufacturing 22%; Management of companies 15%,0.0,0.6,0.64,481130141263025
+486,2661,Pasadena,29.67692,-95.15611,,,low,"Pasadena construction, unidentified",Construction 100%,0.01,0.99,0.84,482013239001000
+487,2660,Dallas,32.92775,-96.8147,Mixed (many employers),,mixed,Dallas,Admin/support 24%; Management of companies 21%; Information 14%,0.0,0.8,0.67,481130136285041
+488,2656,Rockwall,32.90422,-96.45805,Mixed (many employers),,mixed,Rockwall,Food/lodging 38%; Retail 35%; Construction 8%,0.0,0.52,0.36,483970403041006
+489,2655,Bryan,30.67379,-96.36948,Bryan ISD,,medium,,Education 100%; Professional services 0%,1.0,0.23,0.63,480410006031042
+490,2649,Houston,29.75723,-95.35517,Minute Maid Park (Houston Astros),,medium,,Arts/recreation 53%; Food/lodging 39%; Admin/support 7%,0.0,0.97,0.23,482011000012059
+491,2648,Austin,30.27064,-97.75356,,,low,"Austin admin/support, unidentified",Admin/support 84%; Retail 14%; Wholesale 1%,0.0,0.96,0.88,484530012004001
+492,2647,Austin,30.39113,-97.74917,Mixed (many employers),,mixed,Austin,Professional services 33%; Finance 18%; Food/lodging 16%,0.0,0.77,0.79,484530308002009
+493,2643,Houston,29.70614,-95.50201,,,low,"Houston education, unidentified",Education 99%; Health care 1%; Professional services 0%,0.02,1.0,0.82,482014213021010
+494,2643,Austin,30.27309,-97.74418,State of Texas,,medium,Capitol area,Public administration 96%; Health care 4%; Information 0%,1.0,1.0,0.87,484530011012013
+495,2641,Flower Mound town,32.99199,-97.04087,,,low,"Flower Mound town admin/support, unidentified",Admin/support 85%; Transport/warehousing 6%; Manufacturing 5%,0.0,0.92,0.55,481210217272037
+496,2640,McKinney,33.24888,-96.63409,Collin County,,medium,McKinney,Public administration 93%; Construction 5%; Health care 1%,0.98,0.08,0.84,480850306042001
+497,2637,Houston,29.71544,-95.56175,Mixed (many employers),,mixed,Houston,Professional services 46%; Health care 37%; Admin/support 13%,0.0,0.85,0.82,482014523001016
+498,2633,Fort Worth,32.82432,-97.30967,,,low,"Fort Worth public administration, unidentified",Public administration 91%; Finance 9%; Admin/support 0%,0.91,0.5,0.97,484391050094032
+499,2632,Houston,29.75868,-95.37055,Mixed (many employers),,mixed,Houston,Management of companies 44%; Finance 30%; Information 12%,0.0,0.93,0.94,482019807001083
+500,2632,Austin,30.40329,-97.72816,Mixed (many employers),,mixed,Austin,Wholesale 49%; Professional services 26%; Finance 15%,0.0,0.82,0.92,484530325002009
+501,2626,San Antonio,29.52131,-98.55546,Mixed (many employers),,mixed,San Antonio,Health care 41%; Professional services 16%; Wholesale 10%,0.01,0.73,0.74,480291810042000
+502,2624,McKinney,33.21839,-96.6094,Mixed (many employers),,mixed,McKinney,Construction 52%; Wholesale 16%; Manufacturing 9%,0.0,0.22,0.79,480850309011005
+503,2622,Fort Worth,32.72247,-97.38841,,,low,"Fort Worth health care, unidentified",Health care 80%; Admin/support 7%; Professional services 5%,0.71,0.56,0.7,484391026011008
+504,2620,San Antonio,29.60794,-98.39331,Mixed (many employers),,mixed,San Antonio,Finance 36%; Construction 19%; Manufacturing 11%,0.0,0.65,0.74,480291219101002
+505,2620,San Antonio,29.53581,-98.56483,Mixed (many employers),,mixed,San Antonio,Education 26%; Food/lodging 23%; Finance 16%,0.01,0.59,0.54,480291813022008
+506,2616,Houston,29.77746,-95.3934,Home care agency (unidentified),,low,"very low-paid health care, Houston",Health care 76%; Other services 12%; Construction 4%,0.03,0.02,0.11,482015104002014
+507,2612,"Austin CCD (Travis, TX)",30.18033,-97.60732,Del Valle ISD,,medium,,Education 100%; Health care 0%,0.99,0.42,0.68,484530024531005
+508,2610,Austin,30.2681,-97.74483,Mixed (many employers),,mixed,Austin,Wholesale 38%; Education 32%; Finance 12%,0.03,0.82,0.87,484530011022001
+509,2605,Houston,29.73636,-95.81247,,,low,"Houston transport/warehousing, unidentified",Transport/warehousing 82%; Food/lodging 9%; Retail 3%,0.0,0.91,0.3,481576731124009
+510,2605,Austin,30.25436,-97.87091,Mixed (many employers),,mixed,Austin,Wholesale 27%; Professional services 21%; Admin/support 20%,0.0,0.62,0.73,484530019202002
+511,2595,College Station,30.59011,-96.32751,College Station ISD,,medium,,Education 98%; Manufacturing 2%; Food/lodging 0%,0.97,0.09,0.49,480410016045004
+512,2593,"Southeast Harris CCD (Harris, TX)",29.64048,-95.08441,,,low,"Southeast Harris manufacturing, unidentified",Manufacturing 89%; Transport/warehousing 5%; Admin/support 5%,0.0,0.94,0.95,482013437003080
+513,2593,San Angelo,31.43269,-100.45489,San Angelo ISD,,medium,,Education 90%; Food/lodging 10%,0.89,0.32,0.51,484510013016027
+514,2590,Huntsville,30.71541,-95.54844,Sam Houston State University,,high,Huntsville,Education 100%; Professional services 0%; Health care 0%,0.99,0.61,0.75,484717908001000
+515,2587,Irving,32.89574,-96.97692,Mixed (many employers),,mixed,Irving,Professional services 36%; Finance 32%; Admin/support 18%,0.0,0.79,0.71,481130141592026
+516,2587,Fort Worth,32.99949,-97.30981,Mixed (many employers),,mixed,Fort Worth,Transport/warehousing 67%; Manufacturing 18%; Wholesale 9%,0.0,0.77,0.47,481210203206003
+517,2576,Mission,26.22485,-98.29291,Home care agency (unidentified),,low,"very low-paid health care, Mission",Health care 99%; Finance 1%; Wholesale 0%,0.01,0.96,0.04,482150203051015
+518,2575,Schertz,29.60025,-98.28642,,,low,"Schertz transport/warehousing, unidentified",Transport/warehousing 84%; Professional services 5%; Wholesale 5%,0.0,0.96,0.42,481872107093002
+519,2571,Dallas,32.92647,-96.76521,Mixed (many employers),,mixed,Dallas,Health care 42%; Admin/support 15%; Professional services 13%,0.0,0.43,0.38,481130192084001
+520,2571,Crowley,32.57699,-97.37691,Crowley ISD,,medium,,Education 100%; Health care 0%,0.99,0.71,0.75,484391110221007
+521,2569,"Alvin-Pearland CCD (Brazoria, TX)",29.23648,-95.18401,,,low,"Alvin-Pearland construction, unidentified",Construction 100%; Manufacturing 0%,0.02,0.99,0.74,480396617001120
+522,2567,Dallas,32.92062,-96.81822,,,low,"Dallas admin/support, unidentified",Admin/support 79%; Health care 7%; Wholesale 5%,0.0,0.89,0.48,481130096041007
+523,2563,Bryan,30.65283,-96.33785,,,low,"Bryan education, unidentified",Education 81%; Professional services 6%; Finance 4%,0.8,0.39,0.58,480410011012000
+524,2561,Plano,33.04201,-96.83543,,,low,"Plano health care, unidentified",Health care 95%; Admin/support 4%; Education 1%,0.01,0.79,0.75,480850316472000
+525,2560,San Antonio,29.52011,-98.4978,Mixed (many employers),,mixed,San Antonio,Retail 68%; Food/lodging 20%; Construction 8%,0.0,0.85,0.31,480291909012003
+526,2558,Austin,30.26518,-97.7606,,,low,"Austin arts/recreation, unidentified",Arts/recreation 87%; Food/lodging 12%; Professional services 1%,0.79,0.59,0.76,484530013091003
+527,2555,Deer Park,29.68237,-95.09033,,,low,"Deer Park construction, unidentified",Construction 86%; Admin/support 5%; Manufacturing 5%,0.01,0.85,0.74,482013428021018
+528,2551,Dallas,32.91618,-96.77086,Mixed (many employers),,mixed,Dallas,Finance 38%; Professional services 21%; Admin/support 14%,0.0,0.61,0.86,481130132022003
+529,2534,Dallas,32.83729,-96.77736,Mixed (many employers),,mixed,Dallas,Finance 31%; Real estate 21%; Transport/warehousing 12%,0.0,0.68,0.78,481130079142026
+530,2532,Wichita Falls,33.9044,-98.49652,Wichita Falls ISD,,medium,,Education 100%; Professional services 0%,0.99,0.9,0.6,484850102001056
+531,2530,Bellaire,29.69935,-95.46153,Home care agency (unidentified),,low,"very low-paid health care, Bellaire",Health care 98%; Finance 1%; Other services 0%,0.01,0.95,0.07,482014209002000
+532,2530,Austin,30.23631,-97.74167,St. David's South Austin Medical Center,,medium,,Health care 89%; Construction 9%; Information 1%,0.01,0.97,0.9,484530014023005
+533,2529,Irving,32.8885,-96.96852,Mixed (many employers),,mixed,Irving,Professional services 27%; Admin/support 20%; Wholesale 15%,0.0,0.61,0.81,481130141592045
+534,2527,Houston,29.74012,-95.56212,Mixed (many employers),,mixed,Houston,Finance 34%; Admin/support 18%; Management of companies 15%,0.0,0.86,0.78,482014509001005
+535,2522,El Paso,31.78324,-106.46068,,,low,"El Paso public administration, unidentified",Public administration 100%; Information 0%,1.0,0.0,0.75,481410026005014
+536,2522,Houston,29.78685,-95.60082,Mixed (many employers),,mixed,Houston,Professional services 27%; Admin/support 27%; Management of companies 16%,0.0,0.6,0.89,482015432022029
+537,2519,Dallas,32.815,-96.80052,Mixed (many employers),,mixed,Dallas,Food/lodging 17%; Admin/support 16%; Professional services 14%,0.0,0.48,0.67,481130006061016
+538,2514,Bee Cave,30.31798,-97.9512,,,low,"Bee Cave education, unidentified",Education 79%; Retail 13%; Food/lodging 4%,0.78,0.65,0.57,484530370002006
+539,2512,Dallas,32.64752,-96.87735,Methodist Charlton Medical Center,,medium,Dallas,Health care 100%; Admin/support 0%; Education 0%,0.01,0.98,0.74,481130166353012
+540,2508,Tyler,32.32676,-95.29192,CHRISTUS Mother Frances Hospital,,medium,Tyler,Health care 100%,0.01,0.99,0.67,484230011012006
+541,2508,Austin,30.19614,-97.71917,Mixed (many employers),,mixed,Austin,Public administration 56%; Retail 11%; Wholesale 9%,0.56,0.8,0.8,484530024483001
+542,2505,Midland,31.99906,-102.18481,Mixed (many employers),,mixed,Midland,Mining 47%; Transport/warehousing 14%; Construction 12%,0.01,0.38,0.89,483290101261039
+543,2504,Carrollton,32.94418,-96.91162,Mixed (many employers),,mixed,Carrollton,Manufacturing 32%; Transport/warehousing 23%; Wholesale 22%,0.0,0.86,0.65,481130140021047
+544,2504,Beaumont,30.08846,-94.13766,Beaumont ISD,,medium,,Education 100%,1.0,0.8,0.54,482450004003016
+545,2499,Grapevine,32.92281,-97.11267,Grapevine-Colleyville ISD,,medium,,Education 100%,0.99,0.76,0.64,484391137131054
+546,2486,Houston,29.72606,-95.45979,Mixed (many employers),,mixed,Houston,Construction 55%; Professional services 18%; Health care 12%,0.01,0.76,0.84,482014117003004
+547,2481,Stafford,29.6202,-95.55938,Mixed (many employers),,mixed,Stafford,Transport/warehousing 67%; Construction 17%; Wholesale 12%,0.0,0.72,0.64,481576718002078
+548,2479,Austin,30.39294,-97.84793,,,low,"Austin professional services, unidentified",Professional services 75%; Retail 11%; Construction 5%,0.0,0.68,0.92,484530350001010
+549,2472,San Antonio,29.34957,-98.48691,Harlandale ISD,,low,San Antonio,Education 100%,1.0,0.75,0.56,480291515002008
+550,2472,Georgetown,30.63703,-97.67755,Williamson County,,medium,Georgetown,Public administration 86%; Construction 11%; Health care 3%,1.0,0.0,0.91,484910214022034
+551,2471,Denison,33.71541,-96.58329,,,low,"Denison health care, unidentified",Health care 100%; Wholesale 0%; Finance 0%,0.01,0.96,0.67,481810009011016
+552,2463,Cleveland,30.33798,-95.08843,Cleveland ISD,,medium,,Education 100%; Admin/support 0%; Professional services 0%,1.0,0.45,0.61,482917003032015
+553,2463,The Woodlands,30.1639,-95.46427,Mixed (many employers),,mixed,The Woodlands,Retail 38%; Food/lodging 31%; Finance 7%,0.0,0.67,0.42,483396917001040
+554,2461,El Paso,31.7797,-106.41201,Mixed (many employers),,mixed,El Paso,Health care 40%; Admin/support 19%; Professional services 13%,0.11,0.62,0.53,481410034023012
+555,2458,Richardson,32.99523,-96.66176,Mixed (many employers),,mixed,Richardson,Professional services 49%; Manufacturing 41%; Management of companies 5%,0.0,0.91,0.59,480850320192016
+556,2457,Aldine,29.92341,-95.36579,,,low,"Aldine construction, unidentified",Construction 82%; Manufacturing 16%; Wholesale 1%,0.01,0.79,0.89,482012228001012
+557,2453,"Angleton CCD (Brazoria, TX)",29.41847,-95.43417,,,low,"Angleton construction, unidentified",Construction 100%; Mining 0%,0.01,0.99,0.87,480396619021109
+558,2451,Grapevine,32.93152,-97.1018,Mixed (many employers),,mixed,Grapevine,Retail 40%; Transport/warehousing 22%; Manufacturing 11%,0.0,0.78,0.55,484391137131018
+559,2447,Houston,29.78094,-95.54055,,,low,"Houston retail, unidentified",Retail 76%; Food/lodging 13%; Other services 4%,0.0,0.82,0.22,482014307004005
+560,2443,Houston,29.78764,-95.66276,Mixed (many employers),,mixed,Houston,Professional services 27%; Utilities 23%; Health care 22%,0.0,0.33,0.67,482015417022007
+561,2442,Midland,31.99785,-102.10077,Midland Memorial Hospital,,high,public hospital district,Health care 99%; Admin/support 1%; Professional services 0%,0.92,0.49,0.68,483290005001052
+562,2438,"Houston CCD (Harris, TX)",29.87436,-95.59171,Mixed (many employers),,mixed,Houston,Manufacturing 48%; Management of companies 22%; Admin/support 14%,0.0,0.73,0.9,482015401022000
+563,2438,McAllen,26.1863,-98.2258,,,low,"McAllen health care, unidentified",Health care 97%; Food/lodging 3%; Professional services 0%,0.01,0.68,0.52,482150212041002
+564,2437,Fort Worth,32.7563,-97.33181,Mixed (many employers),,mixed,Fort Worth,Finance 30%; Professional services 23%; Admin/support 21%,0.0,0.56,0.9,484391233022031
+565,2435,Austin,30.26149,-97.74186,Mixed (many employers),,mixed,Austin,Professional services 29%; Food/lodging 27%; Information 10%,0.0,0.5,0.8,484530011031008
+566,2432,Dallas,32.92228,-96.77582,Mixed (many employers),,mixed,Dallas,Finance 42%; Professional services 21%; Admin/support 13%,0.0,0.68,0.84,481130132021013
+567,2431,Plano,33.01398,-96.79069,,,low,"Plano health care, unidentified",Health care 90%; Admin/support 5%; Other services 1%,0.0,0.92,0.79,480850316215003
+568,2431,El Paso,31.70128,-106.28587,,,low,"El Paso transport/warehousing, unidentified",Transport/warehousing 77%; Admin/support 12%; Real estate 4%,0.0,0.95,0.64,481410040081012
+569,2430,El Paso,31.76328,-106.48363,City of El Paso,,low,,Public administration 97%; Information 3%,0.97,1.0,0.74,481410021001023
+570,2429,Fort Worth,32.84187,-97.30929,Mixed (many employers),,mixed,Fort Worth,Wholesale 43%; Admin/support 28%; Construction 10%,0.0,0.84,0.69,484391050071014
+571,2426,Carrollton,32.93894,-96.92593,,,low,"Carrollton construction, unidentified",Construction 93%; Wholesale 4%; Manufacturing 1%,0.02,0.87,0.85,481130140021089
+572,2424,Houston,29.85874,-95.51297,Mixed (many employers),,mixed,Houston,Admin/support 50%; Wholesale 34%; Construction 6%,0.0,0.87,0.57,482015323012005
+573,2419,Austin,30.22019,-97.82658,,,low,"Austin wholesale, unidentified",Wholesale 77%; Retail 21%; Professional services 1%,0.0,0.95,0.84,484530321001012
+574,2413,"Mont Belvieu CCD (Chambers, TX)",29.7281,-94.88866,Mixed (many employers),,mixed,Mont Belvieu,Transport/warehousing 59%; Wholesale 22%; Other services 9%,0.0,0.88,0.51,480717102021050
+575,2412,Dallas,32.76568,-96.9093,,,low,"Dallas transport/warehousing, unidentified",Transport/warehousing 90%; Wholesale 5%; Construction 4%,0.0,0.94,0.43,481130107011003
+576,2410,Cedar Hill,32.59453,-96.94584,Mixed (many employers),,mixed,Cedar Hill,Education 38%; Retail 25%; Public administration 19%,0.57,0.7,0.56,481130165221024
+577,2408,Texarkana,33.46522,-94.07477,,,low,"Texarkana health care, unidentified",Health care 91%; Admin/support 8%; Real estate 1%,0.01,0.95,0.35,480370109032022
+578,2407,Commerce,33.24415,-95.90159,Texas A&M University-Commerce,,high,,Education 100%; Finance 0%,0.99,0.78,0.38,482319606002016
+579,2402,Austin,30.36015,-97.7925,Mixed (many employers),,mixed,Austin,Information 65%; Admin/support 35%,0.0,0.67,0.76,484530305003008
+580,2401,Houston,29.73606,-95.77319,Mixed (many employers),,mixed,Houston,Food/lodging 33%; Retail 31%; Professional services 8%,0.0,0.55,0.34,481576731062004
+581,2400,San Antonio,29.47562,-98.53951,Mixed (many employers),,mixed,San Antonio,Admin/support 69%; Retail 24%; Wholesale 3%,0.0,0.96,0.18,480291802022000
+582,2397,Plano,33.07936,-96.81247,Mixed (many employers),,mixed,Plano,Information 33%; Professional services 22%; Finance 17%,0.0,0.71,0.85,480850316572020
+583,2395,Austin,30.26239,-97.75661,,,low,"Austin public administration, unidentified",Public administration 100%; Other services 0%,1.0,0.09,0.86,484530013091009
+584,2390,Sugar Land,29.63022,-95.59632,Mixed (many employers),,mixed,Sugar Land,Mining 32%; Professional services 20%; Construction 17%,0.0,0.88,0.9,481576720031046
+585,2388,San Antonio,29.52636,-98.4996,Mixed (many employers),,mixed,San Antonio,Finance 64%; Retail 21%; Admin/support 8%,0.0,0.74,0.77,480291912022009
+586,2381,San Angelo,31.46554,-100.43395,Shannon Medical Center,,high,San Angelo,Health care 100%; Finance 0%; Admin/support 0%,0.02,1.0,0.64,484510018001017
+587,2380,The Woodlands,30.15991,-95.45319,Mixed (many employers),,mixed,The Woodlands,Transport/warehousing 45%; Professional services 13%; Real estate 11%,0.0,0.69,0.91,483396917001050
+588,2378,Denton,33.19957,-97.08784,City of Denton,,medium,,Public administration 83%; Retail 8%; Management of companies 5%,0.83,0.54,0.88,481210212041006
+589,2376,San Antonio,29.47946,-98.60866,Mixed (many employers),,mixed,San Antonio,Education 64%; Food/lodging 14%; Retail 11%,0.01,0.89,0.56,480291817053012
+590,2375,Irving,32.87893,-96.95933,McKesson,,medium,Las Colinas headquarters,Health care 50%; Management of companies 49%; Real estate 0%,0.0,0.99,0.88,481130143132029
+591,2374,Edinburg,26.30785,-98.18296,Hidalgo County,,medium,Edinburg,Public administration 99%; Health care 1%; Real estate 0%,0.99,0.0,0.47,482150240023001
+592,2373,Round Rock,30.5059,-97.62597,,,low,"Round Rock admin/support, unidentified",Admin/support 100%; Professional services 0%; Food/lodging 0%,0.0,0.97,0.42,484910207112009
+593,2372,Houston,29.7522,-95.4569,Mixed (many employers),,mixed,Houston,Food/lodging 62%; Finance 16%; Admin/support 5%,0.0,0.82,0.57,482014318042001
+594,2370,Temple,31.14992,-97.36516,McLane Company,,medium,Temple headquarters and distribution,Transport/warehousing 59%; Retail 41%; Other services 0%,0.0,0.99,0.37,480270204011035
+595,2363,Webster,29.55173,-95.11339,Mixed (many employers),,mixed,Webster,Professional services 50%; Manufacturing 33%; Health care 9%,0.0,0.72,0.89,482013413021012
+596,2362,Corpus Christi,27.77669,-97.39464,,,low,"Corpus Christi health care, unidentified",Health care 84%; Admin/support 12%; Professional services 2%,0.01,0.87,0.3,483550012022001
+597,2358,Pearland,29.54942,-95.3939,Mixed (many employers),,mixed,Pearland,Food/lodging 37%; Retail 34%; Health care 13%,0.0,0.59,0.25,480396606122003
+598,2356,Houston,29.72853,-95.56219,Mixed (many employers),,mixed,Houston,Professional services 61%; Education 24%; Health care 8%,0.03,0.77,0.78,482014522031001
+599,2355,North Richland Hills,32.84522,-97.24454,,,low,"North Richland Hills admin/support, unidentified",Admin/support 90%; Food/lodging 9%; Management of companies 0%,0.0,0.92,0.87,484391138111001
+600,2351,League City,29.53995,-95.06436,Mixed (many employers),,mixed,League City,Other services 42%; Finance 35%; Manufacturing 7%,0.0,0.83,0.74,481677215013002
+601,2346,San Antonio,29.56187,-98.591,Mixed (many employers),,mixed,San Antonio,Admin/support 33%; Retail 29%; Food/lodging 20%,0.0,0.67,0.48,480291818152000
+602,2346,Irving,32.87226,-96.97881,Mixed (many employers),,mixed,Irving,Manufacturing 64%; Wholesale 20%; Professional services 4%,0.0,0.86,0.9,481130141581001
+603,2339,Houston,29.74355,-95.37488,Harris Health System,,low,,Health care 100%; Real estate 0%; Admin/support 0%,0.98,0.5,0.9,482013125012024
+604,2339,Houston,29.7248,-95.55881,,,low,"Houston professional services, unidentified",Professional services 79%; Construction 7%; Finance 5%,0.0,0.77,0.89,482014522021001
+605,2339,Beaumont,30.0692,-94.11986,,,low,"Beaumont health care, unidentified",Health care 98%; Admin/support 2%; Retail 0%,0.01,0.95,0.72,482450012002073
+606,2335,Dallas,32.95407,-96.81968,Mixed (many employers),,mixed,Dallas,Admin/support 64%; Food/lodging 15%; Retail 6%,0.0,0.7,0.54,481130136201019
+607,2334,Houston,29.7398,-95.38148,,,low,"Houston construction, unidentified",Construction 100%,0.01,0.99,0.87,482014106011042
+608,2333,Irving,32.91193,-96.99904,Mixed (many employers),,mixed,Irving,Management of companies 61%; Admin/support 25%; Manufacturing 10%,0.0,0.98,0.72,481130141243051
+609,2333,"Friona CCD (Parmer, TX)",34.61026,-102.76041,Cargill (Friona beef plant),,medium,,Manufacturing 99%; Wholesale 0%; Admin/support 0%,0.0,0.99,0.85,483699502004231
+610,2327,Pasadena,29.69463,-95.19863,Mixed (many employers),,mixed,Pasadena,Health care 38%; Public administration 35%; Arts/recreation 6%,0.57,0.91,0.48,482013230004004
+611,2323,Houston,29.70404,-95.51823,,,low,"Houston admin/support, unidentified",Admin/support 78%; Professional services 8%; Food/lodging 4%,0.0,0.77,0.34,482014328052006
+612,2322,Houston,29.80439,-95.77178,Mixed (many employers),,mixed,Houston,Construction 30%; Professional services 28%; Food/lodging 22%,0.01,0.76,0.61,482015429014002
+613,2319,Spring Valley Village,29.78719,-95.49777,Mixed (many employers),,mixed,Spring Valley Village,Health care 29%; Admin/support 26%; Retail 11%,0.02,0.62,0.52,482015225003006
+614,2313,Dallas,32.82352,-96.86666,Mixed (many employers),,mixed,Dallas,Health care 35%; Management of companies 25%; Professional services 11%,0.0,0.6,0.72,481130100012038
+615,2313,Beaumont,30.08527,-94.09739,Mixed (many employers),,mixed,Beaumont,Admin/support 26%; Construction 19%; Professional services 14%,0.08,0.67,0.77,482450117002032
+616,2310,Lewisville,32.99367,-96.9664,Mixed (many employers),,mixed,Lewisville,Finance 62%; Management of companies 27%; Professional services 5%,0.0,0.85,0.91,481210217381022
+617,2300,Houston,29.6932,-95.40352,,,low,"Houston health care, unidentified",Health care 88%; Admin/support 5%; Food/lodging 5%,0.01,0.88,0.67,482013144011005
+618,2300,Houston,29.78557,-95.69422,Houston Methodist West,,medium,Katy,Health care 97%; Admin/support 3%; Food/lodging 0%,0.01,0.93,0.78,482015418022004
+619,2299,Austin,30.26754,-97.73521,State of Texas,,medium,Capitol area,Public administration 100%; Finance 0%,1.0,1.0,0.87,484530011011030
+620,2298,Corpus Christi,27.69413,-97.34324,,,low,"Corpus Christi health care, unidentified",Health care 92%; Admin/support 5%; Food/lodging 1%,0.01,0.92,0.63,483550032051012
+621,2296,Baytown,29.76598,-94.97756,Houston Methodist Baytown,,medium,,Health care 90%; Professional services 5%; Food/lodging 2%,0.01,0.86,0.73,482012536012012
+622,2288,San Antonio,29.42804,-98.49883,,,low,"San Antonio health care, unidentified",Health care 90%; Admin/support 8%; Real estate 2%,0.01,0.99,0.32,480291101003022
+623,2283,Farmers Branch,32.95049,-96.83613,Mixed (many employers),,mixed,Farmers Branch,Food/lodging 58%; Admin/support 31%; Information 3%,0.0,0.64,0.45,481130138061005
+624,2282,Longview,32.48772,-94.71286,Mixed (many employers),,mixed,Longview,Education 67%; Manufacturing 24%; Construction 5%,0.67,0.78,0.65,481830011004066
+625,2282,Round Rock,30.5643,-97.68486,Baylor Scott & White Round Rock,,medium,,Health care 92%; Admin/support 5%; Food/lodging 2%,0.01,0.98,0.72,484910215103014
+626,2277,Irving,32.92389,-97.02167,Mixed (many employers),,mixed,Irving,Finance 68%; Manufacturing 13%; Wholesale 7%,0.0,0.79,0.88,481139800001024
+627,2276,Dallas,32.9164,-96.7674,Mixed (many employers),,mixed,Dallas,Admin/support 55%; Professional services 21%; Finance 5%,0.0,0.79,0.56,481130132022000
+628,2268,Houston,29.93744,-95.38828,Mixed (many employers),,mixed,Houston,Transport/warehousing 24%; Construction 23%; Wholesale 15%,0.0,0.55,0.63,482012226012004
+629,2266,Point Comfort,28.6765,-96.55389,Formosa Plastics,,high,Point Comfort,Manufacturing 100%; Mining 0%; Construction 0%,0.0,1.0,0.98,480570003002041
+630,2266,Sugar Land,29.62206,-95.60272,,,low,"Sugar Land construction, unidentified",Construction 70%; Health care 27%; Finance 2%,0.01,0.96,0.88,481576721003040
+631,2263,Horizon City,31.69886,-106.18156,,,low,"Horizon City education, unidentified",Education 96%; Retail 2%; Construction 1%,0.96,0.2,0.56,481410103713001
+632,2262,Longview,32.5005,-94.73029,Mixed (many employers),,mixed,Longview,Health care 69%; Admin/support 30%; Management of companies 1%,0.01,0.98,0.24,481830011004009
+633,2259,San Antonio,29.45847,-98.47939,San Antonio Water System,,medium,,Utilities 97%; Food/lodging 2%; Professional services 1%,0.96,0.33,0.95,480291920001032
+634,2258,Houston,29.75706,-95.36419,Mixed (many employers),,mixed,Houston,Admin/support 50%; Professional services 24%; Other services 15%,0.0,0.77,0.63,482019807001098
+635,2255,Plano,33.03774,-96.83141,Mixed (many employers),,mixed,Plano,Professional services 30%; Information 17%; Finance 14%,0.0,0.58,0.81,480850316473004
+636,2253,Grapevine,32.92961,-97.07043,Mixed (many employers),,mixed,Grapevine,Transport/warehousing 34%; Wholesale 24%; Manufacturing 17%,0.0,0.53,0.79,484391137121001
+637,2251,Houston,29.80517,-95.45072,Mixed (many employers),,mixed,Houston,Finance 31%; Admin/support 26%; Food/lodging 12%,0.0,0.83,0.76,482015301022012
+638,2248,Mesquite,32.78678,-96.66214,,,low,"Mesquite transport/warehousing, unidentified",Transport/warehousing 72%; Construction 12%; Utilities 5%,0.0,0.83,0.58,481130178051005
+639,2248,"Southeast Harris CCD (Harris, TX)",29.70555,-95.05896,,,low,"Southeast Harris construction, unidentified",Construction 79%; Wholesale 13%; Professional services 8%,0.01,0.99,0.78,482013436011079
+640,2243,Canyon,34.97832,-101.92693,Canyon ISD,,medium,,Education 100%; Other services 0%,0.99,0.36,0.52,483810218032077
+641,2238,Houston,29.76931,-95.34513,Home care agency (unidentified),,low,"very low-paid admin, Houston",Admin/support 99%; Transport/warehousing 1%; Professional services 0%,0.0,0.98,0.11,482019802001006
+642,2238,Georgetown,30.67164,-97.68929,Georgetown ISD,,medium,,Education 100%; Professional services 0%,0.99,0.61,0.61,484910201141014
+643,2237,San Antonio,29.60871,-98.60225,Mixed (many employers),,mixed,San Antonio,Food/lodging 45%; Retail 25%; Information 8%,0.0,0.65,0.27,480291918072020
+644,2237,Arlington,32.74898,-97.07135,,,low,"Arlington professional services, unidentified",Professional services 73%; Finance 9%; Public administration 4%,0.05,0.78,0.91,484391217024017
+645,2233,Round Rock,30.56402,-97.68955,Mixed (many employers),,mixed,Round Rock,Retail 56%; Food/lodging 13%; Construction 13%,0.0,0.66,0.32,484910215103017
+646,2232,Grapevine,32.96155,-97.03377,,,low,"Grapevine transport/warehousing, unidentified",Transport/warehousing 80%; Admin/support 10%; Professional services 5%,0.0,0.83,0.45,484391137153061
+647,2231,Houston,29.75866,-95.62056,,,low,"Houston professional services, unidentified",Professional services 98%; Wholesale 1%; Admin/support 0%,0.0,0.93,0.96,482014515013002
+648,2229,San Antonio,29.56647,-98.59335,Mixed (many employers),,mixed,San Antonio,Retail 59%; Food/lodging 25%; Arts/recreation 4%,0.0,0.66,0.34,480291818192000
+649,2222,Westlake town,32.98105,-97.16679,Mixed (many employers),,mixed,Westlake town,Finance 60%; Professional services 20%; Public administration 8%,0.08,0.77,0.86,484391139063033
+650,2221,Ingleside,27.85394,-97.2201,,,low,"Ingleside construction, unidentified",Construction 99%; Professional services 1%; Wholesale 0%,0.03,0.98,0.89,484090103022018
+651,2219,Canyon,34.98088,-101.91582,West Texas A&M University,,high,Canyon,Education 100%; Public administration 0%; Admin/support 0%,1.0,0.71,0.41,483810218022014
+652,2217,Houston,29.78079,-95.60894,Mixed (many employers),,mixed,Houston,Professional services 30%; Mining 14%; Health care 12%,0.0,0.44,0.73,482014504022004
+653,2215,Frisco,33.10018,-96.82826,Mixed (many employers),,mixed,Frisco,Finance 40%; Professional services 36%; Admin/support 7%,0.0,0.69,0.9,480850305041027
+654,2215,Dallas,32.71927,-96.9154,,,low,"Dallas transport/warehousing, unidentified",Transport/warehousing 99%; Wholesale 1%; Retail 0%,0.0,0.99,0.87,481130165331001
+655,2214,Addison town,32.96732,-96.82381,,,low,"Addison town finance, unidentified",Finance 96%; Professional services 2%; Other services 1%,0.0,0.97,0.95,481130136282001
+656,2210,Austin,30.31604,-97.73088,Austin State Hospital,,high,,Health care 97%; Food/lodging 3%,0.93,0.07,0.83,484530003052002
+657,2208,Fort Worth,32.84444,-97.33302,,,low,"Fort Worth transport/warehousing, unidentified",Transport/warehousing 84%; Manufacturing 13%; Retail 2%,0.0,0.85,0.42,484391050085018
+658,2206,Bastrop,30.11327,-97.31634,Bastrop ISD,,medium,,Education 98%; Admin/support 2%,0.97,0.81,0.64,480219504011044
+659,2204,Arlington,32.74796,-97.09347,Mixed (many employers),,mixed,Arlington,Food/lodging 61%; Admin/support 29%; Arts/recreation 6%,0.0,0.92,0.21,484391217022017
+660,2201,Jersey Village,29.89293,-95.57722,,,low,"Jersey Village construction, unidentified",Construction 89%; Real estate 4%; Admin/support 4%,0.01,0.94,0.82,482015518001007
+661,2199,Houston,29.84144,-95.56355,Mixed (many employers),,mixed,Houston,Manufacturing 27%; Health care 24%; Information 11%,0.0,0.89,0.88,482015218001019
+662,2198,San Antonio,29.5215,-98.47308,,,low,"San Antonio transport/warehousing, unidentified",Transport/warehousing 75%; Food/lodging 11%; Admin/support 8%,0.02,0.92,0.59,480299800041026
+663,2195,Addison town,32.9556,-96.84348,Mixed (many employers),,mixed,Addison town,Admin/support 61%; Finance 33%; Real estate 3%,0.0,0.92,0.42,481130137271007
+664,2194,San Antonio,29.47179,-98.61768,,,low,"San Antonio retail, unidentified",Retail 85%; Health care 5%; Food/lodging 4%,0.0,0.87,0.28,480291817053026
+665,2192,Dallas,32.86181,-96.80531,Mixed (many employers),,mixed,Dallas,Finance 37%; Real estate 17%; Professional services 12%,0.02,0.63,0.81,481130073012026
+666,2190,Coppell,32.95793,-97.02776,,,low,"Coppell transport/warehousing, unidentified",Transport/warehousing 84%; Wholesale 3%; Admin/support 3%,0.0,0.93,0.44,481130141263018
+667,2187,Seagoville,32.64488,-96.56764,Mixed (many employers),,mixed,Seagoville,Transport/warehousing 45%; Public administration 38%; Agriculture 7%,0.38,0.71,0.66,481130170062006
+668,2187,Beaumont,30.08659,-94.13153,,,low,"Beaumont health care, unidentified",Health care 86%; Admin/support 11%; Professional services 2%,0.01,0.98,0.29,482450011002020
+669,2185,San Antonio,29.42578,-98.49416,Frost Bank,,medium,downtown San Antonio,Finance 84%; Professional services 15%; Real estate 1%,0.0,0.98,0.93,480291101003045
+670,2184,Robstown,27.7879,-97.65788,Home care agency (unidentified),,low,"very low-paid health care, Robstown",Health care 100%; Manufacturing 0%,0.01,0.99,0.03,483550056061018
+671,2182,Lewisville,33.04655,-96.98183,,,low,"Lewisville construction, unidentified",Construction 81%; Manufacturing 9%; Real estate 4%,0.0,0.79,0.76,481210215023017
+672,2181,Houston,30.04887,-95.24999,,,low,"Houston management of companies, unidentified",Management of companies 71%; Admin/support 12%; Professional services 11%,0.0,0.98,0.94,483396924021016
+673,2180,Austin,30.24765,-97.76547,Mixed (many employers),,mixed,Austin,Admin/support 53%; Professional services 38%; Management of companies 3%,0.0,0.89,0.55,484530013121007
+674,2178,Irving,32.88595,-96.98045,Mixed (many employers),,mixed,Irving,Admin/support 45%; Construction 22%; Other services 21%,0.0,0.87,0.64,481130141592053
+675,2177,Farmers Branch,32.93485,-96.83901,Mixed (many employers),,mixed,Farmers Branch,Admin/support 48%; Manufacturing 33%; Health care 5%,0.0,0.91,0.53,481130138061042
+676,2175,Plano,33.081,-96.82276,Mixed (many employers),,mixed,Plano,Admin/support 36%; Finance 17%; Professional services 16%,0.0,0.88,0.85,480850316571005
+677,2175,El Paso,31.794,-106.3991,,,low,"El Paso public administration, unidentified",Public administration 100%; Professional services 0%; Management of companies 0%,1.0,0.0,0.52,481410034024046
+678,2174,Pasadena,29.65186,-95.14512,,,low,"Pasadena transport/warehousing, unidentified",Transport/warehousing 89%; Education 5%; Health care 3%,0.0,0.9,0.47,482013421002021
+679,2174,Houston,29.91339,-95.55395,,,low,"Houston construction, unidentified",Construction 74%; Wholesale 18%; Transport/warehousing 4%,0.01,0.93,0.73,482015342011030
+680,2174,"Houston CCD (Harris, TX)",29.82465,-95.76992,,,low,"Houston transport/warehousing, unidentified",Transport/warehousing 82%; Retail 11%; Food/lodging 4%,0.0,0.85,0.33,482015429022127
+681,2172,Channelview,29.7974,-95.13428,Channelview ISD,,medium,,Education 96%; Transport/warehousing 2%; Public administration 1%,0.97,0.61,0.55,482012523062000
+682,2171,Houston,29.78825,-95.54646,Mixed (many employers),,mixed,Houston,Food/lodging 34%; Professional services 31%; Finance 16%,0.0,0.6,0.46,482015224014000
+683,2170,Irving,32.91921,-97.02015,,,low,"Irving transport/warehousing, unidentified",Transport/warehousing 96%; Food/lodging 2%; Information 1%,0.0,0.98,0.35,481139800001033
+684,2168,San Antonio,29.48802,-98.70346,,,low,"San Antonio food/lodging, unidentified",Food/lodging 92%; Retail 3%; Health care 2%,0.0,0.94,0.22,480291719123005
+685,2168,Houston,29.75962,-95.36476,Mixed (many employers),,mixed,Houston,Finance 50%; Admin/support 37%; Professional services 8%,0.0,0.92,0.92,482019807001064
+686,2167,Clute,29.02825,-95.40678,Brazosport ISD,,medium,,Education 100%,1.0,0.83,0.59,480396638003000
+687,2167,Dallas,32.95403,-96.81481,,,low,"Dallas retail, unidentified",Retail 97%; Health care 3%,0.0,0.97,0.15,481130136201020
+688,2162,San Antonio,29.55254,-98.46569,,,low,"San Antonio information, unidentified",Information 99%; Retail 0%; Other services 0%,0.01,0.96,0.8,480291211193015
+689,2152,Seguin,29.57456,-98.00042,,,low,"Seguin manufacturing, unidentified",Manufacturing 87%; Admin/support 11%; Food/lodging 1%,0.0,0.98,0.79,481872108053001
+690,2151,Houston,29.83162,-95.48213,Mixed (many employers),,mixed,Houston,Transport/warehousing 52%; Finance 39%; Admin/support 4%,0.0,0.88,0.6,482015205023000
+691,2148,Sugar Land,29.64659,-95.60859,Mixed (many employers),,mixed,Sugar Land,Transport/warehousing 41%; Health care 39%; Professional services 12%,0.01,0.55,0.31,481576720031060
+692,2147,San Antonio,29.50654,-98.55105,Mixed (many employers),,mixed,San Antonio,Professional services 36%; Finance 29%; Health care 13%,0.0,0.58,0.79,480291810051000
+693,2147,Fort Worth,32.82917,-97.06374,Mixed (many employers),,mixed,Fort Worth,Transport/warehousing 59%; Finance 32%; Food/lodging 5%,0.0,0.69,0.83,484391065234005
+694,2147,Haslet,32.97275,-97.32994,,,low,"Haslet transport/warehousing, unidentified",Transport/warehousing 92%; Management of companies 8%; Retail 0%,0.0,0.99,0.41,484391139323006
+695,2142,Los Fresnos,26.07479,-97.48447,Los Fresnos CISD,,medium,,Education 100%,0.99,0.92,0.55,480610124024031
+696,2142,Dallas,32.79173,-96.80633,Mixed (many employers),,mixed,Dallas,Professional services 32%; Admin/support 29%; Finance 15%,0.0,0.46,0.77,481130019013017
+697,2139,Cibolo,29.56749,-98.24626,Mixed (many employers),,mixed,Cibolo,Mining 39%; Food/lodging 27%; Admin/support 9%,0.0,0.68,0.7,481872107172000
+698,2134,San Antonio,29.50214,-98.48168,Mixed (many employers),,mixed,San Antonio,Construction 31%; Health care 24%; Retail 15%,0.01,0.54,0.79,480291207024004
+699,2133,Schertz,29.56202,-98.26444,Schertz-Cibolo-Universal City ISD,,medium,,Education 100%; Finance 0%,0.99,0.6,0.69,481872107051014
+700,2131,San Antonio,29.46672,-98.47095,University of the Incarnate Word,,medium,,Education 94%; Food/lodging 4%; Admin/support 1%,0.02,0.99,0.64,480291920001003
+701,2129,San Antonio,29.5598,-98.58633,Mixed (many employers),,mixed,San Antonio,Retail 33%; Food/lodging 29%; Health care 14%,0.0,0.68,0.44,480291818133000
+702,2127,"Northwest Harris CCD (Harris, TX)",29.94424,-95.45406,,,low,"Northwest Harris manufacturing, unidentified",Manufacturing 100%; Construction 0%; Professional services 0%,0.0,0.98,0.96,482015505003008
+703,2123,Dallas,32.8771,-96.76541,Mixed (many employers),,mixed,Dallas,Retail 48%; Education 26%; Finance 8%,0.02,0.84,0.45,481130078222016
+704,2122,Houston,30.04529,-95.23479,Mixed (many employers),,mixed,Houston,Admin/support 63%; Food/lodging 9%; Health care 8%,0.0,0.83,0.21,482012511003000
+705,2118,Dallas,32.78801,-96.80537,Mixed (many employers),,mixed,Dallas,Professional services 47%; Admin/support 15%; Finance 14%,0.0,0.84,0.8,481130019013028
+706,2118,Austin,30.33961,-97.69615,Mixed (many employers),,mixed,Austin,Health care 65%; Admin/support 32%; Public administration 1%,0.02,0.93,0.39,484530403003021
+707,2115,Plano,33.07685,-96.82268,Mixed (many employers),,mixed,Plano,Wholesale 40%; Professional services 32%; Finance 6%,0.0,0.75,0.89,480850316711001
+708,2115,Austin,30.38425,-97.74391,Mixed (many employers),,mixed,Austin,Finance 22%; Information 17%; Professional services 14%,0.01,0.46,0.72,484530301003017
+709,2112,Houston,29.76166,-95.36439,Mixed (many employers),,mixed,Houston,Utilities 62%; Professional services 20%; Finance 7%,0.0,0.79,0.96,482019807001058
+710,2106,Houston,29.75102,-95.48455,Mixed (many employers),,mixed,Houston,Admin/support 61%; Finance 15%; Real estate 7%,0.02,0.78,0.83,482014315051000
+711,2106,Edinburg,26.26145,-98.19762,,,low,"Edinburg health care, unidentified",Health care 86%; Construction 3%; Retail 3%,0.01,0.53,0.18,482150239061019
+712,2105,"Longview CCD (Gregg, TX)",32.42718,-94.70955,Eastman Chemical,,high,Longview,Manufacturing 98%; Finance 1%; Food/lodging 1%,0.0,1.0,0.87,481830014001012
+713,2103,Fort Worth,32.73833,-97.35541,Mixed (many employers),,mixed,Fort Worth,Construction 28%; Food/lodging 25%; Finance 18%,0.0,0.42,0.66,484391233011018
+714,2102,Dallas,32.78959,-96.80319,Mixed (many employers),,mixed,Dallas,Admin/support 38%; Professional services 21%; Real estate 12%,0.0,0.67,0.56,481130017051031
+715,2100,Wichita Falls,33.90258,-98.5022,United Regional Health Care System,,medium,Wichita Falls,Health care 99%; Admin/support 1%,0.01,0.86,0.86,484850102001063
+716,2099,Irving,32.89578,-96.94046,,,low,"Irving food/lodging, unidentified",Food/lodging 83%; Professional services 6%; Construction 4%,0.0,0.91,0.43,481130141443000
+717,2096,Austin,30.29023,-97.82787,Mixed (many employers),,mixed,Austin,Professional services 27%; Finance 23%; Food/lodging 12%,0.0,0.4,0.75,484530019182015
+718,2090,Longview,32.53355,-94.73046,,,low,"Longview health care, unidentified",Health care 99%; Food/lodging 1%,0.01,0.96,0.63,481830003001009
+719,2090,Bellaire,29.71197,-95.4615,,,low,"Bellaire health care, unidentified",Health care 77%; Professional services 15%; Mining 6%,0.0,0.72,0.87,482014210002000
+720,2090,Houston,29.95849,-95.54244,Mixed (many employers),,mixed,Houston,Retail 37%; Food/lodging 24%; Professional services 11%,0.0,0.61,0.35,482015514004021
+721,2090,The Woodlands,30.16088,-95.45612,Mixed (many employers),,mixed,The Woodlands,Wholesale 34%; Manufacturing 22%; Management of companies 21%,0.0,0.87,0.93,483396917001051
+722,2089,Houston,29.67301,-95.54516,Mixed (many employers),,mixed,Houston,Admin/support 37%; Health care 23%; Retail 22%,0.0,0.62,0.38,482014231001021
+723,2089,Houston,29.74711,-95.56339,Mixed (many employers),,mixed,Houston,Health care 46%; Construction 37%; Professional services 5%,0.01,0.89,0.87,482014509001003
+724,2088,San Antonio,29.35455,-98.44395,Mixed (many employers),,mixed,San Antonio,Retail 56%; Food/lodging 34%; Health care 4%,0.0,0.88,0.31,480291411012000
+725,2088,Sugar Land,29.64251,-95.60204,Mixed (many employers),,mixed,Sugar Land,Manufacturing 42%; Wholesale 22%; Mining 15%,0.0,0.61,0.78,481576720031007
+726,2086,Dallas,32.93078,-96.75509,Texas Instruments,,medium,Dallas,Manufacturing 74%; Wholesale 22%; Food/lodging 1%,0.0,0.99,0.97,481130190405012
+727,2083,San Marcos,29.82444,-97.98088,,,low,"San Marcos retail, unidentified",Retail 87%; Admin/support 5%; Food/lodging 4%,0.0,0.93,0.25,482090104023008
+728,2082,Buda,30.08613,-97.83873,,,low,"Buda education, unidentified",Education 100%; Professional services 0%; Admin/support 0%,0.11,0.99,0.86,482090109133055
+729,2081,Plano,33.00848,-96.75941,,,low,"Plano information, unidentified",Information 88%; Retail 11%; Professional services 0%,0.0,0.96,0.96,480850318071018
+730,2080,Carrollton,32.96793,-96.8464,Mixed (many employers),,mixed,Carrollton,Manufacturing 58%; Wholesale 11%; Other services 9%,0.0,0.62,0.73,481130137251001
+731,2079,Houston,29.7261,-95.54767,Mixed (many employers),,mixed,Houston,Construction 24%; Finance 18%; Food/lodging 17%,0.0,0.49,0.63,482014324022000
+732,2079,Liberty Hill,30.67011,-97.92014,,,low,"Liberty Hill education, unidentified",Education 84%; Food/lodging 5%; Professional services 3%,0.82,0.13,0.58,484910203301043
+733,2077,Kingsville,27.52383,-97.8834,Texas A&M University-Kingsville,,high,,Education 91%; Food/lodging 6%; Admin/support 3%,0.91,0.98,0.28,482730203021015
+734,2077,Lubbock,33.62584,-101.87948,Mixed (many employers),,mixed,Lubbock,Health care 52%; Retail 23%; Manufacturing 22%,0.51,0.55,0.78,483030002012010
+735,2075,Coppell,32.93399,-97.00056,Mixed (many employers),,mixed,Coppell,Manufacturing 43%; Professional services 17%; Wholesale 16%,0.0,0.81,0.79,481130141263033
+736,2072,Fort Worth,32.65766,-97.42066,,,low,"Fort Worth health care, unidentified",Health care 91%; Admin/support 9%; Finance 0%,0.01,0.96,0.7,484391055182010
+737,2071,Katy,29.77912,-95.80809,,,low,"Katy retail, unidentified",Retail 78%; Food/lodging 13%; Arts/recreation 5%,0.0,0.85,0.16,482014553001033
+738,2071,"Rio Grande City CCD (Starr, TX)",26.40806,-98.74365,Rio Grande City CISD,,medium,,Education 99%; Construction 1%,0.99,0.15,0.45,484279501082008
+739,2070,San Antonio,29.48647,-98.57842,Mixed (many employers),,mixed,San Antonio,Admin/support 46%; Health care 21%; Food/lodging 13%,0.11,0.59,0.44,480291806031023
+740,2068,San Antonio,29.44071,-98.49072,,,low,"San Antonio health care, unidentified",Health care 96%; Admin/support 3%; Food/lodging 0%,0.01,0.97,0.63,480291111001012
+741,2066,Fort Worth,32.83437,-97.06401,,,low,"Fort Worth transport/warehousing, unidentified",Transport/warehousing 100%; Wholesale 0%; Retail 0%,0.0,0.99,0.77,484391065234001
+742,2065,Eidson Road,28.68922,-100.48952,Eagle Pass ISD,,medium,,Education 99%; Health care 1%,0.98,0.06,0.51,483239502042000
+743,2062,Lufkin,31.32638,-94.71951,,,low,"Lufkin education, unidentified",Education 85%; Construction 8%; Public administration 3%,0.88,0.1,0.63,480050008002000
+744,2062,Farmers Branch,32.92736,-96.82693,Mixed (many employers),,mixed,Farmers Branch,Admin/support 24%; Professional services 22%; Health care 14%,0.0,0.19,0.69,481130138061065
+745,2060,San Antonio,29.57899,-98.5749,Mixed (many employers),,mixed,San Antonio,Construction 43%; Admin/support 29%; Professional services 6%,0.01,0.18,0.66,480291915032003
+746,2060,Denton,33.21736,-97.16544,,,low,"Denton health care, unidentified",Health care 93%; Admin/support 5%; Construction 2%,0.01,0.79,0.72,481210207003004
+747,2059,Austin,30.21008,-97.74039,Mixed (many employers),,mixed,Austin,Construction 59%; Admin/support 26%; Manufacturing 11%,0.79,0.39,0.86,484530024111017
+748,2057,Dallas,32.78749,-96.7976,Mixed (many employers),,mixed,Dallas,Finance 45%; Professional services 31%; Real estate 10%,0.0,0.65,0.93,481130021001012
+749,2056,Lewisville,32.99064,-96.98309,Mixed (many employers),,mixed,Lewisville,Finance 52%; Professional services 13%; Admin/support 13%,0.0,0.69,0.86,481210217373008
+750,2055,Austin,30.43134,-97.75953,Mixed (many employers),,mixed,Austin,Manufacturing 63%; Finance 15%; Admin/support 9%,0.0,0.77,0.92,484530342003006
+751,2054,Fort Worth,32.70948,-97.40085,Mixed (many employers),,mixed,Fort Worth,Food/lodging 22%; Health care 21%; Professional services 17%,0.0,0.61,0.61,484391054051012
+752,2051,Irving,32.91431,-96.99215,Mixed (many employers),,mixed,Irving,Information 53%; Professional services 34%; Wholesale 4%,0.0,0.86,0.89,481130141243046
+753,2049,Flower Mound town,32.99511,-97.05113,Mixed (many employers),,mixed,Flower Mound town,Wholesale 45%; Manufacturing 16%; Information 11%,0.0,0.61,0.75,481210217271020
+754,2047,Dallas,32.67423,-96.97129,Mixed (many employers),,mixed,Dallas,Manufacturing 52%; Transport/warehousing 43%; Wholesale 5%,0.0,0.98,0.7,481130165212049
+755,2045,Baytown,29.75394,-94.99214,Mixed (many employers),,mixed,Baytown,Manufacturing 65%; Finance 16%; Professional services 15%,0.0,0.99,0.94,482012536022015
+756,2040,Arlington,32.74889,-97.11561,Medical City Arlington,,medium,,Health care 96%; Arts/recreation 3%; Professional services 1%,0.01,0.88,0.7,484391217032008
+757,2039,Fort Worth,33.00436,-97.29806,,,low,"Fort Worth transport/warehousing, unidentified",Transport/warehousing 88%; Professional services 6%; Wholesale 4%,0.0,0.92,0.48,481210203205028
+758,2038,Central Gardens,30.00081,-94.02571,,,low,"Central Gardens construction, unidentified",Construction 97%; Real estate 1%; Management of companies 1%,0.01,0.98,0.84,482450112051098
+759,2036,Houston,29.99708,-95.75648,,,low,"Houston retail, unidentified",Retail 88%; Food/lodging 7%; Wholesale 4%,0.0,0.88,0.21,482015557034009
+760,2035,Farmers Branch,32.91248,-96.88744,Mixed (many employers),,mixed,Farmers Branch,Professional services 37%; Health care 37%; Construction 8%,0.01,0.35,0.63,481130140011080
+761,2035,El Paso,31.77851,-106.48112,,,low,"El Paso health care, unidentified",Health care 87%; Admin/support 9%; Food/lodging 4%,0.01,0.91,0.58,481410022011015
+762,2034,Dallas,32.91602,-96.77241,Mixed (many employers),,mixed,Dallas,Health care 54%; Professional services 32%; Finance 6%,0.0,0.67,0.83,481130132022004
+763,2032,Austin,30.22615,-97.7752,,,low,"Austin health care, unidentified",Health care 97%; Admin/support 3%; Food/lodging 0%,0.01,0.93,0.75,484530020031002
+764,2029,Humble,29.99449,-95.27619,,,low,"Humble health care, unidentified",Health care 94%; Admin/support 5%; Food/lodging 1%,0.01,0.88,0.73,482012415013005
+765,2025,Irving,32.83985,-96.99862,Mixed (many employers),,mixed,Irving,Retail 63%; Food/lodging 19%; Admin/support 8%,0.0,0.9,0.29,481130141532005
+766,2019,Sherman,33.66433,-96.5997,,,low,"Sherman education, unidentified",Education 94%; Health care 3%; Retail 3%,0.93,0.43,0.62,481810009031018
+767,2018,Arlington,32.75346,-97.04236,Mixed (many employers),,mixed,Arlington,Manufacturing 62%; Retail 17%; Transport/warehousing 15%,0.0,0.83,0.77,484391130051050
+768,2017,Greenville,33.12186,-96.12224,Hunt Regional Medical Center,,medium,Greenville,Health care 92%; Professional services 5%; Admin/support 2%,0.84,0.56,0.65,482319613004053
+769,2016,Coppell,32.98463,-97.027,Mixed (many employers),,mixed,Coppell,Professional services 49%; Wholesale 37%; Manufacturing 8%,0.0,0.93,0.92,481130200001056
+770,2014,"Port Arthur CCD (Jefferson, TX)",29.88498,-93.9515,Motiva (Port Arthur refinery),,medium,,Manufacturing 93%; Admin/support 5%; Wholesale 1%,0.0,0.99,0.98,482450069001078
+771,2014,Wolfforth,33.5008,-102.02002,Frenship ISD,,medium,Wolfforth,Education 98%; Retail 1%; Health care 0%,0.98,0.21,0.62,483030104042009
+772,2013,Houston,29.75167,-95.504,Mixed (many employers),,mixed,Houston,Health care 49%; Admin/support 17%; Construction 15%,0.01,0.76,0.62,482014312042002
+773,2011,San Antonio,29.56962,-98.60062,Mixed (many employers),,mixed,San Antonio,Professional services 43%; Construction 19%; Admin/support 10%,0.02,0.68,0.72,480291818192001
+774,2011,Plano,33.00902,-96.74128,Mixed (many employers),,mixed,Plano,Finance 30%; Construction 24%; Health care 21%,0.0,0.81,0.87,480850318074006
+775,2011,"Southeast Harris CCD (Harris, TX)",29.60817,-95.01511,,,low,"Southeast Harris transport/warehousing, unidentified",Transport/warehousing 85%; Professional services 15%; Construction 0%,0.15,0.73,0.56,482013416002021
+776,2011,Houston,30.05,-95.255,,,low,"Houston health care, unidentified",Health care 86%; Admin/support 8%; Food/lodging 7%,0.0,0.91,0.6,483396923033030
+777,2010,Dallas,32.80504,-96.81416,,,low,"Dallas admin/support, unidentified",Admin/support 86%; Transport/warehousing 7%; Other services 4%,0.0,0.86,0.43,481130005022016
+778,2010,Austin,30.36897,-97.74089,Mixed (many employers),,mixed,Austin,Finance 32%; Professional services 23%; Construction 14%,0.0,0.8,0.84,484530302001015
+779,2009,Farmers Branch,32.91119,-96.88562,Mixed (many employers),,mixed,Farmers Branch,Admin/support 31%; Professional services 27%; Construction 24%,0.0,0.47,0.57,481130140011084
+780,2003,San Antonio,29.47154,-98.67844,,,low,"San Antonio finance, unidentified",Finance 99%; Professional services 1%; Admin/support 0%,0.0,0.99,0.96,480291719123028
+781,2001,Lewisville,33.02396,-96.97608,Mixed (many employers),,mixed,Lewisville,Manufacturing 43%; Education 27%; Construction 15%,0.02,0.74,0.72,481210216191026
+782,2000,Irving,32.92512,-97.00651,Mixed (many employers),,mixed,Irving,Finance 30%; Food/lodging 18%; Health care 14%,0.0,0.6,0.73,481130141243013

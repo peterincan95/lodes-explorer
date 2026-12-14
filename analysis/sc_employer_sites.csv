@@ -1,0 +1,90 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+11609,2,"Charleston city, SC","Charleston County, SC",32.78491,-79.94824,Health care 96%; Admin/support 3%; Food/lodging 1%,0.72,0.88,0.91,0.7,450190006001011 450190006001021
+9845,1,"Woodfield CDP, SC","Richland County, SC",34.06796,-80.92089,Finance 100%; Professional services 0%; Admin/support 0%,0.0,0.99,0.99,0.72,450790113043000
+9829,1,"Columbia city, SC","Richland County, SC",33.99322,-81.04194,Education 97%; Finance 2%; Wholesale 0%,0.96,0.37,0.95,0.74,450790029001017
+9529,1,"Greer CCD (Spartanburg, SC)","Spartanburg County, SC",34.89601,-82.17917,Manufacturing 94%; Admin/support 3%; Wholesale 2%,0.0,0.99,0.98,0.94,450830232022084
+8834,1,"North Charleston city, SC","Charleston County, SC",32.87406,-80.02956,Manufacturing 92%; Admin/support 2%; Food/lodging 1%,0.0,0.97,0.99,0.93,450190031111019
+8757,1,"Greenville city, SC","Greenville County, SC",34.81943,-82.41075,Health care 94%; Food/lodging 3%; Admin/support 2%,0.63,0.97,0.98,0.64,450450021032003
+8129,1,"West Columbia-Cayce CCD (Lexington, SC)","Lexington County, SC",34.00702,-81.11241,Health care 100%; Finance 0%; Admin/support 0%,0.43,0.98,0.99,0.72,450630205063019
+7178,1,"Jackson CCD (Aiken, SC)","Aiken County, SC",33.28799,-81.72856,Admin/support 100%; Professional services 0%; Real estate 0%,0.0,0.98,0.99,0.95,450039801001071
+7138,1,"Clemson city, SC","Pickens County, SC",34.6947,-82.84143,Education 100%; Professional services 0%; Public administration 0%,0.99,0.57,0.78,0.81,450770112041042
+7118,1,"Conway city, SC","Horry County, SC",33.87511,-79.10352,Education 83%; Admin/support 17%; Public administration 0%,0.81,0.94,0.18,0.6,450510707012035
+6358,1,"Florence city, SC","Florence County, SC",34.19719,-79.75935,Health care 78%; Management of companies 19%; Food/lodging 2%,0.73,0.96,0.96,0.54,450410007002008
+5323,1,"Cayce city, SC","Lexington County, SC",33.9505,-81.03981,Education 91%; Utilities 9%; Other services 0%,0.9,0.95,0.98,0.72,450630201002023
+5240,2,"Columbia city, SC","Richland County, SC",34.00771,-81.02173,Public administration 99%; Health care 0%; Admin/support 0%,0.99,0.18,1.0,0.76,450790031001021 450790031001037
+5177,1,"Charleston city, SC","Charleston County, SC",32.79494,-80.03045,Education 99%; Professional services 0%; Admin/support 0%,0.97,0.57,0.79,0.62,450190027011056
+4986,1,"North Charleston city, SC","Charleston County, SC",32.84378,-80.01529,Public administration 60%; Education 19%; Manufacturing 5%,0.81,0.62,0.98,0.77,450190039002040
+4862,1,"Greenville CCD (Greenville, SC)","Greenville County, SC",34.83043,-82.28217,Manufacturing 49%; Retail 15%; Admin/support 15%,0.0,0.88,0.84,0.69,450450028191009
+4790,1,"Forest Acres city, SC","Richland County, SC",34.05202,-80.95045,Education 99%; Food/lodging 1%; Admin/support 0%,0.98,0.84,0.95,0.7,450790113061026
+4770,1,"Columbia city, SC","Richland County, SC",34.02789,-81.03261,Health care 92%; Food/lodging 4%; Admin/support 3%,0.0,0.98,0.99,0.64,450790005002034
+4714,2,"Columbia city, SC","Richland County, SC",34.00068,-81.03381,Public administration 64%; Professional services 13%; Finance 6%,0.64,0.48,0.7,0.75,450790031002038 450790031002044
+4420,1,"North Charleston city, SC","Charleston County, SC",32.84419,-80.02607,Admin/support 20%; Finance 17%; Manufacturing 15%,0.0,0.77,0.91,0.7,450190039003011
+4282,1,"Aiken CCD (Aiken, SC)","Aiken County, SC",33.49949,-81.71275,Education 73%; Admin/support 27%; Mining 1%,0.72,0.93,0.98,0.46,450030212052005
+4234,1,"West Columbia-Cayce CCD (Lexington, SC)","Lexington County, SC",33.92221,-81.05795,Transport/warehousing 99%; Admin/support 1%,0.0,0.99,0.99,0.34,450630206052016
+4219,1,"Columbia city, SC","Richland County, SC",34.05899,-81.1021,Public administration 100%; Admin/support 0%; Professional services 0%,1.0,0.71,0.86,0.87,450790104081007
+4178,1,"North Charleston city, SC","Charleston County, SC",32.97694,-80.07331,Health care 83%; Wholesale 13%; Food/lodging 2%,0.05,0.94,0.99,0.68,450190031153008
+4000,1,"Greenville city, SC","Greenville County, SC",34.86826,-82.35103,Admin/support 84%; Retail 6%; Food/lodging 5%,0.0,0.89,0.92,0.55,450450018091011
+3869,1,"Burton CDP, SC","Beaufort County, SC",32.40603,-80.71842,Education 90%; Admin/support 10%; Finance 0%,0.89,0.94,0.2,0.82,450130005033020
+3863,1,"Jackson CCD (Aiken, SC)","Aiken County, SC",33.29151,-81.64557,Construction 100%; Mining 0%,0.0,0.97,0.03,0.95,450039801001063
+3746,1,"Greenville CCD (Greenville, SC)","Greenville County, SC",34.85648,-82.24726,Wholesale 30%; Manufacturing 18%; Information 15%,0.0,0.74,0.91,0.76,450450028202007
+3555,1,"Charleston city, SC","Charleston County, SC",32.78254,-79.95252,Health care 92%; Food/lodging 4%; Admin/support 3%,0.91,0.77,0.89,0.9,450190006001026
+3546,1,"Pontiac CCD (Richland, SC)","Richland County, SC",34.09965,-80.92511,Admin/support 25%; Professional services 15%; Wholesale 11%,0.0,0.7,0.8,0.52,450790114113001
+3448,1,"Fort Mill town, SC","York County, SC",35.00838,-80.94096,Education 97%; Admin/support 1%; Finance 1%,0.95,0.7,0.85,0.67,450910611013018
+3235,1,"Fort Mill CCD (York, SC)","York County, SC",35.08001,-80.94179,Transport/warehousing 71%; Admin/support 13%; Food/lodging 5%,0.0,0.89,0.95,0.34,450910610061012
+3198,1,"Conway city, SC","Horry County, SC",33.83108,-79.04884,Public administration 100%; Professional services 0%; Admin/support 0%,1.0,0.2,0.8,0.72,450510703002057
+3190,1,"Greenville city, SC","Greenville County, SC",34.8233,-82.31201,Finance 98%; Food/lodging 2%,0.0,0.97,0.99,0.84,450450028112000
+3161,1,"Columbia city, SC","Richland County, SC",34.00437,-81.03582,Admin/support 49%; Professional services 23%; Finance 17%,0.09,0.79,0.67,0.55,450790031002028
+3129,1,"Myrtle Beach city, SC","Horry County, SC",33.75731,-78.81976,Health care 93%; Admin/support 4%; Food/lodging 2%,0.0,0.78,0.96,0.63,450510503031045
+3071,1,"Greenville CCD (Greenville, SC)","Greenville County, SC",34.85154,-82.24161,Wholesale 41%; Manufacturing 29%; Admin/support 7%,0.0,0.77,0.94,0.83,450450028202018
+3040,1,"Columbia city, SC","Richland County, SC",33.97614,-80.95903,Health care 99%; Admin/support 1%; Professional services 0%,0.97,0.37,0.77,0.94,450790116043006
+3034,1,"Greenville CCD (Greenville, SC)","Greenville County, SC",34.85977,-82.25849,Management of companies 90%; Food/lodging 4%; Admin/support 3%,0.0,0.92,0.96,0.88,450450028181008
+2991,1,"Cross CCD (Berkeley, SC)","Berkeley County, SC",33.13502,-80.25235,Manufacturing 98%; Professional services 1%; Retail 1%,0.0,0.99,0.99,0.82,450150201022043
+2981,1,"Greenwood city, SC","Greenwood County, SC",34.1742,-82.15546,Health care 96%; Other services 3%; Food/lodging 1%,0.89,0.94,0.71,0.59,450479704013058
+2943,1,"Anderson CCD (Anderson, SC)","Anderson County, SC",34.47465,-82.69547,Manufacturing 98%; Transport/warehousing 1%; Food/lodging 1%,0.0,1.0,1.0,0.86,450070120022031
+2904,1,"Charleston city, SC","Berkeley County, SC",32.90394,-79.90285,Professional services 39%; Transport/warehousing 38%; Construction 8%,0.0,0.8,0.53,0.79,450150204041026
+2883,1,"Charleston city, SC","Charleston County, SC",32.78722,-79.93088,Public administration 94%; Arts/recreation 4%; Health care 2%,0.96,0.01,0.01,0.82,450190051001014
+2832,1,"Anderson city, SC","Anderson County, SC",34.51162,-82.64654,Health care 98%; Real estate 1%; Professional services 1%,0.94,0.55,0.91,0.68,450070002002031
+2832,1,"Greenville city, SC","Greenville County, SC",34.83181,-82.29861,Retail 27%; Professional services 19%; Admin/support 15%,0.0,0.62,0.77,0.52,450450028051043
+2793,1,"North Charleston city, SC","Charleston County, SC",32.95226,-80.10096,Manufacturing 60%; Transport/warehousing 23%; Admin/support 5%,0.0,0.75,0.81,0.75,450190031073052
+2784,1,"Fairmont Mills CCD (Spartanburg, SC)","Spartanburg County, SC",34.90222,-82.08214,Manufacturing 52%; Transport/warehousing 29%; Arts/recreation 5%,0.03,0.8,0.9,0.77,450830234061001
+2782,1,"Lexington CCD (Lexington, SC)","Lexington County, SC",33.93902,-81.28292,Manufacturing 81%; Transport/warehousing 12%; Wholesale 5%,0.0,0.89,1.0,0.86,450630210401037
+2758,1,"North Charleston city, SC","Charleston County, SC",32.90893,-80.06718,Construction 30%; Wholesale 17%; Manufacturing 15%,0.0,0.4,0.81,0.71,450190031082000
+2750,1,"Florence city, SC","Florence County, SC",34.1927,-79.76897,Education 98%; Food/lodging 2%; Retail 0%,0.97,0.18,0.89,0.63,450410010001021
+2720,1,"St. Andrews CDP, SC","Richland County, SC",34.04507,-81.10927,Admin/support 51%; Finance 21%; Health care 8%,0.0,0.89,0.95,0.5,450790104112000
+2698,1,"Van Wyck CCD (Lancaster, SC)","Lancaster County, SC",35.00376,-80.84843,Professional services 42%; Retail 25%; Food/lodging 12%,0.0,0.66,0.73,0.63,450570112061001
+2696,1,"Spartanburg city, SC","Spartanburg County, SC",34.93526,-81.9873,Education 73%; Food/lodging 13%; Retail 12%,0.73,0.78,0.81,0.5,450830206021005
+2647,1,"Mount Pleasant town, SC","Charleston County, SC",32.8509,-79.88451,Public administration 31%; Professional services 20%; Construction 13%,0.31,0.36,0.76,0.82,450190046143014
+2634,1,"West Columbia-Cayce CCD (Lexington, SC)","Lexington County, SC",33.95323,-81.11918,Information 66%; Health care 28%; Professional services 4%,0.01,0.97,0.98,0.71,450639801001000
+2632,1,"Columbia city, SC","Richland County, SC",34.03718,-80.9996,Public administration 97%; Retail 2%; Education 0%,0.97,0.71,0.72,0.66,450790111013027
+2571,1,"Rock Hill city, SC","York County, SC",34.92183,-81.02395,Education 87%; Construction 12%; Professional services 1%,0.85,0.93,0.98,0.74,450910603001011
+2559,1,"Columbia city, SC","Richland County, SC",34.01306,-81.06971,Admin/support 69%; Health care 24%; Professional services 5%,0.0,0.72,0.97,0.36,450790104032061
+2545,1,"Piedmont CCD (Greenville, SC)","Greenville County, SC",34.7276,-82.37088,Manufacturing 60%; Professional services 35%; Transport/warehousing 4%,0.0,0.96,0.99,0.9,450450033031000
+2522,1,"Greenville city, SC","Greenville County, SC",34.82422,-82.30346,Retail 47%; Food/lodging 32%; Professional services 7%,0.0,0.74,0.78,0.25,450450028112003
+2488,1,"Mauldin city, SC","Greenville County, SC",34.80135,-82.27876,Information 61%; Wholesale 16%; Transport/warehousing 7%,0.0,0.88,0.97,0.8,450450028121023
+2449,1,"Florence city, SC","Florence County, SC",34.18981,-79.83276,Public administration 31%; Retail 29%; Health care 27%,0.31,0.83,0.86,0.34,450410002012057
+2437,1,"Columbia city, SC","Richland County, SC",34.00353,-81.03361,Professional services 47%; Finance 30%; Admin/support 15%,0.0,0.82,0.92,0.74,450790031002032
+2425,1,"Rock Hill city, SC","York County, SC",34.95674,-81.05082,Health care 91%; Admin/support 6%; Food/lodging 3%,0.0,0.9,0.99,0.62,450910609092016
+2413,1,"Jackson CCD (Aiken, SC)","Aiken County, SC",33.337,-81.73644,Professional services 71%; Admin/support 29%; Arts/recreation 0%,0.0,0.94,0.98,0.95,450039801001051
+2401,1,"Columbia city, SC","Richland County, SC",34.01268,-81.02858,Health care 48%; Professional services 26%; Admin/support 12%,0.0,0.88,0.94,0.63,450790031001015
+2385,1,"Fort Mill town, SC","York County, SC",35.02291,-80.96415,Management of companies 63%; Admin/support 20%; Finance 10%,0.0,0.86,0.95,0.87,450910610043002
+2384,1,"Columbia city, SC","Richland County, SC",34.04786,-80.92874,Public administration 100%; Retail 0%,1.0,1.0,1.0,0.69,450799801001070
+2350,1,"West Columbia-Cayce CCD (Lexington, SC)","Lexington County, SC",33.93,-81.08842,Transport/warehousing 96%; Manufacturing 2%; Professional services 1%,0.0,0.97,0.99,0.55,450630206051017
+2314,1,"Fountain Inn CCD (Greenville, SC)","Greenville County, SC",34.69711,-82.24179,Manufacturing 66%; Retail 20%; Admin/support 9%,0.0,0.92,0.97,0.75,450450031032002
+2305,1,"Conway city, SC","Horry County, SC",33.8712,-79.10646,Education 88%; Manufacturing 12%; Real estate 0%,0.86,0.95,0.98,0.72,450510707022002
+2301,1,"Pontiac CCD (Richland, SC)","Richland County, SC",34.09216,-80.88956,Health care 100%; Professional services 0%; Wholesale 0%,0.0,0.99,0.99,0.69,450790114134019
+2288,1,"Greenville city, SC","Greenville County, SC",34.84304,-82.42265,Health care 91%; Admin/support 8%; Real estate 1%,0.0,0.96,0.98,0.62,450450021051004
+2281,1,"Charleston city, SC","Charleston County, SC",32.80896,-80.04163,Health care 93%; Food/lodging 3%; Construction 2%,0.0,0.86,0.96,0.7,450190026141007
+2275,1,"North Charleston city, SC","Charleston County, SC",32.91906,-80.02581,Admin/support 30%; Retail 18%; Professional services 17%,0.0,0.56,0.71,0.56,450190031042038
+2258,1,"Greenville city, SC","Greenville County, SC",34.85013,-82.33341,Retail 67%; Food/lodging 27%; Health care 2%,0.0,0.79,0.87,0.2,450450018081008
+2180,1,"Valley Falls CDP, SC","Spartanburg County, SC",35.01547,-81.95664,Retail 99%; Food/lodging 1%; Finance 0%,0.0,0.98,0.99,0.26,450830218061002
+2175,1,"Greenville city, SC","Greenville County, SC",34.84339,-82.39492,Education 99%; Public administration 1%; Admin/support 0%,0.99,0.6,0.75,0.65,450450002002015
+2162,1,"Seven Oaks CDP, SC","Lexington County, SC",34.03628,-81.12077,Admin/support 45%; Finance 33%; Food/lodging 7%,0.01,0.91,0.57,0.46,450630205102014
+2142,1,"Simpsonville CCD (Greenville, SC)","Greenville County, SC",34.75126,-82.28006,Manufacturing 94%; Admin/support 2%; Wholesale 2%,0.0,0.93,0.99,0.87,450450030052008
+2097,1,"Greenville city, SC","Greenville County, SC",34.8449,-82.33777,Construction 41%; Professional services 40%; Admin/support 12%,0.0,0.9,0.97,0.89,450450018081021
+2095,1,"Blythewood CCD (Richland, SC)","Richland County, SC",34.12647,-80.97941,Manufacturing 77%; Admin/support 11%; Retail 11%,0.0,0.9,0.97,0.69,450790101051006
+2086,1,"Cheraw town, SC","Chesterfield County, SC",34.68436,-79.88912,Manufacturing 97%; Professional services 2%; Retail 0%,0.0,0.99,1.0,0.88,450259506023000
+2058,1,"West Columbia-Cayce CCD (Lexington, SC)","Lexington County, SC",33.91324,-81.0781,Wholesale 36%; Transport/warehousing 18%; Construction 15%,0.0,0.88,0.96,0.69,450630206052045
+2050,1,"Greenville city, SC","Greenville County, SC",34.80224,-82.35796,Manufacturing 67%; Admin/support 16%; Professional services 7%,0.0,0.63,0.97,0.72,450450029011001
+2040,1,"Greenville city, SC","Greenville County, SC",34.85334,-82.39504,Admin/support 56%; Professional services 32%; Finance 4%,0.0,0.75,0.92,0.75,450450002001001
+2029,1,"North Charleston city, SC","Charleston County, SC",32.9684,-80.09915,Management of companies 38%; Professional services 14%; Transport/warehousing 14%,0.0,0.6,0.97,0.72,450190031073031
+2005,1,"Charleston city, SC","Berkeley County, SC",32.91386,-79.90466,Transport/warehousing 30%; Wholesale 29%; Manufacturing 10%,0.0,0.43,0.92,0.66,450150204041043
