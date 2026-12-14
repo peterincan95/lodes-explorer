@@ -4,20 +4,27 @@
  * are a random sample.
  */
 
+import { GROUPS, SECTORS, groupIndex } from "./sectors";
+
 export interface Meta {
   state: string;
   year: number;
-  epsg: number;
+  /** The projection the blocks are in: an EPSG code or a PROJ string. */
+  crs: string;
   /** Quantized 0–65535 values map to x0 + q / 65535 * span, and the same for y. */
   extent: { x0: number; y0: number; x1: number; y1: number; span: number };
   blockCount: number;
   lineCount: number;
   jobCount: number;
   maxCount: number;
+  /** Entries in sectors.bin. */
+  sectorEntries: number;
   chunkSize: number;
   chunks: { file: string; count: number }[];
   /** Rings of quantized x, y pairs. */
   outline: number[][];
+  /** Cities and towns, most populous first: name, quantized x, y, 2024 population. */
+  places: [string, number, number, number][];
 }
 
 export interface Lines {
@@ -70,6 +77,105 @@ export async function loadPoints(state: string, blocks: Uint16Array): Promise<Po
     people[i * 2 + 1] = totals[length + i]!;
   }
   return { positions: blocks, people, length };
+}
+
+/** Each block's jobs by NAICS sector, from the WAC table. */
+export interface Sectors {
+  /** Block i's entries are offsets[i] to offsets[i + 1] in `jobs` and `sector`. */
+  offsets: Uint32Array;
+  jobs: Uint32Array;
+  /** 0–19, CNS01–CNS20 (see sectors.ts). */
+  sector: Uint8Array;
+  /** Per block: all its jobs, its predominant group (NO_GROUP if none) and top sector. */
+  workers: Float32Array;
+  group: Uint8Array;
+  top: Uint8Array;
+}
+
+export const NO_GROUP = 255;
+
+/** Loads the sparse sector table (see write_sectors in prep) and works out each block's predominant group. */
+export async function loadSectors(state: string, meta: Meta): Promise<Sectors> {
+  const buffer = await fetchBuffer(`${state}/sectors.bin`);
+  const n = meta.blockCount;
+  const m = meta.sectorEntries;
+  const offsets = new Uint32Array(buffer, 0, n + 1);
+  const jobs = new Uint32Array(buffer, (n + 1) * 4, m);
+  const sector = new Uint8Array(buffer, (n + 1 + m) * 4, m);
+  const workers = new Float32Array(n);
+  const group = new Uint8Array(n).fill(NO_GROUP);
+  const top = new Uint8Array(n).fill(NO_GROUP);
+  const groupOf = SECTORS.map(([, g]) => groupIndex(g));
+  const byGroup = new Float64Array(GROUPS.length);
+  for (let i = 0; i < n; i++) {
+    byGroup.fill(0);
+    let total = 0;
+    let most = 0;
+    for (let k = offsets[i]!; k < offsets[i + 1]!; k++) {
+      const s = sector[k]!;
+      const count = jobs[k]!;
+      total += count;
+      byGroup[groupOf[s]!]! += count;
+      if (count > most) {
+        most = count;
+        top[i] = s;
+      }
+    }
+    workers[i] = total;
+    if (total > 0) {
+      let best = 0;
+      for (let g = 1; g < GROUPS.length; g++) if (byGroup[g]! > byGroup[best]!) best = g;
+      group[i] = best;
+    }
+  }
+  return { offsets, jobs, sector, workers, group, top };
+}
+
+/** Fetches bytes [start, end) of a file, refusing a server that sends the whole file instead. */
+async function fetchRange(path: string, start: number, end: number) {
+  const response = await fetch(BASE + path, { headers: { Range: `bytes=${start}-${end - 1}` } });
+  if (response.status !== 206) {
+    await response.body?.cancel();
+    throw new Error(`${path}: expected a range, got ${response.status}`);
+  }
+  const buffer = await response.arrayBuffer();
+  loaded.bytes += buffer.byteLength;
+  return buffer;
+}
+
+/** A block's lines from links.bin, and how many of them it is the home end of. */
+export interface BlockLines extends Lines {
+  block: number;
+  /** Lines where the block is the home end; the rest are where it's the workplace. */
+  homeCount: number;
+}
+
+/**
+ * Every line that starts or ends at `block`, from the full table (not the sample), with
+ * two small Range requests: its offsets, then its entries (see write_links in prep).
+ */
+export async function loadBlockLines(state: string, meta: Meta, blocks: Uint16Array, block: number): Promise<BlockLines> {
+  const path = `${state}/links.bin`;
+  const [start, end] = new Uint32Array(await fetchRange(path, block * 4, block * 4 + 8));
+  const length = end! - start!;
+  const header = (meta.blockCount + 1) * 4;
+  const entries = length > 0 ? new Uint32Array(await fetchRange(path, header + start! * 4, header + end! * 4)) : new Uint32Array(0);
+  const ends = new Uint16Array(length * 4);
+  const counts = new Uint8Array(length);
+  let homeCount = 0;
+  for (let k = 0; k < length; k++) {
+    const entry = entries[k]!;
+    const other = entry & 0xfffff;
+    const isHome = (entry >>> 20) & 1;
+    const [home, work] = isHome ? [block, other] : [other, block];
+    homeCount += isHome;
+    ends[k * 4] = blocks[home * 2]!;
+    ends[k * 4 + 1] = blocks[home * 2 + 1]!;
+    ends[k * 4 + 2] = blocks[work * 2]!;
+    ends[k * 4 + 3] = blocks[work * 2 + 1]!;
+    counts[k] = Math.min(255, entry >>> 21);
+  }
+  return { ends, counts, length, block, homeCount };
 }
 
 /** Loads and unpacks one chunk of lines (three Uint16s a line; see pack_lines in prep). */

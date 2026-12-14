@@ -36,7 +36,7 @@ jobs:
       # The data loads from Cloudflare R2 (see scripts/upload_data.ps1), so it is left out of Pages.
       - run: npm run build
         env:
-          VITE_DATA_URL: https://lodes-explorer-data.peteratwoodmaps.com/2026-12/
+          VITE_DATA_URL: https://lodes-explorer-data.peteratwoodmaps.com/2026-12-13/
 
       - run: rm -rf dist/data
 

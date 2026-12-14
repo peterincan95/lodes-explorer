@@ -1,6 +1,9 @@
 :root {
   --background: #000;
   --text: #fff;
+  --text-soft: #d8d8d8;
+  --text-muted: #b4b4b4;
+  --menu: #2c2c2c;
   --font: system-ui, sans-serif;
   font-family: var(--font);
   color: var(--text);
@@ -41,10 +44,16 @@ body,
   pointer-events: none;
 }
 
-.view-toggle {
+.map-controls {
   position: absolute;
   top: 16px;
   left: 16px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.view-toggle {
   display: flex;
   padding: 3px;
   gap: 2px;
@@ -53,7 +62,37 @@ body,
   border-radius: 8px;
 }
 
-.view-toggle button {
+.view-toggle button,
+.state-select {
+  min-height: 40px;
+  padding: 0 32px 0 14px;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  background: rgb(30 30 30 / 85%)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 4.5l3 3 3-3' fill='none' stroke='%23d8d8d8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    no-repeat right 12px center / 12px;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+  cursor: pointer;
+  appearance: none;
+}
+
+.state-select:hover {
+  border-color: rgb(255 255 255 / 30%);
+}
+
+.state-select:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.state-select option {
+  color: var(--text);
+  background: #1e1e1e;
+}
+
+.map-button {
   min-height: 32px;
   padding: 0 14px;
   font: inherit;
@@ -65,19 +104,253 @@ body,
   cursor: pointer;
 }
 
-.view-toggle button:hover {
+.map-button {
+  min-height: 40px;
+  padding: 0 16px;
+  background: rgb(30 30 30 / 85%);
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+}
+
+.view-toggle button:hover,
+.map-button:hover {
   color: #fff;
   background: rgb(255 255 255 / 8%);
 }
 
-.view-toggle button[aria-pressed="true"] {
+.view-toggle button[aria-pressed="true"],
+.map-button[aria-pressed="true"] {
   color: #111;
   background: #e8e8e8;
 }
 
-.view-toggle button:focus-visible {
+.view-toggle button:focus-visible,
+.map-button:focus-visible {
   outline: 2px solid #fff;
   outline-offset: 1px;
+}
+
+/* Hover tooltip and the ring around the hovered point (as in LA Parcels) */
+
+.tooltip,
+.hover-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+  pointer-events: none;
+}
+
+.tooltip.shown,
+.hover-marker.shown {
+  display: block;
+}
+
+.tooltip {
+  z-index: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  background: rgb(20 20 20 / 92%);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 50%);
+  transform: translate(calc(var(--x) - 50%), calc(var(--y) - 100% - 10px));
+}
+
+.tooltip-label {
+  display: block;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.tooltip-label:empty {
+  display: none;
+}
+
+.tooltip-value {
+  display: block;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.hover-marker {
+  width: var(--size);
+  height: var(--size);
+  border: 1.5px solid var(--text);
+  border-radius: 50%;
+  transform: translate(calc(var(--x) - 50%), calc(var(--y) - 50%));
+}
+
+/* The clicked point: a thicker ring, and a popup of its jobs by sector */
+
+.hover-marker.selected {
+  border-width: 2.5px;
+}
+
+.point-popup {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  display: none;
+  width: 320px;
+  padding: 12px 14px 10px;
+  border-radius: 10px;
+  color: var(--text-soft);
+  font-size: 14px;
+  background: rgb(24 24 24 / 96%);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 60%);
+  cursor: auto;
+  transform: translate(calc(var(--x) - 50%), calc(var(--y) - 100% - 12px));
+}
+
+.point-popup.below {
+  transform: translate(calc(var(--x) - 50%), calc(var(--y) + 12px));
+}
+
+.point-popup.shown {
+  display: block;
+}
+
+.popup-head {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #383838;
+}
+
+.popup-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.popup-subtitle {
+  margin: 2px 0 0;
+  color: var(--text);
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.popup-note {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.popup-close {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin: -4px -6px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--text-muted);
+  background: none;
+  cursor: pointer;
+}
+
+.popup-close svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.popup-close:hover {
+  color: var(--text);
+  background: var(--menu);
+}
+
+.popup-close:focus-visible {
+  outline: 2px solid var(--text);
+}
+
+.popup-values {
+  max-height: min(320px, 50vh);
+  /* Room for the rows' highlight, which reaches 6px past the text */
+  margin: 0 -6px;
+  padding: 0 6px;
+  overflow: hidden auto;
+}
+
+.popup-values div {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 3px 6px;
+  margin: 0 -6px;
+  border-radius: 4px;
+}
+
+.popup-values dt {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  color: inherit;
+}
+
+.popup-values dd {
+  margin: 0;
+  color: var(--text);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.swatch {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Bottom right of the map, by sector: the groups' colours */
+
+.sector-legend {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 10px 14px 12px;
+  color: var(--text-soft);
+  font-size: 13px;
+  background: rgb(24 24 24 / 85%);
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+}
+
+.sector-legend h2 {
+  margin: 0 0 6px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sector-legend ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sector-legend li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
 }
 
 .error {
