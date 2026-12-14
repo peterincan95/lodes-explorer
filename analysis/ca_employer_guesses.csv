@@ -1,0 +1,902 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,91254,San Francisco,37.79118,-122.3983,Mixed (many employers),,mixed,Financial District towers,Professional services 53%; Finance 13%; Information 11%,0.02,0.7,0.92,060750105002009 060750105002012 060750117002001 060750117002014 060750117002015 060750117002018 060750117002019 060750117002020 060750117004003 060750117004010 060750615011001 060750615011004 060750615011012 060750615011013 060750615011014 060750615031000 060750615071005 060750615071007 060750615071012
+2,76348,Los Angeles,34.05622,-118.24664,County of Los Angeles,,high,Hall of Administration; county health staff reported here too,Public administration 79%; Health care 16%; Arts/recreation 3%,0.99,0.61,0.94,060372074001008
+3,66037,Burbank,34.20178,-118.34786,Entertainment Partners,,medium,film crew payroll company by Burbank airport; low-paid production jobs,Information 99%; Admin/support 0%; Wholesale 0%,0.0,0.99,0.3,060373105012002
+4,46535,Los Angeles,34.05807,-118.4444,UCLA,,high,Westwood campus,Education 96%; Professional services 1%; Arts/recreation 1%,0.96,0.37,0.69,060372655211000
+5,45348,Los Angeles,34.05245,-118.41249,20th Century Studios (Fox lot),,medium,studio lot in Century City; low pay fits production crews,Information 99%; Finance 0%; Admin/support 0%,0.0,0.97,0.11,060372679011014
+6,43736,Los Angeles,34.13673,-118.359,NBCUniversal (Universal Studios),,high,Universal City,Information 95%; Arts/recreation 3%; Food/lodging 1%,0.0,0.98,0.28,060371437003002
+7,40114,Cupertino,37.33086,-122.01074,Apple (Apple Park),,high,Cupertino headquarters,Management of companies 99%; Information 0%; Finance 0%,0.0,1.0,0.97,060855081022004
+8,35469,Burbank,34.15705,-118.32599,Walt Disney Studios,,high,Burbank studio lot,Information 91%; Arts/recreation 4%; Professional services 2%,0.0,0.97,0.29,060373117006011
+9,35407,Los Angeles,33.94409,-118.39789,Mixed (many employers),,mixed,LAX: airlines and airport services,Transport/warehousing 85%; Food/lodging 8%; Other services 3%,0.07,0.93,0.77,060379800281018 060379800281026
+10,35027,Los Angeles,34.05156,-118.25456,Mixed (many employers),,mixed,Downtown LA office core,Professional services 48%; Finance 22%; Management of companies 5%,0.01,0.81,0.9,060372075022005 060372075022012 060372075022015 060372075022017 060372075022018 060372077111002 060372077122000
+11,33449,Anaheim,33.81031,-117.91979,Disneyland Resort,,high,Anaheim parks,Arts/recreation 90%; Food/lodging 9%; Retail 1%,0.0,0.97,0.45,060599800001001
+12,29239,Burbank,34.14772,-118.33914,Warner Bros. Studios,,high,Burbank studio lot,Information 100%; Professional services 0%; Admin/support 0%,0.0,0.99,0.13,060373116012020
+13,27724,Los Angeles,34.06,-118.41483,Mixed (many employers),,mixed,Century City offices,Professional services 43%; Finance 18%; Information 8%,0.0,0.58,0.89,060372679011001 060372679011002 060372679011003 060372679011011
+14,26532,Menlo Park,37.48242,-122.14963,Meta (Menlo Park),,high,Meta headquarters,Information 100%; Professional services 0%; Other services 0%,0.0,0.99,0.99,060816117004007
+15,25743,Fremont,37.49326,-121.94852,Tesla (Fremont factory),,high,car plant,Manufacturing 93%; Wholesale 3%; Retail 1%,0.0,0.97,0.94,060014415032038 060014415253006
+16,25352,San Diego,32.83533,-117.13148,County of San Diego,,high,"County Operations Center, Kearny Mesa",Public administration 86%; Construction 3%; Information 3%,0.93,0.41,0.89,060730085111005
+17,24535,San Diego,32.88619,-117.24154,UC San Diego,,high,La Jolla campus,Education 99%; Food/lodging 1%; Professional services 0%,0.98,0.47,0.72,060730083051003
+18,24512,San Francisco,37.77928,-122.41919,City and County of San Francisco,SFMTA,high,Civic Center; includes the transit agency and SFPUC,Public administration 37%; Transport/warehousing 35%; Utilities 15%,0.96,0.84,0.91,060750124053007
+19,24429,Burbank,34.19129,-118.33447,Cast & Crew,,medium,production payroll company in Burbank,Information 51%; Professional services 30%; Arts/recreation 18%,0.0,0.98,0.34,060373105011026
+20,23143,Los Angeles,34.02405,-118.28958,University of Southern California,,high,University Park campus,Education 99%; Admin/support 1%; Other services 0%,0.0,1.0,0.85,060372227001004
+21,23093,Palo Alto,37.43519,-122.17548,Stanford Health Care,,high,Stanford Hospital,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.98,0.94,060855116091025
+22,22383,San Jose,37.38106,-121.92388,County of Santa Clara,,low,north San Jose; county health and administration,Health care 56%; Public administration 29%; Admin/support 9%,0.86,0.77,0.88,060855050065042
+23,21632,Irvine,33.64549,-117.85632,UC Irvine,,high,campus,Education 71%; Information 16%; Real estate 4%,0.68,0.8,0.75,060590626148010
+24,20817,Sacramento,38.5831,-121.49546,State of California,,high,Capitol area agencies,Public administration 86%; Arts/recreation 3%; Finance 2%,0.93,0.67,0.9,060670006001011 060670011031005 060670011031008 060670011031012
+25,20244,San Francisco,37.76379,-122.45881,UCSF,,high,Parnassus campus,Education 100%; Food/lodging 0%; Health care 0%,0.99,0.57,0.74,060750301012006
+26,19643,Stanford,37.42748,-122.17219,Stanford University,,high,campus,Education 100%; Professional services 0%; Admin/support 0%,0.0,0.0,0.87,060855130001011
+27,18957,Culver City,33.98574,-118.38813,Home care agency (unidentified),,low,low-paid health care at one Culver City office,Health care 83%; Admin/support 10%; Real estate 2%,0.0,0.9,0.15,060377030032024
+28,18304,Los Angeles,34.06543,-118.44346,UCLA Health (Ronald Reagan Medical Center),,high,Westwood,Health care 100%; Food/lodging 0%; Retail 0%,0.97,0.55,0.68,060372653012006
+29,17489,Los Angeles,34.07532,-118.38008,Cedars-Sinai Medical Center,,high,,Health care 99%; Food/lodging 1%; Other services 0%,0.0,0.99,0.92,060372149021002
+30,17302,San Francisco,37.7766,-122.4164,San Francisco Dept. of Public Health,,high,Civic Center,Health care 55%; Public administration 42%; Information 3%,0.95,0.45,0.91,060750176033000
+31,17108,Berkeley,37.87562,-122.26703,UC Berkeley,,high,campus,Education 100%; Admin/support 0%; Finance 0%,0.99,0.58,0.73,060014224001001
+32,16912,University of California-Davis,38.54139,-121.75152,UC Davis,,high,campus,Education 100%; Professional services 0%; Transport/warehousing 0%,0.99,0.79,0.74,061130105012023
+33,16620,San Francisco,37.79093,-122.39845,Mixed (many employers),,mixed,Financial District finance towers,Finance 45%; Professional services 18%; Information 9%,0.02,0.8,0.9,060750117002023 060750615011000 060750615011002
+34,16416,Los Angeles,34.0518,-118.24127,City of Los Angeles,,high,City Hall,Public administration 100%; Food/lodging 0%; Retail 0%,1.0,0.14,0.85,060372074001031 060372074001032
+35,16311,Los Angeles,34.0563,-118.25736,Los Angeles Unified School District,,medium,Beaudry Ave headquarters,Education 95%; Transport/warehousing 5%; Other services 0%,0.99,0.55,0.74,060372092021001
+36,15917,San Francisco,37.76257,-122.45835,UCSF Health,,high,Parnassus medical center,Health care 100%; Food/lodging 0%; Education 0%,0.98,0.34,0.74,060750301023000
+37,15127,San Diego,32.71748,-117.16255,City of San Diego,,high,City Administration Building,Public administration 86%; Information 5%; Construction 4%,0.94,0.25,0.84,060730053021009
+38,14391,Sacramento,38.57568,-121.49609,State of California,,high,Capitol area agencies,Public administration 96%; Finance 3%; Arts/recreation 1%,0.97,0.96,0.91,060670011032000 060670011032001 060670011032003
+39,14224,San Diego,32.75291,-117.16674,UC San Diego Health (Hillcrest),,high,,Health care 98%; Admin/support 1%; Retail 0%,0.97,0.66,0.73,060730004002000
+40,14197,Fresno,36.84554,-119.79747,Staffing agency (unidentified),,low,low-paid admin and support in north Fresno,Admin/support 97%; Information 1%; Construction 1%,0.0,0.96,0.22,060190044041010
+41,14041,Sacramento,38.55512,-121.45608,UC Davis Medical Center,,high,Sacramento,Health care 100%; Construction 0%; Admin/support 0%,0.99,0.55,0.76,060670017023005
+42,13731,Sunnyvale,37.40789,-122.02089,Google (Sunnyvale),Lockheed Martin Space,medium,Moffett Park,Information 83%; Manufacturing 16%; Admin/support 0%,0.0,0.98,0.98,060855046021105
+43,13696,Moreno Valley,33.87419,-117.24036,Amazon (fulfilment centre),,medium,Moreno Valley warehouses,Transport/warehousing 99%; Retail 1%; Manufacturing 1%,0.0,1.0,0.5,060650425073007
+44,13310,"South San Francisco CCD (San Mateo, CA)",37.63444,-122.38951,United Airlines,SFO airport services,medium,SFO maintenance base and hub,Transport/warehousing 86%; Food/lodging 7%; Other services 3%,0.0,0.96,0.77,060819843001002
+45,13240,Culver City,33.98819,-118.38392,Apple (Culver City),,low,"Culver City offices, high pay",Information 48%; Professional services 37%; Wholesale 5%,0.0,0.93,0.95,060377030032000
+46,12652,Orange,33.7834,-117.88694,UC Irvine Medical Center,,high,Orange,Health care 98%; Finance 1%; Professional services 1%,0.75,0.89,0.55,060590761022002
+47,11735,Tracy,37.74632,-121.40315,Amazon (fulfilment centre),,medium,Tracy warehouses,Transport/warehousing 100%; Real estate 0%,0.0,1.0,0.55,060770052142020
+48,11724,San Diego,32.88917,-117.22193,Illumina,,medium,Torrey Pines mesa,Professional services 61%; Management of companies 18%; Manufacturing 6%,0.0,0.78,0.93,060730083391034
+49,11568,San Bernardino,34.09711,-117.24939,Amazon (fulfilment centre),,medium,by San Bernardino airport,Transport/warehousing 97%; Admin/support 2%; Construction 0%,0.0,0.98,0.49,060719801001001
+50,11269,South San Francisco,37.65369,-122.38314,Mixed (many employers),,mixed,South San Francisco biotech cluster,Professional services 44%; Manufacturing 12%; Transport/warehousing 11%,0.0,0.5,0.86,060816023002003
+51,11231,Santa Ana,33.74754,-117.87165,County of Orange,,medium,Santa Ana civic center,Public administration 98%; Health care 1%; Food/lodging 0%,0.99,0.0,0.94,060590750024007
+52,11217,Burbank,34.1527,-118.34258,Entertainment payroll company (unidentified),,low,low-paid professional services by Warner Bros.,Professional services 92%; Information 5%; Health care 1%,0.0,0.91,0.28,060373116023007
+53,11143,San Buenaventura (Ventura),34.26799,-119.21033,County of Ventura,,high,Government Center,Public administration 58%; Health care 38%; Construction 1%,0.98,0.69,0.92,061110015102001
+54,11097,Santa Clara,37.3741,-121.96688,Nvidia,Intel,medium,Santa Clara headquarters area,Manufacturing 99%; Real estate 1%; Food/lodging 0%,0.0,1.0,0.99,060855052022048
+55,11046,San Diego,32.89517,-117.19145,Staffing agency (unidentified),,low,Sorrento Valley,Admin/support 80%; Professional services 6%; Construction 5%,0.0,0.88,0.65,060730083501024
+56,10987,Los Angeles,34.05892,-118.24848,LA Department of Water and Power,,high,John Ferraro Building,Utilities 100%; Other services 0%; Finance 0%,0.99,0.65,0.98,060372074001004
+57,10844,San Diego,32.79942,-117.15421,Sharp Memorial Hospital,,high,Kearny Mesa,Health care 95%; Food/lodging 5%; Retail 0%,0.0,0.94,0.85,060730087021003 060730087021004 060730087021005
+58,10798,Livermore,37.6821,-121.70867,Lawrence Livermore National Laboratory,,high,,Professional services 94%; Admin/support 4%; Public administration 1%,0.01,0.97,0.96,060014511031015
+59,10781,San Jose,37.40401,-121.94733,Cisco,,medium,Tasman Drive campus,Manufacturing 79%; Professional services 8%; Transport/warehousing 8%,0.08,0.92,0.98,060855050121001
+60,10745,"Los Angeles CCD (Los Angeles, CA)",34.06017,-118.46384,VA Greater Los Angeles,,medium,West LA medical center,Health care 99%; Admin/support 1%; Professional services 0%,0.97,0.38,0.97,060379800171009
+61,10742,Los Angeles,34.05599,-118.23799,U.S. federal agencies,City of Los Angeles,low,by the Roybal Federal Building,Public administration 100%; Health care 0%,1.0,0.95,0.83,060372071021019
+62,10331,Eastvale,34.00205,-117.55096,Amazon (fulfilment centre),,low,Eastvale warehouses,Transport/warehousing 88%; Retail 5%; Food/lodging 3%,0.0,0.97,0.5,060650406183068 060650406183082
+63,10208,Orange,33.78149,-117.86509,Children's Hospital of Orange County,St. Joseph Hospital,medium,Orange,Health care 92%; Other services 4%; Education 1%,0.0,0.92,0.8,060590760015007 060590760015008
+64,9857,Los Angeles,34.08547,-118.31923,Paramount Pictures,,high,Melrose studio lot,Information 98%; Food/lodging 1%; Professional services 0%,0.0,0.98,0.19,060371917101004
+65,9559,San Francisco,37.7855,-122.39773,Mixed (many employers),,mixed,SoMa offices,Information 45%; Admin/support 25%; Public administration 10%,0.1,0.9,0.75,060750615031004
+66,9545,Los Angeles,33.85914,-118.30046,Staffing agency (unidentified),,low,"low-paid admin and support, Harbor Gateway",Admin/support 92%; Health care 2%; Retail 1%,0.0,0.94,0.27,060372920011002
+67,9469,San Diego,32.81498,-117.13556,Mixed (many employers),,mixed,Kearny Mesa,Manufacturing 32%; Health care 20%; Professional services 12%,0.0,0.77,0.8,060730085113004
+68,9456,San Bernardino,34.06794,-117.28516,County of San Bernardino,,high,downtown,Public administration 78%; Health care 10%; Admin/support 6%,0.78,0.41,0.82,060710124001052
+69,9347,San Jose,37.3038,-121.93106,Home care agency (unidentified),,low,"very low pay health care, San Jose",Health care 97%; Education 1%; Professional services 0%,0.0,0.95,0.05,060855021041004
+70,9316,San Diego,32.90737,-117.18884,Qualcomm,,medium,Sorrento Valley,Manufacturing 50%; Information 24%; Professional services 18%,0.0,0.83,0.93,060730083462000
+71,9163,South San Francisco,37.65652,-122.38419,Genentech,,high,South San Francisco campus,Manufacturing 76%; Wholesale 22%; Food/lodging 1%,0.0,0.98,0.98,060816023002016
+72,9101,Santa Ana,33.74985,-117.87458,County of Orange,Orange County Superior Court,medium,Santa Ana civic center,Public administration 100%; Information 0%; Food/lodging 0%,1.0,0.0,0.95,060590750021010
+73,9032,Fresno,36.73845,-119.78414,County of Fresno,City of Fresno,medium,downtown,Public administration 76%; Utilities 10%; Transport/warehousing 6%,0.93,0.98,0.9,060190006021038 060190006021043
+74,8953,San Jose,37.35109,-121.90419,County of Santa Clara,,high,County Government Center,Public administration 97%; Construction 3%; Health care 0%,1.0,0.3,0.88,060855002001011 060855002002002
+75,8905,Irvine,33.68109,-117.85744,Mixed (many employers),,mixed,Irvine Business Complex,Professional services 27%; Finance 22%; Admin/support 14%,0.0,0.67,0.81,060590626105008
+76,8895,Culver City,34.00635,-118.39331,Sony Pictures,,medium,Culver City studio area,Information 98%; Health care 2%; Professional services 0%,0.0,0.97,0.26,060377025022003
+77,8832,Irvine,33.65627,-117.86036,Mixed (many employers),,mixed,Irvine offices,Admin/support 49%; Information 21%; Finance 10%,0.0,0.35,0.55,060590626105088
+78,8809,El Segundo,33.91791,-118.39341,Mixed (many employers),,mixed,El Segundo,Health care 25%; Transport/warehousing 19%; Professional services 18%,0.0,0.7,0.61,060379800131025
+79,8771,Stockton,37.95377,-121.28667,County of San Joaquin,,medium,Stockton,Public administration 63%; Health care 32%; Construction 3%,0.99,0.19,0.81,060770001021033
+80,8723,San Bernardino,34.10717,-117.28682,County of San Bernardino,,low,north San Bernardino,Public administration 96%; Information 3%; Retail 0%,1.0,0.81,0.91,060710058003000 060710058003001
+81,8715,Burbank,34.20075,-118.33888,Entertainment payroll company (unidentified),,low,Burbank airport area,Information 99%; Professional services 0%; Other services 0%,0.0,0.98,0.11,060373104003011
+82,8622,Riverside,33.97795,-117.37409,County of Riverside,,high,downtown,Public administration 100%; Retail 0%; Admin/support 0%,1.0,0.89,0.91,060650303004009 060650303004010
+83,8560,Hawthorne,33.92064,-118.3354,SpaceX,,high,Hawthorne,Manufacturing 92%; Wholesale 2%; Transport/warehousing 1%,0.0,0.93,0.95,060376025131007
+84,8517,Oakland,37.82523,-122.25674,Kaiser Permanente Oakland Medical Center,,high,,Health care 100%; Other services 0%; Professional services 0%,0.0,0.99,0.91,060014040002008
+85,8487,Irvine,33.67245,-117.83983,Mixed (many employers),,mixed,Irvine,Wholesale 33%; Manufacturing 13%; Finance 12%,0.0,0.91,0.9,060590626105001
+86,8393,Fresno,36.74219,-119.78568,Community Regional Medical Center,,high,downtown Fresno,Health care 100%,0.0,0.99,0.76,060190005021018
+87,8357,Roseville,38.74626,-121.25009,Sutter Roseville Medical Center,,medium,,Health care 92%; Construction 4%; Real estate 1%,0.0,0.98,0.89,060610207171031
+88,8315,Los Angeles,34.04993,-118.2628,Mixed (many employers),,mixed,Downtown LA,Professional services 57%; Finance 17%; Admin/support 13%,0.0,0.68,0.86,060372077111004
+89,8280,Los Angeles,34.06539,-118.29081,LA County Dept. of Mental Health,,medium,Vermont Ave headquarters,Health care 93%; Finance 2%; Admin/support 1%,0.91,0.2,0.91,060372111242003
+90,8010,Oakland,37.80027,-122.26414,County of Alameda,City of Oakland,medium,downtown Oakland,Public administration 94%; Construction 3%; Information 3%,1.0,0.78,0.94,060014034021005
+91,7994,Sunnyvale,37.37397,-122.0071,Apple (Sunnyvale offices),,low,,Professional services 96%; Wholesale 1%; Manufacturing 1%,0.0,0.92,0.97,060855087081063
+92,7992,Redwood City,37.53053,-122.26368,Oracle,,medium,Redwood Shores,Wholesale 64%; Professional services 33%; Admin/support 2%,0.0,0.96,0.99,060816103042003
+93,7649,Fremont,37.47206,-121.94286,Mixed (many employers),,mixed,Fremont industrial,Manufacturing 47%; Wholesale 15%; Construction 12%,0.0,0.81,0.87,060014415032044
+94,7640,San Diego,32.77688,-117.07643,San Diego State University,,medium,,Education 55%; Other services 31%; Health care 11%,0.55,0.97,0.49,060730028011010
+95,7517,Colton,34.07442,-117.35099,Arrowhead Regional Medical Center,,high,Colton,Health care 98%; Retail 2%; Admin/support 0%,0.94,0.44,0.89,060710036121018
+96,7380,Los Angeles,34.04775,-118.25713,Mixed (many employers),,mixed,Downtown LA,Professional services 32%; Admin/support 16%; Food/lodging 11%,0.0,0.52,0.72,060372077111007 060372077122006 060372077122010
+97,7342,San Diego,32.88882,-117.2464,Scripps Health,Scripps Research,medium,La Jolla,Health care 44%; Professional services 42%; Food/lodging 10%,0.0,0.88,0.85,060730083121001
+98,7329,Loma Linda,34.04989,-117.24042,Loma Linda University Medical Center,,high,,Health care 98%; Retail 1%; Other services 0%,0.0,0.98,0.81,060710073064030
+99,7329,San Jose,37.33083,-121.89572,Adobe,,high,downtown San Jose headquarters,Information 82%; Professional services 7%; Finance 4%,0.0,0.91,0.97,060855008003006 060855008003014
+100,7283,Santa Clara,37.37884,-121.97973,Applied Materials,,medium,Bowers Ave,Manufacturing 87%; Admin/support 5%; Professional services 4%,0.0,0.88,0.97,060855052022019
+101,7254,Costa Mesa,33.69116,-117.88891,Mixed (many employers),,mixed,South Coast Plaza,Retail 64%; Food/lodging 19%; Management of companies 11%,0.0,0.78,0.46,060590639102000
+102,7252,Los Angeles,33.74326,-118.25538,Mixed (many employers),,mixed,Port of Los Angeles terminals,Transport/warehousing 97%; Manufacturing 2%; Admin/support 1%,0.0,0.97,0.8,060379800311018
+103,7141,Duarte,34.13028,-117.97368,City of Hope,,high,Duarte,Health care 87%; Professional services 11%; Admin/support 1%,0.0,0.91,0.9,060374301021002
+104,7121,Thousand Oaks,34.18646,-118.92024,Amgen,,high,Thousand Oaks headquarters,Management of companies 76%; Wholesale 17%; Real estate 3%,0.0,0.99,0.96,061110061022038
+105,7054,Emeryville,37.83847,-122.30168,Mixed (many employers),,mixed,Emeryville,Health care 39%; Professional services 31%; Admin/support 10%,0.03,0.81,0.73,060014251011001
+106,7015,Burbank,34.18426,-118.3091,Mixed (many employers),,mixed,Burbank media district,Information 73%; Professional services 22%; Arts/recreation 2%,0.0,0.88,0.31,060373107043011
+107,6971,Torrance,33.84453,-118.32258,Mixed (many employers),,mixed,Torrance,Admin/support 51%; Health care 17%; Wholesale 8%,0.01,0.64,0.34,060376509011004
+108,6946,San Francisco,37.79061,-122.40147,Mixed (many employers),,mixed,Financial District,Information 25%; Professional services 21%; Admin/support 19%,0.0,0.75,0.92,060750117004001
+109,6945,Los Angeles,34.05887,-118.20779,LAC+USC Medical Center,,high,,Health care 99%; Professional services 1%; Other services 0%,0.97,0.39,0.93,060372033001007
+110,6935,Sacramento,38.56611,-121.42487,Sacramento State,,medium,,Education 61%; Admin/support 27%; Food/lodging 7%,0.61,0.88,0.51,060670052012001
+111,6910,Ontario,34.04475,-117.58346,UPS,Ontario airport services,low,Ontario airport,Transport/warehousing 81%; Manufacturing 6%; Admin/support 3%,0.0,0.91,0.54,060710127001070
+112,6882,Burbank,34.18898,-118.32781,Mixed (many employers),,mixed,Burbank,Information 53%; Professional services 31%; Retail 13%,0.0,0.97,0.53,060373105011025
+113,6881,Foster City,37.5672,-122.28097,Gilead Sciences,Visa,medium,Foster City,Professional services 97%; Admin/support 1%; Food/lodging 1%,0.0,0.98,0.97,060816080253011
+114,6853,Los Angeles,34.09758,-118.29012,Children's Hospital Los Angeles,Kaiser Permanente,medium,Sunset Blvd medical district,Health care 93%; Food/lodging 4%; Other services 2%,0.0,0.99,0.88,060371913022003
+115,6790,Sacramento,38.57401,-121.4999,County of Sacramento,,medium,downtown,Public administration 65%; Health care 34%; Manufacturing 1%,0.65,0.02,0.65,060670011032013
+116,6788,Fresno,36.73521,-119.78702,IRS (Fresno campus),,medium,downtown Fresno,Public administration 90%; Information 4%; Construction 3%,0.98,0.94,0.8,060190001001027
+117,6764,Palo Alto,37.4442,-122.16435,,,low,"Palo Alto tech offices, unclear",Information 97%; Finance 2%; Admin/support 1%,0.0,0.95,0.66,060855113021022
+118,6720,Long Beach,33.75927,-118.23496,Mixed (many employers),,mixed,Long Beach port terminals,Transport/warehousing 100%; Manufacturing 0%,0.0,1.0,0.8,060379800331060
+119,6693,Los Angeles,34.0595,-118.25051,LA County arts and parks,,low,Music Center area,Arts/recreation 98%; Information 1%; Other services 1%,0.97,0.62,0.83,060372074001002
+120,6688,Rialto,34.12861,-117.42522,Amazon (fulfilment centre),,low,Rialto warehouses,Transport/warehousing 95%; Wholesale 4%; Admin/support 0%,0.0,1.0,0.5,060710023061008
+121,6658,El Segundo,33.91117,-118.39056,Boeing (satellites),Raytheon,low,El Segundo aerospace,Manufacturing 58%; Retail 14%; Food/lodging 11%,0.0,0.86,0.79,060379800131026
+122,6636,Pleasanton,37.69692,-121.92353,Workday,,medium,Pleasanton headquarters,Information 86%; Professional services 12%; Manufacturing 0%,0.0,0.97,0.99,060014506091005
+123,6636,Compton,33.87323,-118.24276,Staffing agency (unidentified),,low,Compton,Admin/support 93%; Manufacturing 2%; Transport/warehousing 2%,0.0,0.92,0.33,060375432034033
+124,6622,Folsom,38.64242,-121.16044,Intel (Folsom),,medium,,Professional services 78%; Admin/support 18%; Food/lodging 3%,0.0,0.95,0.94,060670085042014
+125,6551,Long Beach,33.76805,-118.19558,City of Long Beach,,medium,Civic Center,Public administration 60%; Transport/warehousing 12%; Arts/recreation 11%,0.99,0.58,0.82,060375760012001
+126,6487,Sacramento,38.4701,-121.42341,Kaiser Permanente South Sacramento,,high,,Health care 100%; Retail 0%; Food/lodging 0%,0.0,0.99,0.91,060670096411005
+127,6473,Burlingame,37.5976,-122.36593,Staffing agency (unidentified),,low,Burlingame by SFO,Admin/support 79%; Food/lodging 9%; Professional services 2%,0.0,0.87,0.79,060816051002002
+128,6464,Carlsbad,33.12532,-117.27843,Mixed (many employers),,mixed,Carlsbad,Manufacturing 41%; Wholesale 19%; Professional services 9%,0.0,0.47,0.76,060730221012009
+129,6458,San Diego,32.99048,-117.08257,Mixed (many employers),,mixed,Rancho Bernardo,Education 36%; Health care 21%; Professional services 12%,0.36,0.86,0.73,060730170561002
+130,6412,Fontana,34.07202,-117.43306,Kaiser Permanente Fontana,,high,,Health care 99%; Food/lodging 1%; Retail 0%,0.0,0.99,0.89,060710033024001
+131,6404,Riverside,33.97032,-117.32485,UC Riverside,,high,,Education 99%; Food/lodging 1%; Admin/support 0%,0.98,0.63,0.63,060650465011001
+132,6362,"Lake Arrowhead CCD (San Bernardino, CA)",34.1581,-117.22195,Yaamava' Resort & Casino (San Manuel),,high,tribal casino in the foothills,Arts/recreation 100%,1.0,0.23,0.81,060710110021013
+133,6331,San Bernardino,34.07729,-117.27106,Amazon (fulfilment centre),BNSF,low,San Bernardino,Transport/warehousing 99%; Retail 1%; Wholesale 0%,0.0,1.0,0.49,060710072022025
+134,6275,San Francisco,37.78478,-122.39685,Mixed (many employers),,mixed,SoMa,Admin/support 55%; Professional services 28%; Information 11%,0.03,0.93,0.84,060750615033000
+135,6240,Palmdale,34.64541,-118.07047,Lockheed Martin (Skunk Works),Northrop Grumman,medium,Palmdale Plant 42,Manufacturing 90%; Professional services 9%; Food/lodging 1%,0.0,0.99,0.96,060379800041004
+136,6147,Los Angeles,34.09966,-118.29327,Kaiser Permanente Los Angeles Medical Center,,medium,Sunset Blvd,Health care 96%; Retail 2%; Food/lodging 1%,0.0,0.96,0.88,060371912011001
+137,6006,Rialto,34.04177,-117.37328,Mixed (many employers),,mixed,Rialto warehouses,Transport/warehousing 97%; Wholesale 1%; Admin/support 1%,0.0,0.95,0.41,060710040032015
+138,5977,Irvine,33.69987,-117.85189,Edwards Lifesciences,,medium,Irvine headquarters,Manufacturing 98%; Food/lodging 1%; Admin/support 0%,0.0,1.0,0.97,060590755166035
+139,5927,Los Angeles,34.0607,-118.30114,Mixed (many employers),,mixed,Koreatown,Admin/support 48%; Health care 13%; Professional services 10%,0.0,0.44,0.47,060372123041001 060372124101001
+140,5917,Sacramento,38.59923,-121.42958,Home care agency (unidentified),,low,"low-paid health care, north Sacramento",Health care 74%; Admin/support 13%; Professional services 3%,0.0,0.89,0.21,060670054022009 060670054022010
+141,5873,Long Beach,33.80679,-118.14376,SCAN Health Plan,Molina Healthcare,low,Long Beach airport offices,Finance 40%; Management of companies 38%; Professional services 6%,0.0,0.89,0.91,060379800181024
+142,5852,San Bernardino,34.11233,-117.29449,San Bernardino City Unified School District,,medium,,Education 93%; Transport/warehousing 4%; Food/lodging 2%,0.99,0.39,0.67,060710056012011 060710057011001
+143,5849,Mountain View,37.42336,-122.07237,Google,,low,Mountain View,Information 54%; Wholesale 39%; Transport/warehousing 5%,0.05,0.97,0.98,060855046011007
+144,5840,San Diego,32.77702,-117.11661,Mixed (many employers),,mixed,San Diego,Health care 69%; Education 14%; Professional services 10%,0.14,0.79,0.4,060730093072010
+145,5839,San Diego,33.01387,-117.09405,Mixed (many employers),,mixed,Rancho Bernardo,Manufacturing 35%; Professional services 21%; Transport/warehousing 14%,0.0,0.74,0.81,060730170711003
+146,5827,Irvine,33.66179,-117.75303,Mixed (many employers),,mixed,Irvine Spectrum,Professional services 27%; Manufacturing 21%; Admin/support 11%,0.0,0.59,0.86,060590525182006
+147,5799,Santa Clara,37.33661,-121.99651,Kaiser Permanente Santa Clara,,high,,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.99,0.89,060855081021001 060855081021005
+148,5791,San Diego,32.77023,-117.13511,Mixed (many employers),,mixed,San Diego,Health care 42%; Admin/support 32%; Professional services 12%,0.0,0.58,0.34,060730093074013
+149,5785,Walnut Creek,37.89198,-122.06068,Kaiser Permanente Walnut Creek,John Muir Medical Center,medium,,Health care 98%; Food/lodging 1%; Other services 0%,0.0,0.98,0.9,060133390013011
+150,5756,San Diego,32.89769,-117.17921,Mixed (many employers),,mixed,Sorrento Valley,Professional services 20%; Manufacturing 16%; Admin/support 15%,0.02,0.43,0.79,060730083502006
+151,5737,Irvine,33.6675,-117.75291,Mixed (many employers),,mixed,Irvine Spectrum,Admin/support 23%; Professional services 18%; Wholesale 17%,0.05,0.72,0.76,060590524396075
+152,5681,Rancho Cucamonga,34.08094,-117.56923,State Compensation Insurance Fund,,low,public finance in Rancho Cucamonga,Finance 93%; Utilities 4%; Manufacturing 2%,0.72,0.96,0.95,060710021121001
+153,5654,Visalia,36.32777,-119.2957,Kaweah Health Medical Center,,high,"public hospital district, Visalia",Health care 97%; Admin/support 3%; Professional services 0%,0.94,0.82,0.81,061070012001089
+154,5632,Los Angeles,34.0588,-118.41867,Westfield Century City retailers,,mixed,mall,Retail 43%; Food/lodging 32%; Professional services 7%,0.0,0.69,0.5,060372679011005
+155,5604,Arden-Arcade,38.60127,-121.394,Kaiser Permanente Sacramento (Morse Ave),,medium,,Health care 99%; Admin/support 1%; Food/lodging 0%,0.0,0.98,0.9,060670056013000
+156,5546,Oakland,37.80397,-122.27143,Port of Oakland,BART,medium,public transport at Jack London Square; Port and BART headquarters,Transport/warehousing 87%; Professional services 7%; Information 1%,0.88,0.21,0.94,060014030003001
+157,5523,San Francisco,37.79227,-122.40349,Mixed (many employers),,mixed,Financial District finance,Finance 58%; Professional services 22%; Wholesale 12%,0.0,0.76,0.96,060750117002008
+158,5509,San Francisco,37.76981,-122.38854,Uber,,medium,"Mission Bay headquarters, high pay; coded as transport",Transport/warehousing 87%; Professional services 9%; Food/lodging 2%,0.0,0.95,0.98,060750607013008
+159,5506,San Francisco,37.79459,-122.40189,Salesforce,,low,Financial District tech towers,Information 88%; Education 9%; Professional services 3%,0.0,0.88,0.99,060750611012019
+160,5433,Los Angeles,34.05757,-118.4463,Mixed (many employers),,mixed,Westwood offices,Real estate 37%; Professional services 22%; Admin/support 14%,0.0,0.69,0.52,060372655211001
+161,5432,Pasadena,34.19449,-118.17425,NASA Jet Propulsion Laboratory,,high,"run by Caltech, La Cañada edge of Pasadena",Professional services 97%; Admin/support 2%; Health care 1%,0.0,0.96,0.92,060374604011026
+162,5429,San Diego,32.81698,-117.12055,Mixed (many employers),,mixed,Kearny Mesa,Health care 32%; Admin/support 19%; Professional services 11%,0.0,0.44,0.66,060730085113001
+163,5405,Rancho Mirage,33.76161,-116.40402,Eisenhower Health,,high,Rancho Mirage,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.84,0.79,060650449183004
+164,5399,Oakland,37.80798,-122.26375,PG&E,,medium,Oakland headquarters,Utilities 84%; Finance 8%; Professional services 6%,0.0,0.99,0.98,060014029001023
+165,5392,San Leandro,37.70982,-122.16709,Kaiser Permanente San Leandro,,high,,Health care 95%; Transport/warehousing 1%; Food/lodging 1%,0.0,0.97,0.9,060014333002000
+166,5391,La Riviera,38.56638,-121.34259,State of California (Rancho Cordova offices),,medium,,Public administration 98%; Information 1%; Arts/recreation 1%,0.98,0.31,0.89,060670091072018
+167,5363,Long Beach,33.80778,-118.18692,Long Beach Memorial Medical Center (MemorialCare),,high,,Health care 93%; Admin/support 4%; Food/lodging 3%,0.0,0.97,0.83,060375722024010
+168,5346,Arcadia,34.14088,-118.04417,Santa Anita Park and Westfield Santa Anita,,mixed,racetrack and mall,Retail 38%; Arts/recreation 31%; Food/lodging 23%,0.0,0.66,0.32,060374307211007
+169,5339,Los Angeles,34.23821,-118.52955,Los Angeles Unified School District (Northridge),CSUN,low,education in Northridge,Education 74%; Other services 25%; Food/lodging 1%,0.74,0.58,0.58,060371151031003
+170,5335,San Francisco,37.78979,-122.38978,Salesforce,Meta (Rincon Center),low,South Beach tech offices,Information 85%; Food/lodging 6%; Professional services 5%,0.01,0.98,0.97,060750615071002
+171,5316,San Francisco,37.78232,-122.44313,Kaiser Permanente San Francisco Medical Center,,high,Geary Blvd,Health care 100%; Admin/support 0%,0.0,0.99,0.91,060750157021000
+172,5303,Los Angeles,34.15747,-118.48671,Mixed (many employers),,mixed,Encino/Sherman Oaks,Health care 39%; Information 35%; Professional services 13%,0.0,0.73,0.34,060371397011004
+173,5288,Long Beach,33.81412,-118.16705,Boeing (Long Beach),,low,aircraft and aerospace by Long Beach airport,Manufacturing 57%; Transport/warehousing 15%; Food/lodging 6%,0.0,0.84,0.82,060379800181002
+174,5276,Newport Beach,33.62473,-117.93364,Hoag Hospital Newport Beach,,high,,Health care 98%; Food/lodging 1%; Other services 1%,0.0,0.98,0.89,060590636033012
+175,5273,Los Angeles,34.04291,-118.2687,Crypto.com Arena and L.A. Live,,medium,AEG venues downtown,Arts/recreation 71%; Food/lodging 26%; Information 3%,0.0,0.98,0.42,060372077111022
+176,5246,Palmdale,34.61317,-118.11353,Lockheed Martin (Skunk Works),,medium,Palmdale Plant 42,Manufacturing 100%,0.0,1.0,0.98,060379800041011
+177,5243,Clovis,36.83573,-119.68663,Clovis Unified School District,,medium,,Education 83%; Food/lodging 7%; Transport/warehousing 6%,0.94,0.77,0.56,060190057012000
+178,5242,San Diego,32.73128,-117.1979,San Diego airport services,Southwest Airlines,low,San Diego airport,Transport/warehousing 74%; Food/lodging 13%; Real estate 7%,0.09,0.93,0.7,060730062001000
+179,5193,Redondo Beach,33.89293,-118.37539,Northrop Grumman (Space Park),,high,Redondo Beach,Manufacturing 99%; Food/lodging 1%; Finance 0%,0.0,1.0,0.97,060376205016001
+180,5186,Riverside,33.9201,-117.45634,County of Riverside,,low,west Riverside offices,Public administration 87%; Health care 9%; Food/lodging 2%,0.87,0.59,0.85,060650412012001
+181,5169,Santa Clara,37.41174,-121.97623,,,low,"Santa Clara professional services, unclear",Professional services 94%; Management of companies 3%; Real estate 1%,0.0,0.89,0.96,060855050102017
+182,5162,Visalia,36.32835,-119.32134,County of Tulare,,high,Visalia civic center,Public administration 92%; Construction 6%; Professional services 1%,0.99,0.35,0.9,061070010062004
+183,5155,Los Angeles,34.1782,-118.59951,Mixed (many employers),,mixed,Warner Center,Finance 35%; Admin/support 25%; Professional services 19%,0.0,0.66,0.78,060371371034001
+184,5133,San Diego,32.89467,-117.19689,Qualcomm,,high,"headquarters, Morehouse Drive",Professional services 59%; Management of companies 29%; Wholesale 5%,0.0,0.9,0.94,060730083462024
+185,5118,Glendale,34.14514,-118.2554,Glendale Galleria and Americana retailers,,mixed,,Retail 63%; Food/lodging 20%; Health care 6%,0.0,0.76,0.37,060373023012000
+186,5115,Torrance,33.81029,-118.34323,Torrance Memorial Medical Center,,high,,Health care 99%; Other services 1%; Food/lodging 0%,0.0,0.98,0.87,060376511012023
+187,5112,El Segundo,33.92869,-118.39391,Northrop Grumman,Raytheon,medium,El Segundo aerospace,Manufacturing 86%; Professional services 4%; Transport/warehousing 3%,0.0,0.91,0.95,060379800131005
+188,5104,Los Angeles,34.09693,-118.31686,,,low,"Hollywood media headquarters, unclear",Information 51%; Management of companies 49%,0.0,0.97,0.96,060371909021000
+189,5094,Salinas,36.68341,-121.62217,County of Monterey,,high,Salinas civic center,Public administration 70%; Health care 20%; Education 3%,0.98,0.22,0.88,060530005021004
+190,5081,Irvine,33.68471,-117.85702,Mixed (many employers),,mixed,Irvine Business Complex,Finance 36%; Professional services 25%; Admin/support 8%,0.0,0.63,0.83,060590755166074 060590755166075
+191,5033,San Jose,37.24178,-121.80231,Kaiser Permanente San Jose,,high,,Health care 99%; Finance 0%; Admin/support 0%,0.0,0.99,0.9,060855120594005
+192,5026,Orange,33.82571,-117.8528,Staffing agency (unidentified),,low,Orange,Admin/support 86%; Manufacturing 4%; Construction 4%,0.0,0.86,0.45,060590762041006
+193,5019,San Francisco,37.79405,-122.39709,Mixed (many employers),,mixed,Financial District,Admin/support 32%; Professional services 27%; Finance 24%,0.0,0.76,0.9,060750117002000
+194,4999,San Diego,32.87421,-117.23177,VA San Diego Medical Center,,high,La Jolla,Health care 97%; Professional services 2%; Admin/support 1%,0.95,0.22,0.95,060730083051018
+195,4986,Riverside,33.90304,-117.46857,Kaiser Permanente Riverside,,high,,Health care 97%; Arts/recreation 3%; Retail 0%,0.0,0.99,0.88,060650414081001
+196,4984,Mountain View,37.42565,-122.09602,Google (headquarters),,high,Mountain View campus,Information 80%; Professional services 17%; Real estate 1%,0.0,0.98,0.95,060855046011066
+197,4972,Costa Mesa,33.69019,-117.91586,Mixed (many employers),,mixed,Costa Mesa offices,Management of companies 48%; Finance 31%; Admin/support 12%,0.0,0.98,0.89,060590639101018
+198,4949,San Diego,32.9405,-117.24058,,,low,"Carmel Valley admin offices, unclear",Admin/support 77%; Professional services 16%; Food/lodging 4%,0.0,0.89,0.73,060730083692007
+199,4947,Los Angeles,33.85631,-118.29287,Mixed (many employers),,mixed,Harbor Gateway,Admin/support 30%; Wholesale 19%; Health care 13%,0.0,0.76,0.71,060372920011009
+200,4898,Los Angeles,34.05336,-118.25351,Mixed (many employers),,mixed,Downtown LA finance,Finance 58%; Professional services 38%; Wholesale 1%,0.0,0.85,0.95,060372075022006
+201,4874,Walnut Creek,37.91311,-122.04118,John Muir Medical Center,,high,Walnut Creek,Health care 98%; Admin/support 1%; Professional services 1%,0.0,0.97,0.92,060133383023009
+202,4870,San Jose,37.33331,-121.88922,,,low,"downtown San Jose admin offices, unclear",Admin/support 81%; Professional services 11%; Finance 5%,0.0,0.94,0.82,060855008003011
+203,4851,Santa Fe Springs,33.94073,-118.0807,Staffing agency (unidentified),,low,"very low-paid admin, Santa Fe Springs",Admin/support 91%; Professional services 3%; Health care 2%,0.01,0.92,0.12,060375042001021
+204,4851,Long Beach,33.78355,-118.13262,Home care agency (unidentified),,low,"very low-paid health care, Long Beach",Health care 97%; Admin/support 2%; Other services 1%,0.0,0.87,0.1,060375748003010
+205,4833,Long Beach,33.78457,-118.12131,Cal State Long Beach,,high,,Education 91%; Other services 9%; Food/lodging 0%,0.9,0.08,0.64,060375781001003
+206,4830,Bellflower,33.90088,-118.13228,Kaiser Permanente Downey Medical Center,,medium,Bellflower edge of Downey,Health care 100%,0.0,0.99,0.9,060375540014002
+207,4823,Baldwin Park,34.06436,-117.98731,Kaiser Permanente Baldwin Park,,high,,Health care 100%; Food/lodging 0%; Retail 0%,0.0,0.99,0.9,060374047032006
+208,4813,San Jose,37.33718,-121.87913,San José State University,,high,,Education 79%; Other services 14%; Food/lodging 7%,0.77,0.73,0.64,060855009011005
+209,4805,Santa Clara,37.38522,-121.97678,Mixed (many employers),,mixed,Santa Clara tech offices,Professional services 78%; Information 14%; Management of companies 3%,0.0,0.84,0.97,060855052022005
+210,4802,Santa Clara,37.38239,-121.98237,,,low,"Santa Clara tech offices, information",Information 78%; Real estate 11%; Professional services 5%,0.0,0.91,0.98,060855052022014
+211,4800,Martinez,38.00416,-122.13524,Contra Costa Regional Medical Center,,high,"county hospital, Martinez",Health care 98%; Education 2%; Food/lodging 0%,0.98,0.75,0.9,060133180002015
+212,4779,San Francisco,37.72419,-122.47964,San Francisco State University,,high,,Education 85%; Other services 7%; Food/lodging 3%,0.85,0.33,0.63,060750332011006
+213,4758,Anaheim,33.8509,-117.85141,Mixed (many employers),,mixed,Anaheim,Health care 66%; Admin/support 13%; Arts/recreation 4%,0.0,0.69,0.81,060590117141012
+214,4753,Riverside,33.99935,-117.3371,Home care agency (unidentified),,low,"low-paid health care, Riverside",Health care 89%; Manufacturing 6%; Professional services 4%,0.0,0.9,0.15,060650422091025
+215,4748,Sacramento,38.57202,-121.46926,Sutter Medical Center Sacramento,,high,,Health care 98%; Admin/support 1%; Professional services 1%,0.0,0.99,0.89,060670014002023
+216,4745,"Bakersfield CCD (Kern, CA)",35.43433,-119.06886,Farm labor contractor (unidentified),,low,"agriculture and construction, Bakersfield outskirts",Agriculture 60%; Construction 24%; Admin/support 4%,0.0,0.76,0.5,060290001061014
+217,4723,San Diego,32.84245,-117.17074,Mixed (many employers),,mixed,Kearny Mesa,Health care 43%; Finance 23%; Information 8%,0.0,0.9,0.85,060730085112006
+218,4717,Buena Park,33.842,-117.99665,Knott's Berry Farm,,high,,Arts/recreation 98%; Food/lodging 2%; Retail 0%,0.0,1.0,0.15,060591104023001
+219,4713,Tracy,37.71816,-121.46701,Amazon (fulfilment centre),,low,Tracy warehouses,Transport/warehousing 99%; Construction 0%; Other services 0%,0.0,0.99,0.55,060770052132026
+220,4712,Berkeley,37.87274,-122.27432,Lawrence Berkeley National Laboratory,,high,run by UC; professional and public,Professional services 98%; Health care 1%; Food/lodging 0%,0.92,0.44,0.73,060014223003000
+221,4701,San Diego,32.87475,-117.20132,,,low,"UTC offices, professional services",Professional services 94%; Real estate 3%; Food/lodging 1%,0.0,0.92,0.96,060730083763000
+222,4676,Anaheim,33.84859,-117.87839,Staffing agency (unidentified),,low,"low-paid admin, Anaheim",Admin/support 98%; Food/lodging 1%; Retail 1%,0.0,0.98,0.19,060590864061001
+223,4668,Whittier,33.96802,-118.04764,PIH Health Whittier Hospital,,high,,Health care 97%; Food/lodging 1%; Admin/support 1%,0.0,0.96,0.78,060375021002004
+224,4655,Los Angeles,33.94645,-118.38299,Mixed (many employers),,mixed,LAX area,Transport/warehousing 44%; Food/lodging 20%; Admin/support 15%,0.02,0.7,0.6,060372772002008
+225,4645,San Diego,32.75617,-117.16201,Scripps Mercy Hospital,,high,Hillcrest,Health care 98%; Professional services 1%; Retail 0%,0.0,0.95,0.85,060730004004000
+226,4623,San Jose,37.32528,-121.94412,Westfield Valley Fair retailers,,mixed,mall,Retail 66%; Food/lodging 28%; Finance 2%,0.0,0.75,0.4,060855058002014
+227,4616,Palo Alto,37.41296,-122.14109,HP Inc.,VMware (Broadcom),medium,Stanford Research Park,Manufacturing 40%; Professional services 29%; Finance 20%,0.0,0.95,0.97,060855117051010
+228,4609,Los Angeles,34.06148,-118.35238,,,low,"education, Mid-Wilshire, private and low pay",Education 72%; Professional services 9%; Admin/support 8%,0.04,0.86,0.4,060372163021000
+229,4585,Los Angeles,34.17562,-118.59309,Mixed (many employers),,mixed,Warner Center finance,Finance 65%; Health care 9%; Professional services 9%,0.02,0.8,0.85,060371371041004
+230,4554,Temecula,33.46947,-117.11801,Pechanga Resort Casino,,high,"tribal casino, Temecula",Food/lodging 98%; Arts/recreation 1%; Health care 0%,1.0,0.38,0.85,060650432073015
+231,4531,Santa Monica,34.02878,-118.47161,Mixed (many employers),,mixed,Santa Monica tech offices,Professional services 59%; Information 31%; Finance 4%,0.0,0.85,0.97,060377018011028
+232,4530,Culver City,34.02192,-118.38234,,,low,"Culver City manufacturing, unclear",Manufacturing 87%; Food/lodging 4%; Education 2%,0.0,0.96,0.8,060377024001000
+233,4524,Pasadena,34.13489,-118.15295,Huntington Hospital,,high,Pasadena,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.96,0.86,060374639001001
+234,4504,Tustin,33.71242,-117.83755,Staffing agency (unidentified),,low,Tustin,Admin/support 84%; Real estate 5%; Finance 4%,0.0,0.82,0.28,060590755171017
+235,4486,Irvine,33.7098,-117.80233,,,low,Irvine Spectrum manufacturing and headquarters,Manufacturing 67%; Management of companies 31%; Retail 2%,0.0,0.97,0.96,060590525276004
+236,4481,Irvine,33.71461,-117.78418,Mixed (many employers),,mixed,Irvine Spectrum,Finance 30%; Professional services 25%; Health care 14%,0.0,0.54,0.88,060590525352002
+237,4470,Moreno Valley,33.91189,-117.19599,Riverside University Health System Medical Center,,high,county hospital,Health care 100%; Real estate 0%; Arts/recreation 0%,0.94,0.31,0.89,060650487001003
+238,4453,Oakland,37.80395,-122.27398,Mixed (many employers),,mixed,downtown Oakland,Professional services 40%; Finance 19%; Transport/warehousing 14%,0.0,0.73,0.89,060014031001006 060014031001008
+239,4429,Corona,33.86989,-117.54215,Home care agency (unidentified),,low,"low-paid health care, Corona",Health care 68%; Construction 7%; Management of companies 7%,0.0,0.91,0.26,060650416021030
+240,4428,Commerce,34.00168,-118.14766,Citadel Outlets retailers,,mixed,Commerce,Retail 64%; Management of companies 13%; Transport/warehousing 10%,0.0,0.91,0.35,060375323033046
+241,4428,San Diego,33.01939,-117.08765,Mixed (many employers),,mixed,Rancho Bernardo,Professional services 35%; Manufacturing 26%; Construction 11%,0.0,0.83,0.88,060730170711002
+242,4425,Orange,33.79718,-117.8689,Mixed (many employers),,mixed,Orange,Health care 42%; Admin/support 20%; Construction 19%,0.0,0.29,0.62,060590761051000
+243,4413,Fremont,37.46407,-121.92264,Tesla,Lam Research,low,Fremont manufacturing,Manufacturing 92%; Wholesale 7%; Health care 0%,0.0,0.94,0.95,060014415032077
+244,4406,San Francisco,37.77557,-122.4202,City and County of San Francisco,,medium,Civic Center,Public administration 88%; Education 9%; Other services 2%,0.88,0.17,0.9,060750162002007
+245,4402,Torrance,33.83851,-118.35601,Providence Little Company of Mary Torrance,,medium,,Health care 94%; Food/lodging 3%; Transport/warehousing 1%,0.0,0.95,0.78,060376506061006
+246,4391,Newark,37.5426,-122.06104,Lucid Motors,,low,Newark headquarters,Professional services 69%; Manufacturing 12%; Retail 9%,0.0,0.86,0.97,060014443012000
+247,4390,San Francisco,37.79211,-122.39614,PG&E,,medium,San Francisco offices,Utilities 95%; Professional services 5%; Finance 0%,0.0,1.0,0.98,060750615071009
+248,4378,La Mesa,32.78057,-117.00671,Sharp Grossmont Hospital,,high,,Health care 87%; Food/lodging 10%; Retail 3%,0.0,0.99,0.82,060730150022003
+249,4368,San Francisco,37.78622,-122.40408,Mixed (many employers),,mixed,Union Square,Food/lodging 39%; Professional services 24%; Information 9%,0.0,0.71,0.74,060750615012005
+250,4340,San Diego,32.82305,-117.13631,San Diego Gas & Electric,,medium,Kearny Mesa headquarters,Utilities 65%; Manufacturing 18%; Health care 9%,0.06,0.89,0.95,060730085113006
+251,4338,Irvine,33.65023,-117.74308,Irvine Spectrum Center retailers,,mixed,,Food/lodging 50%; Retail 35%; Information 6%,0.0,0.65,0.34,060590525183007
+252,4333,Modesto,37.66975,-120.97341,Memorial Medical Center (Sutter),Doctors Medical Center,medium,Modesto,Health care 93%; Education 6%; Management of companies 1%,0.06,0.92,0.81,060990009103001
+253,4328,Palo Alto,37.39978,-122.14278,VMware (Broadcom),,medium,Hillview Ave campus,Information 99%; Food/lodging 1%; Real estate 0%,0.0,0.99,0.99,060855117051038
+254,4317,Newark,37.52531,-122.02589,Mixed (many employers),,mixed,Newark warehouses,Transport/warehousing 75%; Manufacturing 6%; Construction 4%,0.0,0.85,0.67,060014446011019
+255,4299,"San Jose CCD (Santa Clara, CA)",37.41433,-122.04695,Lockheed Martin Space,,medium,"Moffett Park, Sunnyvale side",Manufacturing 97%; Professional services 2%; Admin/support 1%,0.0,1.0,0.98,060855047001001
+256,4297,San Diego,32.9084,-117.23788,Mixed (many employers),,mixed,Torrey Pines biotech,Professional services 59%; Education 16%; Manufacturing 12%,0.0,0.7,0.88,060730083391005
+257,4281,San Diego,32.77559,-117.15656,Mixed (many employers),,mixed,Mission Valley,Professional services 48%; Public administration 18%; Admin/support 7%,0.18,0.77,0.83,060730087022001
+258,4280,San Diego,32.70751,-117.16335,Mixed (many employers),,mixed,Gaslamp Quarter,Food/lodging 62%; Admin/support 24%; Real estate 11%,0.0,0.85,0.53,060730054031007
+259,4255,Pomona,34.07709,-117.75064,Pomona Valley Hospital Medical Center,,high,,Health care 100%; Professional services 0%; Real estate 0%,0.0,0.99,0.84,060374021022019
+260,4219,Los Angeles,34.17111,-118.59256,Kaiser Permanente Woodland Hills,,medium,,Health care 81%; Manufacturing 13%; Professional services 6%,0.0,0.99,0.92,060371371041005
+261,4218,Loma Linda,34.0507,-117.24696,Loma Linda VA Medical Center,,high,federal,Health care 99%; Real estate 0%; Professional services 0%,0.93,0.82,0.93,060710073061000
+262,4204,Roseville,38.72692,-121.28868,Kaiser Permanente Roseville,,high,,Health care 100%; Management of companies 0%,0.0,0.99,0.91,060610208052010
+263,4204,San Diego,32.78333,-117.11998,Mixed (many employers),,mixed,Mission Valley,Admin/support 51%; Retail 17%; Health care 11%,0.0,0.85,0.61,060730093072001
+264,4204,Redwood City,37.48693,-122.23062,County of San Mateo,,high,Redwood City,Public administration 99%; Finance 1%,0.99,1.0,0.87,060816102022022
+265,4186,Fullerton,33.88665,-117.88694,Cal State Fullerton,,high,,Education 89%; Other services 9%; Food/lodging 2%,0.88,0.2,0.67,060590115042010
+266,4182,Sunnyvale,37.4088,-122.0252,Google (Sunnyvale),,medium,Moffett Park,Information 95%; Professional services 2%; Real estate 2%,0.0,0.97,0.98,060855046021084
+267,4162,Los Angeles,33.94645,-118.38903,Mixed (many employers),,mixed,LAX area,Food/lodging 26%; Transport/warehousing 21%; Admin/support 16%,0.0,0.7,0.68,060379800281050
+268,4144,Ontario,34.04988,-117.5959,UPS (Ontario air hub),,medium,,Transport/warehousing 95%; Wholesale 2%; Professional services 2%,0.0,0.96,0.52,060710016002048
+269,4142,Bakersfield,35.37274,-119.01468,County of Kern,,high,Bakersfield civic center,Public administration 95%; Information 4%; Transport/warehousing 1%,0.99,0.83,0.9,060290016002081
+270,4141,San Diego,32.92427,-117.23538,Mixed (many employers),,mixed,Torrey Pines,Professional services 45%; Manufacturing 20%; Finance 12%,0.08,0.62,0.89,060730083732006
+271,4131,San Jose,37.37721,-121.92131,PayPal,,medium,"North First Street, San Jose",Finance 90%; Professional services 5%; Food/lodging 2%,0.0,0.97,0.95,060855050065073
+272,4130,Los Angeles,34.03337,-118.45788,,,low,"Santa Monica media, unclear",Information 77%; Management of companies 15%; Food/lodging 3%,0.0,0.96,0.91,060372676003007
+273,4125,"Bakersfield CCD (Kern, CA)",35.43058,-119.05455,County of Kern,,low,east Bakersfield offices,Public administration 78%; Wholesale 5%; Manufacturing 3%,0.78,0.53,0.88,060290001061005
+274,4125,University of California-Santa Barbara,34.41783,-119.84671,UC Santa Barbara,,high,,Education 99%; Real estate 0%; Food/lodging 0%,0.99,0.73,0.72,060839803001005
+275,4116,Redwood City,37.50338,-122.20487,Mixed (many employers),,mixed,Redwood City,Professional services 29%; Health care 24%; Information 18%,0.01,0.55,0.93,060816103021005
+276,4080,Irvine,33.65955,-117.75603,Mixed (many employers),,mixed,Irvine Spectrum,Professional services 32%; Real estate 18%; Admin/support 14%,0.02,0.47,0.78,060590525182005
+277,4069,Los Angeles,34.02178,-118.39921,Restaurant chain or caterer (unidentified),,low,"very low-paid food service, Culver City",Food/lodging 98%; Information 1%; Professional services 1%,0.0,0.98,0.14,060372699051002
+278,4068,Vallejo,38.1268,-122.2485,Kaiser Permanente Vallejo,,high,,Health care 100%; Finance 0%,0.0,0.99,0.9,060952514002008
+279,4052,Corcoran,36.0615,-119.5486,"California State Prison, Corcoran",California Substance Abuse Treatment Facility,high,state prisons,Public administration 57%; Health care 43%,0.98,0.6,0.94,060319801001002
+280,4049,March ARB,33.87521,-117.28223,Amazon (fulfilment centre),,low,March ARB warehouses,Transport/warehousing 97%; Wholesale 1%; Manufacturing 1%,0.0,0.93,0.52,060650467004035
+281,4043,Ontario,34.06089,-117.56006,Staffing agency (unidentified),,low,Ontario,Admin/support 89%; Professional services 3%; Wholesale 2%,0.0,0.92,0.27,060710127001047
+282,4028,Sacramento,38.56892,-121.48994,State of California,,high,Capitol area,Public administration 99%; Finance 1%; Real estate 0%,0.99,1.0,0.95,060670020001001
+283,4025,Pasadena,34.1518,-118.07728,Mixed (many employers),,mixed,east Pasadena,Education 27%; Food/lodging 18%; Finance 17%,0.01,0.5,0.65,060374630002011
+284,3995,Pleasanton,37.69989,-121.90052,Safeway (Albertsons),,medium,Pleasanton headquarters,Management of companies 61%; Health care 19%; Finance 12%,0.07,0.99,0.92,060014507432010
+285,3986,San Francisco,37.78431,-122.39848,Mixed (many employers),,mixed,SoMa,Manufacturing 28%; Professional services 27%; Finance 25%,0.11,0.95,0.95,060750615031006
+286,3959,Newport Beach,33.6655,-117.86538,,,low,Newport Beach manufacturing,Manufacturing 82%; Admin/support 5%; Real estate 4%,0.0,0.89,0.76,060590626105064
+287,3956,Los Angeles,34.06207,-118.25339,Los Angeles Unified School District,,low,downtown,Education 82%; Transport/warehousing 18%; Health care 0%,0.99,0.32,0.76,060372080011001
+288,3948,Los Angeles,34.05104,-118.26289,Mixed (many employers),,mixed,Downtown LA finance,Finance 85%; Professional services 8%; Health care 2%,0.0,0.83,0.92,060372092011008
+289,3941,San Jose,37.37225,-121.92143,Mixed (many employers),,mixed,North San Jose,Professional services 38%; Admin/support 25%; Finance 7%,0.0,0.62,0.83,060855051004001
+290,3931,Novato,38.07166,-122.52915,BioMarin,,low,Novato,Manufacturing 60%; Professional services 17%; Construction 10%,0.0,0.7,0.91,060411043001010
+291,3915,"Sacramento CCD (Sacramento, CA)",38.69826,-121.57277,Sacramento International Airport,,low,airport warehouses and services,Transport/warehousing 98%; Real estate 1%; Finance 0%,0.0,0.99,0.5,060670071011022
+292,3912,Irvine,33.67323,-117.85298,Mixed (many employers),,mixed,Irvine,Professional services 49%; Information 18%; Finance 11%,0.0,0.75,0.93,060590626105006
+293,3894,Poway,32.93962,-117.02522,,,low,Poway finance,Finance 63%; Manufacturing 15%; Health care 8%,0.0,0.82,0.87,060730170492019
+294,3894,Palo Alto,37.40483,-122.14018,VA Palo Alto Health Care System,,high,,Health care 99%; Admin/support 1%; Construction 0%,0.98,0.27,0.98,060855117051019
+295,3891,Escondido,33.11589,-117.0928,,,low,Escondido admin,Admin/support 69%; Health care 19%; Professional services 5%,0.01,0.25,0.49,060730205001000
+296,3891,San Francisco,37.78035,-122.39238,Mixed (many employers),,mixed,SoMa,Professional services 62%; Admin/support 16%; Information 12%,0.0,0.86,0.87,060750615022010
+297,3888,"Tracy CCD (San Joaquin, CA)",37.71762,-121.52119,Mixed (many employers),,mixed,Tracy warehouses,Transport/warehousing 84%; Manufacturing 15%; Retail 0%,0.0,0.99,0.71,060770052132043
+298,3864,Placentia,33.86916,-117.84091,Placentia-Yorba Linda Unified School District,,medium,,Education 100%; Other services 0%; Admin/support 0%,0.99,0.36,0.64,060590218211008
+299,3860,Seal Beach,33.75697,-118.0834,Boeing (Seal Beach),,high,,Manufacturing 100%; Food/lodging 0%,0.0,1.0,1.0,060590995021015
+300,3859,San Diego,32.83039,-117.12092,Mixed (many employers),,mixed,Kearny Mesa health care,Health care 70%; Finance 6%; Other services 6%,0.0,0.65,0.78,060730085111015
+301,3852,Norwalk,33.88913,-118.09426,Staffing agency (unidentified),,low,Norwalk,Admin/support 100%; Health care 0%; Finance 0%,0.0,0.99,0.14,060375529005001
+302,3846,Milpitas,37.41796,-121.91826,,,low,"Milpitas professional services, high pay",Professional services 100%,0.0,0.97,0.98,060855050061007
+303,3829,El Segundo,33.92882,-118.38989,Boeing,Raytheon,medium,El Segundo aerospace,Manufacturing 99%; Food/lodging 0%; Finance 0%,0.0,0.98,0.99,060379800131004
+304,3829,Santa Cruz,36.99167,-122.05702,UC Santa Cruz,,high,,Education 97%; Food/lodging 2%; Health care 1%,0.95,0.08,0.68,060871004002014
+305,3820,San Diego,32.68301,-117.12298,General Dynamics NASSCO,,high,"shipyard, Barrio Logan",Manufacturing 100%; Admin/support 0%,0.0,1.0,0.97,060730038001018
+306,3817,Riverside,33.98457,-117.34666,Staffing agency (unidentified),,low,Riverside,Admin/support 94%; Education 1%; Other services 1%,0.01,0.94,0.48,060650422092014
+307,3814,Fountain Valley,33.71079,-117.95294,Mixed (many employers),,mixed,Fountain Valley,Management of companies 30%; Admin/support 27%; Professional services 12%,0.07,0.91,0.84,060590992511008
+308,3810,San Jose,37.33774,-121.886,City of San José,,high,City Hall,Public administration 83%; Construction 16%; Admin/support 0%,0.99,0.74,0.81,060855009011012
+309,3803,Los Angeles,34.17074,-118.6045,Mixed (many employers),,mixed,Warner Center,Admin/support 58%; Professional services 14%; Finance 13%,0.0,0.49,0.67,060371371031004
+310,3793,Los Angeles,34.1851,-118.6036,Mixed (many employers),,mixed,Warner Center,Finance 42%; Food/lodging 16%; Admin/support 14%,0.0,0.85,0.63,060371351161003
+311,3792,Sunnyvale,37.39171,-122.04043,Google,LinkedIn,low,Sunnyvale information,Information 99%; Food/lodging 0%; Health care 0%,0.0,0.98,0.99,060855091022000
+312,3774,Pleasanton,37.69745,-121.92628,Mixed (many employers),,mixed,Pleasanton,Professional services 45%; Management of companies 40%; Construction 4%,0.0,0.92,0.79,060014506091002
+313,3766,Pasadena,34.13443,-118.12663,Caltech,,high,Pasadena campus,Education 100%,0.0,1.0,0.94,060374635002007
+314,3764,San Diego,32.8845,-117.22556,Scripps Memorial Hospital La Jolla,,high,,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.98,0.85,060730083051000
+315,3761,Irvine,33.68375,-117.84926,Mixed (many employers),,mixed,Irvine,Professional services 58%; Finance 25%; Real estate 7%,0.0,0.8,0.95,060590755166087
+316,3759,San Francisco,37.79301,-122.40527,Mixed (many employers),,mixed,Financial District,Professional services 30%; Information 29%; Admin/support 14%,0.0,0.6,0.87,060750118001005
+317,3735,Palm Springs,33.83902,-116.54363,Desert Regional Medical Center,,high,Palm Springs,Health care 95%; Admin/support 2%; Food/lodging 2%,0.0,0.91,0.84,060650446021006
+318,3732,Chico,39.74189,-121.85068,Enloe Medical Center,,high,Chico,Health care 95%; Food/lodging 4%; Other services 0%,0.0,0.97,0.81,060070006031006
+319,3732,El Segundo,33.92139,-118.39376,Mixed (many employers),,mixed,El Segundo,Manufacturing 31%; Wholesale 28%; Health care 11%,0.02,0.78,0.83,060379800131021
+320,3689,Redlands,34.07438,-117.23347,Amazon (fulfilment centre),,low,Redlands warehouses,Transport/warehousing 85%; Wholesale 9%; Health care 5%,0.0,0.99,0.53,060710078001017
+321,3677,Bell,33.98736,-118.16173,Staffing agency (unidentified),,low,Bell,Admin/support 69%; Professional services 23%; Wholesale 4%,0.01,0.91,0.52,060375323042041
+322,3671,Los Angeles,34.05359,-118.43082,Church of Jesus Christ of Latter-day Saints,,low,religious organisation by the Los Angeles temple,Other services 90%; Finance 3%; Professional services 2%,0.0,0.92,0.49,060372656012006
+323,3658,Long Beach,33.76729,-118.19852,,,low,downtown Long Beach headquarters,Management of companies 77%; Professional services 12%; Public administration 3%,0.03,0.86,0.87,060375760012008
+324,3652,Fullerton,33.86482,-117.92121,Westfield/Fullerton retailers,,mixed,,Retail 86%; Food/lodging 7%; Information 2%,0.01,0.96,0.2,060590116023004
+325,3652,San Bernardino,34.17818,-117.33056,Cal State San Bernardino,,high,,Education 92%; Food/lodging 4%; Other services 2%,0.74,0.81,0.63,060710045121016
+326,3651,Sacramento,38.55271,-121.43095,SMUD,,high,Sacramento Municipal Utility District headquarters,Utilities 100%; Retail 0%,0.72,0.99,0.96,060670017011002
+327,3638,Lancaster,34.68635,-118.15909,Antelope Valley Medical Center,,high,hospital district,Health care 94%; Retail 4%; Admin/support 1%,0.79,0.39,0.76,060379007031000
+328,3633,Loma Linda,34.04944,-117.26359,Loma Linda University Health,,medium,,Health care 100%,0.0,0.99,0.85,060710073033017
+329,3628,San Diego,32.8947,-117.23166,Mixed (many employers),,mixed,Torrey Pines,Professional services 74%; Wholesale 16%; Manufacturing 4%,0.0,0.77,0.93,060730083391018
+330,3626,San Francisco,37.77156,-122.40354,Mixed (many employers),,mixed,SoMa and Mission Bay,Professional services 64%; Health care 16%; Information 15%,0.0,0.93,0.96,060750180003001
+331,3626,San Jose,37.39592,-121.92063,Mixed (many employers),,mixed,North San Jose,Professional services 61%; Admin/support 35%; Wholesale 3%,0.0,0.93,0.73,060855050065015
+332,3618,Sunnyvale,37.3867,-121.99128,,,low,"Sunnyvale professional services, unclear",Professional services 91%; Admin/support 7%; Wholesale 1%,0.0,0.94,0.96,060855087081002
+333,3617,Brea,33.9275,-117.87661,Mixed (many employers),,mixed,Brea,Admin/support 60%; Finance 18%; Management of companies 9%,0.0,0.37,0.51,060590218322009
+334,3610,Newport Beach,33.61989,-117.87482,Pacific Investment Management Co. (PIMCO),,medium,Newport Center finance,Finance 63%; Professional services 23%; Construction 4%,0.0,0.64,0.95,060590630082002
+335,3602,Stockton,37.98125,-121.35188,Home care agency (unidentified),,low,"low-paid health care, Stockton",Health care 79%; Professional services 7%; Finance 5%,0.01,0.81,0.18,060770031171002
+336,3599,Santa Ana,33.75096,-117.8353,Mixed (many employers),,mixed,Santa Ana,Admin/support 62%; Health care 11%; Professional services 7%,0.0,0.71,0.46,060590754033011
+337,3595,Brea,33.9152,-117.88648,Mixed (many employers),,mixed,Brea,Food/lodging 19%; Retail 17%; Construction 11%,0.13,0.69,0.66,060590015041014
+338,3590,Oakland,37.79829,-122.23171,Alameda Health System (Highland Hospital),,high,county hospital,Health care 100%; Wholesale 0%; Food/lodging 0%,0.89,0.11,0.88,060014057003001
+339,3589,Los Angeles,34.0696,-118.24853,Dodger Stadium (Los Angeles Dodgers),,high,,Food/lodging 49%; Arts/recreation 43%; Other services 7%,0.0,0.96,0.33,060371977001000
+340,3578,Fairfield,38.24976,-122.04053,County of Solano,,high,Fairfield civic center,Public administration 89%; Information 6%; Admin/support 3%,1.0,0.59,0.92,060952525021030
+341,3560,Folsom,38.6444,-121.12704,Mixed (many employers),,mixed,Folsom,Admin/support 26%; Health care 14%; Food/lodging 12%,0.05,0.75,0.64,060670085072025
+342,3558,Monterey Park,34.03638,-118.15653,County of Los Angeles,LA County Sheriff,medium,Monterey Park county offices,Public administration 100%,1.0,,0.94,060375304002026
+343,3556,Ontario,34.06868,-117.57136,Staffing agency (unidentified),,low,Ontario,Admin/support 76%; Retail 8%; Finance 5%,0.0,0.91,0.34,060710021092011
+344,3548,Los Angeles,34.1856,-118.59508,Mixed (many employers),,mixed,Warner Center,Finance 35%; Professional services 19%; Admin/support 13%,0.0,0.64,0.77,060371349051001
+345,3546,Alhambra,34.08182,-118.15004,,,low,"Alhambra health care, low pay",Health care 89%; Education 7%; Other services 3%,0.0,0.6,0.28,060374808021009
+346,3531,Los Angeles,34.05049,-118.25539,Mixed (many employers),,mixed,Downtown LA,Information 36%; Professional services 25%; Admin/support 7%,0.39,0.67,0.85,060372077122001
+347,3520,San Jose,37.36741,-121.91625,Mixed (many employers),,mixed,North San Jose,Information 42%; Manufacturing 29%; Admin/support 14%,0.0,0.74,0.93,060855051004008
+348,3513,Irvine,33.6784,-117.77125,Mixed (many employers),,mixed,Irvine Spectrum,Professional services 50%; Manufacturing 18%; Finance 13%,0.0,0.86,0.9,060590525321004
+349,3506,Fresno,36.83446,-119.76615,Kaiser Permanente Fresno,,medium,,Health care 100%; Admin/support 0%; Retail 0%,0.0,0.92,0.71,060190054062000
+350,3500,Salinas,36.65889,-121.60891,Taylor Farms,Dole,low,Salinas agriculture and packing,Agriculture 99%; Public administration 0%; Information 0%,0.0,1.0,0.38,060539800001009
+351,3490,Santa Clara,37.37447,-121.95979,,,low,"Santa Clara professional services, high pay",Professional services 100%; Real estate 0%; Manufacturing 0%,0.0,0.97,0.98,060855052022034
+352,3469,San Jose,37.36995,-121.91845,Mixed (many employers),,mixed,North San Jose,Professional services 33%; Admin/support 31%; Arts/recreation 17%,0.0,0.71,0.77,060855051004004
+353,3457,Vacaville,38.39026,-121.94729,Kaiser Permanente Vacaville,,medium,,Health care 70%; Public administration 26%; Admin/support 2%,0.26,0.99,0.91,060952529044047
+354,3453,North Auburn,38.94023,-121.09528,County of Placer,,high,Auburn,Public administration 86%; Health care 7%; Construction 2%,0.97,0.5,0.91,060610218024006
+355,3450,Santa Ana,33.75407,-117.83285,Mixed (many employers),,mixed,Santa Ana,Health care 39%; Admin/support 20%; Management of companies 17%,0.0,0.54,0.6,060590755041022
+356,3444,"Newhall CCD (Los Angeles, CA)",34.44008,-118.64405,Mixed (many employers),,mixed,Valencia industrial,Manufacturing 37%; Management of companies 27%; Construction 12%,0.0,0.57,0.83,060379201061014
+357,3437,Modesto,37.66555,-120.99735,Memorial Medical Center (Sutter),,medium,Modesto,Health care 90%; Admin/support 5%; Food/lodging 3%,0.0,0.93,0.78,060990013001011
+358,3432,San Diego,32.9527,-117.16045,,,low,Sabre Springs information,Information 98%; Food/lodging 1%; Real estate 0%,0.0,0.97,0.86,060730083663008
+359,3423,San Ramon,37.77079,-121.96689,Mixed (many employers),,mixed,Bishop Ranch,Professional services 40%; Admin/support 19%; Finance 12%,0.0,0.63,0.89,060133451181011
+360,3418,Los Angeles,34.06231,-118.16769,Cal State Los Angeles,,high,,Education 83%; Management of companies 9%; Other services 3%,0.83,0.21,0.62,060372017001016
+361,3411,Rancho Santa Margarita,33.63038,-117.60083,,,low,Rancho Santa Margarita manufacturing,Manufacturing 86%; Wholesale 5%; Education 3%,0.0,0.89,0.69,060590320531022
+362,3410,San Ramon,37.7675,-121.95592,Mixed (many employers),,mixed,Bishop Ranch,Admin/support 50%; Real estate 11%; Health care 9%,0.0,0.65,0.84,060133451181014
+363,3409,Ceres,37.58563,-120.99041,Stanislaus County,Doctors Medical Center,low,Ceres county offices,Health care 40%; Public administration 39%; Wholesale 9%,0.74,0.95,0.84,060990025062000
+364,3407,Los Angeles,33.78913,-118.29543,Kaiser Permanente South Bay Medical Center,,high,Harbor City,Health care 100%; Retail 0%; Food/lodging 0%,0.0,0.99,0.9,060372944212005
+365,3401,Pomona,34.04939,-117.81562,Cal Poly Pomona,,high,,Education 99%; Public administration 1%; Construction 0%,0.99,0.97,0.76,060374024032016
+366,3400,San Ramon,37.75495,-121.94846,Chevron,,high,San Ramon headquarters,Management of companies 52%; Mining 18%; Professional services 9%,0.01,0.92,0.93,060133451111000
+367,3396,"San Diego CCD (San Diego, CA)",33.01265,-117.09987,,,low,Rancho Bernardo manufacturing,Manufacturing 64%; Wholesale 11%; Professional services 7%,0.0,0.81,0.93,060730170711005
+368,3383,Jurupa Valley,34.01454,-117.53571,Mixed (many employers),,mixed,Jurupa Valley warehouses,Transport/warehousing 92%; Utilities 8%,0.08,1.0,0.79,060650406183033
+369,3383,San Jose,37.38525,-121.90022,,,low,San Jose education,Education 59%; Admin/support 12%; Information 11%,0.6,0.84,0.71,060855043181006
+370,3376,Clovis,36.84081,-119.66051,Clovis Community Medical Center,,high,,Health care 95%; Food/lodging 5%; Other services 0%,0.0,0.91,0.76,060190059071002
+371,3360,San Francisco,37.77249,-122.40661,,,low,"SoMa admin, high pay",Admin/support 81%; Retail 5%; Information 4%,0.0,0.89,0.93,060750180004012
+372,3354,Mountain View,37.36874,-122.07989,El Camino Health,,high,Mountain View hospital,Health care 89%; Other services 5%; Professional services 5%,0.0,0.97,0.87,060855099011010
+373,3340,Carson,33.83552,-118.23288,Mixed (many employers),,mixed,Carson,Admin/support 70%; Transport/warehousing 22%; Manufacturing 4%,0.0,0.84,0.39,060375433062004
+374,3336,Camarillo,34.21978,-119.01777,Mixed (many employers),,mixed,Camarillo,Health care 48%; Manufacturing 15%; Agriculture 12%,0.0,0.57,0.4,061110053081031
+375,3334,"San Bernardino CCD (San Bernardino, CA)",34.08576,-117.20461,Mixed (many employers),,mixed,San Bernardino airport warehouses,Transport/warehousing 90%; Admin/support 9%; Manufacturing 0%,0.0,0.99,0.43,060710078001005
+376,3332,Burlingame,37.59104,-122.34539,Mixed (many employers),,mixed,Burlingame,Admin/support 40%; Transport/warehousing 21%; Professional services 21%,0.0,0.68,0.88,060816054005006
+377,3324,San Diego,32.83592,-117.14839,Mixed (many employers),,mixed,Kearny Mesa,Admin/support 36%; Construction 14%; Real estate 11%,0.0,0.38,0.65,060730085112003
+378,3324,Petaluma,38.22164,-122.58509,Mixed (many employers),,mixed,Petaluma,Manufacturing 36%; Admin/support 27%; Health care 8%,0.01,0.7,0.66,060971506122009
+379,3309,San Francisco,37.77867,-122.39029,Oracle Park (San Francisco Giants),Chase Center,medium,,Arts/recreation 57%; Food/lodging 24%; Other services 12%,0.0,0.9,0.43,060750607013001
+380,3295,Walnut,34.04885,-117.84739,Mt. San Antonio College,,high,Walnut,Education 98%; Food/lodging 1%; Arts/recreation 0%,0.98,0.88,0.58,060374034091015
+381,3293,Riverside,33.92811,-117.32412,Kaiser Permanente Moreno Valley/Riverside,,low,,Health care 100%; Construction 0%,0.0,0.99,0.9,060650422172008
+382,3289,Oakland,37.81075,-122.26406,Oakland Unified School District,,low,"other services and public, downtown Oakland",Other services 51%; Public administration 47%; Professional services 2%,0.47,0.99,0.63,060014029001005
+383,3289,Orange,33.77616,-117.86527,Mixed (many employers),,mixed,Orange,Admin/support 43%; Professional services 34%; Health care 11%,0.0,0.79,0.59,060590760021009
+384,3285,West Sacramento,38.58364,-121.50948,State of California (West Sacramento),,medium,Caltrans and other agencies,Public administration 99%; Other services 0%; Professional services 0%,0.99,0.94,0.95,061130101051016
+385,3277,Oakland,37.80236,-122.27166,Mixed (many employers),,mixed,downtown Oakland,Public administration 64%; Admin/support 30%; Professional services 5%,0.64,0.93,0.83,060014030003003
+386,3275,San Ramon,37.77609,-121.97406,Mixed (many employers),,mixed,Bishop Ranch,Transport/warehousing 17%; Professional services 15%; Finance 13%,0.11,0.63,0.65,060133451181008
+387,3271,Brea,33.91125,-117.85225,Mixed (many employers),,mixed,Brea,Manufacturing 43%; Wholesale 16%; Professional services 15%,0.0,0.3,0.88,060590218144002
+388,3267,Santa Barbara,34.42937,-119.72428,Cottage Health (Santa Barbara Cottage Hospital),,high,,Health care 80%; Management of companies 20%; Admin/support 0%,0.0,0.99,0.87,060830003024005
+389,3264,San Jose,37.40657,-121.94665,,,low,North San Jose headquarters,Management of companies 43%; Professional services 27%; Manufacturing 18%,0.0,0.97,0.96,060855050121000
+390,3258,San Jose,37.29711,-121.92718,Costco,,low,"San Jose retail, high pay",Retail 96%; Finance 2%; Food/lodging 1%,0.0,0.98,0.97,060855022021000
+391,3257,Costa Mesa,33.67333,-117.88491,Mixed (many employers),,mixed,Costa Mesa,Management of companies 36%; Admin/support 24%; Professional services 9%,0.0,0.65,0.69,060590626105034
+392,3254,Anaheim,33.85812,-117.8047,Mixed (many employers),,mixed,Anaheim Hills,Construction 45%; Manufacturing 13%; Management of companies 5%,0.0,0.52,0.72,060590218131016
+393,3239,Burbank,34.1542,-118.32932,Providence Saint Joseph Medical Center,,medium,Burbank,Health care 78%; Information 14%; Finance 4%,0.0,0.8,0.81,060373116012001
+394,3237,Los Angeles,34.24526,-118.60449,Mixed (many employers),,mixed,Chatsworth,Admin/support 38%; Construction 36%; Wholesale 7%,0.0,0.26,0.46,060371132371021
+395,3235,Mission Viejo,33.56178,-117.66335,Providence Mission Hospital,,high,Mission Viejo,Health care 97%; Other services 1%; Education 1%,0.01,0.89,0.8,060590320222003
+396,3203,Fresno,36.68451,-119.77094,Mixed (many employers),,mixed,south Fresno warehouses,Transport/warehousing 88%; Wholesale 10%; Retail 1%,0.0,0.96,0.39,060190015001025
+397,3200,Fresno,36.81401,-119.74186,Fresno State,,high,,Education 100%; Arts/recreation 0%,1.0,0.56,0.73,060190054081008
+398,3199,San Diego,32.87411,-117.21202,Mixed (many employers),,mixed,UTC,Finance 39%; Professional services 39%; Wholesale 11%,0.0,0.8,0.94,060730083391045
+399,3196,Santa Clara,37.38411,-121.96616,,,low,Santa Clara professional services,Professional services 82%; Information 6%; Management of companies 5%,0.0,0.82,0.98,060855050103012
+400,3191,Los Angeles,34.0487,-118.25616,Staffing agency (unidentified),,low,Downtown LA,Admin/support 93%; Finance 2%; Wholesale 1%,0.01,0.92,0.54,060372077122005
+401,3191,Carlsbad,33.13652,-117.2922,Mixed (many employers),,mixed,Carlsbad,Public administration 42%; Manufacturing 15%; Professional services 11%,0.42,0.47,0.75,060730221012006
+402,3188,Norco,33.91746,-117.57238,Norco College,California Rehabilitation Center,low,,Education 88%; Public administration 4%; Health care 3%,0.92,0.28,0.66,060650466011004
+403,3186,Madera,36.95329,-120.07769,Farm labor contractor (unidentified),,low,"very low-paid farm work, Madera",Agriculture 98%; Wholesale 1%; Professional services 0%,0.0,0.96,0.14,060390007024008
+404,3185,San Francisco,37.78163,-122.50912,San Francisco VA Medical Center,,high,federal,Health care 99%; Retail 1%; Construction 0%,0.97,0.47,0.98,060759802001004
+405,3176,Mountain View,37.42197,-122.08169,Google (headquarters),,high,Mountain View,Information 92%; Arts/recreation 5%; Food/lodging 2%,0.0,0.99,0.95,060855046011070
+406,3173,Modesto,37.63768,-120.98189,E. & J. Gallo Winery,,high,Modesto,Manufacturing 99%; Admin/support 0%; Wholesale 0%,0.0,1.0,0.93,060990021001015
+407,3171,Costa Mesa,33.67412,-117.88075,Orange Coast College,,low,,Education 51%; Admin/support 27%; Professional services 7%,0.51,0.72,0.64,060590626105035
+408,3170,Newport Beach,33.66164,-117.86679,Mixed (many employers),,mixed,Newport Beach,Professional services 21%; Finance 20%; Health care 20%,0.0,0.27,0.7,060590626105078
+409,3167,El Segundo,33.92179,-118.38951,Mixed (many employers),,mixed,El Segundo,Information 26%; Professional services 17%; Arts/recreation 14%,0.01,0.41,0.79,060379800131022
+410,3157,"Madera Southeast CCD (Madera, CA)",36.88423,-119.80104,Valley Children's Hospital,,high,Madera,Health care 98%; Food/lodging 1%; Arts/recreation 1%,0.0,0.9,0.85,060390011003004
+411,3148,Carmichael,38.66942,-121.31317,Mercy San Juan Medical Center (Dignity Health),,medium,Carmichael,Health care 99%; Professional services 1%; Retail 0%,0.0,0.9,0.89,060670081341015
+412,3148,San Diego,32.87643,-117.20063,,,low,UTC finance,Finance 74%; Professional services 18%; Health care 3%,0.0,0.82,0.94,060730083391042
+413,3138,Sacramento,38.59849,-121.43736,Mixed (many employers),,mixed,north Sacramento,Admin/support 54%; Health care 18%; Finance 10%,0.02,0.71,0.57,060670054022007
+414,3123,Los Angeles,34.17831,-118.59142,Home care agency (unidentified),,low,"very low-paid health care, Woodland Hills",Health care 86%; Finance 8%; Professional services 5%,0.0,0.88,0.16,060371371041002
+415,3119,Los Angeles,34.28017,-118.46178,Kaiser Permanente Panorama City,,high,,Health care 96%; Other services 3%; Retail 0%,0.0,0.9,0.78,060371091002007
+416,3118,San Diego,32.73554,-117.15114,Balboa Park museums,San Diego Zoo,medium,,Arts/recreation 87%; Education 6%; Other services 5%,0.03,0.75,0.54,060730056022009
+417,3115,Sacramento,38.62301,-121.51854,Mixed (many employers),,mixed,Natomas,Public administration 39%; Construction 15%; Health care 11%,0.39,0.51,0.87,060670070101001
+418,3108,Irvine,33.67651,-117.84141,Mixed (many employers),,mixed,Irvine,Finance 40%; Wholesale 26%; Professional services 25%,0.0,0.73,0.91,060590755166097
+419,3092,Walnut Creek,37.90978,-122.06619,Mixed (many employers),,mixed,Walnut Creek,Finance 33%; Professional services 22%; Transport/warehousing 20%,0.0,0.62,0.87,060133390041006
+420,3092,Roseville,38.78353,-121.31077,Mixed (many employers),,mixed,Roseville,Health care 20%; Professional services 20%; Real estate 17%,0.0,0.93,0.73,060610210431001
+421,3083,San Francisco,37.79114,-122.39131,,,low,South Beach headquarters,Management of companies 60%; Information 12%; Professional services 11%,0.0,0.88,0.89,060750615071011
+422,3075,Escondido,33.11753,-117.11654,Mixed (many employers),,mixed,Escondido,Education 22%; Professional services 19%; Construction 18%,0.17,0.24,0.77,060730203131022
+423,3074,Los Angeles,33.97762,-118.4096,Google (Playa Vista),,medium,high-paid information jobs,Information 93%; Professional services 5%; Construction 1%,0.0,0.97,0.98,060372756043017
+424,3067,Los Angeles,34.15572,-118.46721,Mixed (many employers),,mixed,Sherman Oaks,Admin/support 30%; Food/lodging 15%; Professional services 10%,0.0,0.43,0.63,060371413051011
+425,3055,Los Angeles,34.03329,-118.45174,Mixed (many employers),,mixed,West LA,Professional services 62%; Education 8%; Health care 8%,0.0,0.5,0.66,060372676002005
+426,3055,Riverside,33.90301,-117.47277,County of Riverside,,low,west Riverside,Public administration 88%; Food/lodging 6%; Admin/support 2%,0.88,0.43,0.83,060650414081003
+427,3050,Long Beach,33.82834,-118.21474,Mixed (many employers),,mixed,north Long Beach,Public administration 46%; Health care 31%; Education 9%,0.56,0.76,0.73,060375440021004
+428,3048,Burbank,34.19394,-118.34651,,,low,Burbank media headquarters,Management of companies 39%; Information 27%; Professional services 13%,0.0,0.81,0.82,060373105012008
+429,3048,San Diego,32.79139,-117.0958,Kaiser Permanente San Diego Medical Center,,high,,Health care 90%; Retail 4%; Food/lodging 2%,0.0,0.96,0.86,060730096043004
+430,3046,Concord,37.97323,-122.05938,Mixed (many employers),,mixed,Concord retail,Food/lodging 33%; Retail 30%; Health care 12%,0.0,0.73,0.48,060133270012037
+431,3045,Martinez,38.02037,-122.13164,County of Contra Costa,,high,Martinez,Public administration 100%; Real estate 0%; Information 0%,1.0,0.0,0.92,060133170001033
+432,3043,Los Angeles,34.03891,-118.37483,Kaiser Permanente West Los Angeles,,high,,Health care 99%; Retail 0%; Admin/support 0%,0.0,0.98,0.89,060372703002019
+433,3043,Glendale,34.15067,-118.22995,Glendale Adventist Medical Center,Glendale Memorial,medium,,Health care 78%; Management of companies 11%; Food/lodging 6%,0.0,0.93,0.76,060373010003014
+434,3039,San Diego,32.77231,-117.13042,Mixed (many employers),,mixed,Mission Valley,Admin/support 30%; Finance 27%; Professional services 20%,0.0,0.63,0.74,060730093072013
+435,3038,Los Angeles,34.0398,-118.26101,Mixed (many employers),,mixed,Downtown LA,Education 41%; Public administration 20%; Professional services 7%,0.2,0.68,0.79,060372079021015
+436,3037,San Diego,32.87701,-117.21092,Mixed (many employers),,mixed,UTC,Other services 36%; Professional services 19%; Health care 18%,0.0,0.51,0.66,060730083391040
+437,3029,Carlsbad,33.13093,-117.31134,Legoland California,,medium,Carlsbad,Arts/recreation 47%; Food/lodging 21%; Finance 8%,0.0,0.8,0.42,060730221012014
+438,3026,Ontario,34.06268,-117.59711,Mixed (many employers),,mixed,Ontario airport area,Transport/warehousing 97%; Food/lodging 3%; Retail 0%,0.0,0.94,0.46,060710016002007
+439,3018,Fresno,36.7369,-119.78705,Fresno Unified School District,,medium,,Education 100%,1.0,0.8,0.64,060190006021046
+440,3015,Anaheim,33.82396,-117.90002,,,low,Anaheim manufacturing,Manufacturing 69%; Health care 11%; Education 5%,0.05,0.81,0.89,060590863032004
+441,3013,Ontario,34.03255,-117.60884,Kaiser Permanente Ontario,,medium,,Health care 75%; Admin/support 16%; Professional services 3%,0.0,0.96,0.72,060710018032033
+442,3012,West Sacramento,38.56584,-121.58074,Mixed (many employers),,mixed,West Sacramento,Wholesale 32%; Health care 23%; Transport/warehousing 19%,0.0,0.71,0.75,061130102034030
+443,3009,Pleasanton,37.69622,-121.91381,Mixed (many employers),,mixed,Pleasanton,Retail 20%; Wholesale 16%; Construction 13%,0.0,0.67,0.78,060014506034007
+444,3007,Downey,33.92127,-118.13108,Stonewood Center retailers,,mixed,Downey,Retail 48%; Food/lodging 30%; Manufacturing 7%,0.0,0.76,0.27,060375511011006
+445,3004,Pleasanton,37.66009,-121.89728,Mixed (many employers),,mixed,Pleasanton,Admin/support 34%; Professional services 18%; Manufacturing 13%,0.0,0.52,0.72,060014506071031
+446,2998,Fremont,37.54974,-121.97682,Washington Hospital,,medium,"public hospital district, Fremont",Health care 49%; Public administration 32%; Arts/recreation 10%,0.42,0.81,0.81,060014419272001
+447,2996,Los Angeles,33.85223,-118.28826,Mixed (many employers),,mixed,Harbor Gateway,Manufacturing 27%; Professional services 20%; Transport/warehousing 18%,0.0,0.32,0.81,060372920011015
+448,2989,Los Angeles,33.96723,-118.42197,Loyola Marymount University,,high,,Education 94%; Food/lodging 6%; Finance 0%,0.0,1.0,0.66,060372765001002
+449,2988,San Ramon,37.76635,-121.96363,AT&T,,low,San Ramon,Information 60%; Professional services 26%; Real estate 5%,0.0,0.78,0.96,060133451181013
+450,2986,San Bernardino,34.13904,-117.21981,Patton State Hospital,,high,state psychiatric hospital,Health care 98%; Public administration 1%; Other services 0%,0.98,0.43,0.89,060710123001000
+451,2985,Irvine,33.68441,-117.84361,Mixed (many employers),,mixed,Irvine,Professional services 42%; Manufacturing 17%; Wholesale 9%,0.01,0.28,0.84,060590755166054
+452,2983,Santa Clarita,34.41719,-118.57027,Mixed (many employers),,mixed,Valencia,Transport/warehousing 34%; Admin/support 28%; Health care 13%,0.0,0.7,0.68,060379203281003
+453,2983,Santa Clara,37.38674,-121.964,,,low,Santa Clara professional services,Professional services 80%; Manufacturing 9%; Admin/support 5%,0.0,0.96,0.96,060855050103011
+454,2982,San Diego,32.76864,-117.16965,Fashion Valley retailers,,mixed,,Retail 83%; Food/lodging 14%; Wholesale 2%,0.0,0.91,0.47,060730089022003
+455,2977,Los Angeles,34.22476,-118.50021,Mixed (many employers),,mixed,Northridge medical,Health care 62%; Admin/support 13%; Management of companies 12%,0.0,0.71,0.79,060371173024009
+456,2976,Los Angeles,34.30978,-118.48168,,,low,Sylmar construction and manufacturing,Construction 47%; Manufacturing 33%; Wholesale 14%,0.03,0.9,0.91,060371066042002
+457,2974,San Jose,37.35088,-121.92614,Mixed (many employers),,mixed,San Jose,Manufacturing 49%; Retail 18%; Food/lodging 15%,0.0,0.83,0.73,060855051002033
+458,2971,Riverside,33.98049,-117.37549,City of Riverside,Riverside Public Utilities,medium,,Public administration 70%; Utilities 20%; Professional services 5%,0.95,0.17,0.89,060650303002024
+459,2964,Downey,33.93797,-118.12195,Mixed (many employers),,mixed,Downey retail,Retail 87%; Food/lodging 11%; Admin/support 1%,0.0,0.93,0.26,060375510013006
+460,2964,East Palo Alto,37.45966,-122.14236,Amazon,Meta,low,East Palo Alto offices,Professional services 97%; Finance 1%; Health care 1%,0.0,0.92,0.98,060816121013000
+461,2961,San Diego,32.9152,-117.11557,Mixed (many employers),,mixed,Miramar,Admin/support 24%; Construction 17%; Professional services 13%,0.06,0.6,0.71,060730170226001
+462,2960,Mission Viejo,33.55002,-117.66983,,,low,"private education with very low pay, Mission Viejo",Education 93%; Retail 6%; Construction 0%,0.0,0.99,0.16,060590320224013
+463,2955,Coalinga,36.13009,-120.24338,Coalinga State Hospital,Pleasant Valley State Prison,medium,,Health care 59%; Public administration 41%; Other services 0%,0.98,0.56,0.94,060190079032083
+464,2955,Anaheim,33.81025,-117.87568,Mixed (many employers),,mixed,Anaheim,Arts/recreation 50%; Finance 32%; Admin/support 7%,0.0,0.76,0.55,060590863036016
+465,2952,Westlake Village,34.1535,-118.79827,Mixed (many employers),,mixed,Westlake Village,Professional services 21%; Management of companies 14%; Admin/support 13%,0.0,0.43,0.67,060378003385012
+466,2948,Orange,33.77872,-117.86267,Mixed (many employers),,mixed,Orange civic center area,Public administration 50%; Health care 33%; Admin/support 11%,0.5,0.32,0.76,060590760015010
+467,2948,San Francisco,37.79567,-122.39654,Mixed (many employers),,mixed,Embarcadero,Finance 28%; Arts/recreation 19%; Professional services 18%,0.01,0.67,0.78,060750105002002
+468,2943,Irvine,33.63957,-117.85205,Mixed (many employers),,mixed,Irvine,Manufacturing 21%; Wholesale 18%; Information 18%,0.0,0.59,0.93,060590626145003
+469,2936,Santa Rosa,38.47218,-122.72821,Kaiser Permanente Santa Rosa,,high,,Health care 100%; Admin/support 0%,0.0,0.99,0.91,060971521001002
+470,2923,Fullerton,33.89372,-117.92719,St. Jude Medical Center (Providence),,high,Fullerton,Health care 92%; Arts/recreation 4%; Other services 3%,0.0,0.96,0.76,060590016031013
+471,2909,San Diego,32.88578,-117.18344,Mixed (many employers),,mixed,Miramar industrial,Construction 25%; Wholesale 24%; Manufacturing 21%,0.0,0.29,0.86,060730083501032
+472,2907,Mountain View,37.42585,-122.08234,Mixed (many employers),,mixed,Mountain View,Food/lodging 41%; Finance 22%; Manufacturing 12%,0.0,0.95,0.87,060855046011069
+473,2906,Downey,33.91601,-118.12657,Downey Unified School District,,low,,Education 63%; Retail 30%; Admin/support 4%,0.63,0.93,0.78,060375518011000
+474,2904,"Newhall CCD (Los Angeles, CA)",34.42253,-118.58695,Six Flags Magic Mountain,,high,,Arts/recreation 74%; Professional services 14%; Management of companies 8%,0.0,0.88,0.34,060379203393016
+475,2903,Santa Ana,33.72796,-117.84326,Staffing agency (unidentified),,low,Santa Ana,Admin/support 83%; Construction 6%; Manufacturing 3%,0.0,0.89,0.49,060590744031035
+476,2902,Los Angeles,34.0529,-118.26209,Mixed (many employers),,mixed,Downtown LA,Admin/support 73%; Health care 11%; Education 7%,0.0,0.71,0.53,060372092011004
+477,2899,Newport Beach,33.67077,-117.86158,Mixed (many employers),,mixed,Newport Beach,Professional services 22%; Construction 20%; Finance 19%,0.0,0.67,0.84,060590626105054
+478,2893,Oakland,37.72804,-122.20105,Oakland International Airport (FedEx and airlines),,low,,Transport/warehousing 90%; Food/lodging 7%; Other services 2%,0.0,0.94,0.84,060014090003018
+479,2891,Brea,33.91433,-117.89071,Brea Mall retailers,,mixed,,Retail 55%; Food/lodging 25%; Health care 4%,0.0,0.76,0.32,060590015044009
+480,2890,"San Luis Obispo CCD (San Luis Obispo, CA)",35.31051,-120.6335,Cal Poly San Luis Obispo,,high,,Education 98%; Professional services 1%; Retail 1%,0.98,0.49,0.83,060790109042003
+481,2887,El Segundo,33.92546,-118.37895,,,low,El Segundo aerospace and information,Manufacturing 58%; Information 33%; Wholesale 5%,0.0,0.97,0.96,060379800131001
+482,2886,Livingston,37.39151,-120.72403,Foster Farms,,high,Livingston poultry plant,Manufacturing 81%; Management of companies 9%; Transport/warehousing 7%,0.0,1.0,0.68,060470003011001
+483,2884,Ontario,34.06511,-117.61207,Staffing agency (unidentified),,low,Ontario,Admin/support 76%; Health care 13%; Professional services 4%,0.0,0.73,0.32,060710015043000
+484,2884,San Diego,32.95023,-117.24074,Mixed (many employers),,mixed,Carmel Valley,Professional services 39%; Manufacturing 28%; Admin/support 10%,0.0,0.56,0.85,060730083692001
+485,2882,Oakland,37.80086,-122.27113,East Bay Municipal Utility District,,high,Oakland headquarters,Utilities 92%; Food/lodging 3%; Finance 1%,0.62,0.8,0.94,060014030003006
+486,2881,Temecula,33.50529,-117.15169,Mixed (many employers),,mixed,Temecula,Manufacturing 44%; Retail 24%; Admin/support 9%,0.0,0.74,0.7,060650432161003
+487,2866,Rohnert Park,38.35379,-122.72621,Graton Resort & Casino,,high,"tribal casino, Rohnert Park",Arts/recreation 71%; Manufacturing 14%; Construction 7%,0.7,0.29,0.9,060971512061010
+488,2865,San Jose,37.38432,-121.92632,Mixed (many employers),,mixed,North San Jose,Admin/support 58%; Professional services 21%; Wholesale 8%,0.01,0.64,0.78,060855050065043
+489,2863,San Francisco,37.77561,-122.41755,,,low,Mid-Market tech offices,Information 90%; Professional services 2%; Public administration 2%,0.02,0.87,0.96,060750176034000
+490,2846,San Diego,32.76412,-117.16168,Mixed (many employers),,mixed,Bankers Hill,Admin/support 58%; Professional services 18%; Finance 12%,0.0,0.69,0.72,060730093071002
+491,2844,Huntington Beach,33.73187,-117.99432,Mixed (many employers),,mixed,Huntington Beach,Food/lodging 35%; Retail 20%; Professional services 10%,0.0,0.67,0.46,060590997031020
+492,2837,Los Angeles,34.04933,-118.21721,,,low,Boyle Heights health care,Health care 91%; Food/lodging 4%; Admin/support 3%,0.0,0.83,0.76,060372035001009
+493,2835,San Diego,32.90293,-117.19276,,,low,Sorrento Valley professional services,Professional services 72%; Information 23%; Manufacturing 4%,0.0,0.98,0.98,060730083462005
+494,2831,Bakersfield,35.39349,-119.00674,Kern Medical Center,Memorial Hospital (Dignity Health),low,Bakersfield,Health care 99%; Management of companies 0%; Education 0%,0.0,0.85,0.81,060290006012028
+495,2828,Newport Beach,33.66312,-117.86031,Mixed (many employers),,mixed,Newport Beach,Manufacturing 25%; Professional services 22%; Health care 20%,0.0,0.48,0.75,060590626105070
+496,2825,Bakersfield,35.36365,-119.05836,Mixed (many employers),,mixed,Bakersfield,Admin/support 35%; Health care 14%; Education 10%,0.0,0.48,0.53,060290018042021
+497,2825,El Segundo,33.91401,-118.3814,,,low,El Segundo headquarters,Management of companies 95%; Professional services 5%; Finance 0%,0.0,0.99,0.95,060379800131028
+498,2817,Fremont,37.55183,-121.97457,Kaiser Permanente Fremont,,medium,,Health care 94%; Professional services 3%; Education 1%,0.0,0.91,0.86,060014419292002
+499,2816,Los Angeles,34.0553,-118.23215,Los Angeles Metro,,high,Union Station headquarters,Transport/warehousing 75%; Public administration 18%; Health care 3%,0.96,0.41,0.93,060372060201013
+500,2816,Los Angeles,33.98023,-118.41699,Mixed (many employers),,mixed,Playa Vista,Professional services 65%; Manufacturing 13%; Information 9%,0.0,0.7,0.91,060372756051004
+501,2813,Anaheim,33.86198,-117.79744,Mixed (many employers),,mixed,Anaheim Hills,Manufacturing 39%; Finance 28%; Food/lodging 7%,0.0,0.58,0.75,060590218131019
+502,2811,San Francisco,37.78221,-122.40659,,,low,SoMa information,Information 93%; Arts/recreation 3%; Manufacturing 3%,0.0,0.94,0.95,060750176022003
+503,2807,Concord,38.008,-122.03933,Mixed (many employers),,mixed,Concord,Construction 41%; Wholesale 11%; Manufacturing 11%,0.02,0.44,0.82,060133150001029
+504,2805,Stockton,37.97051,-121.28826,St. Joseph's Medical Center (Dignity Health),,high,Stockton,Health care 99%; Professional services 1%; Admin/support 0%,0.0,0.99,0.89,060770013001027
+505,2797,San Francisco,37.77835,-122.3951,Mixed (many employers),,mixed,SoMa construction,Construction 56%; Professional services 34%; Wholesale 5%,0.0,0.74,0.87,060750180001005
+506,2795,Escondido,33.11678,-117.12155,Palomar Medical Center,,medium,"public hospital district, Escondido",Health care 86%; Manufacturing 12%; Admin/support 1%,0.75,0.84,0.77,060730203131047
+507,2794,Alameda,37.72334,-122.23495,Mixed (many employers),,mixed,Alameda,Manufacturing 40%; Finance 24%; Professional services 13%,0.0,0.86,0.92,060014283014026
+508,2794,Los Angeles,33.99512,-118.47416,Google (Venice),Snap,low,Venice tech,Information 94%; Food/lodging 4%; Retail 1%,0.0,0.86,0.98,060372733001017
+509,2793,Sacramento,38.59836,-121.49447,Mixed (many employers),,mixed,north Sacramento,Public administration 68%; Construction 8%; Retail 8%,0.68,0.27,0.85,060670053011001
+510,2793,San Francisco,37.77642,-122.39186,Mixed (many employers),,mixed,SoMa,Information 36%; Transport/warehousing 29%; Admin/support 11%,0.0,0.77,0.97,060750607031002
+511,2784,Merced,37.30719,-120.48092,County of Merced,,high,,Public administration 96%; Construction 2%; Information 2%,1.0,1.0,0.69,060470013022008
+512,2782,San Diego,32.7554,-117.14765,San Diego Unified School District,,low,,Education 100%; Other services 0%; Management of companies 0%,0.99,0.33,0.67,060730006001000
+513,2778,Martinez,37.99658,-122.12354,County of Contra Costa,,high,Martinez,Public administration 99%; Health care 1%; Construction 0%,0.99,0.03,0.91,060133190011002
+514,2775,Carson,33.8644,-118.25499,Cal State Dominguez Hills,,medium,,Education 80%; Other services 18%; Food/lodging 1%,0.8,0.14,0.62,060375433211010
+515,2775,San Diego,32.96146,-117.09682,Mixed (many employers),,mixed,Rancho Bernardo,Health care 32%; Manufacturing 17%; Professional services 13%,0.0,0.68,0.84,060730170394003
+516,2774,Orange,33.81439,-117.86502,,,low,Orange wholesale,Wholesale 94%; Professional services 3%; Real estate 1%,0.0,0.88,0.32,060590762041024
+517,2772,Los Angeles,34.21179,-118.49053,Mixed (many employers),,mixed,Van Nuys,Health care 31%; Transport/warehousing 24%; Retail 14%,0.02,0.43,0.63,060379800081002
+518,2770,Cerritos,33.88501,-118.05209,Mixed (many employers),,mixed,Cerritos,Transport/warehousing 82%; Wholesale 12%; Construction 6%,0.0,0.88,0.56,060375545122001
+519,2762,Palo Alto,37.39931,-122.13506,,,low,Stanford Research Park professional services,Professional services 100%; Finance 0%; Information 0%,0.0,0.96,0.96,060855106003012
+520,2758,Los Angeles,34.23911,-118.55575,Mixed (many employers),,mixed,Canoga Park retail,Retail 49%; Food/lodging 42%; Arts/recreation 3%,0.0,0.72,0.28,060371133012021
+521,2755,Kerman,36.72313,-120.06092,Farm labor contractor (unidentified),,low,"low-paid farm work, Kerman",Agriculture 98%; Information 1%; Construction 0%,0.0,0.96,0.22,060190040032011
+522,2754,Los Angeles,34.19044,-118.60366,Westfield Topanga retailers,,mixed,,Retail 64%; Food/lodging 28%; Information 4%,0.0,0.82,0.34,060371351161001
+523,2747,Irvine,33.65228,-117.7479,,,low,Irvine Spectrum information,Information 51%; Professional services 21%; Management of companies 11%,0.0,0.73,0.92,060590525183010
+524,2745,Santa Clarita,34.45043,-118.58116,Mixed (many employers),,mixed,Santa Clarita,Construction 27%; Health care 22%; Real estate 10%,0.0,0.42,0.53,060379201212018
+525,2744,Temecula,33.50398,-117.16904,Mixed (many employers),,mixed,Temecula,Wholesale 31%; Admin/support 20%; Manufacturing 12%,0.01,0.27,0.63,060650512001020
+526,2744,Los Gatos town,37.26064,-121.95923,Netflix,,high,Los Gatos headquarters,Management of companies 95%; Manufacturing 3%; Professional services 2%,0.0,0.99,0.98,060855072031001
+527,2743,Corona,33.90073,-117.61801,Mixed (many employers),,mixed,Corona,Manufacturing 39%; Construction 38%; Management of companies 7%,0.0,0.36,0.6,060650415001006
+528,2742,Foster City,37.5596,-122.27546,Visa,,medium,Foster City headquarters,Finance 61%; Information 39%; Admin/support 0%,0.0,0.98,0.97,060816080253027
+529,2741,San Diego,32.71938,-117.15883,,,low,"downtown San Diego other services, low pay",Other services 100%; Professional services 0%,0.0,0.99,0.38,060730053011002
+530,2740,San Diego,32.77038,-117.17801,San Diego Unified School District,,low,,Education 100%; Other services 0%; Health care 0%,0.91,0.04,0.67,060730089013007
+531,2738,Costa Mesa,33.69137,-117.88546,Mixed (many employers),,mixed,Costa Mesa,Professional services 52%; Health care 35%; Arts/recreation 6%,0.0,0.84,0.87,060590639091004
+532,2738,Irvine,33.67951,-117.83909,Mixed (many employers),,mixed,Irvine,Professional services 43%; Admin/support 36%; Finance 8%,0.0,0.64,0.63,060590755166092
+533,2736,San Francisco,37.79902,-122.44923,Mixed (many employers),,mixed,Presidio offices,Information 34%; Finance 24%; Other services 13%,0.0,0.42,0.92,060750601002033
+534,2732,Fresno,36.8415,-119.77913,Mixed (many employers),,mixed,north Fresno,Health care 55%; Agriculture 17%; Professional services 10%,0.01,0.52,0.69,060190044062005
+535,2729,San Diego,32.90101,-117.21669,,,low,Torrey Pines professional services,Professional services 84%; Health care 13%; Admin/support 1%,0.0,0.87,0.93,060730083462011
+536,2727,Mountain View,37.42248,-122.08783,Google (headquarters),,high,Mountain View,Information 95%; Professional services 2%; Retail 2%,0.0,0.97,0.97,060855046011071
+537,2725,Los Angeles,34.04689,-118.26332,Mixed (many employers),,mixed,Downtown LA,Professional services 39%; Construction 30%; Finance 20%,0.0,0.81,0.92,060372077111015
+538,2724,San Diego,32.89567,-117.14822,Mixed (many employers),,mixed,Miramar,Admin/support 21%; Construction 20%; Manufacturing 17%,0.0,0.48,0.76,060730083501010
+539,2724,San Francisco,37.79384,-122.40069,Mixed (many employers),,mixed,Financial District,Construction 40%; Professional services 31%; Management of companies 15%,0.0,0.64,0.91,060750117002003
+540,2722,San Mateo,37.54347,-122.29485,,,low,"San Mateo information, high pay",Information 86%; Finance 13%; Professional services 1%,0.0,0.97,0.98,060816075001017
+541,2721,San Diego,32.88328,-117.18888,Mixed (many employers),,mixed,Miramar,Admin/support 30%; Construction 15%; Transport/warehousing 12%,0.0,0.49,0.67,060730083501033
+542,2720,Mountain View,37.42045,-122.07649,Google,,medium,Mountain View,Information 72%; Food/lodging 15%; Finance 13%,0.0,0.99,0.92,060855046011025
+543,2716,Los Angeles,34.02867,-118.27925,Staffing agency (unidentified),,low,south LA admin,Admin/support 88%; Finance 11%; Health care 2%,0.0,0.98,0.72,060372247011002
+544,2712,El Cajon,32.7967,-116.9537,Grossmont Union High School District,,low,El Cajon,Education 99%; Health care 0%; Professional services 0%,0.98,0.1,0.6,060730158011000
+545,2704,El Centro,32.79335,-115.56354,County of Imperial,,high,El Centro,Public administration 91%; Construction 3%; Management of companies 3%,0.95,0.09,0.58,060250115001032
+546,2698,San Francisco,37.78896,-122.39394,Mixed (many employers),,mixed,SoMa,Information 46%; Professional services 28%; Admin/support 10%,0.0,0.87,0.91,060750615071014
+547,2693,Santa Monica,34.03023,-118.47327,Mixed (many employers),,mixed,Santa Monica tech,Information 58%; Professional services 26%; Management of companies 10%,0.0,0.85,0.95,060377017011009
+548,2684,San Diego,32.83522,-117.12542,Mixed (many employers),,mixed,Kearny Mesa,Professional services 73%; Wholesale 6%; Finance 6%,0.03,0.72,0.68,060730085111010
+549,2683,Loma Linda,34.05145,-117.26372,Loma Linda University,,high,,Education 70%; Health care 29%; Admin/support 1%,0.0,1.0,0.76,060710073033006
+550,2680,Sacramento,38.57837,-121.50244,Mixed (many employers),,mixed,downtown Sacramento,Professional services 40%; Education 35%; Other services 6%,0.0,0.72,0.63,060670008001000
+551,2675,Orange,33.81898,-117.86006,Mixed (many employers),,mixed,Orange,Wholesale 28%; Construction 28%; Manufacturing 23%,0.0,0.48,0.83,060590762041011
+552,2669,Benicia,38.07482,-122.1197,Valero (Benicia refinery),,low,construction and manufacturing,Construction 38%; Professional services 18%; Manufacturing 17%,0.0,0.81,0.87,060952521021033
+553,2663,Santa Ana,33.74401,-117.84758,Santa Ana Unified School District,,medium,,Education 97%; Retail 1%; Food/lodging 1%,0.97,0.24,0.75,060590744064008
+554,2662,Irvine,33.633,-117.73955,Mixed (many employers),,mixed,Irvine,Professional services 24%; Wholesale 16%; Construction 15%,0.0,0.21,0.76,060590626533034
+555,2662,Roseville,38.77827,-121.26794,Mixed (many employers),,mixed,Roseville,Health care 35%; Admin/support 34%; Food/lodging 10%,0.0,0.89,0.45,060610226003005
+556,2662,Palo Alto,37.39515,-122.14834,,,low,Stanford Research Park professional services,Professional services 85%; Transport/warehousing 6%; Wholesale 5%,0.0,0.93,0.95,060855117051037
+557,2661,Camarillo,34.21972,-119.05817,Mixed (many employers),,mixed,Camarillo farms,Agriculture 34%; Admin/support 16%; Health care 12%,0.04,0.07,0.51,061110055023005
+558,2658,Oakland,37.80134,-122.27229,,,low,downtown Oakland education,Education 71%; Professional services 19%; Other services 4%,0.7,0.13,0.74,060014030003007
+559,2655,Rancho Cordova,38.57443,-121.29274,VA Sacramento Medical Center (Mather),,high,federal,Health care 100%,0.99,0.65,0.98,060670088031023
+560,2654,Santa Clara,37.38574,-121.97279,Mixed (many employers),,mixed,Santa Clara,Professional services 78%; Information 8%; Wholesale 4%,0.0,0.56,0.95,060855050103013
+561,2652,Riverside,33.92916,-117.42302,,,low,"Riverside private education, low pay",Education 49%; Admin/support 33%; Food/lodging 16%,0.0,0.99,0.5,060650315015000
+562,2647,Redlands,34.05721,-117.194,Esri,,high,Redlands headquarters,Information 98%; Education 2%; Food/lodging 0%,0.02,0.98,0.97,060710081003002
+563,2645,Irvine,33.67512,-117.85624,Mixed (many employers),,mixed,Irvine,Professional services 35%; Manufacturing 24%; Health care 15%,0.0,0.71,0.83,060590626105007
+564,2642,Rosemead,34.05494,-118.07777,Edison International (Southern California Edison),,high,Rosemead headquarters,Management of companies 59%; Transport/warehousing 7%; Wholesale 5%,0.0,0.77,0.79,060374336021005
+565,2638,San Diego,32.76477,-117.22609,SeaWorld San Diego,,high,,Arts/recreation 100%,0.0,1.0,0.17,060730076011041
+566,2638,Goleta,34.4282,-119.82654,Mixed (many employers),,mixed,Goleta,Information 59%; Manufacturing 10%; Construction 9%,0.0,0.62,0.88,060830030011004
+567,2637,Commerce,33.99939,-118.14228,,,low,"Commerce food manufacturing, high pay",Food/lodging 84%; Manufacturing 9%; Wholesale 5%,0.0,0.85,0.83,060375323033039
+568,2636,Commerce,34.00383,-118.15295,,,low,"Commerce health care, low pay",Health care 68%; Retail 10%; Management of companies 6%,0.03,0.88,0.32,060375323032001
+569,2635,San Diego,32.88913,-117.17427,Mixed (many employers),,mixed,Miramar,Professional services 32%; Manufacturing 19%; Admin/support 12%,0.0,0.42,0.85,060730083501021
+570,2625,Upland,34.1049,-117.63441,San Antonio Regional Hospital,,medium,Upland,Health care 95%; Other services 3%; Food/lodging 1%,0.0,0.02,0.74,060710009011000
+571,2624,San Diego,32.83088,-117.14584,Mixed (many employers),,mixed,Kearny Mesa,Admin/support 45%; Construction 12%; Retail 10%,0.0,0.45,0.54,060730085112017
+572,2615,Upland,34.10253,-117.67111,Home care agency (unidentified),,low,"very low-paid health care, Upland",Health care 96%; Admin/support 1%; Food/lodging 1%,0.0,0.9,0.04,060710008234000
+573,2610,Anaheim,33.81554,-117.89414,Mixed (many employers),,mixed,Anaheim,Transport/warehousing 59%; Retail 31%; Manufacturing 4%,0.0,0.87,0.63,060590863035000
+574,2604,Los Angeles,33.95872,-118.39504,Mixed (many employers),,mixed,LAX area,Transport/warehousing 40%; Food/lodging 17%; Admin/support 15%,0.0,0.49,0.62,060372780011004
+575,2603,Oakland,37.80456,-122.27026,Mixed (many employers),,mixed,downtown Oakland,Admin/support 73%; Professional services 13%; Education 4%,0.0,0.75,0.73,060014029001029
+576,2603,San Marcos,33.12945,-117.15778,Cal State San Marcos,,high,,Education 86%; Other services 12%; Health care 2%,0.85,0.18,0.67,060730203101015
+577,2600,Bakersfield,35.38338,-119.01996,Adventist Health Bakersfield,,medium,,Health care 86%; Management of companies 11%; Admin/support 3%,0.0,0.99,0.79,060290016002014
+578,2591,Oakland,37.7462,-122.20437,Mixed (many employers),,mixed,east Oakland,Health care 40%; Manufacturing 21%; Construction 20%,0.08,0.74,0.77,060014090003012
+579,2582,Mountain View,37.41632,-122.0827,Google,,medium,Mountain View,Information 94%; Manufacturing 4%; Food/lodging 3%,0.0,0.93,0.98,060855046011075
+580,2575,Ontario,34.04155,-117.54362,Mixed (many employers),,mixed,Ontario,Transport/warehousing 50%; Manufacturing 22%; Other services 7%,0.0,0.77,0.62,060710127001027
+581,2575,Patterson,37.47068,-121.17158,Amazon (fulfilment centre),,low,Patterson warehouses,Transport/warehousing 83%; Retail 13%; Real estate 2%,0.0,0.99,0.56,060990033002097
+582,2569,Aliso Viejo,33.58637,-117.73366,Mixed (many employers),,mixed,Aliso Viejo,Professional services 35%; Education 26%; Wholesale 14%,0.0,0.88,0.77,060590626383001
+583,2569,Temecula,33.53035,-117.15739,Mixed (many employers),,mixed,Temecula civic center,Public administration 46%; Retail 14%; Health care 12%,0.46,0.56,0.69,060650496002017
+584,2564,Tracy,37.72909,-121.50542,Mixed (many employers),,mixed,Tracy warehouses,Transport/warehousing 77%; Wholesale 20%; Professional services 2%,0.0,0.98,0.56,060770052132020
+585,2560,Lake Elsinore,33.68852,-117.34287,Mixed (many employers),,mixed,Lake Elsinore,Education 40%; Construction 21%; Manufacturing 12%,0.47,0.15,0.68,060650430063001
+586,2558,Hawthorne,33.91589,-118.34527,SpaceX (Starlink),,low,"Hawthorne information, high pay",Information 95%; Health care 3%; Utilities 1%,0.0,0.95,0.94,060376024031000
+587,2557,Thousand Oaks,34.15294,-118.82068,Mixed (many employers),,mixed,Thousand Oaks,Manufacturing 24%; Professional services 21%; Finance 21%,0.0,0.55,0.79,061110059071000
+588,2543,Los Angeles,34.0494,-118.25724,Mixed (many employers),,mixed,Downtown LA,Health care 34%; Professional services 23%; Finance 22%,0.3,0.66,0.88,060372077122004
+589,2543,South San Francisco,37.65962,-122.43954,Kaiser Permanente South San Francisco,,high,,Health care 96%; Construction 2%; Admin/support 1%,0.0,0.97,0.91,060816019021007
+590,2542,San Francisco,37.7952,-122.4024,Mixed (many employers),,mixed,Financial District,Admin/support 65%; Finance 18%; Construction 8%,0.0,0.72,0.77,060750611012014
+591,2540,Los Angeles,33.93827,-118.38723,Mixed (many employers),,mixed,LAX cargo,Transport/warehousing 93%; Other services 5%; Admin/support 1%,0.0,0.94,0.74,060379800281045
+592,2538,Oakland,37.79985,-122.31738,Port of Oakland terminals,,mixed,,Transport/warehousing 100%,0.0,1.0,0.69,060019819001007
+593,2534,Stockton,37.9156,-121.20689,Mixed (many employers),,mixed,Stockton warehouses,Transport/warehousing 77%; Wholesale 15%; Manufacturing 4%,0.0,0.88,0.68,060770037003018
+594,2531,Santa Monica,34.03104,-118.47869,Providence Saint John's Health Center,UCLA Santa Monica,medium,,Health care 88%; Admin/support 4%; Food/lodging 3%,0.01,0.79,0.77,060377016023003
+595,2525,Rancho Cordova,38.5832,-121.28715,VSP Vision Care,,medium,Rancho Cordova headquarters,Management of companies 83%; Health care 8%; Professional services 5%,0.0,0.89,0.91,060670090104048
+596,2522,Cerritos,33.88494,-118.05913,Mixed (many employers),,mixed,Cerritos,Retail 49%; Manufacturing 37%; Transport/warehousing 10%,0.0,0.94,0.62,060375545121000
+597,2519,San Rafael,37.95589,-122.4939,Mixed (many employers),,mixed,San Rafael,Construction 20%; Retail 19%; Health care 14%,0.0,0.45,0.68,060411122022001
+598,2511,Los Angeles,34.15606,-118.48587,Mixed (many employers),,mixed,Encino,Professional services 60%; Health care 22%; Food/lodging 9%,0.0,0.33,0.26,060371397011006
+599,2505,Livermore,37.71093,-121.7099,Mixed (many employers),,mixed,Livermore,Manufacturing 44%; Wholesale 27%; Admin/support 6%,0.0,0.78,0.91,060014511043038
+600,2505,West Sacramento,38.57465,-121.54683,Mixed (many employers),,mixed,West Sacramento,Transport/warehousing 69%; Admin/support 18%; Construction 4%,0.0,0.93,0.59,061130102034005
+601,2503,Tustin,33.71467,-117.80631,Mixed (many employers),,mixed,Tustin,Finance 37%; Management of companies 29%; Professional services 18%,0.0,0.73,0.91,060590525023015
+602,2496,Santa Ana,33.70204,-117.8656,Mixed (many employers),,mixed,Santa Ana finance,Finance 56%; Professional services 37%; Real estate 4%,0.0,0.9,0.91,060590740031010
+603,2496,South San Francisco,37.65969,-122.39888,Mixed (many employers),,mixed,South San Francisco,Professional services 36%; Manufacturing 21%; Finance 17%,0.16,0.61,0.92,060816023002027
+604,2495,Santa Fe Springs,33.93354,-118.06839,Staffing or payroll company (unidentified),,low,"very low-paid professional services, Santa Fe Springs",Professional services 96%; Wholesale 1%; Manufacturing 1%,0.0,0.93,0.16,060375042002050
+605,2493,Pasadena,34.15039,-118.1422,East West Bank,Western Asset Management,low,Pasadena finance headquarters,Finance 51%; Management of companies 46%; Health care 2%,0.0,0.99,0.92,060374619021004
+606,2489,San Francisco,37.78529,-122.39545,Mixed (many employers),,mixed,SoMa,Transport/warehousing 73%; Retail 11%; Professional services 9%,0.0,0.92,0.91,060750615032002
+607,2488,Novato,38.06009,-122.50641,Mixed (many employers),,mixed,Novato,Admin/support 76%; Construction 7%; Education 3%,0.0,0.69,0.53,060411050021002
+608,2487,Palo Alto,37.41234,-122.14812,Mixed (many employers),,mixed,Stanford Research Park,Manufacturing 31%; Construction 31%; Wholesale 14%,0.0,0.95,0.92,060855117051008
+609,2481,South San Francisco,37.66258,-122.38359,,,low,South San Francisco finance,Finance 71%; Professional services 17%; Health care 6%,0.0,0.76,0.95,060816023002004
+610,2479,Glendale,34.15084,-118.25435,Mixed (many employers),,mixed,Glendale,Professional services 27%; Admin/support 23%; Finance 14%,0.05,0.38,0.76,060373020022007
+611,2475,San Rafael,37.99517,-122.53263,County of Marin,,high,"Civic Center, San Rafael",Public administration 88%; Information 6%; Education 5%,1.0,0.36,0.88,060411060022016
+612,2474,Burbank,34.2002,-118.35813,Hollywood Burbank Airport services,,mixed,,Transport/warehousing 40%; Arts/recreation 14%; Food/lodging 12%,0.02,0.63,0.63,060379800011001
+613,2471,Irvine,33.69707,-117.83681,Mixed (many employers),,mixed,Irvine,Admin/support 33%; Professional services 25%; Retail 16%,0.0,0.58,0.61,060590755166045
+614,2465,San Jose,37.35838,-121.89996,Mixed (many employers),,mixed,San Jose,Admin/support 69%; Information 19%; Construction 10%,0.18,0.79,0.82,060855001001008
+615,2463,San Jose,37.38299,-121.90444,,,low,North San Jose manufacturing,Manufacturing 94%; Education 5%; Wholesale 0%,0.05,0.99,0.98,060855043181004
+616,2462,Florin,38.49135,-121.39266,,,low,south Sacramento manufacturing,Manufacturing 97%; Food/lodging 1%; Retail 1%,0.0,0.85,0.9,060670051022021
+617,2462,Santa Rosa,38.44367,-122.70134,Providence Santa Rosa Memorial Hospital,,high,,Health care 98%; Retail 2%; Food/lodging 0%,0.0,0.99,0.88,060971518001006
+618,2461,Azusa,34.13118,-117.88671,Azusa Pacific University,,high,,Education 88%; Food/lodging 7%; Retail 3%,0.0,0.93,0.39,060374008014018
+619,2461,Tustin,33.72183,-117.83373,Mixed (many employers),,mixed,Tustin,Manufacturing 41%; Finance 31%; Admin/support 18%,0.0,0.87,0.9,060590755171011
+620,2460,Beverly Hills,34.07502,-118.39766,,,low,Beverly Hills arts and entertainment,Arts/recreation 85%; Real estate 5%; Information 4%,0.0,0.85,0.76,060377008012009
+621,2459,Sacramento,38.6007,-121.42595,Arden Fair retailers,,mixed,,Retail 70%; Food/lodging 28%; Professional services 1%,0.0,0.9,0.25,060670055022021
+622,2458,Alameda,37.72787,-122.24367,Mixed (many employers),,mixed,Alameda,Professional services 40%; Manufacturing 26%; Wholesale 14%,0.0,0.62,0.78,060014283014037
+623,2451,Bakersfield,35.35367,-119.05312,Farm labor contractor (unidentified),,low,south Bakersfield farm work,Agriculture 97%; Health care 2%; Professional services 1%,0.0,0.39,0.26,060290028242000
+624,2451,El Segundo,33.90369,-118.39012,Mixed (many employers),,mixed,El Segundo,Health care 24%; Admin/support 23%; Professional services 17%,0.0,0.36,0.74,060379800131037
+625,2448,Rancho Mission Viejo,33.49711,-117.56375,Providence Mission Hospital,Kaiser Permanente,low,Rancho Mission Viejo,Health care 83%; Professional services 17%; Construction 0%,0.0,0.98,0.84,060590320643021
+626,2447,Los Angeles,34.04924,-118.4586,,,low,"Brentwood private education, low pay",Education 54%; Professional services 14%; Real estate 11%,0.0,0.58,0.35,060372674031000
+627,2445,Mountain View,37.40263,-122.05723,Mixed (many employers),,mixed,Mountain View,Professional services 48%; Admin/support 33%; Information 16%,0.0,0.91,0.86,060855091084004
+628,2439,Encinitas,33.03721,-117.28542,Scripps Memorial Hospital Encinitas,,high,,Health care 99%; Management of companies 1%; Wholesale 0%,0.0,0.88,0.82,060730175013000
+629,2437,Palo Alto,37.42126,-122.14487,Mixed (many employers),,mixed,Palo Alto,Professional services 53%; Information 25%; Finance 6%,0.0,0.63,0.96,060855117051000
+630,2436,Pleasanton,37.69368,-121.89979,Mixed (many employers),,mixed,Pleasanton,Health care 43%; Admin/support 20%; Professional services 14%,0.0,0.67,0.44,060014507432023
+631,2431,San Mateo,37.5529,-122.30683,,,low,San Mateo information,Information 85%; Professional services 8%; Health care 3%,0.0,0.74,0.97,060816076001012
+632,2429,Costa Mesa,33.69017,-117.88445,Mixed (many employers),,mixed,Costa Mesa,Wholesale 56%; Professional services 19%; Admin/support 9%,0.0,0.87,0.86,060590639092013
+633,2429,Poway,32.93906,-117.03246,Mixed (many employers),,mixed,Poway,Manufacturing 52%; Education 25%; Wholesale 9%,0.0,0.53,0.93,060730170492018
+634,2427,Oxnard,34.19437,-119.17829,,,low,Oxnard agriculture,Agriculture 90%; Professional services 7%; Finance 1%,0.0,0.74,0.63,061110086021009
+635,2426,Fullerton,33.8851,-117.92485,Home care agency (unidentified),,low,"low-paid health care, Fullerton",Health care 75%; Admin/support 12%; Professional services 6%,0.0,0.85,0.22,060590016031021
+636,2425,San Juan Capistrano,33.48161,-117.67526,Capistrano Unified School District,,high,district offices,Education 81%; Retail 5%; Other services 4%,0.81,0.26,0.63,060590422011006
+637,2420,San Jose,37.39628,-121.92821,Mixed (many employers),,mixed,North San Jose,Professional services 29%; Admin/support 25%; Health care 19%,0.0,0.31,0.88,060855050065022
+638,2418,Anaheim,33.8643,-117.81759,Mixed (many employers),,mixed,Anaheim,Construction 32%; Manufacturing 30%; Wholesale 19%,0.0,0.13,0.67,060590218131003
+639,2418,San Diego,32.74606,-117.15895,Home care agency (unidentified),,low,"low-paid health care, Hillcrest",Health care 97%; Food/lodging 1%; Other services 1%,0.0,0.96,0.21,060730003021007
+640,2411,Santa Monica,34.01656,-118.47084,Santa Monica College,,high,,Education 88%; Information 6%; Public administration 3%,0.9,0.06,0.77,060377022011003
+641,2410,Garden Grove,33.79917,-118.00806,Mixed (many employers),,mixed,Garden Grove,Manufacturing 62%; Construction 13%; Professional services 8%,0.0,0.53,0.81,060590881011025
+642,2408,Los Angeles,34.25597,-118.5039,,,low,Chatsworth manufacturing,Manufacturing 77%; Retail 9%; Food/lodging 6%,0.0,0.84,0.82,060371113021000
+643,2408,San Jose,37.3182,-121.94815,Mixed (many employers),,mixed,west San Jose,Management of companies 38%; Information 33%; Professional services 10%,0.0,0.86,0.84,060855064014007
+644,2407,San Francisco,37.79243,-122.40226,Mixed (many employers),,mixed,Financial District,Admin/support 38%; Other services 16%; Professional services 13%,0.0,0.58,0.66,060750117002009
+645,2405,Los Angeles,34.19482,-118.464,,,low,Van Nuys health care,Health care 98%; Construction 1%; Retail 0%,0.0,0.65,0.77,060371278043006
+646,2402,Los Angeles,34.22,-118.5339,Kaiser Permanente (Reseda),Northridge Hospital,low,,Health care 99%; Retail 1%; Professional services 0%,0.0,0.86,0.85,060371314003000
+647,2401,San Francisco,37.78604,-122.42235,Kaiser Permanente San Francisco,,medium,,Health care 99%; Admin/support 1%; Food/lodging 0%,0.0,0.95,0.87,060750151001003
+648,2400,Mountain View,37.42663,-122.06967,Google,,medium,Mountain View,Information 95%; Admin/support 3%; Food/lodging 2%,0.0,0.98,0.97,060855046011021
+649,2400,Milpitas,37.41795,-121.92832,,,low,Milpitas manufacturing,Manufacturing 98%; Food/lodging 1%; Wholesale 0%,0.0,0.99,0.98,060855050061014
+650,2394,West Covina,34.06669,-117.94371,Mixed (many employers),,mixed,West Covina,Health care 72%; Education 25%; Construction 2%,0.27,0.81,0.72,060374067021013
+651,2394,Santa Clara,37.34982,-121.93987,Santa Clara University,,high,,Education 98%; Professional services 1%; Retail 1%,0.0,0.98,0.83,060855052031004
+652,2390,Irvine,33.65525,-117.7181,Mixed (many employers),,mixed,Irvine Spectrum,Transport/warehousing 46%; Manufacturing 25%; Wholesale 16%,0.0,0.6,0.73,060590524396066
+653,2386,Stockton,37.95453,-121.28824,PG&E,,low,Stockton utility offices,Utilities 93%; Health care 6%; Food/lodging 1%,0.0,0.93,0.95,060770001021053
+654,2385,Beverly Hills,34.06886,-118.40515,Mixed (many employers),,mixed,Beverly Hills,Food/lodging 26%; Health care 20%; Professional services 11%,0.0,0.43,0.62,060377008013038
+655,2384,Torrance,33.86147,-118.32203,Mixed (many employers),,mixed,Torrance,Manufacturing 34%; Admin/support 33%; Professional services 17%,0.0,0.77,0.78,060376502004006
+656,2383,Fullerton,33.91637,-117.91967,St. Jude Medical Center (Providence),,medium,Fullerton,Health care 100%,0.0,0.99,0.88,060590016041000
+657,2383,"San Diego CCD (San Diego, CA)",32.78003,-116.83152,Sycuan Casino Resort,,high,tribal casino,Food/lodging 93%; Arts/recreation 7%,1.0,0.5,0.6,060730155021020
+658,2382,Sacramento,38.57524,-121.50454,State of California,,high,Capitol area,Public administration 99%; Education 1%; Food/lodging 0%,1.0,0.89,0.97,060670008001012
+659,2382,San Jose,37.26056,-121.78621,Mixed (many employers),,mixed,south San Jose,Manufacturing 62%; Construction 17%; Food/lodging 6%,0.0,0.78,0.86,060855120013028
+660,2380,Oakland,37.83594,-122.2674,Kaiser Permanente Oakland,,medium,,Health care 98%; Professional services 2%; Retail 0%,0.0,0.97,0.92,060014010001001
+661,2380,Rancho Cordova,38.58686,-121.27306,,,low,Rancho Cordova finance,Finance 78%; Professional services 15%; Public administration 2%,0.02,0.95,0.93,060670090104021
+662,2379,Jurupa Valley,34.02223,-117.54872,Mixed (many employers),,mixed,Jurupa Valley,Admin/support 52%; Transport/warehousing 47%; Wholesale 1%,0.0,0.98,0.66,060650406183017
+663,2378,Salinas,36.6866,-121.67149,Farm labor contractor (unidentified),,low,Salinas Valley farm work,Agriculture 83%; Manufacturing 4%; Health care 3%,0.0,0.03,0.26,060530018013002
+664,2373,Irvine,33.68804,-117.84719,Mixed (many employers),,mixed,Irvine,Professional services 35%; Transport/warehousing 17%; Finance 16%,0.0,0.6,0.77,060590755166050
+665,2370,Irvine,33.65781,-117.7393,Mixed (many employers),,mixed,Irvine,Food/lodging 69%; Management of companies 15%; Wholesale 13%,0.0,0.86,0.81,060590524396085
+666,2370,Elk Grove,38.41208,-121.37386,Elk Grove Unified School District,,high,,Education 98%; Health care 2%; Other services 0%,0.98,0.12,0.72,060670093083003
+667,2366,Oceanside,33.20805,-117.30722,Mixed (many employers),,mixed,Oceanside,Manufacturing 48%; Admin/support 13%; Construction 11%,0.0,0.33,0.66,060730185223009
+668,2362,Fresno,36.7619,-119.83167,Fresno Yosemite International Airport,City of Fresno,low,,Public administration 62%; Transport/warehousing 36%; Construction 1%,0.62,0.96,0.81,060190020002001
+669,2360,Roseville,38.75192,-121.25365,Mixed (many employers),,mixed,Roseville,Retail 63%; Professional services 10%; Finance 7%,0.0,0.49,0.79,060610207171019
+670,2360,Carlsbad,33.14002,-117.287,,,low,Carlsbad manufacturing,Manufacturing 83%; Professional services 6%; Construction 6%,0.0,0.87,0.95,060730221012001
+671,2359,San Jose,37.39638,-121.93277,Mixed (many employers),,mixed,North San Jose,Professional services 51%; Manufacturing 48%; Wholesale 0%,0.0,0.88,0.98,060855050065018
+672,2357,Mammoth Lakes town,37.6465,-119.02841,Mammoth Mountain Ski Area,,high,,Food/lodging 100%; Professional services 0%; Arts/recreation 0%,0.0,1.0,0.3,060510002021020
+673,2354,Mountain View,37.40145,-122.04841,Mixed (many employers),,mixed,Mountain View,Professional services 67%; Wholesale 20%; Food/lodging 6%,0.0,0.82,0.96,060855091084000
+674,2351,Sunnyvale,37.38193,-122.03509,Mixed (many employers),,mixed,Sunnyvale,Professional services 80%; Manufacturing 14%; Admin/support 2%,0.0,0.91,0.63,060855091021021
+675,2349,Claremont,34.10115,-117.71383,Claremont Colleges,,medium,,Education 100%; Professional services 0%; Health care 0%,0.0,1.0,0.42,060374019012013
+676,2348,Oakland,37.82154,-122.26371,Kaiser Permanente Oakland,,medium,,Health care 87%; Retail 11%; Management of companies 2%,0.0,0.95,0.87,060014013001012
+677,2348,Shafter,35.49891,-119.2712,Farm labor contractor (unidentified),,low,Shafter farm work,Agriculture 99%; Food/lodging 1%; Retail 0%,0.0,0.99,0.28,060290041021006
+678,2347,San Diego,32.83367,-117.16153,Mixed (many employers),,mixed,Kearny Mesa,Admin/support 78%; Retail 6%; Manufacturing 5%,0.0,0.85,0.51,060730085112013
+679,2347,San Diego,32.77379,-117.18779,University of San Diego,,high,,Education 99%; Other services 1%; Professional services 0%,0.0,0.98,0.67,060730091091002
+680,2345,Irvine,33.69115,-117.83924,,,low,Irvine manufacturing,Manufacturing 88%; Construction 6%; Admin/support 3%,0.0,0.86,0.92,060590755162000
+681,2340,Hayward,37.61847,-122.10058,Mixed (many employers),,mixed,Hayward,Admin/support 22%; Transport/warehousing 21%; Food/lodging 20%,0.0,0.68,0.73,060014371011007
+682,2335,Oildale,35.45197,-119.0434,,,low,"Oildale transport, low pay",Transport/warehousing 83%; Construction 8%; Other services 4%,0.0,0.95,0.34,060290001061003
+683,2334,Newport Beach,33.61674,-117.91762,Mixed (many employers),,mixed,Newport Beach,Admin/support 32%; Other services 22%; Food/lodging 11%,0.0,0.64,0.59,060590634005010
+684,2333,Huntington Beach,33.74033,-118.03688,Mixed (many employers),,mixed,Huntington Beach,Admin/support 59%; Manufacturing 17%; Wholesale 12%,0.0,0.69,0.37,060590996034003
+685,2330,Stockton,37.98055,-121.30607,University of the Pacific,,high,,Education 99%; Food/lodging 1%,0.0,0.99,0.63,060770014004022
+686,2329,El Segundo,33.90363,-118.38586,Mixed (many employers),,mixed,El Segundo,Professional services 39%; Retail 21%; Arts/recreation 11%,0.0,0.75,0.76,060379800131039
+687,2328,Anaheim,33.8009,-117.92172,,,low,Anaheim resort food service,Food/lodging 69%; Admin/support 30%; Retail 1%,0.0,0.94,0.7,060590875032002
+688,2325,Los Angeles,34.06902,-118.44222,LA California Temple,UCLA,low,"public other services, Westwood",Other services 94%; Food/lodging 3%; Professional services 2%,0.91,0.57,0.68,060372653012002
+689,2325,Willowbrook,33.92306,-118.24037,Martin Luther King Jr. Community Hospital,,medium,,Health care 87%; Food/lodging 9%; Admin/support 4%,0.0,0.96,0.78,060375407001010
+690,2324,Chico,39.72927,-121.84483,Chico State,,high,,Education 76%; Other services 20%; Food/lodging 2%,0.77,0.89,0.65,060070010002017
+691,2318,San Francisco,37.7764,-122.4503,University of San Francisco,,high,,Education 96%; Food/lodging 4%; Admin/support 0%,0.0,0.99,0.69,060750157012000
+692,2314,Claremont,34.10364,-117.70576,Claremont Colleges,,medium,,Education 99%; Food/lodging 1%; Admin/support 0%,0.0,1.0,0.38,060374019011002
+693,2313,Los Angeles,34.21886,-118.43007,Kaiser Permanente Panorama City,,low,,Health care 99%; Food/lodging 0%; Admin/support 0%,0.0,0.98,0.89,060371204002005
+694,2310,El Segundo,33.90962,-118.40948,Northrop Grumman,Boeing,low,El Segundo aerospace by LAX,Manufacturing 89%; Transport/warehousing 3%; Food/lodging 3%,0.0,0.99,0.96,060379800301000
+695,2310,San Diego,32.70888,-117.1551,Petco Park (San Diego Padres),,medium,,Food/lodging 45%; Arts/recreation 43%; Admin/support 8%,0.0,0.94,0.31,060730051023003
+696,2307,Burlingame,37.59187,-122.38308,Mills-Peninsula Medical Center (Sutter),,high,Burlingame,Health care 93%; Education 3%; Food/lodging 2%,0.03,0.92,0.86,060816050001010
+697,2302,Thousand Oaks,34.20822,-118.88291,Los Robles Regional Medical Center,,high,,Health care 97%; Admin/support 2%; Finance 1%,0.0,0.91,0.86,061110066002018
+698,2301,Fresno,36.81122,-119.80618,Mixed (many employers),,mixed,Fresno,Food/lodging 30%; Professional services 16%; Retail 16%,0.0,0.33,0.54,060190045062031
+699,2299,Los Angeles,34.23248,-118.59195,,,low,Chatsworth construction,Construction 92%; Wholesale 3%; Manufacturing 2%,0.0,0.88,0.39,060371134252001
+700,2295,Brooks,38.73695,-122.13483,Cache Creek Casino Resort,,high,tribal casino,Food/lodging 100%; Other services 0%,1.0,0.56,0.88,061130115002100
+701,2294,San Jose,37.39344,-121.89399,Mixed (many employers),,mixed,North San Jose,Manufacturing 59%; Professional services 11%; Wholesale 7%,0.0,0.3,0.82,060855043222009
+702,2289,West Rancho Dominguez,33.89807,-118.27162,Mixed (many employers),,mixed,Rancho Dominguez,Manufacturing 41%; Admin/support 20%; Construction 18%,0.0,0.31,0.65,060375410031000
+703,2286,"East San Gabriel Valley CCD (Los Angeles, CA)",34.0183,-117.84103,Mixed (many employers),,mixed,City of Industry warehouses,Transport/warehousing 89%; Wholesale 3%; Admin/support 2%,0.0,0.88,0.38,060374033271046
+704,2286,Sacramento,38.61567,-121.51876,Mixed (many employers),,mixed,Natomas,Wholesale 18%; Admin/support 15%; Finance 14%,0.0,0.65,0.69,060670070101003
+705,2281,Fremont,37.46612,-121.91846,Mixed (many employers),,mixed,Fremont,Manufacturing 51%; Professional services 18%; Wholesale 10%,0.0,0.12,0.79,060014415032082
+706,2281,Moorpark,34.29289,-118.84485,,,low,Moorpark finance,Finance 96%; Professional services 1%; Admin/support 1%,0.0,0.96,0.95,061110076144016
+707,2273,Vista,33.15429,-117.231,Mixed (many employers),,mixed,Vista,Construction 35%; Manufacturing 28%; Admin/support 19%,0.04,0.11,0.66,060730199053014
+708,2272,Carlsbad,33.12435,-117.2685,,,low,Carlsbad manufacturing,Manufacturing 97%; Wholesale 2%; Admin/support 1%,0.0,0.98,0.97,060730221024001
+709,2271,Arcadia,34.09216,-117.99634,,,low,Arcadia manufacturing,Manufacturing 68%; Transport/warehousing 28%; Wholesale 2%,0.0,0.92,0.91,060374325021000
+710,2269,Los Angeles,34.17819,-118.60296,Mixed (many employers),,mixed,Warner Center,Professional services 37%; Finance 17%; Wholesale 12%,0.0,0.5,0.83,060371371031000
+711,2269,San Bernardino,34.06759,-117.27321,Mixed (many employers),,mixed,San Bernardino,Admin/support 54%; Health care 11%; Professional services 9%,0.06,0.9,0.43,060710072022039
+712,2268,Los Angeles,34.1537,-118.47625,Mixed (many employers),,mixed,Sherman Oaks,Health care 33%; Professional services 25%; Admin/support 23%,0.0,0.4,0.61,060371414002004
+713,2267,San Diego,32.7814,-117.16093,Mixed (many employers),,mixed,Mission Valley,Education 38%; Wholesale 17%; Admin/support 14%,0.38,0.41,0.67,060730087022000
+714,2266,Salinas,36.65981,-121.61208,,,low,Salinas agriculture,Agriculture 76%; Management of companies 7%; Manufacturing 4%,0.0,0.17,0.5,060539800001008
+715,2262,Loma Linda,34.0511,-117.25971,Loma Linda University Health,,medium,,Health care 99%; Retail 1%; Professional services 0%,0.0,0.98,0.79,060710073033020
+716,2261,Glendale,34.15384,-118.25437,Mixed (many employers),,mixed,Glendale,Finance 34%; Professional services 27%; Construction 18%,0.0,0.55,0.85,060373019012007
+717,2261,Newport Beach,33.61514,-117.88256,Mixed (many employers),,mixed,Newport Beach,Finance 36%; Food/lodging 20%; Real estate 13%,0.0,0.69,0.74,060590630082006
+718,2261,Anaheim,33.79887,-117.88877,Mixed (many employers),,mixed,Anaheim,Arts/recreation 49%; Construction 18%; Manufacturing 11%,0.0,0.84,0.53,060590761043001
+719,2261,Riverside,33.97879,-117.34559,,,low,Riverside construction,Construction 97%; Information 2%; Real estate 1%,0.0,0.97,0.62,060650422093002
+720,2260,Del Monte Forest,36.60863,-121.95402,Pebble Beach Resorts,,high,,Food/lodging 100%,0.0,1.0,0.75,060530119021002
+721,2259,Los Angeles,34.06345,-118.36956,Mixed (many employers),,mixed,Miracle Mile,Admin/support 41%; Professional services 33%; Other services 7%,0.0,0.65,0.56,060372163011004
+722,2258,Newport Beach,33.61598,-117.87547,Fashion Island retailers,,mixed,,Retail 54%; Food/lodging 32%; Information 4%,0.0,0.68,0.46,060590630082005
+723,2257,Concord,38.01242,-122.02886,Mixed (many employers),,mixed,Concord,Admin/support 26%; Manufacturing 21%; Construction 21%,0.12,0.45,0.87,060133150001067
+724,2257,Los Angeles,34.03244,-118.451,,,low,"West LA transport, low pay",Transport/warehousing 89%; Professional services 9%; Finance 1%,0.0,0.89,0.22,060372676002011
+725,2256,Oakland,37.7515,-122.19759,Oakland Coliseum and Oakland Arena,,low,events staffing,Arts/recreation 42%; Admin/support 41%; Food/lodging 17%,0.0,0.92,0.2,060014090003030
+726,2256,Fontana,34.06602,-117.42102,Mixed (many employers),,mixed,Fontana,Health care 50%; Retail 22%; Admin/support 17%,0.0,0.92,0.61,060710026083002
+727,2252,Palo Alto,37.39412,-122.14935,Tesla (headquarters offices),HP Inc.,low,Stanford Research Park management,Management of companies 95%; Other services 3%; Manufacturing 2%,0.0,1.0,0.94,060855117051057
+728,2251,Long Beach,33.83423,-118.1356,Cal State Long Beach,Long Beach Unified School District,low,,Education 97%; Professional services 1%; Arts/recreation 1%,0.97,0.21,0.53,060375712012006
+729,2250,Pomona,34.02434,-117.75423,Mixed (many employers),,mixed,Pomona,Admin/support 52%; Health care 27%; Retail 16%,0.0,0.71,0.57,060374033184005
+730,2250,Culver City,33.9859,-118.39325,Westfield Culver City retailers,,mixed,,Retail 71%; Food/lodging 26%; Other services 1%,0.0,0.88,0.27,060377030032007
+731,2248,San Bernardino,34.09589,-117.25751,Stater Bros. Markets,,medium,San Bernardino headquarters; store staff reported there,Management of companies 100%; Professional services 0%,0.0,1.0,0.48,060719801001004
+732,2244,Los Angeles,34.30066,-118.40839,Mixed (many employers),,mixed,Sun Valley,Transport/warehousing 57%; Manufacturing 34%; Professional services 4%,0.0,0.83,0.67,060371061123004
+733,2244,Irvine,33.65563,-117.74056,Mixed (many employers),,mixed,Irvine Spectrum,Management of companies 30%; Wholesale 18%; Professional services 16%,0.0,0.8,0.94,060590524102004
+734,2244,Irvine,33.6898,-117.85772,Mixed (many employers),,mixed,Irvine,Retail 28%; Professional services 19%; Health care 14%,0.02,0.45,0.7,060590755166069
+735,2244,Carlsbad,33.12371,-117.32475,Carlsbad Premium Outlets retailers,,mixed,,Retail 47%; Admin/support 22%; Food/lodging 9%,0.0,0.79,0.53,060730178132022
+736,2241,Vista,33.14447,-117.22928,Mixed (many employers),,mixed,Vista,Manufacturing 42%; Wholesale 18%; Construction 11%,0.0,0.14,0.61,060730200172014
+737,2236,Los Angeles,34.03308,-118.38893,Staffing agency (unidentified),,low,Mid-City admin,Admin/support 81%; Food/lodging 10%; Other services 3%,0.0,0.94,0.55,060372697002001
+738,2235,Orange,33.8277,-117.86488,Mixed (many employers),,mixed,Orange,Construction 46%; Manufacturing 22%; Wholesale 11%,0.0,0.17,0.76,060590762041000
+739,2235,Live Oak,36.98983,-121.9839,Dominican Hospital (Dignity Health),,high,Santa Cruz,Health care 99%; Other services 1%; Education 0%,0.37,0.94,0.89,060871213001003
+740,2233,Anaheim,33.85617,-117.85195,Mixed (many employers),,mixed,Anaheim,Wholesale 41%; Manufacturing 36%; Transport/warehousing 12%,0.0,0.44,0.78,060590117141014
+741,2233,Sacramento,38.52148,-121.49995,Sacramento Regional County Sanitation District,County of Sacramento,low,south Sacramento public and utility,Public administration 64%; Utilities 36%; Health care 1%,0.86,0.92,0.84,060670033002021
+742,2230,Long Beach,33.80918,-118.15529,Staffing agency (unidentified),,low,Long Beach,Admin/support 85%; Professional services 8%; Other services 2%,0.0,0.89,0.49,060379800181020
+743,2229,Irvine,33.66085,-117.75643,,,low,Irvine Spectrum manufacturing,Manufacturing 63%; Finance 15%; Professional services 9%,0.0,0.85,0.92,060590525181021
+744,2227,Irvine,33.6501,-117.73009,,,low,"Irvine manufacturing, high pay",Manufacturing 56%; Health care 18%; Real estate 17%,0.0,0.94,0.98,060590524396087
+745,2225,Chula Vista,32.60417,-117.05519,Sharp Chula Vista Medical Center,,high,,Health care 100%; Finance 0%; Professional services 0%,0.0,0.98,0.85,060730133031006
+746,2224,Kentfield,37.94772,-122.5359,MarinHealth Medical Center,,high,public hospital district,Health care 99%; Admin/support 0%; Food/lodging 0%,0.94,0.13,0.91,060411192011004
+747,2224,Santa Ana,33.71276,-117.92108,Mixed (many employers),,mixed,Santa Ana,Wholesale 35%; Construction 31%; Manufacturing 29%,0.0,0.84,0.89,060590741061008
+748,2224,Sunnyvale,37.38294,-122.04782,,,low,"Sunnyvale professional services, small firms",Professional services 96%; Health care 2%; Manufacturing 1%,0.0,0.03,0.97,060855091061002
+749,2223,Pasadena,34.14834,-118.15247,Mixed (many employers),,mixed,Pasadena,Professional services 32%; Health care 18%; Information 17%,0.0,0.96,0.93,060374619022022
+750,2222,San Dimas,34.10852,-117.83522,,,low,San Dimas construction,Construction 88%; Health care 8%; Retail 3%,0.0,0.9,0.63,060374012021021
+751,2222,Moorpark,34.28182,-118.89642,Mixed (many employers),,mixed,Moorpark,Construction 24%; Manufacturing 21%; Wholesale 16%,0.13,0.05,0.64,061110076111007
+752,2221,Carson,33.84062,-118.21811,Marathon (Los Angeles refinery),,low,Carson; coded retail (fuel),Retail 79%; Manufacturing 11%; Wholesale 4%,0.0,0.93,0.82,060375440011007
+753,2219,Oakland,37.71808,-122.19926,Oakland International Airport (Southwest Airlines),,low,,Transport/warehousing 94%; Arts/recreation 3%; Other services 2%,0.0,0.96,0.56,060014090002024
+754,2219,Los Angeles,34.06464,-118.22157,Union Pacific (LA yards),,low,,Transport/warehousing 82%; Admin/support 8%; Arts/recreation 4%,0.0,0.9,0.54,060371997001009
+755,2219,San Jose,37.33138,-121.86014,Mixed (many employers),,mixed,east San Jose,Retail 37%; Food/lodging 22%; Construction 20%,0.0,0.53,0.52,060855031051000
+756,2217,Vacaville,38.33207,-121.97326,Kaiser Permanente Vacaville,California Medical Facility,low,public health care,Health care 99%; Public administration 1%; Admin/support 0%,0.98,0.44,0.97,060952530001001
+757,2216,Ontario,34.06783,-117.54904,Mixed (many employers),,mixed,Ontario Mills area,Food/lodging 24%; Health care 22%; Retail 21%,0.0,0.62,0.42,060710021092018
+758,2215,Beverly Hills,34.06763,-118.40386,Mixed (many employers),,mixed,Beverly Hills,Arts/recreation 42%; Health care 16%; Professional services 14%,0.0,0.52,0.71,060377008013049
+759,2212,Elk Grove,38.40647,-121.36235,,,low,Elk Grove arts and recreation,Arts/recreation 69%; Construction 14%; Other services 3%,0.03,0.68,0.58,060670093105005
+760,2211,Santa Clarita,34.44107,-118.59524,Mixed (many employers),,mixed,Valencia,Manufacturing 57%; Food/lodging 10%; Wholesale 9%,0.0,0.52,0.82,060379201212039
+761,2211,"Lincoln CCD (Placer, CA)",38.84035,-121.31482,Thunder Valley Casino Resort,,high,tribal casino,Arts/recreation 98%; Food/lodging 1%; Wholesale 0%,0.96,0.73,0.64,060610232002026
+762,2210,Cerritos,33.86163,-118.0918,Los Cerritos Center retailers,,mixed,,Retail 70%; Food/lodging 14%; Finance 10%,0.0,0.8,0.4,060375545212000
+763,2210,Ontario,34.04525,-117.62104,Mixed (many employers),,mixed,Ontario,Transport/warehousing 27%; Construction 27%; Admin/support 20%,0.0,0.59,0.76,060710018032017
+764,2209,Sacramento,38.57068,-121.45278,Kaiser Permanente Sacramento Medical Center,,medium,,Health care 96%; Professional services 2%; Other services 1%,0.0,0.95,0.89,060670015001001
+765,2209,Chino,33.97699,-117.61654,Mixed (many employers),,mixed,Chino warehouses,Transport/warehousing 75%; Wholesale 17%; Construction 4%,0.0,0.7,0.69,060710019091000
+766,2208,Westlake Village,34.14502,-118.80056,,,low,Westlake Village finance,Finance 72%; Construction 9%; Wholesale 8%,0.0,0.72,0.81,060378003351000
+767,2204,San Diego,32.84936,-117.17999,Mixed (many employers),,mixed,Clairemont,Construction 40%; Professional services 20%; Health care 14%,0.03,0.48,0.82,060730083451000
+768,2201,Orange,33.7959,-117.84986,Chapman University,,high,,Education 98%; Admin/support 1%; Food/lodging 1%,0.0,1.0,0.68,060590762051005
+769,2200,Concord,37.96839,-122.05116,Home care agency (unidentified),,low,"low-paid health care, Concord",Health care 78%; Finance 8%; Professional services 6%,0.0,0.85,0.28,060133270012056
+770,2199,Carlsbad,33.13685,-117.27967,Mixed (many employers),,mixed,Carlsbad,Professional services 58%; Health care 13%; Manufacturing 10%,0.0,0.55,0.82,060730221012007
+771,2199,San Jose,37.25226,-121.94615,Good Samaritan Hospital (San Jose),,medium,,Health care 96%; Admin/support 3%; Professional services 0%,0.0,0.98,0.9,060855027041007
+772,2198,San Jose,37.36216,-121.84935,Regional Medical Center of San Jose,,medium,,Health care 95%; Admin/support 4%; Retail 0%,0.0,0.79,0.81,060855037121000
+773,2197,San Diego,32.76918,-117.16172,Mixed (many employers),,mixed,Hillcrest,Admin/support 39%; Finance 17%; Food/lodging 11%,0.01,0.67,0.63,060730093083002
+774,2195,Redondo Beach,33.8893,-118.3765,Mixed (many employers),,mixed,Redondo Beach aerospace,Manufacturing 46%; Professional services 39%; Real estate 8%,0.0,0.89,0.95,060376205016002
+775,2191,Los Angeles,34.06147,-118.33125,,,low,Hancock Park finance,Finance 100%; Admin/support 0%,0.0,0.99,0.94,060372127023003
+776,2186,Roseville,38.7554,-121.25112,,,low,Roseville headquarters,Management of companies 63%; Health care 23%; Professional services 9%,0.0,0.88,0.92,060610207171014
+777,2184,Sacramento,38.57872,-121.50376,State of California,,high,Capitol area,Public administration 97%; Professional services 1%; Wholesale 1%,0.97,0.31,0.96,060670008001001
+778,2183,Oakland,37.73809,-122.20941,Mixed (many employers),,mixed,Oakland airport area,Transport/warehousing 90%; Information 4%; Food/lodging 2%,0.0,0.94,0.61,060014090003006
+779,2183,El Segundo,33.90333,-118.38747,Mixed (many employers),,mixed,El Segundo,Finance 40%; Professional services 19%; Admin/support 9%,0.0,0.59,0.85,060379800131038
+780,2183,Chula Vista,32.60855,-117.07848,Southwestern College,,low,Chula Vista,Education 74%; Health care 17%; Admin/support 3%,0.74,0.18,0.71,060730131043001
+781,2178,Corona,33.88647,-117.51238,,,low,"Corona wholesale, high pay",Wholesale 78%; Manufacturing 17%; Construction 2%,0.0,0.91,0.93,060650414121002
+782,2177,Pasadena,34.14394,-118.1185,Pasadena City College,,high,,Education 100%; Other services 0%; Admin/support 0%,0.99,0.57,0.68,060374634003001
+783,2177,Irvine,33.67621,-117.79369,,,low,Irvine public education,Education 78%; Health care 17%; Finance 2%,0.78,0.43,0.65,060590525135004
+784,2177,Oxnard,34.21601,-119.134,Mixed (many employers),,mixed,Oxnard,Manufacturing 41%; Transport/warehousing 40%; Wholesale 8%,0.0,0.87,0.71,061110049021002
+785,2176,Los Angeles,34.04059,-118.2554,Mixed (many employers),,mixed,Downtown LA,Management of companies 40%; Admin/support 33%; Retail 14%,0.0,0.85,0.5,060372079021007
+786,2176,Temecula,33.50922,-117.14461,Mixed (many employers),,mixed,Temecula,Retail 39%; Professional services 17%; Health care 13%,0.06,0.29,0.43,060650432161004
+787,2175,Los Angeles,34.04468,-118.26616,,,low,Downtown LA food service,Food/lodging 77%; Management of companies 9%; Information 7%,0.0,0.81,0.57,060372077111018
+788,2173,Burbank,34.18461,-118.3096,Entertainment payroll company (unidentified),,low,"low-paid professional services, Burbank",Professional services 91%; Information 5%; Finance 3%,0.0,0.94,0.38,060373107043010
+789,2171,Stockton,37.95698,-121.29166,City of Stockton,Port of Stockton,low,,Public administration 51%; Utilities 22%; Arts/recreation 17%,0.94,0.96,0.83,060770001021027
+790,2170,San Diego,32.87548,-117.20651,Mixed (many employers),,mixed,UTC,Professional services 30%; Wholesale 28%; Finance 14%,0.0,0.68,0.91,060730083391043
+791,2168,Sacramento,38.55727,-121.48161,State of California,,high,Capitol area,Public administration 97%; Admin/support 2%; Food/lodging 0%,0.97,0.9,0.89,060670026001014
+792,2167,Fullerton,33.87708,-117.97072,Mixed (many employers),,mixed,Fullerton,Manufacturing 65%; Construction 19%; Wholesale 13%,0.0,0.11,0.72,060591106054007
+793,2165,Monterey Park,34.05296,-118.15859,Mixed (many employers),,mixed,Monterey Park,Public administration 42%; Admin/support 42%; Health care 4%,0.42,0.83,0.68,060374820011010
+794,2162,San Buenaventura (Ventura),34.27437,-119.25893,Community Memorial Hospital,,medium,Ventura,Health care 96%; Retail 2%; Food/lodging 1%,0.0,0.94,0.81,061110019012016
+795,2159,San Jose,37.25168,-121.93275,,,low,south San Jose manufacturing,Manufacturing 90%; Education 9%; Food/lodging 1%,0.0,0.99,0.96,060855027043000
+796,2158,San Ramon,37.77386,-121.9607,Mixed (many employers),,mixed,Bishop Ranch,Finance 34%; Admin/support 20%; Professional services 18%,0.04,0.67,0.88,060133451181010
+797,2155,Industry,34.00318,-117.92189,Mixed (many employers),,mixed,City of Industry,Retail 33%; Manufacturing 32%; Wholesale 26%,0.0,0.03,0.6,060379800351133
+798,2153,Laguna Hills,33.60904,-117.71009,,,low,Laguna Hills health care,Health care 90%; Professional services 6%; Retail 2%,0.0,0.11,0.8,060590626471014
+799,2152,Chino,33.97804,-117.65772,Amazon (fulfilment centre),,low,Chino,Transport/warehousing 100%,0.0,1.0,0.3,060710122021003
+800,2151,Temecula,33.52492,-117.15826,Mixed (many employers),,mixed,Temecula retail,Retail 50%; Food/lodging 43%; Information 3%,0.0,0.83,0.28,060650432162007
+801,2150,Los Angeles,34.04685,-118.26137,Mixed (many employers),,mixed,Downtown LA,Public administration 29%; Retail 20%; Professional services 16%,0.29,0.7,0.86,060372077111009
+802,2150,South San Francisco,37.65632,-122.4027,Mixed (many employers),,mixed,South San Francisco,Professional services 30%; Transport/warehousing 25%; Admin/support 18%,0.0,0.55,0.84,060816023002028
+803,2146,Concord,37.97522,-122.03302,Bank of America (Concord technology center),,low,,Finance 81%; Construction 15%; Professional services 3%,0.0,0.98,0.92,060133280001026
+804,2144,Hayward,37.65136,-122.10374,Mixed (many employers),,mixed,Hayward,Admin/support 48%; Retail 18%; Food/lodging 15%,0.0,0.69,0.42,060014370003000
+805,2144,Temecula,33.48007,-117.11027,Temecula Valley Hospital,Rancho Springs,low,,Health care 86%; Education 9%; Transport/warehousing 1%,0.0,0.69,0.66,060650432222034
+806,2141,Bakersfield,35.38216,-118.96911,Kern Medical,,low,"public hospital, east Bakersfield",Health care 97%; Admin/support 2%; Food/lodging 0%,0.94,0.57,0.86,060290012012001
+807,2139,San Diego,32.8719,-117.21237,Westfield UTC retailers,,mixed,,Food/lodging 45%; Retail 35%; Real estate 10%,0.0,0.57,0.41,060730083762002
+808,2137,"San Bernardino CCD (San Bernardino, CA)",34.07388,-117.20515,Mixed (many employers),,mixed,San Bernardino retail,Retail 58%; Food/lodging 33%; Information 8%,0.0,0.77,0.21,060710078001019
+809,2136,Walnut Creek,37.92715,-122.03196,Mixed (many employers),,mixed,Walnut Creek,Health care 45%; Finance 22%; Professional services 19%,0.01,0.53,0.77,060133382012016
+810,2135,Sunnyvale,37.40836,-122.02886,,,low,Sunnyvale professional services,Professional services 97%; Real estate 1%; Admin/support 1%,0.0,0.97,0.98,060855046021086
+811,2134,El Segundo,33.92989,-118.39882,Mixed (many employers),,mixed,El Segundo,Professional services 38%; Admin/support 23%; Information 15%,0.0,0.68,0.72,060376200011000
+812,2133,Anaheim,33.86251,-117.85599,,,low,Anaheim manufacturing,Manufacturing 71%; Transport/warehousing 6%; Wholesale 6%,0.0,0.66,0.72,060590117141015
+813,2132,Concord,37.97444,-122.05432,Mixed (many employers),,mixed,Concord,Construction 39%; Finance 21%; Retail 19%,0.0,0.83,0.84,060133270012035
+814,2130,Los Angeles,34.15283,-118.46399,Mixed (many employers),,mixed,Sherman Oaks,Professional services 22%; Health care 11%; Information 11%,0.0,0.26,0.66,060371413062000
+815,2127,Fremont,37.50665,-121.95402,Ohlone College,,low,,Education 60%; Manufacturing 23%; Arts/recreation 6%,0.58,0.3,0.77,060014415032006
+816,2125,Eastvale,33.97931,-117.55048,Mixed (many employers),,mixed,Eastvale retail,Retail 51%; Food/lodging 24%; Professional services 5%,0.03,0.71,0.35,060650406181000
+817,2124,Ontario,34.07681,-117.55273,Ontario Mills retailers,,mixed,,Retail 78%; Food/lodging 17%; Other services 2%,0.0,0.81,0.23,060710021092002
+818,2122,Dublin,37.70368,-121.8754,Mixed (many employers),,mixed,Dublin,Retail 28%; Health care 26%; Professional services 12%,0.0,0.52,0.84,060014501012017
+819,2121,Perris,33.78896,-117.23181,County of Riverside,,low,Perris,Public administration 100%,1.0,,0.93,060650428011007
+820,2119,Brea,33.91533,-117.85079,Mixed (many employers),,mixed,Brea,Construction 45%; Education 26%; Manufacturing 12%,0.0,0.77,0.64,060590218144000
+821,2117,San Diego,32.8256,-117.1396,,,low,Kearny Mesa headquarters,Management of companies 90%; Food/lodging 5%; Health care 3%,0.0,0.92,0.84,060730085113008
+822,2117,San Mateo,37.55432,-122.29819,Mixed (many employers),,mixed,San Mateo,Health care 23%; Professional services 22%; Admin/support 21%,0.0,0.47,0.67,060816076001010
+823,2109,Fresno,36.82477,-119.78228,Mixed (many employers),,mixed,north Fresno,Admin/support 56%; Health care 33%; Real estate 9%,0.0,0.83,0.39,060190045041018
+824,2109,Sacramento,38.57982,-121.48819,State of California,,high,Capitol area,Public administration 100%; Other services 0%,1.0,0.0,0.93,060670011031023
+825,2107,Diamond Bar,34.00111,-117.83072,South Coast AQMD,,low,Diamond Bar public offices,Public administration 48%; Finance 31%; Wholesale 13%,0.48,0.84,0.96,060374033231013
+826,2107,Lake Forest,33.66117,-117.6813,Mixed (many employers),,mixed,Lake Forest,Construction 51%; Finance 16%; Real estate 9%,0.0,0.68,0.84,060590524252000
+827,2106,Perris,33.8356,-117.23934,Amazon (fulfilment centre),,low,Perris warehouses,Transport/warehousing 100%,0.0,1.0,0.27,060650426251053
+828,2105,El Monte,34.07028,-118.07032,,,low,El Monte headquarters,Management of companies 54%; Finance 34%; Health care 9%,0.0,0.89,0.78,060374331034005
+829,2100,Bakersfield,35.34305,-119.06504,Bakersfield City School District,,low,,Education 100%,1.0,1.0,0.73,060290028041016
+830,2095,Newport Beach,33.61176,-117.8732,Mixed (many employers),,mixed,Newport Beach,Admin/support 38%; Health care 38%; Professional services 9%,0.0,0.41,0.4,060590630082014
+831,2089,Thousand Oaks,34.15934,-118.83079,Mixed (many employers),,mixed,Thousand Oaks,Professional services 29%; Health care 22%; Finance 13%,0.0,0.27,0.65,061110059061003
+832,2086,"Solvang-Santa Ynez CCD (Santa Barbara, CA)",34.60693,-120.08754,Chumash Casino Resort,,high,"tribal casino, Santa Ynez",Food/lodging 95%; Arts/recreation 5%,0.97,0.01,0.61,060830019084009
+833,2085,Fountain Valley,33.69978,-117.95562,Fountain Valley Regional Hospital,,high,,Health care 94%; Admin/support 4%; Other services 2%,0.0,0.87,0.76,060590992321001
+834,2085,Mountain View,37.37734,-122.06584,,,low,Mountain View health care,Health care 94%; Retail 5%; Food/lodging 1%,0.0,0.98,0.88,060855091102001
+835,2084,Atascadero,35.46311,-120.63432,Atascadero State Hospital,,high,state psychiatric hospital,Health care 100%; Professional services 0%,0.99,0.39,0.91,060790131003016
+836,2083,Murrieta,33.56085,-117.18277,Mixed (many employers),,mixed,Murrieta,Health care 63%; Food/lodging 11%; Admin/support 9%,0.0,0.66,0.63,060650432065001
+837,2082,Sacramento,38.55802,-121.38278,Mixed (many employers),,mixed,east Sacramento,Public administration 39%; Health care 37%; Admin/support 11%,0.39,0.67,0.74,060670052043001
+838,2078,San Diego,32.83895,-117.12145,Mixed (many employers),,mixed,Kearny Mesa,Manufacturing 30%; Professional services 18%; Construction 13%,0.0,0.68,0.83,060730085111009
+839,2076,Downey,33.91899,-118.12602,Kaiser Permanente Downey Medical Center,,high,,Health care 95%; Manufacturing 4%; Food/lodging 1%,0.0,0.94,0.9,060375511011007
+840,2074,San Diego,32.82468,-117.11748,Mixed (many employers),,mixed,Kearny Mesa,Health care 39%; Other services 14%; Admin/support 13%,0.0,0.47,0.7,060730085111019
+841,2074,Palo Alto,37.44165,-122.16069,Palo Alto Medical Foundation (Sutter),,medium,,Health care 69%; Professional services 28%; Admin/support 2%,0.0,0.93,0.91,060855113013012
+842,2071,Temescal Valley,33.80169,-117.50041,Mixed (many employers),,mixed,Temescal Valley,Construction 55%; Manufacturing 11%; Professional services 11%,0.0,0.09,0.73,060650419103016
+843,2070,"Bakersfield CCD (Kern, CA)",35.3968,-119.07741,Farm labor contractor (unidentified),,low,"small firms, Bakersfield farm work",Agriculture 89%; Construction 4%; Mining 2%,0.0,0.0,0.28,060290005061004
+844,2070,Riverside,33.99404,-117.34634,Mixed (many employers),,mixed,Riverside,Admin/support 40%; Construction 17%; Manufacturing 11%,0.02,0.38,0.42,060650422091028
+845,2069,Cabazon,33.93006,-116.81368,Desert Hills Premium Outlets retailers,,mixed,Cabazon,Retail 86%; Food/lodging 6%; Wholesale 5%,0.0,0.84,0.39,060650438132058
+846,2063,San Francisco,37.78657,-122.4106,Mixed (many employers),,mixed,Union Square,Admin/support 46%; Food/lodging 19%; Arts/recreation 15%,0.0,0.78,0.65,060750123013001
+847,2061,Orange,33.77981,-117.86826,,,low,Orange headquarters,Management of companies 40%; Admin/support 29%; Transport/warehousing 19%,0.18,0.97,0.6,060590760014016
+848,2060,Los Angeles,34.06269,-118.29475,Mixed (many employers),,mixed,Koreatown health care,Health care 63%; Admin/support 8%; Other services 7%,0.07,0.57,0.49,060372121012004
+849,2059,Fresno,36.77318,-119.77929,Community Regional Medical Center,,low,"public health care, Fresno",Health care 99%; Admin/support 1%; Professional services 0%,0.98,0.35,0.94,060190034022020
+850,2059,Redondo Beach,33.89009,-118.36674,Mixed (many employers),,mixed,Redondo Beach,Transport/warehousing 23%; Manufacturing 21%; Food/lodging 18%,0.0,0.59,0.81,060376205013003
+851,2059,Anaheim,33.85813,-117.84533,Mixed (many employers),,mixed,Anaheim,Manufacturing 22%; Wholesale 17%; Management of companies 16%,0.0,0.5,0.74,060590117141013
+852,2058,Tustin,33.71986,-117.83251,Mixed (many employers),,mixed,Tustin,Information 57%; Professional services 11%; Manufacturing 7%,0.0,0.6,0.77,060590755171012
+853,2056,"San Gorgonio Pass CCD (Riverside, CA)",33.92567,-116.79929,Morongo Casino Resort,,high,tribal casino,Food/lodging 99%; Finance 1%; Retail 0%,0.88,0.65,0.61,060650438132098
+854,2055,San Jose,37.33354,-121.90278,SAP Center (San Jose Sharks),,medium,,Arts/recreation 64%; Food/lodging 36%; Admin/support 0%,0.0,0.99,0.27,060855003001043
+855,2050,San Leandro,37.72707,-122.18601,Mixed (many employers),,mixed,San Leandro,Real estate 25%; Manufacturing 21%; Construction 12%,0.0,0.47,0.83,060014324003000
+856,2050,Wildomar,33.5959,-117.23878,Mixed (many employers),,mixed,Wildomar,Health care 46%; Food/lodging 11%; Construction 9%,0.02,0.67,0.65,060650432274002
+857,2048,San Bruno,37.62715,-122.42353,Walmart Global Tech,YouTube,low,San Bruno,Management of companies 75%; Professional services 14%; Retail 3%,0.01,0.97,0.53,060816041021008
+858,2045,Sacramento,38.57144,-121.47994,Mixed (many employers),,mixed,downtown Sacramento,Admin/support 33%; Professional services 21%; Other services 7%,0.0,0.05,0.52,060670013003004
+859,2044,Irwindale,34.10006,-117.93557,,,low,Irwindale utilities and information,Utilities 44%; Information 22%; Wholesale 13%,0.0,0.82,0.88,060374046001102
+860,2042,Sacramento,38.50695,-121.40495,Mixed (many employers),,mixed,south Sacramento,Transport/warehousing 84%; Admin/support 5%; Manufacturing 4%,0.0,0.82,0.39,060670092013030
+861,2041,San Diego,32.94264,-117.09088,,,low,Rancho Bernardo manufacturing,Manufacturing 65%; Professional services 13%; Health care 9%,0.01,0.74,0.89,060730170682000
+862,2040,Pasadena,34.14825,-118.0775,Mixed (many employers),,mixed,east Pasadena,Transport/warehousing 56%; Health care 13%; Retail 8%,0.03,0.7,0.79,060374630002012
+863,2040,Avocado Heights,34.04086,-117.98495,,,low,"admin with high pay, unclear",Admin/support 100%; Health care 0%,0.0,0.98,0.93,060379800351013
+864,2040,Redwood City,37.48833,-122.22414,Kaiser Permanente Redwood City,,medium,,Health care 90%; Information 6%; Professional services 4%,0.0,0.9,0.93,060816102022014
+865,2039,Los Angeles,34.04832,-118.25997,Mixed (many employers),,mixed,Downtown LA,Admin/support 44%; Professional services 18%; Wholesale 9%,0.01,0.5,0.81,060372077111006
+866,2037,Ione,38.37487,-120.95064,Mule Creek State Prison,,high,,Public administration 89%; Health care 3%; Professional services 3%,0.93,0.16,0.95,060050003012007
+867,2036,San Francisco,37.78664,-122.401,Mixed (many employers),,mixed,Union Square,Admin/support 35%; Professional services 35%; Food/lodging 15%,0.0,0.74,0.82,060750615012003
+868,2033,Irvine,33.66326,-117.77225,,,low,Irvine health care,Health care 91%; Professional services 7%; Food/lodging 1%,0.0,0.75,0.83,060590525181025
+869,2033,San Jose,37.20205,-121.7587,IBM (Almaden Research Center),,low,south San Jose professional services,Professional services 99%; Food/lodging 0%; Real estate 0%,0.0,0.98,0.98,060855121001016
+870,2032,Fountain Valley,33.70465,-117.93097,Mixed (many employers),,mixed,Fountain Valley,Manufacturing 38%; Retail 32%; Professional services 10%,0.0,0.78,0.78,060590992294010
+871,2030,Chino,33.98645,-117.68652,California Institution for Men,,high,"state prison, Chino",Public administration 98%; Health care 2%,0.99,1.0,0.95,060710122021007
+872,2029,San Diego,32.76067,-117.18253,Mixed (many employers),,mixed,Old Town and Midway,Admin/support 42%; Professional services 29%; Food/lodging 10%,0.0,0.69,0.61,060730089021003
+873,2028,Livermore,37.70757,-121.81286,Mixed (many employers),,mixed,Livermore,Admin/support 34%; Information 22%; Other services 18%,0.0,0.35,0.77,060014507521032
+874,2028,Brea,33.92638,-117.90379,Mixed (many employers),,mixed,Brea,Admin/support 48%; Professional services 12%; Manufacturing 11%,0.0,0.58,0.57,060590015071005
+875,2027,Rancho Cucamonga,34.09736,-117.56567,Mixed (many employers),,mixed,Rancho Cucamonga,Construction 57%; Manufacturing 31%; Wholesale 10%,0.0,0.68,0.57,060710021122022
+876,2023,Los Angeles,34.2409,-118.59972,Mixed (many employers),,mixed,Chatsworth,Admin/support 38%; Manufacturing 28%; Construction 12%,0.0,0.38,0.69,060371132371024
+877,2022,Santa Monica,34.02674,-118.4731,,,low,Santa Monica information,Information 62%; Wholesale 14%; Retail 9%,0.0,0.81,0.93,060377018014000
+878,2022,Irvine,33.65828,-117.77453,Hoag Hospital Irvine,,medium,,Health care 100%; Agriculture 0%,0.0,0.99,0.89,060590525181035
+879,2021,Santa Maria,34.95142,-120.41701,Marian Regional Medical Center (Dignity Health),,high,Santa Maria,Health care 100%; Professional services 0%,0.0,0.96,0.85,060830022114005
+880,2020,South San Francisco,37.63713,-122.39512,Mixed (many employers),,mixed,SFO catering and services,Food/lodging 75%; Transport/warehousing 24%; Other services 1%,0.15,0.96,0.85,060816023002084
+881,2019,Los Angeles,34.06148,-118.35414,Mixed (many employers),,mixed,Miracle Mile,Professional services 70%; Information 19%; Arts/recreation 5%,0.0,0.51,0.9,060372163021001
+882,2019,Garden Grove,33.77875,-118.0083,Mixed (many employers),,mixed,Garden Grove,Manufacturing 54%; Food/lodging 28%; Utilities 5%,0.0,0.65,0.76,060590881011043
+883,2018,Monterey,36.61463,-121.89909,Mixed (many employers),,mixed,Cannery Row,Food/lodging 59%; Arts/recreation 28%; Professional services 9%,0.0,0.68,0.66,060530125042004
+884,2017,Los Angeles,34.05427,-118.25716,Mixed (many employers),,mixed,Downtown LA,Finance 50%; Professional services 29%; Real estate 7%,0.0,0.57,0.84,060372075022009
+885,2017,Irvine,33.66854,-117.76976,,,low,Irvine headquarters,Information 45%; Management of companies 42%; Health care 8%,0.0,0.87,0.94,060590525321017
+886,2016,Los Angeles,33.85403,-118.30712,Mixed (many employers),,mixed,Harbor Gateway,Real estate 40%; Transport/warehousing 27%; Manufacturing 22%,0.0,0.43,0.89,060372920011007
+887,2015,Los Angeles,34.048,-118.24089,Mixed (many employers),,mixed,Downtown LA,Other services 50%; Construction 12%; Food/lodging 8%,0.01,0.5,0.46,060372062021002
+888,2014,Aliso Viejo,33.58861,-117.72849,Mixed (many employers),,mixed,Aliso Viejo,Transport/warehousing 50%; Health care 37%; Other services 5%,0.0,0.92,0.74,060590626344010
+889,2013,Moreno Valley,33.91193,-117.27607,Mixed (many employers),,mixed,Moreno Valley,Transport/warehousing 46%; Manufacturing 25%; Admin/support 13%,0.0,0.67,0.47,060650467002005
+890,2013,Arden-Arcade,38.59419,-121.38784,,,low,Arden-Arcade health care,Health care 73%; Retail 13%; Food/lodging 7%,0.02,0.96,0.74,060670056052000
+891,2012,Roseville,38.76995,-121.26719,Westfield Galleria at Roseville retailers,,mixed,,Retail 78%; Food/lodging 17%; Other services 2%,0.0,0.85,0.29,060610210034004
+892,2010,Rancho Santa Margarita,33.62876,-117.6082,Mixed (many employers),,mixed,Rancho Santa Margarita,Construction 54%; Admin/support 32%; Wholesale 7%,0.0,0.77,0.48,060590320531027
+893,2006,Glendale,34.15762,-118.25655,Mixed (many employers),,mixed,Glendale,Finance 36%; Professional services 22%; Information 12%,0.0,0.49,0.72,060373018013006
+894,2006,"San Diego CCD (San Diego, CA)",32.58457,-116.93334,U.S. Customs and Border Protection (Otay Mesa),,medium,federal public administration at the border,Public administration 83%; Admin/support 4%; Finance 3%,0.84,0.49,0.94,060730100161015
+895,2005,Long Beach,33.86517,-118.15775,Mixed (many employers),,mixed,Long Beach,Construction 35%; Health care 23%; Wholesale 15%,0.0,0.85,0.8,060375701002002
+896,2005,Santa Clara,37.39782,-121.97658,California's Great America,,high,Santa Clara amusement park,Arts/recreation 72%; Real estate 13%; Food/lodging 11%,0.0,0.98,0.21,060855050102040
+897,2004,Los Angeles,34.03603,-118.44298,Mixed (many employers),,mixed,West LA,Professional services 35%; Management of companies 25%; Wholesale 8%,0.0,0.51,0.89,060372677002027
+898,2004,Irvine,33.66854,-117.76276,,,low,Irvine finance,Finance 64%; Utilities 14%; Admin/support 9%,0.0,0.81,0.9,060590525181015
+899,2002,Inglewood,33.94971,-118.3335,SoFi Stadium and Kia Forum,,medium,Inglewood,Arts/recreation 37%; Retail 33%; Food/lodging 15%,0.0,0.92,0.33,060376007023000
+900,2001,Orange,33.77864,-117.89082,Mixed (many employers),,mixed,Orange,Finance 33%; Admin/support 25%; Health care 12%,0.05,0.64,0.71,060590761023000
+901,2000,Oakland,37.80821,-122.26531,Mixed (many employers),,mixed,downtown Oakland,Professional services 47%; Admin/support 20%; Finance 17%,0.0,0.34,0.82,060014029001020

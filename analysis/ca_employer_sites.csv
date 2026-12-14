@@ -1,0 +1,902 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+91254,19,"San Francisco city, CA","San Francisco County, CA",37.79118,-122.3983,Professional services 53%; Finance 13%; Information 11%,0.02,0.7,0.78,0.92,060750105002009 060750105002012 060750117002001 060750117002014 060750117002015 060750117002018 060750117002019 060750117002020 060750117004003 060750117004010 060750615011001 060750615011004 060750615011012 060750615011013 060750615011014 060750615031000 060750615071005 060750615071007 060750615071012
+76348,1,"Los Angeles city, CA","Los Angeles County, CA",34.05622,-118.24664,Public administration 79%; Health care 16%; Arts/recreation 3%,0.99,0.61,0.64,0.94,060372074001008
+66037,1,"Burbank city, CA","Los Angeles County, CA",34.20178,-118.34786,Information 99%; Admin/support 0%; Wholesale 0%,0.0,0.99,0.99,0.3,060373105012002
+46535,1,"Los Angeles city, CA","Los Angeles County, CA",34.05807,-118.4444,Education 96%; Professional services 1%; Arts/recreation 1%,0.96,0.37,0.65,0.69,060372655211000
+45348,1,"Los Angeles city, CA","Los Angeles County, CA",34.05245,-118.41249,Information 99%; Finance 0%; Admin/support 0%,0.0,0.97,0.98,0.11,060372679011014
+43736,1,"Los Angeles city, CA","Los Angeles County, CA",34.13673,-118.359,Information 95%; Arts/recreation 3%; Food/lodging 1%,0.0,0.98,0.99,0.28,060371437003002
+40114,1,"Cupertino city, CA","Santa Clara County, CA",37.33086,-122.01074,Management of companies 99%; Information 0%; Finance 0%,0.0,1.0,1.0,0.97,060855081022004
+35469,1,"Burbank city, CA","Los Angeles County, CA",34.15705,-118.32599,Information 91%; Arts/recreation 4%; Professional services 2%,0.0,0.97,0.96,0.29,060373117006011
+35407,2,"Los Angeles city, CA","Los Angeles County, CA",33.94409,-118.39789,Transport/warehousing 85%; Food/lodging 8%; Other services 3%,0.07,0.93,0.96,0.77,060379800281018 060379800281026
+35027,7,"Los Angeles city, CA","Los Angeles County, CA",34.05156,-118.25456,Professional services 48%; Finance 22%; Management of companies 5%,0.01,0.81,0.93,0.9,060372075022005 060372075022012 060372075022015 060372075022017 060372075022018 060372077111002 060372077122000
+33449,1,"Anaheim city, CA","Orange County, CA",33.81031,-117.91979,Arts/recreation 90%; Food/lodging 9%; Retail 1%,0.0,0.97,0.98,0.45,060599800001001
+29239,1,"Burbank city, CA","Los Angeles County, CA",34.14772,-118.33914,Information 100%; Professional services 0%; Admin/support 0%,0.0,0.99,0.99,0.13,060373116012020
+27724,4,"Los Angeles city, CA","Los Angeles County, CA",34.06,-118.41483,Professional services 43%; Finance 18%; Information 8%,0.0,0.58,0.87,0.89,060372679011001 060372679011002 060372679011003 060372679011011
+26532,1,"Menlo Park city, CA","San Mateo County, CA",37.48242,-122.14963,Information 100%; Professional services 0%; Other services 0%,0.0,0.99,0.99,0.99,060816117004007
+25743,2,"Fremont city, CA","Alameda County, CA",37.49326,-121.94852,Manufacturing 93%; Wholesale 3%; Retail 1%,0.0,0.97,0.99,0.94,060014415032038 060014415253006
+25352,1,"San Diego city, CA","San Diego County, CA",32.83533,-117.13148,Public administration 86%; Construction 3%; Information 3%,0.93,0.41,0.9,0.89,060730085111005
+24535,1,"San Diego city, CA","San Diego County, CA",32.88619,-117.24154,Education 99%; Food/lodging 1%; Professional services 0%,0.98,0.47,0.73,0.72,060730083051003
+24512,1,"San Francisco city, CA","San Francisco County, CA",37.77928,-122.41919,Public administration 37%; Transport/warehousing 35%; Utilities 15%,0.96,0.84,0.92,0.91,060750124053007
+24429,1,"Burbank city, CA","Los Angeles County, CA",34.19129,-118.33447,Information 51%; Professional services 30%; Arts/recreation 18%,0.0,0.98,0.99,0.34,060373105011026
+23143,1,"Los Angeles city, CA","Los Angeles County, CA",34.02405,-118.28958,Education 99%; Admin/support 1%; Other services 0%,0.0,1.0,1.0,0.85,060372227001004
+23093,1,"Palo Alto city, CA","Santa Clara County, CA",37.43519,-122.17548,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.98,0.99,0.94,060855116091025
+22383,1,"San Jose city, CA","Santa Clara County, CA",37.38106,-121.92388,Health care 56%; Public administration 29%; Admin/support 9%,0.86,0.77,0.92,0.88,060855050065042
+21632,1,"Irvine city, CA","Orange County, CA",33.64549,-117.85632,Education 71%; Information 16%; Real estate 4%,0.68,0.8,0.86,0.75,060590626148010
+20817,4,"Sacramento city, CA","Sacramento County, CA",38.5831,-121.49546,Public administration 86%; Arts/recreation 3%; Finance 2%,0.93,0.67,0.91,0.9,060670006001011 060670011031005 060670011031008 060670011031012
+20244,1,"San Francisco city, CA","San Francisco County, CA",37.76379,-122.45881,Education 100%; Food/lodging 0%; Health care 0%,0.99,0.57,0.78,0.74,060750301012006
+19643,1,"Stanford CDP, CA","Santa Clara County, CA",37.42748,-122.17219,Education 100%; Professional services 0%; Admin/support 0%,0.0,0.0,1.0,0.87,060855130001011
+18957,1,"Culver City city, CA","Los Angeles County, CA",33.98574,-118.38813,Health care 83%; Admin/support 10%; Real estate 2%,0.0,0.9,0.96,0.15,060377030032024
+18304,1,"Los Angeles city, CA","Los Angeles County, CA",34.06543,-118.44346,Health care 100%; Food/lodging 0%; Retail 0%,0.97,0.55,0.66,0.68,060372653012006
+17489,1,"Los Angeles city, CA","Los Angeles County, CA",34.07532,-118.38008,Health care 99%; Food/lodging 1%; Other services 0%,0.0,0.99,0.99,0.92,060372149021002
+17302,1,"San Francisco city, CA","San Francisco County, CA",37.7766,-122.4164,Health care 55%; Public administration 42%; Information 3%,0.95,0.45,0.81,0.91,060750176033000
+17108,1,"Berkeley city, CA","Alameda County, CA",37.87562,-122.26703,Education 100%; Admin/support 0%; Finance 0%,0.99,0.58,0.73,0.73,060014224001001
+16912,1,"University of California-Davis CDP, CA","Yolo County, CA",38.54139,-121.75152,Education 100%; Professional services 0%; Transport/warehousing 0%,0.99,0.79,0.88,0.74,061130105012023
+16620,3,"San Francisco city, CA","San Francisco County, CA",37.79093,-122.39845,Finance 45%; Professional services 18%; Information 9%,0.02,0.8,0.92,0.9,060750117002023 060750615011000 060750615011002
+16416,2,"Los Angeles city, CA","Los Angeles County, CA",34.0518,-118.24127,Public administration 100%; Food/lodging 0%; Retail 0%,1.0,0.14,0.71,0.85,060372074001031 060372074001032
+16311,1,"Los Angeles city, CA","Los Angeles County, CA",34.0563,-118.25736,Education 95%; Transport/warehousing 5%; Other services 0%,0.99,0.55,0.83,0.74,060372092021001
+15917,1,"San Francisco city, CA","San Francisco County, CA",37.76257,-122.45835,Health care 100%; Food/lodging 0%; Education 0%,0.98,0.34,0.36,0.74,060750301023000
+15127,1,"San Diego city, CA","San Diego County, CA",32.71748,-117.16255,Public administration 86%; Information 5%; Construction 4%,0.94,0.25,0.74,0.84,060730053021009
+14391,3,"Sacramento city, CA","Sacramento County, CA",38.57568,-121.49609,Public administration 96%; Finance 3%; Arts/recreation 1%,0.97,0.96,1.0,0.91,060670011032000 060670011032001 060670011032003
+14224,1,"San Diego city, CA","San Diego County, CA",32.75291,-117.16674,Health care 98%; Admin/support 1%; Retail 0%,0.97,0.66,0.54,0.73,060730004002000
+14197,1,"Fresno city, CA","Fresno County, CA",36.84554,-119.79747,Admin/support 97%; Information 1%; Construction 1%,0.0,0.96,0.05,0.22,060190044041010
+14041,1,"Sacramento city, CA","Sacramento County, CA",38.55512,-121.45608,Health care 100%; Construction 0%; Admin/support 0%,0.99,0.55,0.49,0.76,060670017023005
+13731,1,"Sunnyvale city, CA","Santa Clara County, CA",37.40789,-122.02089,Information 83%; Manufacturing 16%; Admin/support 0%,0.0,0.98,0.99,0.98,060855046021105
+13696,1,"Moreno Valley city, CA","Riverside County, CA",33.87419,-117.24036,Transport/warehousing 99%; Retail 1%; Manufacturing 1%,0.0,1.0,1.0,0.5,060650425073007
+13310,1,"South San Francisco CCD (San Mateo, CA)","San Mateo County, CA",37.63444,-122.38951,Transport/warehousing 86%; Food/lodging 7%; Other services 3%,0.0,0.96,0.98,0.77,060819843001002
+13240,1,"Culver City city, CA","Los Angeles County, CA",33.98819,-118.38392,Information 48%; Professional services 37%; Wholesale 5%,0.0,0.93,0.48,0.95,060377030032000
+12652,1,"Orange city, CA","Orange County, CA",33.7834,-117.88694,Health care 98%; Finance 1%; Professional services 1%,0.75,0.89,0.95,0.55,060590761022002
+11735,1,"Tracy city, CA","San Joaquin County, CA",37.74632,-121.40315,Transport/warehousing 100%; Real estate 0%,0.0,1.0,1.0,0.55,060770052142020
+11724,1,"San Diego city, CA","San Diego County, CA",32.88917,-117.22193,Professional services 61%; Management of companies 18%; Manufacturing 6%,0.0,0.78,0.92,0.93,060730083391034
+11568,1,"San Bernardino city, CA","San Bernardino County, CA",34.09711,-117.24939,Transport/warehousing 97%; Admin/support 2%; Construction 0%,0.0,0.98,0.99,0.49,060719801001001
+11269,1,"South San Francisco city, CA","San Mateo County, CA",37.65369,-122.38314,Professional services 44%; Manufacturing 12%; Transport/warehousing 11%,0.0,0.5,0.72,0.86,060816023002003
+11231,1,"Santa Ana city, CA","Orange County, CA",33.74754,-117.87165,Public administration 98%; Health care 1%; Food/lodging 0%,0.99,0.0,0.88,0.94,060590750024007
+11217,1,"Burbank city, CA","Los Angeles County, CA",34.1527,-118.34258,Professional services 92%; Information 5%; Health care 1%,0.0,0.91,0.09,0.28,060373116023007
+11143,1,"San Buenaventura (Ventura) city, CA","Ventura County, CA",34.26799,-119.21033,Public administration 58%; Health care 38%; Construction 1%,0.98,0.69,0.81,0.92,061110015102001
+11097,1,"Santa Clara city, CA","Santa Clara County, CA",37.3741,-121.96688,Manufacturing 99%; Real estate 1%; Food/lodging 0%,0.0,1.0,1.0,0.99,060855052022048
+11046,1,"San Diego city, CA","San Diego County, CA",32.89517,-117.19145,Admin/support 80%; Professional services 6%; Construction 5%,0.0,0.88,0.91,0.65,060730083501024
+10987,1,"Los Angeles city, CA","Los Angeles County, CA",34.05892,-118.24848,Utilities 100%; Other services 0%; Finance 0%,0.99,0.65,0.86,0.98,060372074001004
+10844,3,"San Diego city, CA","San Diego County, CA",32.79942,-117.15421,Health care 95%; Food/lodging 5%; Retail 0%,0.0,0.94,0.99,0.85,060730087021003 060730087021004 060730087021005
+10798,1,"Livermore city, CA","Alameda County, CA",37.6821,-121.70867,Professional services 94%; Admin/support 4%; Public administration 1%,0.01,0.97,0.99,0.96,060014511031015
+10781,1,"San Jose city, CA","Santa Clara County, CA",37.40401,-121.94733,Manufacturing 79%; Professional services 8%; Transport/warehousing 8%,0.08,0.92,0.98,0.98,060855050121001
+10745,1,"Los Angeles CCD (Los Angeles, CA)","Los Angeles County, CA",34.06017,-118.46384,Health care 99%; Admin/support 1%; Professional services 0%,0.97,0.38,0.65,0.97,060379800171009
+10742,1,"Los Angeles city, CA","Los Angeles County, CA",34.05599,-118.23799,Public administration 100%; Health care 0%,1.0,0.95,1.0,0.83,060372071021019
+10331,2,"Eastvale city, CA","Riverside County, CA",34.00205,-117.55096,Transport/warehousing 88%; Retail 5%; Food/lodging 3%,0.0,0.97,0.97,0.5,060650406183068 060650406183082
+10208,2,"Orange city, CA","Orange County, CA",33.78149,-117.86509,Health care 92%; Other services 4%; Education 1%,0.0,0.92,0.98,0.8,060590760015007 060590760015008
+9857,1,"Los Angeles city, CA","Los Angeles County, CA",34.08547,-118.31923,Information 98%; Food/lodging 1%; Professional services 0%,0.0,0.98,0.99,0.19,060371917101004
+9559,1,"San Francisco city, CA","San Francisco County, CA",37.7855,-122.39773,Information 45%; Admin/support 25%; Public administration 10%,0.1,0.9,0.64,0.75,060750615031004
+9545,1,"Los Angeles city, CA","Los Angeles County, CA",33.85914,-118.30046,Admin/support 92%; Health care 2%; Retail 1%,0.0,0.94,0.96,0.27,060372920011002
+9469,1,"San Diego city, CA","San Diego County, CA",32.81498,-117.13556,Manufacturing 32%; Health care 20%; Professional services 12%,0.0,0.77,0.96,0.8,060730085113004
+9456,1,"San Bernardino city, CA","San Bernardino County, CA",34.06794,-117.28516,Public administration 78%; Health care 10%; Admin/support 6%,0.78,0.41,0.75,0.82,060710124001052
+9347,1,"San Jose city, CA","Santa Clara County, CA",37.3038,-121.93106,Health care 97%; Education 1%; Professional services 0%,0.0,0.95,0.97,0.05,060855021041004
+9316,1,"San Diego city, CA","San Diego County, CA",32.90737,-117.18884,Manufacturing 50%; Information 24%; Professional services 18%,0.0,0.83,0.92,0.93,060730083462000
+9163,1,"South San Francisco city, CA","San Mateo County, CA",37.65652,-122.38419,Manufacturing 76%; Wholesale 22%; Food/lodging 1%,0.0,0.98,0.99,0.98,060816023002016
+9101,1,"Santa Ana city, CA","Orange County, CA",33.74985,-117.87458,Public administration 100%; Information 0%; Food/lodging 0%,1.0,0.0,0.0,0.95,060590750021010
+9032,2,"Fresno city, CA","Fresno County, CA",36.73845,-119.78414,Public administration 76%; Utilities 10%; Transport/warehousing 6%,0.93,0.98,0.99,0.9,060190006021038 060190006021043
+8953,2,"San Jose city, CA","Santa Clara County, CA",37.35109,-121.90419,Public administration 97%; Construction 3%; Health care 0%,1.0,0.3,0.91,0.88,060855002001011 060855002002002
+8905,1,"Irvine city, CA","Orange County, CA",33.68109,-117.85744,Professional services 27%; Finance 22%; Admin/support 14%,0.0,0.67,0.69,0.81,060590626105008
+8895,1,"Culver City city, CA","Los Angeles County, CA",34.00635,-118.39331,Information 98%; Health care 2%; Professional services 0%,0.0,0.97,0.99,0.26,060377025022003
+8832,1,"Irvine city, CA","Orange County, CA",33.65627,-117.86036,Admin/support 49%; Information 21%; Finance 10%,0.0,0.35,0.9,0.55,060590626105088
+8809,1,"El Segundo city, CA","Los Angeles County, CA",33.91791,-118.39341,Health care 25%; Transport/warehousing 19%; Professional services 18%,0.0,0.7,0.87,0.61,060379800131025
+8771,1,"Stockton city, CA","San Joaquin County, CA",37.95377,-121.28667,Public administration 63%; Health care 32%; Construction 3%,0.99,0.19,0.58,0.81,060770001021033
+8723,2,"San Bernardino city, CA","San Bernardino County, CA",34.10717,-117.28682,Public administration 96%; Information 3%; Retail 0%,1.0,0.81,0.78,0.91,060710058003000 060710058003001
+8715,1,"Burbank city, CA","Los Angeles County, CA",34.20075,-118.33888,Information 99%; Professional services 0%; Other services 0%,0.0,0.98,0.99,0.11,060373104003011
+8622,2,"Riverside city, CA","Riverside County, CA",33.97795,-117.37409,Public administration 100%; Retail 0%; Admin/support 0%,1.0,0.89,0.67,0.91,060650303004009 060650303004010
+8560,1,"Hawthorne city, CA","Los Angeles County, CA",33.92064,-118.3354,Manufacturing 92%; Wholesale 2%; Transport/warehousing 1%,0.0,0.93,0.98,0.95,060376025131007
+8517,1,"Oakland city, CA","Alameda County, CA",37.82523,-122.25674,Health care 100%; Other services 0%; Professional services 0%,0.0,0.99,0.99,0.91,060014040002008
+8487,1,"Irvine city, CA","Orange County, CA",33.67245,-117.83983,Wholesale 33%; Manufacturing 13%; Finance 12%,0.0,0.91,0.94,0.9,060590626105001
+8393,1,"Fresno city, CA","Fresno County, CA",36.74219,-119.78568,Health care 100%,0.0,0.99,0.99,0.76,060190005021018
+8357,1,"Roseville city, CA","Placer County, CA",38.74626,-121.25009,Health care 92%; Construction 4%; Real estate 1%,0.0,0.98,0.98,0.89,060610207171031
+8315,1,"Los Angeles city, CA","Los Angeles County, CA",34.04993,-118.2628,Professional services 57%; Finance 17%; Admin/support 13%,0.0,0.68,0.88,0.86,060372077111004
+8280,1,"Los Angeles city, CA","Los Angeles County, CA",34.06539,-118.29081,Health care 93%; Finance 2%; Admin/support 1%,0.91,0.2,0.78,0.91,060372111242003
+8010,1,"Oakland city, CA","Alameda County, CA",37.80027,-122.26414,Public administration 94%; Construction 3%; Information 3%,1.0,0.78,0.81,0.94,060014034021005
+7994,1,"Sunnyvale city, CA","Santa Clara County, CA",37.37397,-122.0071,Professional services 96%; Wholesale 1%; Manufacturing 1%,0.0,0.92,0.72,0.97,060855087081063
+7992,1,"Redwood City city, CA","San Mateo County, CA",37.53053,-122.26368,Wholesale 64%; Professional services 33%; Admin/support 2%,0.0,0.96,0.98,0.99,060816103042003
+7649,1,"Fremont city, CA","Alameda County, CA",37.47206,-121.94286,Manufacturing 47%; Wholesale 15%; Construction 12%,0.0,0.81,0.89,0.87,060014415032044
+7640,1,"San Diego city, CA","San Diego County, CA",32.77688,-117.07643,Education 55%; Other services 31%; Health care 11%,0.55,0.97,0.98,0.49,060730028011010
+7517,1,"Colton city, CA","San Bernardino County, CA",34.07442,-117.35099,Health care 98%; Retail 2%; Admin/support 0%,0.94,0.44,0.76,0.89,060710036121018
+7380,3,"Los Angeles city, CA","Los Angeles County, CA",34.04775,-118.25713,Professional services 32%; Admin/support 16%; Food/lodging 11%,0.0,0.52,0.81,0.72,060372077111007 060372077122006 060372077122010
+7342,1,"San Diego city, CA","San Diego County, CA",32.88882,-117.2464,Health care 44%; Professional services 42%; Food/lodging 10%,0.0,0.88,0.95,0.85,060730083121001
+7329,1,"Loma Linda city, CA","San Bernardino County, CA",34.04989,-117.24042,Health care 98%; Retail 1%; Other services 0%,0.0,0.98,0.99,0.81,060710073064030
+7329,2,"San Jose city, CA","Santa Clara County, CA",37.33083,-121.89572,Information 82%; Professional services 7%; Finance 4%,0.0,0.91,0.35,0.97,060855008003006 060855008003014
+7283,1,"Santa Clara city, CA","Santa Clara County, CA",37.37884,-121.97973,Manufacturing 87%; Admin/support 5%; Professional services 4%,0.0,0.88,0.98,0.97,060855052022019
+7254,1,"Costa Mesa city, CA","Orange County, CA",33.69116,-117.88891,Retail 64%; Food/lodging 19%; Management of companies 11%,0.0,0.78,0.86,0.46,060590639102000
+7252,1,"Los Angeles city, CA","Los Angeles County, CA",33.74326,-118.25538,Transport/warehousing 97%; Manufacturing 2%; Admin/support 1%,0.0,0.97,1.0,0.8,060379800311018
+7141,1,"Duarte city, CA","Los Angeles County, CA",34.13028,-117.97368,Health care 87%; Professional services 11%; Admin/support 1%,0.0,0.91,0.99,0.9,060374301021002
+7121,1,"Thousand Oaks city, CA","Ventura County, CA",34.18646,-118.92024,Management of companies 76%; Wholesale 17%; Real estate 3%,0.0,0.99,0.99,0.96,061110061022038
+7054,1,"Emeryville city, CA","Alameda County, CA",37.83847,-122.30168,Health care 39%; Professional services 31%; Admin/support 10%,0.03,0.81,0.85,0.73,060014251011001
+7015,1,"Burbank city, CA","Los Angeles County, CA",34.18426,-118.3091,Information 73%; Professional services 22%; Arts/recreation 2%,0.0,0.88,0.77,0.31,060373107043011
+6971,1,"Torrance city, CA","Los Angeles County, CA",33.84453,-118.32258,Admin/support 51%; Health care 17%; Wholesale 8%,0.01,0.64,0.82,0.34,060376509011004
+6946,1,"San Francisco city, CA","San Francisco County, CA",37.79061,-122.40147,Information 25%; Professional services 21%; Admin/support 19%,0.0,0.75,0.66,0.92,060750117004001
+6945,1,"Los Angeles city, CA","Los Angeles County, CA",34.05887,-118.20779,Health care 99%; Professional services 1%; Other services 0%,0.97,0.39,0.52,0.93,060372033001007
+6935,1,"Sacramento city, CA","Sacramento County, CA",38.56611,-121.42487,Education 61%; Admin/support 27%; Food/lodging 7%,0.61,0.88,0.97,0.51,060670052012001
+6910,1,"Ontario city, CA","San Bernardino County, CA",34.04475,-117.58346,Transport/warehousing 81%; Manufacturing 6%; Admin/support 3%,0.0,0.91,0.97,0.54,060710127001070
+6882,1,"Burbank city, CA","Los Angeles County, CA",34.18898,-118.32781,Information 53%; Professional services 31%; Retail 13%,0.0,0.97,0.97,0.53,060373105011025
+6881,1,"Foster City city, CA","San Mateo County, CA",37.5672,-122.28097,Professional services 97%; Admin/support 1%; Food/lodging 1%,0.0,0.98,0.98,0.97,060816080253011
+6853,1,"Los Angeles city, CA","Los Angeles County, CA",34.09758,-118.29012,Health care 93%; Food/lodging 4%; Other services 2%,0.0,0.99,0.99,0.88,060371913022003
+6790,1,"Sacramento city, CA","Sacramento County, CA",38.57401,-121.4999,Public administration 65%; Health care 34%; Manufacturing 1%,0.65,0.02,0.04,0.65,060670011032013
+6788,1,"Fresno city, CA","Fresno County, CA",36.73521,-119.78702,Public administration 90%; Information 4%; Construction 3%,0.98,0.94,0.94,0.8,060190001001027
+6764,1,"Palo Alto city, CA","Santa Clara County, CA",37.4442,-122.16435,Information 97%; Finance 2%; Admin/support 1%,0.0,0.95,0.97,0.66,060855113021022
+6720,1,"Long Beach city, CA","Los Angeles County, CA",33.75927,-118.23496,Transport/warehousing 100%; Manufacturing 0%,0.0,1.0,1.0,0.8,060379800331060
+6693,1,"Los Angeles city, CA","Los Angeles County, CA",34.0595,-118.25051,Arts/recreation 98%; Information 1%; Other services 1%,0.97,0.62,0.74,0.83,060372074001002
+6688,1,"Rialto city, CA","San Bernardino County, CA",34.12861,-117.42522,Transport/warehousing 95%; Wholesale 4%; Admin/support 0%,0.0,1.0,1.0,0.5,060710023061008
+6658,1,"El Segundo city, CA","Los Angeles County, CA",33.91117,-118.39056,Manufacturing 58%; Retail 14%; Food/lodging 11%,0.0,0.86,0.96,0.79,060379800131026
+6636,1,"Pleasanton city, CA","Alameda County, CA",37.69692,-121.92353,Information 86%; Professional services 12%; Manufacturing 0%,0.0,0.97,0.99,0.99,060014506091005
+6636,1,"Compton city, CA","Los Angeles County, CA",33.87323,-118.24276,Admin/support 93%; Manufacturing 2%; Transport/warehousing 2%,0.0,0.92,0.97,0.33,060375432034033
+6622,1,"Folsom city, CA","Sacramento County, CA",38.64242,-121.16044,Professional services 78%; Admin/support 18%; Food/lodging 3%,0.0,0.95,0.98,0.94,060670085042014
+6551,1,"Long Beach city, CA","Los Angeles County, CA",33.76805,-118.19558,Public administration 60%; Transport/warehousing 12%; Arts/recreation 11%,0.99,0.58,0.82,0.82,060375760012001
+6487,1,"Sacramento city, CA","Sacramento County, CA",38.4701,-121.42341,Health care 100%; Retail 0%; Food/lodging 0%,0.0,0.99,1.0,0.91,060670096411005
+6473,1,"Burlingame city, CA","San Mateo County, CA",37.5976,-122.36593,Admin/support 79%; Food/lodging 9%; Professional services 2%,0.0,0.87,0.89,0.79,060816051002002
+6464,1,"Carlsbad city, CA","San Diego County, CA",33.12532,-117.27843,Manufacturing 41%; Wholesale 19%; Professional services 9%,0.0,0.47,0.84,0.76,060730221012009
+6458,1,"San Diego city, CA","San Diego County, CA",32.99048,-117.08257,Education 36%; Health care 21%; Professional services 12%,0.36,0.86,0.93,0.73,060730170561002
+6412,1,"Fontana city, CA","San Bernardino County, CA",34.07202,-117.43306,Health care 99%; Food/lodging 1%; Retail 0%,0.0,0.99,0.99,0.89,060710033024001
+6404,1,"Riverside city, CA","Riverside County, CA",33.97032,-117.32485,Education 99%; Food/lodging 1%; Admin/support 0%,0.98,0.63,0.71,0.63,060650465011001
+6362,1,"Lake Arrowhead CCD (San Bernardino, CA)","San Bernardino County, CA",34.1581,-117.22195,Arts/recreation 100%,1.0,0.23,0.38,0.81,060710110021013
+6331,1,"San Bernardino city, CA","San Bernardino County, CA",34.07729,-117.27106,Transport/warehousing 99%; Retail 1%; Wholesale 0%,0.0,1.0,1.0,0.49,060710072022025
+6275,1,"San Francisco city, CA","San Francisco County, CA",37.78478,-122.39685,Admin/support 55%; Professional services 28%; Information 11%,0.03,0.93,0.97,0.84,060750615033000
+6240,1,"Palmdale city, CA","Los Angeles County, CA",34.64541,-118.07047,Manufacturing 90%; Professional services 9%; Food/lodging 1%,0.0,0.99,1.0,0.96,060379800041004
+6147,1,"Los Angeles city, CA","Los Angeles County, CA",34.09966,-118.29327,Health care 96%; Retail 2%; Food/lodging 1%,0.0,0.96,0.98,0.88,060371912011001
+6006,1,"Rialto city, CA","San Bernardino County, CA",34.04177,-117.37328,Transport/warehousing 97%; Wholesale 1%; Admin/support 1%,0.0,0.95,0.99,0.41,060710040032015
+5977,1,"Irvine city, CA","Orange County, CA",33.69987,-117.85189,Manufacturing 98%; Food/lodging 1%; Admin/support 0%,0.0,1.0,1.0,0.97,060590755166035
+5927,2,"Los Angeles city, CA","Los Angeles County, CA",34.0607,-118.30114,Admin/support 48%; Health care 13%; Professional services 10%,0.0,0.44,0.8,0.47,060372123041001 060372124101001
+5917,2,"Sacramento city, CA","Sacramento County, CA",38.59923,-121.42958,Health care 74%; Admin/support 13%; Professional services 3%,0.0,0.89,0.94,0.21,060670054022009 060670054022010
+5873,1,"Long Beach city, CA","Los Angeles County, CA",33.80679,-118.14376,Finance 40%; Management of companies 38%; Professional services 6%,0.0,0.89,0.97,0.91,060379800181024
+5852,2,"San Bernardino city, CA","San Bernardino County, CA",34.11233,-117.29449,Education 93%; Transport/warehousing 4%; Food/lodging 2%,0.99,0.39,0.66,0.67,060710056012011 060710057011001
+5849,1,"Mountain View city, CA","Santa Clara County, CA",37.42336,-122.07237,Information 54%; Wholesale 39%; Transport/warehousing 5%,0.05,0.97,0.98,0.98,060855046011007
+5840,1,"San Diego city, CA","San Diego County, CA",32.77702,-117.11661,Health care 69%; Education 14%; Professional services 10%,0.14,0.79,0.93,0.4,060730093072010
+5839,1,"San Diego city, CA","San Diego County, CA",33.01387,-117.09405,Manufacturing 35%; Professional services 21%; Transport/warehousing 14%,0.0,0.74,0.9,0.81,060730170711003
+5827,1,"Irvine city, CA","Orange County, CA",33.66179,-117.75303,Professional services 27%; Manufacturing 21%; Admin/support 11%,0.0,0.59,0.77,0.86,060590525182006
+5799,2,"Santa Clara city, CA","Santa Clara County, CA",37.33661,-121.99651,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.99,0.99,0.89,060855081021001 060855081021005
+5791,1,"San Diego city, CA","San Diego County, CA",32.77023,-117.13511,Health care 42%; Admin/support 32%; Professional services 12%,0.0,0.58,0.55,0.34,060730093074013
+5785,1,"Walnut Creek city, CA","Contra Costa County, CA",37.89198,-122.06068,Health care 98%; Food/lodging 1%; Other services 0%,0.0,0.98,0.99,0.9,060133390013011
+5756,1,"San Diego city, CA","San Diego County, CA",32.89769,-117.17921,Professional services 20%; Manufacturing 16%; Admin/support 15%,0.02,0.43,0.76,0.79,060730083502006
+5737,1,"Irvine city, CA","Orange County, CA",33.6675,-117.75291,Admin/support 23%; Professional services 18%; Wholesale 17%,0.05,0.72,0.89,0.76,060590524396075
+5681,1,"Rancho Cucamonga city, CA","San Bernardino County, CA",34.08094,-117.56923,Finance 93%; Utilities 4%; Manufacturing 2%,0.72,0.96,0.98,0.95,060710021121001
+5654,1,"Visalia city, CA","Tulare County, CA",36.32777,-119.2957,Health care 97%; Admin/support 3%; Professional services 0%,0.94,0.82,0.36,0.81,061070012001089
+5632,1,"Los Angeles city, CA","Los Angeles County, CA",34.0588,-118.41867,Retail 43%; Food/lodging 32%; Professional services 7%,0.0,0.69,0.77,0.5,060372679011005
+5604,1,"Arden-Arcade CDP, CA","Sacramento County, CA",38.60127,-121.394,Health care 99%; Admin/support 1%; Food/lodging 0%,0.0,0.98,0.99,0.9,060670056013000
+5546,1,"Oakland city, CA","Alameda County, CA",37.80397,-122.27143,Transport/warehousing 87%; Professional services 7%; Information 1%,0.88,0.21,0.73,0.94,060014030003001
+5523,1,"San Francisco city, CA","San Francisco County, CA",37.79227,-122.40349,Finance 58%; Professional services 22%; Wholesale 12%,0.0,0.76,0.93,0.96,060750117002008
+5509,1,"San Francisco city, CA","San Francisco County, CA",37.76981,-122.38854,Transport/warehousing 87%; Professional services 9%; Food/lodging 2%,0.0,0.95,0.91,0.98,060750607013008
+5506,1,"San Francisco city, CA","San Francisco County, CA",37.79459,-122.40189,Information 88%; Education 9%; Professional services 3%,0.0,0.88,0.98,0.99,060750611012019
+5433,1,"Los Angeles city, CA","Los Angeles County, CA",34.05757,-118.4463,Real estate 37%; Professional services 22%; Admin/support 14%,0.0,0.69,0.85,0.52,060372655211001
+5432,1,"Pasadena city, CA","Los Angeles County, CA",34.19449,-118.17425,Professional services 97%; Admin/support 2%; Health care 1%,0.0,0.96,0.98,0.92,060374604011026
+5429,1,"San Diego city, CA","San Diego County, CA",32.81698,-117.12055,Health care 32%; Admin/support 19%; Professional services 11%,0.0,0.44,0.68,0.66,060730085113001
+5405,1,"Rancho Mirage city, CA","Riverside County, CA",33.76161,-116.40402,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.84,0.98,0.79,060650449183004
+5399,1,"Oakland city, CA","Alameda County, CA",37.80798,-122.26375,Utilities 84%; Finance 8%; Professional services 6%,0.0,0.99,1.0,0.98,060014029001023
+5392,1,"San Leandro city, CA","Alameda County, CA",37.70982,-122.16709,Health care 95%; Transport/warehousing 1%; Food/lodging 1%,0.0,0.97,0.97,0.9,060014333002000
+5391,1,"La Riviera CDP, CA","Sacramento County, CA",38.56638,-121.34259,Public administration 98%; Information 1%; Arts/recreation 1%,0.98,0.31,0.93,0.89,060670091072018
+5363,1,"Long Beach city, CA","Los Angeles County, CA",33.80778,-118.18692,Health care 93%; Admin/support 4%; Food/lodging 3%,0.0,0.97,0.99,0.83,060375722024010
+5346,1,"Arcadia city, CA","Los Angeles County, CA",34.14088,-118.04417,Retail 38%; Arts/recreation 31%; Food/lodging 23%,0.0,0.66,0.83,0.32,060374307211007
+5339,1,"Los Angeles city, CA","Los Angeles County, CA",34.23821,-118.52955,Education 74%; Other services 25%; Food/lodging 1%,0.74,0.58,0.99,0.58,060371151031003
+5335,1,"San Francisco city, CA","San Francisco County, CA",37.78979,-122.38978,Information 85%; Food/lodging 6%; Professional services 5%,0.01,0.98,0.99,0.97,060750615071002
+5316,1,"San Francisco city, CA","San Francisco County, CA",37.78232,-122.44313,Health care 100%; Admin/support 0%,0.0,0.99,0.99,0.91,060750157021000
+5303,1,"Los Angeles city, CA","Los Angeles County, CA",34.15747,-118.48671,Health care 39%; Information 35%; Professional services 13%,0.0,0.73,0.29,0.34,060371397011004
+5288,1,"Long Beach city, CA","Los Angeles County, CA",33.81412,-118.16705,Manufacturing 57%; Transport/warehousing 15%; Food/lodging 6%,0.0,0.84,0.94,0.82,060379800181002
+5276,1,"Newport Beach city, CA","Orange County, CA",33.62473,-117.93364,Health care 98%; Food/lodging 1%; Other services 1%,0.0,0.98,0.99,0.89,060590636033012
+5273,1,"Los Angeles city, CA","Los Angeles County, CA",34.04291,-118.2687,Arts/recreation 71%; Food/lodging 26%; Information 3%,0.0,0.98,0.88,0.42,060372077111022
+5246,1,"Palmdale city, CA","Los Angeles County, CA",34.61317,-118.11353,Manufacturing 100%,0.0,1.0,1.0,0.98,060379800041011
+5243,1,"Clovis city, CA","Fresno County, CA",36.83573,-119.68663,Education 83%; Food/lodging 7%; Transport/warehousing 6%,0.94,0.77,0.87,0.56,060190057012000
+5242,1,"San Diego city, CA","San Diego County, CA",32.73128,-117.1979,Transport/warehousing 74%; Food/lodging 13%; Real estate 7%,0.09,0.93,0.98,0.7,060730062001000
+5193,1,"Redondo Beach city, CA","Los Angeles County, CA",33.89293,-118.37539,Manufacturing 99%; Food/lodging 1%; Finance 0%,0.0,1.0,1.0,0.97,060376205016001
+5186,1,"Riverside city, CA","Riverside County, CA",33.9201,-117.45634,Public administration 87%; Health care 9%; Food/lodging 2%,0.87,0.59,0.76,0.85,060650412012001
+5169,1,"Santa Clara city, CA","Santa Clara County, CA",37.41174,-121.97623,Professional services 94%; Management of companies 3%; Real estate 1%,0.0,0.89,0.98,0.96,060855050102017
+5162,1,"Visalia city, CA","Tulare County, CA",36.32835,-119.32134,Public administration 92%; Construction 6%; Professional services 1%,0.99,0.35,0.64,0.9,061070010062004
+5155,1,"Los Angeles city, CA","Los Angeles County, CA",34.1782,-118.59951,Finance 35%; Admin/support 25%; Professional services 19%,0.0,0.66,0.85,0.78,060371371034001
+5133,1,"San Diego city, CA","San Diego County, CA",32.89467,-117.19689,Professional services 59%; Management of companies 29%; Wholesale 5%,0.0,0.9,0.95,0.94,060730083462024
+5118,1,"Glendale city, CA","Los Angeles County, CA",34.14514,-118.2554,Retail 63%; Food/lodging 20%; Health care 6%,0.0,0.76,0.84,0.37,060373023012000
+5115,1,"Torrance city, CA","Los Angeles County, CA",33.81029,-118.34323,Health care 99%; Other services 1%; Food/lodging 0%,0.0,0.98,0.99,0.87,060376511012023
+5112,1,"El Segundo city, CA","Los Angeles County, CA",33.92869,-118.39391,Manufacturing 86%; Professional services 4%; Transport/warehousing 3%,0.0,0.91,0.96,0.95,060379800131005
+5104,1,"Los Angeles city, CA","Los Angeles County, CA",34.09693,-118.31686,Information 51%; Management of companies 49%,0.0,0.97,0.94,0.96,060371909021000
+5094,1,"Salinas city, CA","Monterey County, CA",36.68341,-121.62217,Public administration 70%; Health care 20%; Education 3%,0.98,0.22,0.62,0.88,060530005021004
+5081,2,"Irvine city, CA","Orange County, CA",33.68471,-117.85702,Finance 36%; Professional services 25%; Admin/support 8%,0.0,0.63,0.86,0.83,060590755166074 060590755166075
+5033,1,"San Jose city, CA","Santa Clara County, CA",37.24178,-121.80231,Health care 99%; Finance 0%; Admin/support 0%,0.0,0.99,0.99,0.9,060855120594005
+5026,1,"Orange city, CA","Orange County, CA",33.82571,-117.8528,Admin/support 86%; Manufacturing 4%; Construction 4%,0.0,0.86,0.97,0.45,060590762041006
+5019,1,"San Francisco city, CA","San Francisco County, CA",37.79405,-122.39709,Admin/support 32%; Professional services 27%; Finance 24%,0.0,0.76,0.93,0.9,060750117002000
+4999,1,"San Diego city, CA","San Diego County, CA",32.87421,-117.23177,Health care 97%; Professional services 2%; Admin/support 1%,0.95,0.22,0.79,0.95,060730083051018
+4986,1,"Riverside city, CA","Riverside County, CA",33.90304,-117.46857,Health care 97%; Arts/recreation 3%; Retail 0%,0.0,0.99,0.99,0.88,060650414081001
+4984,1,"Mountain View city, CA","Santa Clara County, CA",37.42565,-122.09602,Information 80%; Professional services 17%; Real estate 1%,0.0,0.98,0.99,0.95,060855046011066
+4972,1,"Costa Mesa city, CA","Orange County, CA",33.69019,-117.91586,Management of companies 48%; Finance 31%; Admin/support 12%,0.0,0.98,0.99,0.89,060590639101018
+4949,1,"San Diego city, CA","San Diego County, CA",32.9405,-117.24058,Admin/support 77%; Professional services 16%; Food/lodging 4%,0.0,0.89,0.96,0.73,060730083692007
+4947,1,"Los Angeles city, CA","Los Angeles County, CA",33.85631,-118.29287,Admin/support 30%; Wholesale 19%; Health care 13%,0.0,0.76,0.86,0.71,060372920011009
+4898,1,"Los Angeles city, CA","Los Angeles County, CA",34.05336,-118.25351,Finance 58%; Professional services 38%; Wholesale 1%,0.0,0.85,0.98,0.95,060372075022006
+4874,1,"Walnut Creek city, CA","Contra Costa County, CA",37.91311,-122.04118,Health care 98%; Admin/support 1%; Professional services 1%,0.0,0.97,0.98,0.92,060133383023009
+4870,1,"San Jose city, CA","Santa Clara County, CA",37.33331,-121.88922,Admin/support 81%; Professional services 11%; Finance 5%,0.0,0.94,0.95,0.82,060855008003011
+4851,1,"Santa Fe Springs city, CA","Los Angeles County, CA",33.94073,-118.0807,Admin/support 91%; Professional services 3%; Health care 2%,0.01,0.92,0.95,0.12,060375042001021
+4851,1,"Long Beach city, CA","Los Angeles County, CA",33.78355,-118.13262,Health care 97%; Admin/support 2%; Other services 1%,0.0,0.87,0.9,0.1,060375748003010
+4833,1,"Long Beach city, CA","Los Angeles County, CA",33.78457,-118.12131,Education 91%; Other services 9%; Food/lodging 0%,0.9,0.08,0.97,0.64,060375781001003
+4830,1,"Bellflower city, CA","Los Angeles County, CA",33.90088,-118.13228,Health care 100%,0.0,0.99,0.99,0.9,060375540014002
+4823,1,"Baldwin Park city, CA","Los Angeles County, CA",34.06436,-117.98731,Health care 100%; Food/lodging 0%; Retail 0%,0.0,0.99,0.99,0.9,060374047032006
+4813,1,"San Jose city, CA","Santa Clara County, CA",37.33718,-121.87913,Education 79%; Other services 14%; Food/lodging 7%,0.77,0.73,0.99,0.64,060855009011005
+4805,1,"Santa Clara city, CA","Santa Clara County, CA",37.38522,-121.97678,Professional services 78%; Information 14%; Management of companies 3%,0.0,0.84,0.87,0.97,060855052022005
+4802,1,"Santa Clara city, CA","Santa Clara County, CA",37.38239,-121.98237,Information 78%; Real estate 11%; Professional services 5%,0.0,0.91,0.96,0.98,060855052022014
+4800,1,"Martinez city, CA","Contra Costa County, CA",38.00416,-122.13524,Health care 98%; Education 2%; Food/lodging 0%,0.98,0.75,0.77,0.9,060133180002015
+4779,1,"San Francisco city, CA","San Francisco County, CA",37.72419,-122.47964,Education 85%; Other services 7%; Food/lodging 3%,0.85,0.33,0.91,0.63,060750332011006
+4758,1,"Anaheim city, CA","Orange County, CA",33.8509,-117.85141,Health care 66%; Admin/support 13%; Arts/recreation 4%,0.0,0.69,0.85,0.81,060590117141012
+4753,1,"Riverside city, CA","Riverside County, CA",33.99935,-117.3371,Health care 89%; Manufacturing 6%; Professional services 4%,0.0,0.9,0.98,0.15,060650422091025
+4748,1,"Sacramento city, CA","Sacramento County, CA",38.57202,-121.46926,Health care 98%; Admin/support 1%; Professional services 1%,0.0,0.99,0.99,0.89,060670014002023
+4745,1,"Bakersfield CCD (Kern, CA)","Kern County, CA",35.43433,-119.06886,Agriculture 60%; Construction 24%; Admin/support 4%,0.0,0.76,0.21,0.5,060290001061014
+4723,1,"San Diego city, CA","San Diego County, CA",32.84245,-117.17074,Health care 43%; Finance 23%; Information 8%,0.0,0.9,0.95,0.85,060730085112006
+4717,1,"Buena Park city, CA","Orange County, CA",33.842,-117.99665,Arts/recreation 98%; Food/lodging 2%; Retail 0%,0.0,1.0,1.0,0.15,060591104023001
+4713,1,"Tracy city, CA","San Joaquin County, CA",37.71816,-121.46701,Transport/warehousing 99%; Construction 0%; Other services 0%,0.0,0.99,1.0,0.55,060770052132026
+4712,1,"Berkeley city, CA","Alameda County, CA",37.87274,-122.27432,Professional services 98%; Health care 1%; Food/lodging 0%,0.92,0.44,0.61,0.73,060014223003000
+4701,1,"San Diego city, CA","San Diego County, CA",32.87475,-117.20132,Professional services 94%; Real estate 3%; Food/lodging 1%,0.0,0.92,0.93,0.96,060730083763000
+4676,1,"Anaheim city, CA","Orange County, CA",33.84859,-117.87839,Admin/support 98%; Food/lodging 1%; Retail 1%,0.0,0.98,0.04,0.19,060590864061001
+4668,1,"Whittier city, CA","Los Angeles County, CA",33.96802,-118.04764,Health care 97%; Food/lodging 1%; Admin/support 1%,0.0,0.96,0.99,0.78,060375021002004
+4655,1,"Los Angeles city, CA","Los Angeles County, CA",33.94645,-118.38299,Transport/warehousing 44%; Food/lodging 20%; Admin/support 15%,0.02,0.7,0.73,0.6,060372772002008
+4645,1,"San Diego city, CA","San Diego County, CA",32.75617,-117.16201,Health care 98%; Professional services 1%; Retail 0%,0.0,0.95,0.99,0.85,060730004004000
+4623,1,"San Jose city, CA","Santa Clara County, CA",37.32528,-121.94412,Retail 66%; Food/lodging 28%; Finance 2%,0.0,0.75,0.78,0.4,060855058002014
+4616,1,"Palo Alto city, CA","Santa Clara County, CA",37.41296,-122.14109,Manufacturing 40%; Professional services 29%; Finance 20%,0.0,0.95,0.96,0.97,060855117051010
+4609,1,"Los Angeles city, CA","Los Angeles County, CA",34.06148,-118.35238,Education 72%; Professional services 9%; Admin/support 8%,0.04,0.86,0.22,0.4,060372163021000
+4585,1,"Los Angeles city, CA","Los Angeles County, CA",34.17562,-118.59309,Finance 65%; Health care 9%; Professional services 9%,0.02,0.8,0.89,0.85,060371371041004
+4554,1,"Temecula city, CA","Riverside County, CA",33.46947,-117.11801,Food/lodging 98%; Arts/recreation 1%; Health care 0%,1.0,0.38,0.38,0.85,060650432073015
+4531,1,"Santa Monica city, CA","Los Angeles County, CA",34.02878,-118.47161,Professional services 59%; Information 31%; Finance 4%,0.0,0.85,0.86,0.97,060377018011028
+4530,1,"Culver City city, CA","Los Angeles County, CA",34.02192,-118.38234,Manufacturing 87%; Food/lodging 4%; Education 2%,0.0,0.96,0.99,0.8,060377024001000
+4524,1,"Pasadena city, CA","Los Angeles County, CA",34.13489,-118.15295,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.96,0.93,0.86,060374639001001
+4504,1,"Tustin city, CA","Orange County, CA",33.71242,-117.83755,Admin/support 84%; Real estate 5%; Finance 4%,0.0,0.82,0.96,0.28,060590755171017
+4486,1,"Irvine city, CA","Orange County, CA",33.7098,-117.80233,Manufacturing 67%; Management of companies 31%; Retail 2%,0.0,0.97,0.04,0.96,060590525276004
+4481,1,"Irvine city, CA","Orange County, CA",33.71461,-117.78418,Finance 30%; Professional services 25%; Health care 14%,0.0,0.54,0.83,0.88,060590525352002
+4470,1,"Moreno Valley city, CA","Riverside County, CA",33.91189,-117.19599,Health care 100%; Real estate 0%; Arts/recreation 0%,0.94,0.31,0.67,0.89,060650487001003
+4453,2,"Oakland city, CA","Alameda County, CA",37.80395,-122.27398,Professional services 40%; Finance 19%; Transport/warehousing 14%,0.0,0.73,0.94,0.89,060014031001006 060014031001008
+4429,1,"Corona city, CA","Riverside County, CA",33.86989,-117.54215,Health care 68%; Construction 7%; Management of companies 7%,0.0,0.91,0.98,0.26,060650416021030
+4428,1,"Commerce city, CA","Los Angeles County, CA",34.00168,-118.14766,Retail 64%; Management of companies 13%; Transport/warehousing 10%,0.0,0.91,0.94,0.35,060375323033046
+4428,1,"San Diego city, CA","San Diego County, CA",33.01939,-117.08765,Professional services 35%; Manufacturing 26%; Construction 11%,0.0,0.83,0.85,0.88,060730170711002
+4425,1,"Orange city, CA","Orange County, CA",33.79718,-117.8689,Health care 42%; Admin/support 20%; Construction 19%,0.0,0.29,0.9,0.62,060590761051000
+4413,1,"Fremont city, CA","Alameda County, CA",37.46407,-121.92264,Manufacturing 92%; Wholesale 7%; Health care 0%,0.0,0.94,0.98,0.95,060014415032077
+4406,1,"San Francisco city, CA","San Francisco County, CA",37.77557,-122.4202,Public administration 88%; Education 9%; Other services 2%,0.88,0.17,1.0,0.9,060750162002007
+4402,1,"Torrance city, CA","Los Angeles County, CA",33.83851,-118.35601,Health care 94%; Food/lodging 3%; Transport/warehousing 1%,0.0,0.95,0.96,0.78,060376506061006
+4391,1,"Newark city, CA","Alameda County, CA",37.5426,-122.06104,Professional services 69%; Manufacturing 12%; Retail 9%,0.0,0.86,0.99,0.97,060014443012000
+4390,1,"San Francisco city, CA","San Francisco County, CA",37.79211,-122.39614,Utilities 95%; Professional services 5%; Finance 0%,0.0,1.0,1.0,0.98,060750615071009
+4378,1,"La Mesa city, CA","San Diego County, CA",32.78057,-117.00671,Health care 87%; Food/lodging 10%; Retail 3%,0.0,0.99,0.99,0.82,060730150022003
+4368,1,"San Francisco city, CA","San Francisco County, CA",37.78622,-122.40408,Food/lodging 39%; Professional services 24%; Information 9%,0.0,0.71,0.9,0.74,060750615012005
+4340,1,"San Diego city, CA","San Diego County, CA",32.82305,-117.13631,Utilities 65%; Manufacturing 18%; Health care 9%,0.06,0.89,0.98,0.95,060730085113006
+4338,1,"Irvine city, CA","Orange County, CA",33.65023,-117.74308,Food/lodging 50%; Retail 35%; Information 6%,0.0,0.65,0.84,0.34,060590525183007
+4333,1,"Modesto city, CA","Stanislaus County, CA",37.66975,-120.97341,Health care 93%; Education 6%; Management of companies 1%,0.06,0.92,0.95,0.81,060990009103001
+4328,1,"Palo Alto city, CA","Santa Clara County, CA",37.39978,-122.14278,Information 99%; Food/lodging 1%; Real estate 0%,0.0,0.99,0.92,0.99,060855117051038
+4317,1,"Newark city, CA","Alameda County, CA",37.52531,-122.02589,Transport/warehousing 75%; Manufacturing 6%; Construction 4%,0.0,0.85,0.97,0.67,060014446011019
+4299,1,"San Jose CCD (Santa Clara, CA)","Santa Clara County, CA",37.41433,-122.04695,Manufacturing 97%; Professional services 2%; Admin/support 1%,0.0,1.0,1.0,0.98,060855047001001
+4297,1,"San Diego city, CA","San Diego County, CA",32.9084,-117.23788,Professional services 59%; Education 16%; Manufacturing 12%,0.0,0.7,0.84,0.88,060730083391005
+4281,1,"San Diego city, CA","San Diego County, CA",32.77559,-117.15656,Professional services 48%; Public administration 18%; Admin/support 7%,0.18,0.77,0.86,0.83,060730087022001
+4280,1,"San Diego city, CA","San Diego County, CA",32.70751,-117.16335,Food/lodging 62%; Admin/support 24%; Real estate 11%,0.0,0.85,0.96,0.53,060730054031007
+4255,1,"Pomona city, CA","Los Angeles County, CA",34.07709,-117.75064,Health care 100%; Professional services 0%; Real estate 0%,0.0,0.99,0.01,0.84,060374021022019
+4219,1,"Los Angeles city, CA","Los Angeles County, CA",34.17111,-118.59256,Health care 81%; Manufacturing 13%; Professional services 6%,0.0,0.99,0.99,0.92,060371371041005
+4218,1,"Loma Linda city, CA","San Bernardino County, CA",34.0507,-117.24696,Health care 99%; Real estate 0%; Professional services 0%,0.93,0.82,0.85,0.93,060710073061000
+4204,1,"Roseville city, CA","Placer County, CA",38.72692,-121.28868,Health care 100%; Management of companies 0%,0.0,0.99,0.99,0.91,060610208052010
+4204,1,"San Diego city, CA","San Diego County, CA",32.78333,-117.11998,Admin/support 51%; Retail 17%; Health care 11%,0.0,0.85,0.89,0.61,060730093072001
+4204,1,"Redwood City city, CA","San Mateo County, CA",37.48693,-122.23062,Public administration 99%; Finance 1%,0.99,1.0,1.0,0.87,060816102022022
+4186,1,"Fullerton city, CA","Orange County, CA",33.88665,-117.88694,Education 89%; Other services 9%; Food/lodging 2%,0.88,0.2,0.99,0.67,060590115042010
+4182,1,"Sunnyvale city, CA","Santa Clara County, CA",37.4088,-122.0252,Information 95%; Professional services 2%; Real estate 2%,0.0,0.97,0.98,0.98,060855046021084
+4162,1,"Los Angeles city, CA","Los Angeles County, CA",33.94645,-118.38903,Food/lodging 26%; Transport/warehousing 21%; Admin/support 16%,0.0,0.7,0.89,0.68,060379800281050
+4144,1,"Ontario city, CA","San Bernardino County, CA",34.04988,-117.5959,Transport/warehousing 95%; Wholesale 2%; Professional services 2%,0.0,0.96,1.0,0.52,060710016002048
+4142,1,"Bakersfield city, CA","Kern County, CA",35.37274,-119.01468,Public administration 95%; Information 4%; Transport/warehousing 1%,0.99,0.83,0.8,0.9,060290016002081
+4141,1,"San Diego city, CA","San Diego County, CA",32.92427,-117.23538,Professional services 45%; Manufacturing 20%; Finance 12%,0.08,0.62,0.84,0.89,060730083732006
+4131,1,"San Jose city, CA","Santa Clara County, CA",37.37721,-121.92131,Finance 90%; Professional services 5%; Food/lodging 2%,0.0,0.97,0.99,0.95,060855050065073
+4130,1,"Los Angeles city, CA","Los Angeles County, CA",34.03337,-118.45788,Information 77%; Management of companies 15%; Food/lodging 3%,0.0,0.96,0.97,0.91,060372676003007
+4125,1,"Bakersfield CCD (Kern, CA)","Kern County, CA",35.43058,-119.05455,Public administration 78%; Wholesale 5%; Manufacturing 3%,0.78,0.53,0.81,0.88,060290001061005
+4125,1,"University of California-Santa Barbara CDP, CA","Santa Barbara County, CA",34.41783,-119.84671,Education 99%; Real estate 0%; Food/lodging 0%,0.99,0.73,0.78,0.72,060839803001005
+4116,1,"Redwood City city, CA","San Mateo County, CA",37.50338,-122.20487,Professional services 29%; Health care 24%; Information 18%,0.01,0.55,0.71,0.93,060816103021005
+4080,1,"Irvine city, CA","Orange County, CA",33.65955,-117.75603,Professional services 32%; Real estate 18%; Admin/support 14%,0.02,0.47,0.65,0.78,060590525182005
+4069,1,"Los Angeles city, CA","Los Angeles County, CA",34.02178,-118.39921,Food/lodging 98%; Information 1%; Professional services 1%,0.0,0.98,0.98,0.14,060372699051002
+4068,1,"Vallejo city, CA","Solano County, CA",38.1268,-122.2485,Health care 100%; Finance 0%,0.0,0.99,0.99,0.9,060952514002008
+4052,1,"Corcoran city, CA","Kings County, CA",36.0615,-119.5486,Public administration 57%; Health care 43%,0.98,0.6,0.58,0.94,060319801001002
+4049,1,"March ARB CDP, CA","Riverside County, CA",33.87521,-117.28223,Transport/warehousing 97%; Wholesale 1%; Manufacturing 1%,0.0,0.93,0.96,0.52,060650467004035
+4043,1,"Ontario city, CA","San Bernardino County, CA",34.06089,-117.56006,Admin/support 89%; Professional services 3%; Wholesale 2%,0.0,0.92,0.1,0.27,060710127001047
+4028,1,"Sacramento city, CA","Sacramento County, CA",38.56892,-121.48994,Public administration 99%; Finance 1%; Real estate 0%,0.99,1.0,1.0,0.95,060670020001001
+4025,1,"Pasadena city, CA","Los Angeles County, CA",34.1518,-118.07728,Education 27%; Food/lodging 18%; Finance 17%,0.01,0.5,0.68,0.65,060374630002011
+3995,1,"Pleasanton city, CA","Alameda County, CA",37.69989,-121.90052,Management of companies 61%; Health care 19%; Finance 12%,0.07,0.99,1.0,0.92,060014507432010
+3986,1,"San Francisco city, CA","San Francisco County, CA",37.78431,-122.39848,Manufacturing 28%; Professional services 27%; Finance 25%,0.11,0.95,0.92,0.95,060750615031006
+3959,1,"Newport Beach city, CA","Orange County, CA",33.6655,-117.86538,Manufacturing 82%; Admin/support 5%; Real estate 4%,0.0,0.89,0.95,0.76,060590626105064
+3956,1,"Los Angeles city, CA","Los Angeles County, CA",34.06207,-118.25339,Education 82%; Transport/warehousing 18%; Health care 0%,0.99,0.32,0.47,0.76,060372080011001
+3948,1,"Los Angeles city, CA","Los Angeles County, CA",34.05104,-118.26289,Finance 85%; Professional services 8%; Health care 2%,0.0,0.83,0.95,0.92,060372092011008
+3941,1,"San Jose city, CA","Santa Clara County, CA",37.37225,-121.92143,Professional services 38%; Admin/support 25%; Finance 7%,0.0,0.62,0.9,0.83,060855051004001
+3931,1,"Novato city, CA","Marin County, CA",38.07166,-122.52915,Manufacturing 60%; Professional services 17%; Construction 10%,0.0,0.7,0.94,0.91,060411043001010
+3915,1,"Sacramento CCD (Sacramento, CA)","Sacramento County, CA",38.69826,-121.57277,Transport/warehousing 98%; Real estate 1%; Finance 0%,0.0,0.99,1.0,0.5,060670071011022
+3912,1,"Irvine city, CA","Orange County, CA",33.67323,-117.85298,Professional services 49%; Information 18%; Finance 11%,0.0,0.75,0.91,0.93,060590626105006
+3894,1,"Poway city, CA","San Diego County, CA",32.93962,-117.02522,Finance 63%; Manufacturing 15%; Health care 8%,0.0,0.82,0.91,0.87,060730170492019
+3894,1,"Palo Alto city, CA","Santa Clara County, CA",37.40483,-122.14018,Health care 99%; Admin/support 1%; Construction 0%,0.98,0.27,0.8,0.98,060855117051019
+3891,1,"Escondido city, CA","San Diego County, CA",33.11589,-117.0928,Admin/support 69%; Health care 19%; Professional services 5%,0.01,0.25,0.92,0.49,060730205001000
+3891,1,"San Francisco city, CA","San Francisco County, CA",37.78035,-122.39238,Professional services 62%; Admin/support 16%; Information 12%,0.0,0.86,0.84,0.87,060750615022010
+3888,1,"Tracy CCD (San Joaquin, CA)","San Joaquin County, CA",37.71762,-121.52119,Transport/warehousing 84%; Manufacturing 15%; Retail 0%,0.0,0.99,1.0,0.71,060770052132043
+3864,1,"Placentia city, CA","Orange County, CA",33.86916,-117.84091,Education 100%; Other services 0%; Admin/support 0%,0.99,0.36,0.73,0.64,060590218211008
+3860,1,"Seal Beach city, CA","Orange County, CA",33.75697,-118.0834,Manufacturing 100%; Food/lodging 0%,0.0,1.0,1.0,1.0,060590995021015
+3859,1,"San Diego city, CA","San Diego County, CA",32.83039,-117.12092,Health care 70%; Finance 6%; Other services 6%,0.0,0.65,0.91,0.78,060730085111015
+3852,1,"Norwalk city, CA","Los Angeles County, CA",33.88913,-118.09426,Admin/support 100%; Health care 0%; Finance 0%,0.0,0.99,0.98,0.14,060375529005001
+3846,1,"Milpitas city, CA","Santa Clara County, CA",37.41796,-121.91826,Professional services 100%,0.0,0.97,0.98,0.98,060855050061007
+3829,1,"El Segundo city, CA","Los Angeles County, CA",33.92882,-118.38989,Manufacturing 99%; Food/lodging 0%; Finance 0%,0.0,0.98,0.99,0.99,060379800131004
+3829,1,"Santa Cruz city, CA","Santa Cruz County, CA",36.99167,-122.05702,Education 97%; Food/lodging 2%; Health care 1%,0.95,0.08,0.8,0.68,060871004002014
+3820,1,"San Diego city, CA","San Diego County, CA",32.68301,-117.12298,Manufacturing 100%; Admin/support 0%,0.0,1.0,1.0,0.97,060730038001018
+3817,1,"Riverside city, CA","Riverside County, CA",33.98457,-117.34666,Admin/support 94%; Education 1%; Other services 1%,0.01,0.94,0.96,0.48,060650422092014
+3814,1,"Fountain Valley city, CA","Orange County, CA",33.71079,-117.95294,Management of companies 30%; Admin/support 27%; Professional services 12%,0.07,0.91,0.97,0.84,060590992511008
+3810,1,"San Jose city, CA","Santa Clara County, CA",37.33774,-121.886,Public administration 83%; Construction 16%; Admin/support 0%,0.99,0.74,1.0,0.81,060855009011012
+3803,1,"Los Angeles city, CA","Los Angeles County, CA",34.17074,-118.6045,Admin/support 58%; Professional services 14%; Finance 13%,0.0,0.49,0.81,0.67,060371371031004
+3793,1,"Los Angeles city, CA","Los Angeles County, CA",34.1851,-118.6036,Finance 42%; Food/lodging 16%; Admin/support 14%,0.0,0.85,0.89,0.63,060371351161003
+3792,1,"Sunnyvale city, CA","Santa Clara County, CA",37.39171,-122.04043,Information 99%; Food/lodging 0%; Health care 0%,0.0,0.98,0.99,0.99,060855091022000
+3774,1,"Pleasanton city, CA","Alameda County, CA",37.69745,-121.92628,Professional services 45%; Management of companies 40%; Construction 4%,0.0,0.92,0.93,0.79,060014506091002
+3766,1,"Pasadena city, CA","Los Angeles County, CA",34.13443,-118.12663,Education 100%,0.0,1.0,1.0,0.94,060374635002007
+3764,1,"San Diego city, CA","San Diego County, CA",32.8845,-117.22556,Health care 99%; Food/lodging 1%; Professional services 0%,0.0,0.98,0.99,0.85,060730083051000
+3761,1,"Irvine city, CA","Orange County, CA",33.68375,-117.84926,Professional services 58%; Finance 25%; Real estate 7%,0.0,0.8,0.89,0.95,060590755166087
+3759,1,"San Francisco city, CA","San Francisco County, CA",37.79301,-122.40527,Professional services 30%; Information 29%; Admin/support 14%,0.0,0.6,0.78,0.87,060750118001005
+3735,1,"Palm Springs city, CA","Riverside County, CA",33.83902,-116.54363,Health care 95%; Admin/support 2%; Food/lodging 2%,0.0,0.91,0.95,0.84,060650446021006
+3732,1,"Chico city, CA","Butte County, CA",39.74189,-121.85068,Health care 95%; Food/lodging 4%; Other services 0%,0.0,0.97,0.99,0.81,060070006031006
+3732,1,"El Segundo city, CA","Los Angeles County, CA",33.92139,-118.39376,Manufacturing 31%; Wholesale 28%; Health care 11%,0.02,0.78,0.88,0.83,060379800131021
+3689,1,"Redlands city, CA","San Bernardino County, CA",34.07438,-117.23347,Transport/warehousing 85%; Wholesale 9%; Health care 5%,0.0,0.99,0.96,0.53,060710078001017
+3677,1,"Bell city, CA","Los Angeles County, CA",33.98736,-118.16173,Admin/support 69%; Professional services 23%; Wholesale 4%,0.01,0.91,0.95,0.52,060375323042041
+3671,1,"Los Angeles city, CA","Los Angeles County, CA",34.05359,-118.43082,Other services 90%; Finance 3%; Professional services 2%,0.0,0.92,0.96,0.49,060372656012006
+3658,1,"Long Beach city, CA","Los Angeles County, CA",33.76729,-118.19852,Management of companies 77%; Professional services 12%; Public administration 3%,0.03,0.86,0.96,0.87,060375760012008
+3652,1,"Fullerton city, CA","Orange County, CA",33.86482,-117.92121,Retail 86%; Food/lodging 7%; Information 2%,0.01,0.96,0.96,0.2,060590116023004
+3652,1,"San Bernardino city, CA","San Bernardino County, CA",34.17818,-117.33056,Education 92%; Food/lodging 4%; Other services 2%,0.74,0.81,0.92,0.63,060710045121016
+3651,1,"Sacramento city, CA","Sacramento County, CA",38.55271,-121.43095,Utilities 100%; Retail 0%,0.72,0.99,1.0,0.96,060670017011002
+3638,1,"Lancaster city, CA","Los Angeles County, CA",34.68635,-118.15909,Health care 94%; Retail 4%; Admin/support 1%,0.79,0.39,0.66,0.76,060379007031000
+3633,1,"Loma Linda city, CA","San Bernardino County, CA",34.04944,-117.26359,Health care 100%,0.0,0.99,0.99,0.85,060710073033017
+3628,1,"San Diego city, CA","San Diego County, CA",32.8947,-117.23166,Professional services 74%; Wholesale 16%; Manufacturing 4%,0.0,0.77,0.85,0.93,060730083391018
+3626,1,"San Francisco city, CA","San Francisco County, CA",37.77156,-122.40354,Professional services 64%; Health care 16%; Information 15%,0.0,0.93,0.33,0.96,060750180003001
+3626,1,"San Jose city, CA","Santa Clara County, CA",37.39592,-121.92063,Professional services 61%; Admin/support 35%; Wholesale 3%,0.0,0.93,0.97,0.73,060855050065015
+3618,1,"Sunnyvale city, CA","Santa Clara County, CA",37.3867,-121.99128,Professional services 91%; Admin/support 7%; Wholesale 1%,0.0,0.94,0.96,0.96,060855087081002
+3617,1,"Brea city, CA","Orange County, CA",33.9275,-117.87661,Admin/support 60%; Finance 18%; Management of companies 9%,0.0,0.37,0.4,0.51,060590218322009
+3610,1,"Newport Beach city, CA","Orange County, CA",33.61989,-117.87482,Finance 63%; Professional services 23%; Construction 4%,0.0,0.64,0.83,0.95,060590630082002
+3602,1,"Stockton city, CA","San Joaquin County, CA",37.98125,-121.35188,Health care 79%; Professional services 7%; Finance 5%,0.01,0.81,0.98,0.18,060770031171002
+3599,1,"Santa Ana city, CA","Orange County, CA",33.75096,-117.8353,Admin/support 62%; Health care 11%; Professional services 7%,0.0,0.71,0.87,0.46,060590754033011
+3595,1,"Brea city, CA","Orange County, CA",33.9152,-117.88648,Food/lodging 19%; Retail 17%; Construction 11%,0.13,0.69,0.75,0.66,060590015041014
+3590,1,"Oakland city, CA","Alameda County, CA",37.79829,-122.23171,Health care 100%; Wholesale 0%; Food/lodging 0%,0.89,0.11,0.13,0.88,060014057003001
+3589,1,"Los Angeles city, CA","Los Angeles County, CA",34.0696,-118.24853,Food/lodging 49%; Arts/recreation 43%; Other services 7%,0.0,0.96,0.99,0.33,060371977001000
+3578,1,"Fairfield city, CA","Solano County, CA",38.24976,-122.04053,Public administration 89%; Information 6%; Admin/support 3%,1.0,0.59,0.76,0.92,060952525021030
+3560,1,"Folsom city, CA","Sacramento County, CA",38.6444,-121.12704,Admin/support 26%; Health care 14%; Food/lodging 12%,0.05,0.75,0.78,0.64,060670085072025
+3558,1,"Monterey Park city, CA","Los Angeles County, CA",34.03638,-118.15653,Public administration 100%,1.0,,,0.94,060375304002026
+3556,1,"Ontario city, CA","San Bernardino County, CA",34.06868,-117.57136,Admin/support 76%; Retail 8%; Finance 5%,0.0,0.91,0.21,0.34,060710021092011
+3548,1,"Los Angeles city, CA","Los Angeles County, CA",34.1856,-118.59508,Finance 35%; Professional services 19%; Admin/support 13%,0.0,0.64,0.84,0.77,060371349051001
+3546,1,"Alhambra city, CA","Los Angeles County, CA",34.08182,-118.15004,Health care 89%; Education 7%; Other services 3%,0.0,0.6,0.9,0.28,060374808021009
+3531,1,"Los Angeles city, CA","Los Angeles County, CA",34.05049,-118.25539,Information 36%; Professional services 25%; Admin/support 7%,0.39,0.67,0.93,0.85,060372077122001
+3520,1,"San Jose city, CA","Santa Clara County, CA",37.36741,-121.91625,Information 42%; Manufacturing 29%; Admin/support 14%,0.0,0.74,0.94,0.93,060855051004008
+3513,1,"Irvine city, CA","Orange County, CA",33.6784,-117.77125,Professional services 50%; Manufacturing 18%; Finance 13%,0.0,0.86,0.97,0.9,060590525321004
+3506,1,"Fresno city, CA","Fresno County, CA",36.83446,-119.76615,Health care 100%; Admin/support 0%; Retail 0%,0.0,0.92,0.98,0.71,060190054062000
+3500,1,"Salinas city, CA","Monterey County, CA",36.65889,-121.60891,Agriculture 99%; Public administration 0%; Information 0%,0.0,1.0,1.0,0.38,060539800001009
+3490,1,"Santa Clara city, CA","Santa Clara County, CA",37.37447,-121.95979,Professional services 100%; Real estate 0%; Manufacturing 0%,0.0,0.97,0.98,0.98,060855052022034
+3469,1,"San Jose city, CA","Santa Clara County, CA",37.36995,-121.91845,Professional services 33%; Admin/support 31%; Arts/recreation 17%,0.0,0.71,0.9,0.77,060855051004004
+3457,1,"Vacaville city, CA","Solano County, CA",38.39026,-121.94729,Health care 70%; Public administration 26%; Admin/support 2%,0.26,0.99,0.99,0.91,060952529044047
+3453,1,"North Auburn CDP, CA","Placer County, CA",38.94023,-121.09528,Public administration 86%; Health care 7%; Construction 2%,0.97,0.5,0.67,0.91,060610218024006
+3450,1,"Santa Ana city, CA","Orange County, CA",33.75407,-117.83285,Health care 39%; Admin/support 20%; Management of companies 17%,0.0,0.54,0.72,0.6,060590755041022
+3444,1,"Newhall CCD (Los Angeles, CA)","Los Angeles County, CA",34.44008,-118.64405,Manufacturing 37%; Management of companies 27%; Construction 12%,0.0,0.57,0.96,0.83,060379201061014
+3437,1,"Modesto city, CA","Stanislaus County, CA",37.66555,-120.99735,Health care 90%; Admin/support 5%; Food/lodging 3%,0.0,0.93,0.99,0.78,060990013001011
+3432,1,"San Diego city, CA","San Diego County, CA",32.9527,-117.16045,Information 98%; Food/lodging 1%; Real estate 0%,0.0,0.97,0.98,0.86,060730083663008
+3423,1,"San Ramon city, CA","Contra Costa County, CA",37.77079,-121.96689,Professional services 40%; Admin/support 19%; Finance 12%,0.0,0.63,0.92,0.89,060133451181011
+3418,1,"Los Angeles city, CA","Los Angeles County, CA",34.06231,-118.16769,Education 83%; Management of companies 9%; Other services 3%,0.83,0.21,0.97,0.62,060372017001016
+3411,1,"Rancho Santa Margarita city, CA","Orange County, CA",33.63038,-117.60083,Manufacturing 86%; Wholesale 5%; Education 3%,0.0,0.89,0.71,0.69,060590320531022
+3410,1,"San Ramon city, CA","Contra Costa County, CA",37.7675,-121.95592,Admin/support 50%; Real estate 11%; Health care 9%,0.0,0.65,0.87,0.84,060133451181014
+3409,1,"Ceres city, CA","Stanislaus County, CA",37.58563,-120.99041,Health care 40%; Public administration 39%; Wholesale 9%,0.74,0.95,0.97,0.84,060990025062000
+3407,1,"Los Angeles city, CA","Los Angeles County, CA",33.78913,-118.29543,Health care 100%; Retail 0%; Food/lodging 0%,0.0,0.99,0.99,0.9,060372944212005
+3401,1,"Pomona city, CA","Los Angeles County, CA",34.04939,-117.81562,Education 99%; Public administration 1%; Construction 0%,0.99,0.97,1.0,0.76,060374024032016
+3400,1,"San Ramon city, CA","Contra Costa County, CA",37.75495,-121.94846,Management of companies 52%; Mining 18%; Professional services 9%,0.01,0.92,0.94,0.93,060133451111000
+3396,1,"San Diego CCD (San Diego, CA)","San Diego County, CA",33.01265,-117.09987,Manufacturing 64%; Wholesale 11%; Professional services 7%,0.0,0.81,0.93,0.93,060730170711005
+3383,1,"Jurupa Valley city, CA","Riverside County, CA",34.01454,-117.53571,Transport/warehousing 92%; Utilities 8%,0.08,1.0,1.0,0.79,060650406183033
+3383,1,"San Jose city, CA","Santa Clara County, CA",37.38525,-121.90022,Education 59%; Admin/support 12%; Information 11%,0.6,0.84,0.96,0.71,060855043181006
+3376,1,"Clovis city, CA","Fresno County, CA",36.84081,-119.66051,Health care 95%; Food/lodging 5%; Other services 0%,0.0,0.91,0.93,0.76,060190059071002
+3360,1,"San Francisco city, CA","San Francisco County, CA",37.77249,-122.40661,Admin/support 81%; Retail 5%; Information 4%,0.0,0.89,0.9,0.93,060750180004012
+3354,1,"Mountain View city, CA","Santa Clara County, CA",37.36874,-122.07989,Health care 89%; Other services 5%; Professional services 5%,0.0,0.97,0.94,0.87,060855099011010
+3340,1,"Carson city, CA","Los Angeles County, CA",33.83552,-118.23288,Admin/support 70%; Transport/warehousing 22%; Manufacturing 4%,0.0,0.84,0.34,0.39,060375433062004
+3336,1,"Camarillo city, CA","Ventura County, CA",34.21978,-119.01777,Health care 48%; Manufacturing 15%; Agriculture 12%,0.0,0.57,0.94,0.4,061110053081031
+3334,1,"San Bernardino CCD (San Bernardino, CA)","San Bernardino County, CA",34.08576,-117.20461,Transport/warehousing 90%; Admin/support 9%; Manufacturing 0%,0.0,0.99,0.16,0.43,060710078001005
+3332,1,"Burlingame city, CA","San Mateo County, CA",37.59104,-122.34539,Admin/support 40%; Transport/warehousing 21%; Professional services 21%,0.0,0.68,0.91,0.88,060816054005006
+3324,1,"San Diego city, CA","San Diego County, CA",32.83592,-117.14839,Admin/support 36%; Construction 14%; Real estate 11%,0.0,0.38,0.86,0.65,060730085112003
+3324,1,"Petaluma city, CA","Sonoma County, CA",38.22164,-122.58509,Manufacturing 36%; Admin/support 27%; Health care 8%,0.01,0.7,0.96,0.66,060971506122009
+3309,1,"San Francisco city, CA","San Francisco County, CA",37.77867,-122.39029,Arts/recreation 57%; Food/lodging 24%; Other services 12%,0.0,0.9,0.98,0.43,060750607013001
+3295,1,"Walnut city, CA","Los Angeles County, CA",34.04885,-117.84739,Education 98%; Food/lodging 1%; Arts/recreation 0%,0.98,0.88,0.96,0.58,060374034091015
+3293,1,"Riverside city, CA","Riverside County, CA",33.92811,-117.32412,Health care 100%; Construction 0%,0.0,0.99,0.99,0.9,060650422172008
+3289,1,"Oakland city, CA","Alameda County, CA",37.81075,-122.26406,Other services 51%; Public administration 47%; Professional services 2%,0.47,0.99,0.99,0.63,060014029001005
+3289,1,"Orange city, CA","Orange County, CA",33.77616,-117.86527,Admin/support 43%; Professional services 34%; Health care 11%,0.0,0.79,0.9,0.59,060590760021009
+3285,1,"West Sacramento city, CA","Yolo County, CA",38.58364,-121.50948,Public administration 99%; Other services 0%; Professional services 0%,0.99,0.94,1.0,0.95,061130101051016
+3277,1,"Oakland city, CA","Alameda County, CA",37.80236,-122.27166,Public administration 64%; Admin/support 30%; Professional services 5%,0.64,0.93,0.9,0.83,060014030003003
+3275,1,"San Ramon city, CA","Contra Costa County, CA",37.77609,-121.97406,Transport/warehousing 17%; Professional services 15%; Finance 13%,0.11,0.63,0.92,0.65,060133451181008
+3271,1,"Brea city, CA","Orange County, CA",33.91125,-117.85225,Manufacturing 43%; Wholesale 16%; Professional services 15%,0.0,0.3,0.99,0.88,060590218144002
+3267,1,"Santa Barbara city, CA","Santa Barbara County, CA",34.42937,-119.72428,Health care 80%; Management of companies 20%; Admin/support 0%,0.0,0.99,0.99,0.87,060830003024005
+3264,1,"San Jose city, CA","Santa Clara County, CA",37.40657,-121.94665,Management of companies 43%; Professional services 27%; Manufacturing 18%,0.0,0.97,0.97,0.96,060855050121000
+3258,1,"San Jose city, CA","Santa Clara County, CA",37.29711,-121.92718,Retail 96%; Finance 2%; Food/lodging 1%,0.0,0.98,0.99,0.97,060855022021000
+3257,1,"Costa Mesa city, CA","Orange County, CA",33.67333,-117.88491,Management of companies 36%; Admin/support 24%; Professional services 9%,0.0,0.65,0.89,0.69,060590626105034
+3254,1,"Anaheim city, CA","Orange County, CA",33.85812,-117.8047,Construction 45%; Manufacturing 13%; Management of companies 5%,0.0,0.52,0.56,0.72,060590218131016
+3239,1,"Burbank city, CA","Los Angeles County, CA",34.1542,-118.32932,Health care 78%; Information 14%; Finance 4%,0.0,0.8,0.99,0.81,060373116012001
+3237,1,"Los Angeles city, CA","Los Angeles County, CA",34.24526,-118.60449,Admin/support 38%; Construction 36%; Wholesale 7%,0.0,0.26,0.9,0.46,060371132371021
+3235,1,"Mission Viejo city, CA","Orange County, CA",33.56178,-117.66335,Health care 97%; Other services 1%; Education 1%,0.01,0.89,0.97,0.8,060590320222003
+3203,1,"Fresno city, CA","Fresno County, CA",36.68451,-119.77094,Transport/warehousing 88%; Wholesale 10%; Retail 1%,0.0,0.96,0.99,0.39,060190015001025
+3200,1,"Fresno city, CA","Fresno County, CA",36.81401,-119.74186,Education 100%; Arts/recreation 0%,1.0,0.56,0.89,0.73,060190054081008
+3199,1,"San Diego city, CA","San Diego County, CA",32.87411,-117.21202,Finance 39%; Professional services 39%; Wholesale 11%,0.0,0.8,0.91,0.94,060730083391045
+3196,1,"Santa Clara city, CA","Santa Clara County, CA",37.38411,-121.96616,Professional services 82%; Information 6%; Management of companies 5%,0.0,0.82,0.9,0.98,060855050103012
+3191,1,"Los Angeles city, CA","Los Angeles County, CA",34.0487,-118.25616,Admin/support 93%; Finance 2%; Wholesale 1%,0.01,0.92,0.94,0.54,060372077122005
+3191,1,"Carlsbad city, CA","San Diego County, CA",33.13652,-117.2922,Public administration 42%; Manufacturing 15%; Professional services 11%,0.42,0.47,0.89,0.75,060730221012006
+3188,1,"Norco city, CA","Riverside County, CA",33.91746,-117.57238,Education 88%; Public administration 4%; Health care 3%,0.92,0.28,0.76,0.66,060650466011004
+3186,1,"Madera city, CA","Madera County, CA",36.95329,-120.07769,Agriculture 98%; Wholesale 1%; Professional services 0%,0.0,0.96,0.99,0.14,060390007024008
+3185,1,"San Francisco city, CA","San Francisco County, CA",37.78163,-122.50912,Health care 99%; Retail 1%; Construction 0%,0.97,0.47,0.64,0.98,060759802001004
+3176,1,"Mountain View city, CA","Santa Clara County, CA",37.42197,-122.08169,Information 92%; Arts/recreation 5%; Food/lodging 2%,0.0,0.99,0.99,0.95,060855046011070
+3173,1,"Modesto city, CA","Stanislaus County, CA",37.63768,-120.98189,Manufacturing 99%; Admin/support 0%; Wholesale 0%,0.0,1.0,1.0,0.93,060990021001015
+3171,1,"Costa Mesa city, CA","Orange County, CA",33.67412,-117.88075,Education 51%; Admin/support 27%; Professional services 7%,0.51,0.72,0.94,0.64,060590626105035
+3170,1,"Newport Beach city, CA","Orange County, CA",33.66164,-117.86679,Professional services 21%; Finance 20%; Health care 20%,0.0,0.27,0.74,0.7,060590626105078
+3167,1,"El Segundo city, CA","Los Angeles County, CA",33.92179,-118.38951,Information 26%; Professional services 17%; Arts/recreation 14%,0.01,0.41,0.81,0.79,060379800131022
+3157,1,"Madera Southeast CCD (Madera, CA)","Madera County, CA",36.88423,-119.80104,Health care 98%; Food/lodging 1%; Arts/recreation 1%,0.0,0.9,0.96,0.85,060390011003004
+3148,1,"Carmichael CDP, CA","Sacramento County, CA",38.66942,-121.31317,Health care 99%; Professional services 1%; Retail 0%,0.0,0.9,0.95,0.89,060670081341015
+3148,1,"San Diego city, CA","San Diego County, CA",32.87643,-117.20063,Finance 74%; Professional services 18%; Health care 3%,0.0,0.82,0.93,0.94,060730083391042
+3138,1,"Sacramento city, CA","Sacramento County, CA",38.59849,-121.43736,Admin/support 54%; Health care 18%; Finance 10%,0.02,0.71,0.89,0.57,060670054022007
+3123,1,"Los Angeles city, CA","Los Angeles County, CA",34.17831,-118.59142,Health care 86%; Finance 8%; Professional services 5%,0.0,0.88,0.97,0.16,060371371041002
+3119,1,"Los Angeles city, CA","Los Angeles County, CA",34.28017,-118.46178,Health care 96%; Other services 3%; Retail 0%,0.0,0.9,0.97,0.78,060371091002007
+3118,1,"San Diego city, CA","San Diego County, CA",32.73554,-117.15114,Arts/recreation 87%; Education 6%; Other services 5%,0.03,0.75,0.98,0.54,060730056022009
+3115,1,"Sacramento city, CA","Sacramento County, CA",38.62301,-121.51854,Public administration 39%; Construction 15%; Health care 11%,0.39,0.51,0.83,0.87,060670070101001
+3108,1,"Irvine city, CA","Orange County, CA",33.67651,-117.84141,Finance 40%; Wholesale 26%; Professional services 25%,0.0,0.73,0.89,0.91,060590755166097
+3092,1,"Walnut Creek city, CA","Contra Costa County, CA",37.90978,-122.06619,Finance 33%; Professional services 22%; Transport/warehousing 20%,0.0,0.62,0.93,0.87,060133390041006
+3092,1,"Roseville city, CA","Placer County, CA",38.78353,-121.31077,Health care 20%; Professional services 20%; Real estate 17%,0.0,0.93,0.94,0.73,060610210431001
+3083,1,"San Francisco city, CA","San Francisco County, CA",37.79114,-122.39131,Management of companies 60%; Information 12%; Professional services 11%,0.0,0.88,0.8,0.89,060750615071011
+3075,1,"Escondido city, CA","San Diego County, CA",33.11753,-117.11654,Education 22%; Professional services 19%; Construction 18%,0.17,0.24,0.86,0.77,060730203131022
+3074,1,"Los Angeles city, CA","Los Angeles County, CA",33.97762,-118.4096,Information 93%; Professional services 5%; Construction 1%,0.0,0.97,0.99,0.98,060372756043017
+3067,1,"Los Angeles city, CA","Los Angeles County, CA",34.15572,-118.46721,Admin/support 30%; Food/lodging 15%; Professional services 10%,0.0,0.43,0.76,0.63,060371413051011
+3055,1,"Los Angeles city, CA","Los Angeles County, CA",34.03329,-118.45174,Professional services 62%; Education 8%; Health care 8%,0.0,0.5,0.76,0.66,060372676002005
+3055,1,"Riverside city, CA","Riverside County, CA",33.90301,-117.47277,Public administration 88%; Food/lodging 6%; Admin/support 2%,0.88,0.43,0.87,0.83,060650414081003
+3050,1,"Long Beach city, CA","Los Angeles County, CA",33.82834,-118.21474,Public administration 46%; Health care 31%; Education 9%,0.56,0.76,0.93,0.73,060375440021004
+3048,1,"Burbank city, CA","Los Angeles County, CA",34.19394,-118.34651,Management of companies 39%; Information 27%; Professional services 13%,0.0,0.81,0.98,0.82,060373105012008
+3048,1,"San Diego city, CA","San Diego County, CA",32.79139,-117.0958,Health care 90%; Retail 4%; Food/lodging 2%,0.0,0.96,0.97,0.86,060730096043004
+3046,1,"Concord city, CA","Contra Costa County, CA",37.97323,-122.05938,Food/lodging 33%; Retail 30%; Health care 12%,0.0,0.73,0.87,0.48,060133270012037
+3045,1,"Martinez city, CA","Contra Costa County, CA",38.02037,-122.13164,Public administration 100%; Real estate 0%; Information 0%,1.0,0.0,0.58,0.92,060133170001033
+3043,1,"Los Angeles city, CA","Los Angeles County, CA",34.03891,-118.37483,Health care 99%; Retail 0%; Admin/support 0%,0.0,0.98,0.98,0.89,060372703002019
+3043,1,"Glendale city, CA","Los Angeles County, CA",34.15067,-118.22995,Health care 78%; Management of companies 11%; Food/lodging 6%,0.0,0.93,0.98,0.76,060373010003014
+3039,1,"San Diego city, CA","San Diego County, CA",32.77231,-117.13042,Admin/support 30%; Finance 27%; Professional services 20%,0.0,0.63,0.84,0.74,060730093072013
+3038,1,"Los Angeles city, CA","Los Angeles County, CA",34.0398,-118.26101,Education 41%; Public administration 20%; Professional services 7%,0.2,0.68,0.9,0.79,060372079021015
+3037,1,"San Diego city, CA","San Diego County, CA",32.87701,-117.21092,Other services 36%; Professional services 19%; Health care 18%,0.0,0.51,0.71,0.66,060730083391040
+3029,1,"Carlsbad city, CA","San Diego County, CA",33.13093,-117.31134,Arts/recreation 47%; Food/lodging 21%; Finance 8%,0.0,0.8,0.96,0.42,060730221012014
+3026,1,"Ontario city, CA","San Bernardino County, CA",34.06268,-117.59711,Transport/warehousing 97%; Food/lodging 3%; Retail 0%,0.0,0.94,0.97,0.46,060710016002007
+3018,1,"Fresno city, CA","Fresno County, CA",36.7369,-119.78705,Education 100%,1.0,0.8,0.8,0.64,060190006021046
+3015,1,"Anaheim city, CA","Orange County, CA",33.82396,-117.90002,Manufacturing 69%; Health care 11%; Education 5%,0.05,0.81,0.93,0.89,060590863032004
+3013,1,"Ontario city, CA","San Bernardino County, CA",34.03255,-117.60884,Health care 75%; Admin/support 16%; Professional services 3%,0.0,0.96,0.97,0.72,060710018032033
+3012,1,"West Sacramento city, CA","Yolo County, CA",38.56584,-121.58074,Wholesale 32%; Health care 23%; Transport/warehousing 19%,0.0,0.71,0.96,0.75,061130102034030
+3009,1,"Pleasanton city, CA","Alameda County, CA",37.69622,-121.91381,Retail 20%; Wholesale 16%; Construction 13%,0.0,0.67,0.76,0.78,060014506034007
+3007,1,"Downey city, CA","Los Angeles County, CA",33.92127,-118.13108,Retail 48%; Food/lodging 30%; Manufacturing 7%,0.0,0.76,0.86,0.27,060375511011006
+3004,1,"Pleasanton city, CA","Alameda County, CA",37.66009,-121.89728,Admin/support 34%; Professional services 18%; Manufacturing 13%,0.0,0.52,0.54,0.72,060014506071031
+2998,1,"Fremont city, CA","Alameda County, CA",37.54974,-121.97682,Health care 49%; Public administration 32%; Arts/recreation 10%,0.42,0.81,0.94,0.81,060014419272001
+2996,1,"Los Angeles city, CA","Los Angeles County, CA",33.85223,-118.28826,Manufacturing 27%; Professional services 20%; Transport/warehousing 18%,0.0,0.32,0.71,0.81,060372920011015
+2989,1,"Los Angeles city, CA","Los Angeles County, CA",33.96723,-118.42197,Education 94%; Food/lodging 6%; Finance 0%,0.0,1.0,1.0,0.66,060372765001002
+2988,1,"San Ramon city, CA","Contra Costa County, CA",37.76635,-121.96363,Information 60%; Professional services 26%; Real estate 5%,0.0,0.78,0.96,0.96,060133451181013
+2986,1,"San Bernardino city, CA","San Bernardino County, CA",34.13904,-117.21981,Health care 98%; Public administration 1%; Other services 0%,0.98,0.43,0.6,0.89,060710123001000
+2985,1,"Irvine city, CA","Orange County, CA",33.68441,-117.84361,Professional services 42%; Manufacturing 17%; Wholesale 9%,0.01,0.28,0.75,0.84,060590755166054
+2983,1,"Santa Clarita city, CA","Los Angeles County, CA",34.41719,-118.57027,Transport/warehousing 34%; Admin/support 28%; Health care 13%,0.0,0.7,0.81,0.68,060379203281003
+2983,1,"Santa Clara city, CA","Santa Clara County, CA",37.38674,-121.964,Professional services 80%; Manufacturing 9%; Admin/support 5%,0.0,0.96,0.97,0.96,060855050103011
+2982,1,"San Diego city, CA","San Diego County, CA",32.76864,-117.16965,Retail 83%; Food/lodging 14%; Wholesale 2%,0.0,0.91,0.93,0.47,060730089022003
+2977,1,"Los Angeles city, CA","Los Angeles County, CA",34.22476,-118.50021,Health care 62%; Admin/support 13%; Management of companies 12%,0.0,0.71,0.96,0.79,060371173024009
+2976,1,"Los Angeles city, CA","Los Angeles County, CA",34.30978,-118.48168,Construction 47%; Manufacturing 33%; Wholesale 14%,0.03,0.9,0.98,0.91,060371066042002
+2974,1,"San Jose city, CA","Santa Clara County, CA",37.35088,-121.92614,Manufacturing 49%; Retail 18%; Food/lodging 15%,0.0,0.83,0.98,0.73,060855051002033
+2971,1,"Riverside city, CA","Riverside County, CA",33.98049,-117.37549,Public administration 70%; Utilities 20%; Professional services 5%,0.95,0.17,0.86,0.89,060650303002024
+2964,1,"Downey city, CA","Los Angeles County, CA",33.93797,-118.12195,Retail 87%; Food/lodging 11%; Admin/support 1%,0.0,0.93,0.95,0.26,060375510013006
+2964,1,"East Palo Alto city, CA","San Mateo County, CA",37.45966,-122.14236,Professional services 97%; Finance 1%; Health care 1%,0.0,0.92,0.98,0.98,060816121013000
+2961,1,"San Diego city, CA","San Diego County, CA",32.9152,-117.11557,Admin/support 24%; Construction 17%; Professional services 13%,0.06,0.6,0.8,0.71,060730170226001
+2960,1,"Mission Viejo city, CA","Orange County, CA",33.55002,-117.66983,Education 93%; Retail 6%; Construction 0%,0.0,0.99,0.99,0.16,060590320224013
+2955,1,"Coalinga city, CA","Fresno County, CA",36.13009,-120.24338,Health care 59%; Public administration 41%; Other services 0%,0.98,0.56,0.6,0.94,060190079032083
+2955,1,"Anaheim city, CA","Orange County, CA",33.81025,-117.87568,Arts/recreation 50%; Finance 32%; Admin/support 7%,0.0,0.76,0.93,0.55,060590863036016
+2952,1,"Westlake Village city, CA","Los Angeles County, CA",34.1535,-118.79827,Professional services 21%; Management of companies 14%; Admin/support 13%,0.0,0.43,0.82,0.67,060378003385012
+2948,1,"Orange city, CA","Orange County, CA",33.77872,-117.86267,Public administration 50%; Health care 33%; Admin/support 11%,0.5,0.32,0.6,0.76,060590760015010
+2948,1,"San Francisco city, CA","San Francisco County, CA",37.79567,-122.39654,Finance 28%; Arts/recreation 19%; Professional services 18%,0.01,0.67,0.87,0.78,060750105002002
+2943,1,"Irvine city, CA","Orange County, CA",33.63957,-117.85205,Manufacturing 21%; Wholesale 18%; Information 18%,0.0,0.59,0.7,0.93,060590626145003
+2936,1,"Santa Rosa city, CA","Sonoma County, CA",38.47218,-122.72821,Health care 100%; Admin/support 0%,0.0,0.99,0.99,0.91,060971521001002
+2923,1,"Fullerton city, CA","Orange County, CA",33.89372,-117.92719,Health care 92%; Arts/recreation 4%; Other services 3%,0.0,0.96,0.99,0.76,060590016031013
+2909,1,"San Diego city, CA","San Diego County, CA",32.88578,-117.18344,Construction 25%; Wholesale 24%; Manufacturing 21%,0.0,0.29,0.84,0.86,060730083501032
+2907,1,"Mountain View city, CA","Santa Clara County, CA",37.42585,-122.08234,Food/lodging 41%; Finance 22%; Manufacturing 12%,0.0,0.95,0.95,0.87,060855046011069
+2906,1,"Downey city, CA","Los Angeles County, CA",33.91601,-118.12657,Education 63%; Retail 30%; Admin/support 4%,0.63,0.93,0.97,0.78,060375518011000
+2904,1,"Newhall CCD (Los Angeles, CA)","Los Angeles County, CA",34.42253,-118.58695,Arts/recreation 74%; Professional services 14%; Management of companies 8%,0.0,0.88,0.84,0.34,060379203393016
+2903,1,"Santa Ana city, CA","Orange County, CA",33.72796,-117.84326,Admin/support 83%; Construction 6%; Manufacturing 3%,0.0,0.89,0.92,0.49,060590744031035
+2902,1,"Los Angeles city, CA","Los Angeles County, CA",34.0529,-118.26209,Admin/support 73%; Health care 11%; Education 7%,0.0,0.71,0.93,0.53,060372092011004
+2899,1,"Newport Beach city, CA","Orange County, CA",33.67077,-117.86158,Professional services 22%; Construction 20%; Finance 19%,0.0,0.67,0.89,0.84,060590626105054
+2893,1,"Oakland city, CA","Alameda County, CA",37.72804,-122.20105,Transport/warehousing 90%; Food/lodging 7%; Other services 2%,0.0,0.94,0.96,0.84,060014090003018
+2891,1,"Brea city, CA","Orange County, CA",33.91433,-117.89071,Retail 55%; Food/lodging 25%; Health care 4%,0.0,0.76,0.89,0.32,060590015044009
+2890,1,"San Luis Obispo CCD (San Luis Obispo, CA)","San Luis Obispo County, CA",35.31051,-120.6335,Education 98%; Professional services 1%; Retail 1%,0.98,0.49,0.94,0.83,060790109042003
+2887,1,"El Segundo city, CA","Los Angeles County, CA",33.92546,-118.37895,Manufacturing 58%; Information 33%; Wholesale 5%,0.0,0.97,0.61,0.96,060379800131001
+2886,1,"Livingston city, CA","Merced County, CA",37.39151,-120.72403,Manufacturing 81%; Management of companies 9%; Transport/warehousing 7%,0.0,1.0,1.0,0.68,060470003011001
+2884,1,"Ontario city, CA","San Bernardino County, CA",34.06511,-117.61207,Admin/support 76%; Health care 13%; Professional services 4%,0.0,0.73,0.19,0.32,060710015043000
+2884,1,"San Diego city, CA","San Diego County, CA",32.95023,-117.24074,Professional services 39%; Manufacturing 28%; Admin/support 10%,0.0,0.56,0.77,0.85,060730083692001
+2882,1,"Oakland city, CA","Alameda County, CA",37.80086,-122.27113,Utilities 92%; Food/lodging 3%; Finance 1%,0.62,0.8,0.87,0.94,060014030003006
+2881,1,"Temecula city, CA","Riverside County, CA",33.50529,-117.15169,Manufacturing 44%; Retail 24%; Admin/support 9%,0.0,0.74,0.87,0.7,060650432161003
+2866,1,"Rohnert Park city, CA","Sonoma County, CA",38.35379,-122.72621,Arts/recreation 71%; Manufacturing 14%; Construction 7%,0.7,0.29,0.91,0.9,060971512061010
+2865,1,"San Jose city, CA","Santa Clara County, CA",37.38432,-121.92632,Admin/support 58%; Professional services 21%; Wholesale 8%,0.01,0.64,0.82,0.78,060855050065043
+2863,1,"San Francisco city, CA","San Francisco County, CA",37.77561,-122.41755,Information 90%; Professional services 2%; Public administration 2%,0.02,0.87,0.88,0.96,060750176034000
+2846,1,"San Diego city, CA","San Diego County, CA",32.76412,-117.16168,Admin/support 58%; Professional services 18%; Finance 12%,0.0,0.69,0.79,0.72,060730093071002
+2844,1,"Huntington Beach city, CA","Orange County, CA",33.73187,-117.99432,Food/lodging 35%; Retail 20%; Professional services 10%,0.0,0.67,0.82,0.46,060590997031020
+2837,1,"Los Angeles city, CA","Los Angeles County, CA",34.04933,-118.21721,Health care 91%; Food/lodging 4%; Admin/support 3%,0.0,0.83,0.91,0.76,060372035001009
+2835,1,"San Diego city, CA","San Diego County, CA",32.90293,-117.19276,Professional services 72%; Information 23%; Manufacturing 4%,0.0,0.98,0.98,0.98,060730083462005
+2831,1,"Bakersfield city, CA","Kern County, CA",35.39349,-119.00674,Health care 99%; Management of companies 0%; Education 0%,0.0,0.85,0.93,0.81,060290006012028
+2828,1,"Newport Beach city, CA","Orange County, CA",33.66312,-117.86031,Manufacturing 25%; Professional services 22%; Health care 20%,0.0,0.48,0.6,0.75,060590626105070
+2825,1,"Bakersfield city, CA","Kern County, CA",35.36365,-119.05836,Admin/support 35%; Health care 14%; Education 10%,0.0,0.48,0.65,0.53,060290018042021
+2825,1,"El Segundo city, CA","Los Angeles County, CA",33.91401,-118.3814,Management of companies 95%; Professional services 5%; Finance 0%,0.0,0.99,1.0,0.95,060379800131028
+2817,1,"Fremont city, CA","Alameda County, CA",37.55183,-121.97457,Health care 94%; Professional services 3%; Education 1%,0.0,0.91,0.94,0.86,060014419292002
+2816,1,"Los Angeles city, CA","Los Angeles County, CA",34.0553,-118.23215,Transport/warehousing 75%; Public administration 18%; Health care 3%,0.96,0.41,0.76,0.93,060372060201013
+2816,1,"Los Angeles city, CA","Los Angeles County, CA",33.98023,-118.41699,Professional services 65%; Manufacturing 13%; Information 9%,0.0,0.7,0.86,0.91,060372756051004
+2813,1,"Anaheim city, CA","Orange County, CA",33.86198,-117.79744,Manufacturing 39%; Finance 28%; Food/lodging 7%,0.0,0.58,0.88,0.75,060590218131019
+2811,1,"San Francisco city, CA","San Francisco County, CA",37.78221,-122.40659,Information 93%; Arts/recreation 3%; Manufacturing 3%,0.0,0.94,0.99,0.95,060750176022003
+2807,1,"Concord city, CA","Contra Costa County, CA",38.008,-122.03933,Construction 41%; Wholesale 11%; Manufacturing 11%,0.02,0.44,0.89,0.82,060133150001029
+2805,1,"Stockton city, CA","San Joaquin County, CA",37.97051,-121.28826,Health care 99%; Professional services 1%; Admin/support 0%,0.0,0.99,0.99,0.89,060770013001027
+2797,1,"San Francisco city, CA","San Francisco County, CA",37.77835,-122.3951,Construction 56%; Professional services 34%; Wholesale 5%,0.0,0.74,0.66,0.87,060750180001005
+2795,1,"Escondido city, CA","San Diego County, CA",33.11678,-117.12155,Health care 86%; Manufacturing 12%; Admin/support 1%,0.75,0.84,0.41,0.77,060730203131047
+2794,1,"Alameda city, CA","Alameda County, CA",37.72334,-122.23495,Manufacturing 40%; Finance 24%; Professional services 13%,0.0,0.86,0.96,0.92,060014283014026
+2794,1,"Los Angeles city, CA","Los Angeles County, CA",33.99512,-118.47416,Information 94%; Food/lodging 4%; Retail 1%,0.0,0.86,0.86,0.98,060372733001017
+2793,1,"Sacramento city, CA","Sacramento County, CA",38.59836,-121.49447,Public administration 68%; Construction 8%; Retail 8%,0.68,0.27,0.66,0.85,060670053011001
+2793,1,"San Francisco city, CA","San Francisco County, CA",37.77642,-122.39186,Information 36%; Transport/warehousing 29%; Admin/support 11%,0.0,0.77,0.95,0.97,060750607031002
+2784,1,"Merced city, CA","Merced County, CA",37.30719,-120.48092,Public administration 96%; Construction 2%; Information 2%,1.0,1.0,1.0,0.69,060470013022008
+2782,1,"San Diego city, CA","San Diego County, CA",32.7554,-117.14765,Education 100%; Other services 0%; Management of companies 0%,0.99,0.33,0.71,0.67,060730006001000
+2778,1,"Martinez city, CA","Contra Costa County, CA",37.99658,-122.12354,Public administration 99%; Health care 1%; Construction 0%,0.99,0.03,0.44,0.91,060133190011002
+2775,1,"Carson city, CA","Los Angeles County, CA",33.8644,-118.25499,Education 80%; Other services 18%; Food/lodging 1%,0.8,0.14,0.99,0.62,060375433211010
+2775,1,"San Diego city, CA","San Diego County, CA",32.96146,-117.09682,Health care 32%; Manufacturing 17%; Professional services 13%,0.0,0.68,0.86,0.84,060730170394003
+2774,1,"Orange city, CA","Orange County, CA",33.81439,-117.86502,Wholesale 94%; Professional services 3%; Real estate 1%,0.0,0.88,0.93,0.32,060590762041024
+2772,1,"Los Angeles city, CA","Los Angeles County, CA",34.21179,-118.49053,Health care 31%; Transport/warehousing 24%; Retail 14%,0.02,0.43,0.79,0.63,060379800081002
+2770,1,"Cerritos city, CA","Los Angeles County, CA",33.88501,-118.05209,Transport/warehousing 82%; Wholesale 12%; Construction 6%,0.0,0.88,0.93,0.56,060375545122001
+2762,1,"Palo Alto city, CA","Santa Clara County, CA",37.39931,-122.13506,Professional services 100%; Finance 0%; Information 0%,0.0,0.96,0.98,0.96,060855106003012
+2758,1,"Los Angeles city, CA","Los Angeles County, CA",34.23911,-118.55575,Retail 49%; Food/lodging 42%; Arts/recreation 3%,0.0,0.72,0.83,0.28,060371133012021
+2755,1,"Kerman city, CA","Fresno County, CA",36.72313,-120.06092,Agriculture 98%; Information 1%; Construction 0%,0.0,0.96,0.98,0.22,060190040032011
+2754,1,"Los Angeles city, CA","Los Angeles County, CA",34.19044,-118.60366,Retail 64%; Food/lodging 28%; Information 4%,0.0,0.82,0.87,0.34,060371351161001
+2747,1,"Irvine city, CA","Orange County, CA",33.65228,-117.7479,Information 51%; Professional services 21%; Management of companies 11%,0.0,0.73,0.88,0.92,060590525183010
+2745,1,"Santa Clarita city, CA","Los Angeles County, CA",34.45043,-118.58116,Construction 27%; Health care 22%; Real estate 10%,0.0,0.42,0.73,0.53,060379201212018
+2744,1,"Temecula city, CA","Riverside County, CA",33.50398,-117.16904,Wholesale 31%; Admin/support 20%; Manufacturing 12%,0.01,0.27,0.71,0.63,060650512001020
+2744,1,"Los Gatos town, CA","Santa Clara County, CA",37.26064,-121.95923,Management of companies 95%; Manufacturing 3%; Professional services 2%,0.0,0.99,0.99,0.98,060855072031001
+2743,1,"Corona city, CA","Riverside County, CA",33.90073,-117.61801,Manufacturing 39%; Construction 38%; Management of companies 7%,0.0,0.36,0.96,0.6,060650415001006
+2742,1,"Foster City city, CA","San Mateo County, CA",37.5596,-122.27546,Finance 61%; Information 39%; Admin/support 0%,0.0,0.98,0.99,0.97,060816080253027
+2741,1,"San Diego city, CA","San Diego County, CA",32.71938,-117.15883,Other services 100%; Professional services 0%,0.0,0.99,1.0,0.38,060730053011002
+2740,1,"San Diego city, CA","San Diego County, CA",32.77038,-117.17801,Education 100%; Other services 0%; Health care 0%,0.91,0.04,0.97,0.67,060730089013007
+2738,1,"Costa Mesa city, CA","Orange County, CA",33.69137,-117.88546,Professional services 52%; Health care 35%; Arts/recreation 6%,0.0,0.84,0.94,0.87,060590639091004
+2738,1,"Irvine city, CA","Orange County, CA",33.67951,-117.83909,Professional services 43%; Admin/support 36%; Finance 8%,0.0,0.64,0.56,0.63,060590755166092
+2736,1,"San Francisco city, CA","San Francisco County, CA",37.79902,-122.44923,Information 34%; Finance 24%; Other services 13%,0.0,0.42,0.63,0.92,060750601002033
+2732,1,"Fresno city, CA","Fresno County, CA",36.8415,-119.77913,Health care 55%; Agriculture 17%; Professional services 10%,0.01,0.52,0.75,0.69,060190044062005
+2729,1,"San Diego city, CA","San Diego County, CA",32.90101,-117.21669,Professional services 84%; Health care 13%; Admin/support 1%,0.0,0.87,0.91,0.93,060730083462011
+2727,1,"Mountain View city, CA","Santa Clara County, CA",37.42248,-122.08783,Information 95%; Professional services 2%; Retail 2%,0.0,0.97,0.98,0.97,060855046011071
+2725,1,"Los Angeles city, CA","Los Angeles County, CA",34.04689,-118.26332,Professional services 39%; Construction 30%; Finance 20%,0.0,0.81,0.93,0.92,060372077111015
+2724,1,"San Diego city, CA","San Diego County, CA",32.89567,-117.14822,Admin/support 21%; Construction 20%; Manufacturing 17%,0.0,0.48,0.77,0.76,060730083501010
+2724,1,"San Francisco city, CA","San Francisco County, CA",37.79384,-122.40069,Construction 40%; Professional services 31%; Management of companies 15%,0.0,0.64,0.79,0.91,060750117002003
+2722,1,"San Mateo city, CA","San Mateo County, CA",37.54347,-122.29485,Information 86%; Finance 13%; Professional services 1%,0.0,0.97,0.98,0.98,060816075001017
+2721,1,"San Diego city, CA","San Diego County, CA",32.88328,-117.18888,Admin/support 30%; Construction 15%; Transport/warehousing 12%,0.0,0.49,0.85,0.67,060730083501033
+2720,1,"Mountain View city, CA","Santa Clara County, CA",37.42045,-122.07649,Information 72%; Food/lodging 15%; Finance 13%,0.0,0.99,0.99,0.92,060855046011025
+2716,1,"Los Angeles city, CA","Los Angeles County, CA",34.02867,-118.27925,Admin/support 88%; Finance 11%; Health care 2%,0.0,0.98,0.97,0.72,060372247011002
+2712,1,"El Cajon city, CA","San Diego County, CA",32.7967,-116.9537,Education 99%; Health care 0%; Professional services 0%,0.98,0.1,0.46,0.6,060730158011000
+2704,1,"El Centro city, CA","Imperial County, CA",32.79335,-115.56354,Public administration 91%; Construction 3%; Management of companies 3%,0.95,0.09,0.94,0.58,060250115001032
+2698,1,"San Francisco city, CA","San Francisco County, CA",37.78896,-122.39394,Information 46%; Professional services 28%; Admin/support 10%,0.0,0.87,0.97,0.91,060750615071014
+2693,1,"Santa Monica city, CA","Los Angeles County, CA",34.03023,-118.47327,Information 58%; Professional services 26%; Management of companies 10%,0.0,0.85,0.84,0.95,060377017011009
+2684,1,"San Diego city, CA","San Diego County, CA",32.83522,-117.12542,Professional services 73%; Wholesale 6%; Finance 6%,0.03,0.72,0.98,0.68,060730085111010
+2683,1,"Loma Linda city, CA","San Bernardino County, CA",34.05145,-117.26372,Education 70%; Health care 29%; Admin/support 1%,0.0,1.0,0.71,0.76,060710073033006
+2680,1,"Sacramento city, CA","Sacramento County, CA",38.57837,-121.50244,Professional services 40%; Education 35%; Other services 6%,0.0,0.72,0.88,0.63,060670008001000
+2675,1,"Orange city, CA","Orange County, CA",33.81898,-117.86006,Wholesale 28%; Construction 28%; Manufacturing 23%,0.0,0.48,0.91,0.83,060590762041011
+2669,1,"Benicia city, CA","Solano County, CA",38.07482,-122.1197,Construction 38%; Professional services 18%; Manufacturing 17%,0.0,0.81,0.9,0.87,060952521021033
+2663,1,"Santa Ana city, CA","Orange County, CA",33.74401,-117.84758,Education 97%; Retail 1%; Food/lodging 1%,0.97,0.24,0.61,0.75,060590744064008
+2662,1,"Irvine city, CA","Orange County, CA",33.633,-117.73955,Professional services 24%; Wholesale 16%; Construction 15%,0.0,0.21,0.68,0.76,060590626533034
+2662,1,"Roseville city, CA","Placer County, CA",38.77827,-121.26794,Health care 35%; Admin/support 34%; Food/lodging 10%,0.0,0.89,0.56,0.45,060610226003005
+2662,1,"Palo Alto city, CA","Santa Clara County, CA",37.39515,-122.14834,Professional services 85%; Transport/warehousing 6%; Wholesale 5%,0.0,0.93,0.73,0.95,060855117051037
+2661,1,"Camarillo city, CA","Ventura County, CA",34.21972,-119.05817,Agriculture 34%; Admin/support 16%; Health care 12%,0.04,0.07,0.87,0.51,061110055023005
+2658,1,"Oakland city, CA","Alameda County, CA",37.80134,-122.27229,Education 71%; Professional services 19%; Other services 4%,0.7,0.13,0.96,0.74,060014030003007
+2655,1,"Rancho Cordova city, CA","Sacramento County, CA",38.57443,-121.29274,Health care 100%,0.99,0.65,0.57,0.98,060670088031023
+2654,1,"Santa Clara city, CA","Santa Clara County, CA",37.38574,-121.97279,Professional services 78%; Information 8%; Wholesale 4%,0.0,0.56,0.82,0.95,060855050103013
+2652,1,"Riverside city, CA","Riverside County, CA",33.92916,-117.42302,Education 49%; Admin/support 33%; Food/lodging 16%,0.0,0.99,0.99,0.5,060650315015000
+2647,1,"Redlands city, CA","San Bernardino County, CA",34.05721,-117.194,Information 98%; Education 2%; Food/lodging 0%,0.02,0.98,0.99,0.97,060710081003002
+2645,1,"Irvine city, CA","Orange County, CA",33.67512,-117.85624,Professional services 35%; Manufacturing 24%; Health care 15%,0.0,0.71,0.91,0.83,060590626105007
+2642,1,"Rosemead city, CA","Los Angeles County, CA",34.05494,-118.07777,Management of companies 59%; Transport/warehousing 7%; Wholesale 5%,0.0,0.77,0.94,0.79,060374336021005
+2638,1,"San Diego city, CA","San Diego County, CA",32.76477,-117.22609,Arts/recreation 100%,0.0,1.0,1.0,0.17,060730076011041
+2638,1,"Goleta city, CA","Santa Barbara County, CA",34.4282,-119.82654,Information 59%; Manufacturing 10%; Construction 9%,0.0,0.62,0.9,0.88,060830030011004
+2637,1,"Commerce city, CA","Los Angeles County, CA",33.99939,-118.14228,Food/lodging 84%; Manufacturing 9%; Wholesale 5%,0.0,0.85,0.99,0.83,060375323033039
+2636,1,"Commerce city, CA","Los Angeles County, CA",34.00383,-118.15295,Health care 68%; Retail 10%; Management of companies 6%,0.03,0.88,0.95,0.32,060375323032001
+2635,1,"San Diego city, CA","San Diego County, CA",32.88913,-117.17427,Professional services 32%; Manufacturing 19%; Admin/support 12%,0.0,0.42,0.9,0.85,060730083501021
+2625,1,"Upland city, CA","San Bernardino County, CA",34.1049,-117.63441,Health care 95%; Other services 3%; Food/lodging 1%,0.0,0.02,0.96,0.74,060710009011000
+2624,1,"San Diego city, CA","San Diego County, CA",32.83088,-117.14584,Admin/support 45%; Construction 12%; Retail 10%,0.0,0.45,0.74,0.54,060730085112017
+2615,1,"Upland city, CA","San Bernardino County, CA",34.10253,-117.67111,Health care 96%; Admin/support 1%; Food/lodging 1%,0.0,0.9,0.05,0.04,060710008234000
+2610,1,"Anaheim city, CA","Orange County, CA",33.81554,-117.89414,Transport/warehousing 59%; Retail 31%; Manufacturing 4%,0.0,0.87,0.99,0.63,060590863035000
+2604,1,"Los Angeles city, CA","Los Angeles County, CA",33.95872,-118.39504,Transport/warehousing 40%; Food/lodging 17%; Admin/support 15%,0.0,0.49,0.93,0.62,060372780011004
+2603,1,"Oakland city, CA","Alameda County, CA",37.80456,-122.27026,Admin/support 73%; Professional services 13%; Education 4%,0.0,0.75,0.93,0.73,060014029001029
+2603,1,"San Marcos city, CA","San Diego County, CA",33.12945,-117.15778,Education 86%; Other services 12%; Health care 2%,0.85,0.18,0.98,0.67,060730203101015
+2600,1,"Bakersfield city, CA","Kern County, CA",35.38338,-119.01996,Health care 86%; Management of companies 11%; Admin/support 3%,0.0,0.99,0.99,0.79,060290016002014
+2591,1,"Oakland city, CA","Alameda County, CA",37.7462,-122.20437,Health care 40%; Manufacturing 21%; Construction 20%,0.08,0.74,0.82,0.77,060014090003012
+2582,1,"Mountain View city, CA","Santa Clara County, CA",37.41632,-122.0827,Information 94%; Manufacturing 4%; Food/lodging 3%,0.0,0.93,0.97,0.98,060855046011075
+2575,1,"Ontario city, CA","San Bernardino County, CA",34.04155,-117.54362,Transport/warehousing 50%; Manufacturing 22%; Other services 7%,0.0,0.77,0.85,0.62,060710127001027
+2575,1,"Patterson city, CA","Stanislaus County, CA",37.47068,-121.17158,Transport/warehousing 83%; Retail 13%; Real estate 2%,0.0,0.99,1.0,0.56,060990033002097
+2569,1,"Aliso Viejo city, CA","Orange County, CA",33.58637,-117.73366,Professional services 35%; Education 26%; Wholesale 14%,0.0,0.88,0.85,0.77,060590626383001
+2569,1,"Temecula city, CA","Riverside County, CA",33.53035,-117.15739,Public administration 46%; Retail 14%; Health care 12%,0.46,0.56,0.85,0.69,060650496002017
+2564,1,"Tracy city, CA","San Joaquin County, CA",37.72909,-121.50542,Transport/warehousing 77%; Wholesale 20%; Professional services 2%,0.0,0.98,1.0,0.56,060770052132020
+2560,1,"Lake Elsinore city, CA","Riverside County, CA",33.68852,-117.34287,Education 40%; Construction 21%; Manufacturing 12%,0.47,0.15,0.67,0.68,060650430063001
+2558,1,"Hawthorne city, CA","Los Angeles County, CA",33.91589,-118.34527,Information 95%; Health care 3%; Utilities 1%,0.0,0.95,0.98,0.94,060376024031000
+2557,1,"Thousand Oaks city, CA","Ventura County, CA",34.15294,-118.82068,Manufacturing 24%; Professional services 21%; Finance 21%,0.0,0.55,0.79,0.79,061110059071000
+2543,1,"Los Angeles city, CA","Los Angeles County, CA",34.0494,-118.25724,Health care 34%; Professional services 23%; Finance 22%,0.3,0.66,0.94,0.88,060372077122004
+2543,1,"South San Francisco city, CA","San Mateo County, CA",37.65962,-122.43954,Health care 96%; Construction 2%; Admin/support 1%,0.0,0.97,0.99,0.91,060816019021007
+2542,1,"San Francisco city, CA","San Francisco County, CA",37.7952,-122.4024,Admin/support 65%; Finance 18%; Construction 8%,0.0,0.72,0.89,0.77,060750611012014
+2540,1,"Los Angeles city, CA","Los Angeles County, CA",33.93827,-118.38723,Transport/warehousing 93%; Other services 5%; Admin/support 1%,0.0,0.94,0.94,0.74,060379800281045
+2538,1,"Oakland city, CA","Alameda County, CA",37.79985,-122.31738,Transport/warehousing 100%,0.0,1.0,1.0,0.69,060019819001007
+2534,1,"Stockton city, CA","San Joaquin County, CA",37.9156,-121.20689,Transport/warehousing 77%; Wholesale 15%; Manufacturing 4%,0.0,0.88,0.98,0.68,060770037003018
+2531,1,"Santa Monica city, CA","Los Angeles County, CA",34.03104,-118.47869,Health care 88%; Admin/support 4%; Food/lodging 3%,0.01,0.79,0.94,0.77,060377016023003
+2525,1,"Rancho Cordova city, CA","Sacramento County, CA",38.5832,-121.28715,Management of companies 83%; Health care 8%; Professional services 5%,0.0,0.89,0.89,0.91,060670090104048
+2522,1,"Cerritos city, CA","Los Angeles County, CA",33.88494,-118.05913,Retail 49%; Manufacturing 37%; Transport/warehousing 10%,0.0,0.94,1.0,0.62,060375545121000
+2519,1,"San Rafael city, CA","Marin County, CA",37.95589,-122.4939,Construction 20%; Retail 19%; Health care 14%,0.0,0.45,0.86,0.68,060411122022001
+2511,1,"Los Angeles city, CA","Los Angeles County, CA",34.15606,-118.48587,Professional services 60%; Health care 22%; Food/lodging 9%,0.0,0.33,0.24,0.26,060371397011006
+2505,1,"Livermore city, CA","Alameda County, CA",37.71093,-121.7099,Manufacturing 44%; Wholesale 27%; Admin/support 6%,0.0,0.78,0.93,0.91,060014511043038
+2505,1,"West Sacramento city, CA","Yolo County, CA",38.57465,-121.54683,Transport/warehousing 69%; Admin/support 18%; Construction 4%,0.0,0.93,0.98,0.59,061130102034005
+2503,1,"Tustin city, CA","Orange County, CA",33.71467,-117.80631,Finance 37%; Management of companies 29%; Professional services 18%,0.0,0.73,0.98,0.91,060590525023015
+2496,1,"Santa Ana city, CA","Orange County, CA",33.70204,-117.8656,Finance 56%; Professional services 37%; Real estate 4%,0.0,0.9,0.98,0.91,060590740031010
+2496,1,"South San Francisco city, CA","San Mateo County, CA",37.65969,-122.39888,Professional services 36%; Manufacturing 21%; Finance 17%,0.16,0.61,0.69,0.92,060816023002027
+2495,1,"Santa Fe Springs city, CA","Los Angeles County, CA",33.93354,-118.06839,Professional services 96%; Wholesale 1%; Manufacturing 1%,0.0,0.93,0.99,0.16,060375042002050
+2493,1,"Pasadena city, CA","Los Angeles County, CA",34.15039,-118.1422,Finance 51%; Management of companies 46%; Health care 2%,0.0,0.99,1.0,0.92,060374619021004
+2489,1,"San Francisco city, CA","San Francisco County, CA",37.78529,-122.39545,Transport/warehousing 73%; Retail 11%; Professional services 9%,0.0,0.92,0.13,0.91,060750615032002
+2488,1,"Novato city, CA","Marin County, CA",38.06009,-122.50641,Admin/support 76%; Construction 7%; Education 3%,0.0,0.69,0.9,0.53,060411050021002
+2487,1,"Palo Alto city, CA","Santa Clara County, CA",37.41234,-122.14812,Manufacturing 31%; Construction 31%; Wholesale 14%,0.0,0.95,0.99,0.92,060855117051008
+2481,1,"South San Francisco city, CA","San Mateo County, CA",37.66258,-122.38359,Finance 71%; Professional services 17%; Health care 6%,0.0,0.76,0.94,0.95,060816023002004
+2479,1,"Glendale city, CA","Los Angeles County, CA",34.15084,-118.25435,Professional services 27%; Admin/support 23%; Finance 14%,0.05,0.38,0.75,0.76,060373020022007
+2475,1,"San Rafael city, CA","Marin County, CA",37.99517,-122.53263,Public administration 88%; Information 6%; Education 5%,1.0,0.36,0.55,0.88,060411060022016
+2474,1,"Burbank city, CA","Los Angeles County, CA",34.2002,-118.35813,Transport/warehousing 40%; Arts/recreation 14%; Food/lodging 12%,0.02,0.63,0.91,0.63,060379800011001
+2471,1,"Irvine city, CA","Orange County, CA",33.69707,-117.83681,Admin/support 33%; Professional services 25%; Retail 16%,0.0,0.58,0.89,0.61,060590755166045
+2465,1,"San Jose city, CA","Santa Clara County, CA",37.35838,-121.89996,Admin/support 69%; Information 19%; Construction 10%,0.18,0.79,0.91,0.82,060855001001008
+2463,1,"San Jose city, CA","Santa Clara County, CA",37.38299,-121.90444,Manufacturing 94%; Education 5%; Wholesale 0%,0.05,0.99,0.99,0.98,060855043181004
+2462,1,"Florin CDP, CA","Sacramento County, CA",38.49135,-121.39266,Manufacturing 97%; Food/lodging 1%; Retail 1%,0.0,0.85,0.99,0.9,060670051022021
+2462,1,"Santa Rosa city, CA","Sonoma County, CA",38.44367,-122.70134,Health care 98%; Retail 2%; Food/lodging 0%,0.0,0.99,0.99,0.88,060971518001006
+2461,1,"Azusa city, CA","Los Angeles County, CA",34.13118,-117.88671,Education 88%; Food/lodging 7%; Retail 3%,0.0,0.93,0.96,0.39,060374008014018
+2461,1,"Tustin city, CA","Orange County, CA",33.72183,-117.83373,Manufacturing 41%; Finance 31%; Admin/support 18%,0.0,0.87,0.87,0.9,060590755171011
+2460,1,"Beverly Hills city, CA","Los Angeles County, CA",34.07502,-118.39766,Arts/recreation 85%; Real estate 5%; Information 4%,0.0,0.85,0.95,0.76,060377008012009
+2459,1,"Sacramento city, CA","Sacramento County, CA",38.6007,-121.42595,Retail 70%; Food/lodging 28%; Professional services 1%,0.0,0.9,0.94,0.25,060670055022021
+2458,1,"Alameda city, CA","Alameda County, CA",37.72787,-122.24367,Professional services 40%; Manufacturing 26%; Wholesale 14%,0.0,0.62,0.92,0.78,060014283014037
+2451,1,"Bakersfield city, CA","Kern County, CA",35.35367,-119.05312,Agriculture 97%; Health care 2%; Professional services 1%,0.0,0.39,0.41,0.26,060290028242000
+2451,1,"El Segundo city, CA","Los Angeles County, CA",33.90369,-118.39012,Health care 24%; Admin/support 23%; Professional services 17%,0.0,0.36,0.6,0.74,060379800131037
+2448,1,"Rancho Mission Viejo CDP, CA","Orange County, CA",33.49711,-117.56375,Health care 83%; Professional services 17%; Construction 0%,0.0,0.98,0.99,0.84,060590320643021
+2447,1,"Los Angeles city, CA","Los Angeles County, CA",34.04924,-118.4586,Education 54%; Professional services 14%; Real estate 11%,0.0,0.58,0.33,0.35,060372674031000
+2445,1,"Mountain View city, CA","Santa Clara County, CA",37.40263,-122.05723,Professional services 48%; Admin/support 33%; Information 16%,0.0,0.91,0.97,0.86,060855091084004
+2439,1,"Encinitas city, CA","San Diego County, CA",33.03721,-117.28542,Health care 99%; Management of companies 1%; Wholesale 0%,0.0,0.88,0.96,0.82,060730175013000
+2437,1,"Palo Alto city, CA","Santa Clara County, CA",37.42126,-122.14487,Professional services 53%; Information 25%; Finance 6%,0.0,0.63,0.8,0.96,060855117051000
+2436,1,"Pleasanton city, CA","Alameda County, CA",37.69368,-121.89979,Health care 43%; Admin/support 20%; Professional services 14%,0.0,0.67,0.77,0.44,060014507432023
+2431,1,"San Mateo city, CA","San Mateo County, CA",37.5529,-122.30683,Information 85%; Professional services 8%; Health care 3%,0.0,0.74,0.78,0.97,060816076001012
+2429,1,"Costa Mesa city, CA","Orange County, CA",33.69017,-117.88445,Wholesale 56%; Professional services 19%; Admin/support 9%,0.0,0.87,0.95,0.86,060590639092013
+2429,1,"Poway city, CA","San Diego County, CA",32.93906,-117.03246,Manufacturing 52%; Education 25%; Wholesale 9%,0.0,0.53,0.71,0.93,060730170492018
+2427,1,"Oxnard city, CA","Ventura County, CA",34.19437,-119.17829,Agriculture 90%; Professional services 7%; Finance 1%,0.0,0.74,0.7,0.63,061110086021009
+2426,1,"Fullerton city, CA","Orange County, CA",33.8851,-117.92485,Health care 75%; Admin/support 12%; Professional services 6%,0.0,0.85,0.91,0.22,060590016031021
+2425,1,"San Juan Capistrano city, CA","Orange County, CA",33.48161,-117.67526,Education 81%; Retail 5%; Other services 4%,0.81,0.26,0.82,0.63,060590422011006
+2420,1,"San Jose city, CA","Santa Clara County, CA",37.39628,-121.92821,Professional services 29%; Admin/support 25%; Health care 19%,0.0,0.31,0.69,0.88,060855050065022
+2418,1,"Anaheim city, CA","Orange County, CA",33.8643,-117.81759,Construction 32%; Manufacturing 30%; Wholesale 19%,0.0,0.13,0.79,0.67,060590218131003
+2418,1,"San Diego city, CA","San Diego County, CA",32.74606,-117.15895,Health care 97%; Food/lodging 1%; Other services 1%,0.0,0.96,0.98,0.21,060730003021007
+2411,1,"Santa Monica city, CA","Los Angeles County, CA",34.01656,-118.47084,Education 88%; Information 6%; Public administration 3%,0.9,0.06,0.96,0.77,060377022011003
+2410,1,"Garden Grove city, CA","Orange County, CA",33.79917,-118.00806,Manufacturing 62%; Construction 13%; Professional services 8%,0.0,0.53,0.98,0.81,060590881011025
+2408,1,"Los Angeles city, CA","Los Angeles County, CA",34.25597,-118.5039,Manufacturing 77%; Retail 9%; Food/lodging 6%,0.0,0.84,0.93,0.82,060371113021000
+2408,1,"San Jose city, CA","Santa Clara County, CA",37.3182,-121.94815,Management of companies 38%; Information 33%; Professional services 10%,0.0,0.86,0.89,0.84,060855064014007
+2407,1,"San Francisco city, CA","San Francisco County, CA",37.79243,-122.40226,Admin/support 38%; Other services 16%; Professional services 13%,0.0,0.58,0.39,0.66,060750117002009
+2405,1,"Los Angeles city, CA","Los Angeles County, CA",34.19482,-118.464,Health care 98%; Construction 1%; Retail 0%,0.0,0.65,0.97,0.77,060371278043006
+2402,1,"Los Angeles city, CA","Los Angeles County, CA",34.22,-118.5339,Health care 99%; Retail 1%; Professional services 0%,0.0,0.86,0.97,0.85,060371314003000
+2401,1,"San Francisco city, CA","San Francisco County, CA",37.78604,-122.42235,Health care 99%; Admin/support 1%; Food/lodging 0%,0.0,0.95,0.99,0.87,060750151001003
+2400,1,"Mountain View city, CA","Santa Clara County, CA",37.42663,-122.06967,Information 95%; Admin/support 3%; Food/lodging 2%,0.0,0.98,0.99,0.97,060855046011021
+2400,1,"Milpitas city, CA","Santa Clara County, CA",37.41795,-121.92832,Manufacturing 98%; Food/lodging 1%; Wholesale 0%,0.0,0.99,1.0,0.98,060855050061014
+2394,1,"West Covina city, CA","Los Angeles County, CA",34.06669,-117.94371,Health care 72%; Education 25%; Construction 2%,0.27,0.81,0.92,0.72,060374067021013
+2394,1,"Santa Clara city, CA","Santa Clara County, CA",37.34982,-121.93987,Education 98%; Professional services 1%; Retail 1%,0.0,0.98,1.0,0.83,060855052031004
+2390,1,"Irvine city, CA","Orange County, CA",33.65525,-117.7181,Transport/warehousing 46%; Manufacturing 25%; Wholesale 16%,0.0,0.6,0.89,0.73,060590524396066
+2386,1,"Stockton city, CA","San Joaquin County, CA",37.95453,-121.28824,Utilities 93%; Health care 6%; Food/lodging 1%,0.0,0.93,0.99,0.95,060770001021053
+2385,1,"Beverly Hills city, CA","Los Angeles County, CA",34.06886,-118.40515,Food/lodging 26%; Health care 20%; Professional services 11%,0.0,0.43,0.57,0.62,060377008013038
+2384,1,"Torrance city, CA","Los Angeles County, CA",33.86147,-118.32203,Manufacturing 34%; Admin/support 33%; Professional services 17%,0.0,0.77,0.81,0.78,060376502004006
+2383,1,"Fullerton city, CA","Orange County, CA",33.91637,-117.91967,Health care 100%,0.0,0.99,0.99,0.88,060590016041000
+2383,1,"San Diego CCD (San Diego, CA)","San Diego County, CA",32.78003,-116.83152,Food/lodging 93%; Arts/recreation 7%,1.0,0.5,0.5,0.6,060730155021020
+2382,1,"Sacramento city, CA","Sacramento County, CA",38.57524,-121.50454,Public administration 99%; Education 1%; Food/lodging 0%,1.0,0.89,0.89,0.97,060670008001012
+2382,1,"San Jose city, CA","Santa Clara County, CA",37.26056,-121.78621,Manufacturing 62%; Construction 17%; Food/lodging 6%,0.0,0.78,0.84,0.86,060855120013028
+2380,1,"Oakland city, CA","Alameda County, CA",37.83594,-122.2674,Health care 98%; Professional services 2%; Retail 0%,0.0,0.97,0.99,0.92,060014010001001
+2380,1,"Rancho Cordova city, CA","Sacramento County, CA",38.58686,-121.27306,Finance 78%; Professional services 15%; Public administration 2%,0.02,0.95,0.99,0.93,060670090104021
+2379,1,"Jurupa Valley city, CA","Riverside County, CA",34.02223,-117.54872,Admin/support 52%; Transport/warehousing 47%; Wholesale 1%,0.0,0.98,0.99,0.66,060650406183017
+2378,1,"Salinas city, CA","Monterey County, CA",36.6866,-121.67149,Agriculture 83%; Manufacturing 4%; Health care 3%,0.0,0.03,0.87,0.26,060530018013002
+2373,1,"Irvine city, CA","Orange County, CA",33.68804,-117.84719,Professional services 35%; Transport/warehousing 17%; Finance 16%,0.0,0.6,0.78,0.77,060590755166050
+2370,1,"Irvine city, CA","Orange County, CA",33.65781,-117.7393,Food/lodging 69%; Management of companies 15%; Wholesale 13%,0.0,0.86,0.86,0.81,060590524396085
+2370,1,"Elk Grove city, CA","Sacramento County, CA",38.41208,-121.37386,Education 98%; Health care 2%; Other services 0%,0.98,0.12,0.86,0.72,060670093083003
+2366,1,"Oceanside city, CA","San Diego County, CA",33.20805,-117.30722,Manufacturing 48%; Admin/support 13%; Construction 11%,0.0,0.33,0.81,0.66,060730185223009
+2362,1,"Fresno city, CA","Fresno County, CA",36.7619,-119.83167,Public administration 62%; Transport/warehousing 36%; Construction 1%,0.62,0.96,0.98,0.81,060190020002001
+2360,1,"Roseville city, CA","Placer County, CA",38.75192,-121.25365,Retail 63%; Professional services 10%; Finance 7%,0.0,0.49,0.83,0.79,060610207171019
+2360,1,"Carlsbad city, CA","San Diego County, CA",33.14002,-117.287,Manufacturing 83%; Professional services 6%; Construction 6%,0.0,0.87,0.93,0.95,060730221012001
+2359,1,"San Jose city, CA","Santa Clara County, CA",37.39638,-121.93277,Professional services 51%; Manufacturing 48%; Wholesale 0%,0.0,0.88,0.9,0.98,060855050065018
+2357,1,"Mammoth Lakes town, CA","Mono County, CA",37.6465,-119.02841,Food/lodging 100%; Professional services 0%; Arts/recreation 0%,0.0,1.0,1.0,0.3,060510002021020
+2354,1,"Mountain View city, CA","Santa Clara County, CA",37.40145,-122.04841,Professional services 67%; Wholesale 20%; Food/lodging 6%,0.0,0.82,0.96,0.96,060855091084000
+2351,1,"Sunnyvale city, CA","Santa Clara County, CA",37.38193,-122.03509,Professional services 80%; Manufacturing 14%; Admin/support 2%,0.0,0.91,0.94,0.63,060855091021021
+2349,1,"Claremont city, CA","Los Angeles County, CA",34.10115,-117.71383,Education 100%; Professional services 0%; Health care 0%,0.0,1.0,1.0,0.42,060374019012013
+2348,1,"Oakland city, CA","Alameda County, CA",37.82154,-122.26371,Health care 87%; Retail 11%; Management of companies 2%,0.0,0.95,0.99,0.87,060014013001012
+2348,1,"Shafter city, CA","Kern County, CA",35.49891,-119.2712,Agriculture 99%; Food/lodging 1%; Retail 0%,0.0,0.99,0.46,0.28,060290041021006
+2347,1,"San Diego city, CA","San Diego County, CA",32.83367,-117.16153,Admin/support 78%; Retail 6%; Manufacturing 5%,0.0,0.85,0.89,0.51,060730085112013
+2347,1,"San Diego city, CA","San Diego County, CA",32.77379,-117.18779,Education 99%; Other services 1%; Professional services 0%,0.0,0.98,1.0,0.67,060730091091002
+2345,1,"Irvine city, CA","Orange County, CA",33.69115,-117.83924,Manufacturing 88%; Construction 6%; Admin/support 3%,0.0,0.86,0.85,0.92,060590755162000
+2340,1,"Hayward city, CA","Alameda County, CA",37.61847,-122.10058,Admin/support 22%; Transport/warehousing 21%; Food/lodging 20%,0.0,0.68,0.88,0.73,060014371011007
+2335,1,"Oildale CDP, CA","Kern County, CA",35.45197,-119.0434,Transport/warehousing 83%; Construction 8%; Other services 4%,0.0,0.95,0.98,0.34,060290001061003
+2334,1,"Newport Beach city, CA","Orange County, CA",33.61674,-117.91762,Admin/support 32%; Other services 22%; Food/lodging 11%,0.0,0.64,0.79,0.59,060590634005010
+2333,1,"Huntington Beach city, CA","Orange County, CA",33.74033,-118.03688,Admin/support 59%; Manufacturing 17%; Wholesale 12%,0.0,0.69,0.92,0.37,060590996034003
+2330,1,"Stockton city, CA","San Joaquin County, CA",37.98055,-121.30607,Education 99%; Food/lodging 1%,0.0,0.99,0.99,0.63,060770014004022
+2329,1,"El Segundo city, CA","Los Angeles County, CA",33.90363,-118.38586,Professional services 39%; Retail 21%; Arts/recreation 11%,0.0,0.75,0.76,0.76,060379800131039
+2328,1,"Anaheim city, CA","Orange County, CA",33.8009,-117.92172,Food/lodging 69%; Admin/support 30%; Retail 1%,0.0,0.94,0.96,0.7,060590875032002
+2325,1,"Los Angeles city, CA","Los Angeles County, CA",34.06902,-118.44222,Other services 94%; Food/lodging 3%; Professional services 2%,0.91,0.57,0.69,0.68,060372653012002
+2325,1,"Willowbrook CDP, CA","Los Angeles County, CA",33.92306,-118.24037,Health care 87%; Food/lodging 9%; Admin/support 4%,0.0,0.96,0.97,0.78,060375407001010
+2324,1,"Chico city, CA","Butte County, CA",39.72927,-121.84483,Education 76%; Other services 20%; Food/lodging 2%,0.77,0.89,0.99,0.65,060070010002017
+2318,1,"San Francisco city, CA","San Francisco County, CA",37.7764,-122.4503,Education 96%; Food/lodging 4%; Admin/support 0%,0.0,0.99,1.0,0.69,060750157012000
+2314,1,"Claremont city, CA","Los Angeles County, CA",34.10364,-117.70576,Education 99%; Food/lodging 1%; Admin/support 0%,0.0,1.0,1.0,0.38,060374019011002
+2313,1,"Los Angeles city, CA","Los Angeles County, CA",34.21886,-118.43007,Health care 99%; Food/lodging 0%; Admin/support 0%,0.0,0.98,0.98,0.89,060371204002005
+2310,1,"El Segundo city, CA","Los Angeles County, CA",33.90962,-118.40948,Manufacturing 89%; Transport/warehousing 3%; Food/lodging 3%,0.0,0.99,0.99,0.96,060379800301000
+2310,1,"San Diego city, CA","San Diego County, CA",32.70888,-117.1551,Food/lodging 45%; Arts/recreation 43%; Admin/support 8%,0.0,0.94,0.95,0.31,060730051023003
+2307,1,"Burlingame city, CA","San Mateo County, CA",37.59187,-122.38308,Health care 93%; Education 3%; Food/lodging 2%,0.03,0.92,0.98,0.86,060816050001010
+2302,1,"Thousand Oaks city, CA","Ventura County, CA",34.20822,-118.88291,Health care 97%; Admin/support 2%; Finance 1%,0.0,0.91,0.97,0.86,061110066002018
+2301,1,"Fresno city, CA","Fresno County, CA",36.81122,-119.80618,Food/lodging 30%; Professional services 16%; Retail 16%,0.0,0.33,0.78,0.54,060190045062031
+2299,1,"Los Angeles city, CA","Los Angeles County, CA",34.23248,-118.59195,Construction 92%; Wholesale 3%; Manufacturing 2%,0.0,0.88,0.98,0.39,060371134252001
+2295,1,"Brooks CDP, CA","Yolo County, CA",38.73695,-122.13483,Food/lodging 100%; Other services 0%,1.0,0.56,0.67,0.88,061130115002100
+2294,1,"San Jose city, CA","Santa Clara County, CA",37.39344,-121.89399,Manufacturing 59%; Professional services 11%; Wholesale 7%,0.0,0.3,0.93,0.82,060855043222009
+2289,1,"West Rancho Dominguez CDP, CA","Los Angeles County, CA",33.89807,-118.27162,Manufacturing 41%; Admin/support 20%; Construction 18%,0.0,0.31,0.97,0.65,060375410031000
+2286,1,"East San Gabriel Valley CCD (Los Angeles, CA)","Los Angeles County, CA",34.0183,-117.84103,Transport/warehousing 89%; Wholesale 3%; Admin/support 2%,0.0,0.88,0.96,0.38,060374033271046
+2286,1,"Sacramento city, CA","Sacramento County, CA",38.61567,-121.51876,Wholesale 18%; Admin/support 15%; Finance 14%,0.0,0.65,0.88,0.69,060670070101003
+2281,1,"Fremont city, CA","Alameda County, CA",37.46612,-121.91846,Manufacturing 51%; Professional services 18%; Wholesale 10%,0.0,0.12,0.89,0.79,060014415032082
+2281,1,"Moorpark city, CA","Ventura County, CA",34.29289,-118.84485,Finance 96%; Professional services 1%; Admin/support 1%,0.0,0.96,0.97,0.95,061110076144016
+2273,1,"Vista city, CA","San Diego County, CA",33.15429,-117.231,Construction 35%; Manufacturing 28%; Admin/support 19%,0.04,0.11,0.88,0.66,060730199053014
+2272,1,"Carlsbad city, CA","San Diego County, CA",33.12435,-117.2685,Manufacturing 97%; Wholesale 2%; Admin/support 1%,0.0,0.98,0.99,0.97,060730221024001
+2271,1,"Arcadia city, CA","Los Angeles County, CA",34.09216,-117.99634,Manufacturing 68%; Transport/warehousing 28%; Wholesale 2%,0.0,0.92,0.95,0.91,060374325021000
+2269,1,"Los Angeles city, CA","Los Angeles County, CA",34.17819,-118.60296,Professional services 37%; Finance 17%; Wholesale 12%,0.0,0.5,0.87,0.83,060371371031000
+2269,1,"San Bernardino city, CA","San Bernardino County, CA",34.06759,-117.27321,Admin/support 54%; Health care 11%; Professional services 9%,0.06,0.9,0.96,0.43,060710072022039
+2268,1,"Los Angeles city, CA","Los Angeles County, CA",34.1537,-118.47625,Health care 33%; Professional services 25%; Admin/support 23%,0.0,0.4,0.66,0.61,060371414002004
+2267,1,"San Diego city, CA","San Diego County, CA",32.7814,-117.16093,Education 38%; Wholesale 17%; Admin/support 14%,0.38,0.41,0.89,0.67,060730087022000
+2266,1,"Salinas city, CA","Monterey County, CA",36.65981,-121.61208,Agriculture 76%; Management of companies 7%; Manufacturing 4%,0.0,0.17,0.84,0.5,060539800001008
+2262,1,"Loma Linda city, CA","San Bernardino County, CA",34.0511,-117.25971,Health care 99%; Retail 1%; Professional services 0%,0.0,0.98,0.99,0.79,060710073033020
+2261,1,"Glendale city, CA","Los Angeles County, CA",34.15384,-118.25437,Finance 34%; Professional services 27%; Construction 18%,0.0,0.55,0.71,0.85,060373019012007
+2261,1,"Newport Beach city, CA","Orange County, CA",33.61514,-117.88256,Finance 36%; Food/lodging 20%; Real estate 13%,0.0,0.69,0.85,0.74,060590630082006
+2261,1,"Anaheim city, CA","Orange County, CA",33.79887,-117.88877,Arts/recreation 49%; Construction 18%; Manufacturing 11%,0.0,0.84,0.86,0.53,060590761043001
+2261,1,"Riverside city, CA","Riverside County, CA",33.97879,-117.34559,Construction 97%; Information 2%; Real estate 1%,0.0,0.97,0.98,0.62,060650422093002
+2260,1,"Del Monte Forest CDP, CA","Monterey County, CA",36.60863,-121.95402,Food/lodging 100%,0.0,1.0,1.0,0.75,060530119021002
+2259,1,"Los Angeles city, CA","Los Angeles County, CA",34.06345,-118.36956,Admin/support 41%; Professional services 33%; Other services 7%,0.0,0.65,0.84,0.56,060372163011004
+2258,1,"Newport Beach city, CA","Orange County, CA",33.61598,-117.87547,Retail 54%; Food/lodging 32%; Information 4%,0.0,0.68,0.77,0.46,060590630082005
+2257,1,"Concord city, CA","Contra Costa County, CA",38.01242,-122.02886,Admin/support 26%; Manufacturing 21%; Construction 21%,0.12,0.45,0.91,0.87,060133150001067
+2257,1,"Los Angeles city, CA","Los Angeles County, CA",34.03244,-118.451,Transport/warehousing 89%; Professional services 9%; Finance 1%,0.0,0.89,0.99,0.22,060372676002011
+2256,1,"Oakland city, CA","Alameda County, CA",37.7515,-122.19759,Arts/recreation 42%; Admin/support 41%; Food/lodging 17%,0.0,0.92,0.91,0.2,060014090003030
+2256,1,"Fontana city, CA","San Bernardino County, CA",34.06602,-117.42102,Health care 50%; Retail 22%; Admin/support 17%,0.0,0.92,0.96,0.61,060710026083002
+2252,1,"Palo Alto city, CA","Santa Clara County, CA",37.39412,-122.14935,Management of companies 95%; Other services 3%; Manufacturing 2%,0.0,1.0,1.0,0.94,060855117051057
+2251,1,"Long Beach city, CA","Los Angeles County, CA",33.83423,-118.1356,Education 97%; Professional services 1%; Arts/recreation 1%,0.97,0.21,0.94,0.53,060375712012006
+2250,1,"Pomona city, CA","Los Angeles County, CA",34.02434,-117.75423,Admin/support 52%; Health care 27%; Retail 16%,0.0,0.71,0.96,0.57,060374033184005
+2250,1,"Culver City city, CA","Los Angeles County, CA",33.9859,-118.39325,Retail 71%; Food/lodging 26%; Other services 1%,0.0,0.88,0.92,0.27,060377030032007
+2248,1,"San Bernardino city, CA","San Bernardino County, CA",34.09589,-117.25751,Management of companies 100%; Professional services 0%,0.0,1.0,1.0,0.48,060719801001004
+2244,1,"Los Angeles city, CA","Los Angeles County, CA",34.30066,-118.40839,Transport/warehousing 57%; Manufacturing 34%; Professional services 4%,0.0,0.83,0.96,0.67,060371061123004
+2244,1,"Irvine city, CA","Orange County, CA",33.65563,-117.74056,Management of companies 30%; Wholesale 18%; Professional services 16%,0.0,0.8,0.85,0.94,060590524102004
+2244,1,"Irvine city, CA","Orange County, CA",33.6898,-117.85772,Retail 28%; Professional services 19%; Health care 14%,0.02,0.45,0.77,0.7,060590755166069
+2244,1,"Carlsbad city, CA","San Diego County, CA",33.12371,-117.32475,Retail 47%; Admin/support 22%; Food/lodging 9%,0.0,0.79,0.48,0.53,060730178132022
+2241,1,"Vista city, CA","San Diego County, CA",33.14447,-117.22928,Manufacturing 42%; Wholesale 18%; Construction 11%,0.0,0.14,0.65,0.61,060730200172014
+2236,1,"Los Angeles city, CA","Los Angeles County, CA",34.03308,-118.38893,Admin/support 81%; Food/lodging 10%; Other services 3%,0.0,0.94,0.93,0.55,060372697002001
+2235,1,"Orange city, CA","Orange County, CA",33.8277,-117.86488,Construction 46%; Manufacturing 22%; Wholesale 11%,0.0,0.17,0.67,0.76,060590762041000
+2235,1,"Live Oak CDP, CA","Santa Cruz County, CA",36.98983,-121.9839,Health care 99%; Other services 1%; Education 0%,0.37,0.94,0.97,0.89,060871213001003
+2233,1,"Anaheim city, CA","Orange County, CA",33.85617,-117.85195,Wholesale 41%; Manufacturing 36%; Transport/warehousing 12%,0.0,0.44,0.76,0.78,060590117141014
+2233,1,"Sacramento city, CA","Sacramento County, CA",38.52148,-121.49995,Public administration 64%; Utilities 36%; Health care 1%,0.86,0.92,1.0,0.84,060670033002021
+2230,1,"Long Beach city, CA","Los Angeles County, CA",33.80918,-118.15529,Admin/support 85%; Professional services 8%; Other services 2%,0.0,0.89,0.96,0.49,060379800181020
+2229,1,"Irvine city, CA","Orange County, CA",33.66085,-117.75643,Manufacturing 63%; Finance 15%; Professional services 9%,0.0,0.85,0.94,0.92,060590525181021
+2227,1,"Irvine city, CA","Orange County, CA",33.6501,-117.73009,Manufacturing 56%; Health care 18%; Real estate 17%,0.0,0.94,0.99,0.98,060590524396087
+2225,1,"Chula Vista city, CA","San Diego County, CA",32.60417,-117.05519,Health care 100%; Finance 0%; Professional services 0%,0.0,0.98,0.99,0.85,060730133031006
+2224,1,"Kentfield CDP, CA","Marin County, CA",37.94772,-122.5359,Health care 99%; Admin/support 0%; Food/lodging 0%,0.94,0.13,0.83,0.91,060411192011004
+2224,1,"Santa Ana city, CA","Orange County, CA",33.71276,-117.92108,Wholesale 35%; Construction 31%; Manufacturing 29%,0.0,0.84,0.96,0.89,060590741061008
+2224,1,"Sunnyvale city, CA","Santa Clara County, CA",37.38294,-122.04782,Professional services 96%; Health care 2%; Manufacturing 1%,0.0,0.03,0.98,0.97,060855091061002
+2223,1,"Pasadena city, CA","Los Angeles County, CA",34.14834,-118.15247,Professional services 32%; Health care 18%; Information 17%,0.0,0.96,0.98,0.93,060374619022022
+2222,1,"San Dimas city, CA","Los Angeles County, CA",34.10852,-117.83522,Construction 88%; Health care 8%; Retail 3%,0.0,0.9,0.07,0.63,060374012021021
+2222,1,"Moorpark city, CA","Ventura County, CA",34.28182,-118.89642,Construction 24%; Manufacturing 21%; Wholesale 16%,0.13,0.05,0.87,0.64,061110076111007
+2221,1,"Carson city, CA","Los Angeles County, CA",33.84062,-118.21811,Retail 79%; Manufacturing 11%; Wholesale 4%,0.0,0.93,0.98,0.82,060375440011007
+2219,1,"Oakland city, CA","Alameda County, CA",37.71808,-122.19926,Transport/warehousing 94%; Arts/recreation 3%; Other services 2%,0.0,0.96,1.0,0.56,060014090002024
+2219,1,"Los Angeles city, CA","Los Angeles County, CA",34.06464,-118.22157,Transport/warehousing 82%; Admin/support 8%; Arts/recreation 4%,0.0,0.9,0.85,0.54,060371997001009
+2219,1,"San Jose city, CA","Santa Clara County, CA",37.33138,-121.86014,Retail 37%; Food/lodging 22%; Construction 20%,0.0,0.53,0.77,0.52,060855031051000
+2217,1,"Vacaville city, CA","Solano County, CA",38.33207,-121.97326,Health care 99%; Public administration 1%; Admin/support 0%,0.98,0.44,0.63,0.97,060952530001001
+2216,1,"Ontario city, CA","San Bernardino County, CA",34.06783,-117.54904,Food/lodging 24%; Health care 22%; Retail 21%,0.0,0.62,0.71,0.42,060710021092018
+2215,1,"Beverly Hills city, CA","Los Angeles County, CA",34.06763,-118.40386,Arts/recreation 42%; Health care 16%; Professional services 14%,0.0,0.52,0.86,0.71,060377008013049
+2212,1,"Elk Grove city, CA","Sacramento County, CA",38.40647,-121.36235,Arts/recreation 69%; Construction 14%; Other services 3%,0.03,0.68,0.25,0.58,060670093105005
+2211,1,"Santa Clarita city, CA","Los Angeles County, CA",34.44107,-118.59524,Manufacturing 57%; Food/lodging 10%; Wholesale 9%,0.0,0.52,0.94,0.82,060379201212039
+2211,1,"Lincoln CCD (Placer, CA)","Placer County, CA",38.84035,-121.31482,Arts/recreation 98%; Food/lodging 1%; Wholesale 0%,0.96,0.73,0.88,0.64,060610232002026
+2210,1,"Cerritos city, CA","Los Angeles County, CA",33.86163,-118.0918,Retail 70%; Food/lodging 14%; Finance 10%,0.0,0.8,0.92,0.4,060375545212000
+2210,1,"Ontario city, CA","San Bernardino County, CA",34.04525,-117.62104,Transport/warehousing 27%; Construction 27%; Admin/support 20%,0.0,0.59,0.75,0.76,060710018032017
+2209,1,"Sacramento city, CA","Sacramento County, CA",38.57068,-121.45278,Health care 96%; Professional services 2%; Other services 1%,0.0,0.95,0.96,0.89,060670015001001
+2209,1,"Chino city, CA","San Bernardino County, CA",33.97699,-117.61654,Transport/warehousing 75%; Wholesale 17%; Construction 4%,0.0,0.7,0.92,0.69,060710019091000
+2208,1,"Westlake Village city, CA","Los Angeles County, CA",34.14502,-118.80056,Finance 72%; Construction 9%; Wholesale 8%,0.0,0.72,0.95,0.81,060378003351000
+2204,1,"San Diego city, CA","San Diego County, CA",32.84936,-117.17999,Construction 40%; Professional services 20%; Health care 14%,0.03,0.48,0.73,0.82,060730083451000
+2201,1,"Orange city, CA","Orange County, CA",33.7959,-117.84986,Education 98%; Admin/support 1%; Food/lodging 1%,0.0,1.0,1.0,0.68,060590762051005
+2200,1,"Concord city, CA","Contra Costa County, CA",37.96839,-122.05116,Health care 78%; Finance 8%; Professional services 6%,0.0,0.85,0.93,0.28,060133270012056
+2199,1,"Carlsbad city, CA","San Diego County, CA",33.13685,-117.27967,Professional services 58%; Health care 13%; Manufacturing 10%,0.0,0.55,0.74,0.82,060730221012007
+2199,1,"San Jose city, CA","Santa Clara County, CA",37.25226,-121.94615,Health care 96%; Admin/support 3%; Professional services 0%,0.0,0.98,0.98,0.9,060855027041007
+2198,1,"San Jose city, CA","Santa Clara County, CA",37.36216,-121.84935,Health care 95%; Admin/support 4%; Retail 0%,0.0,0.79,0.91,0.81,060855037121000
+2197,1,"San Diego city, CA","San Diego County, CA",32.76918,-117.16172,Admin/support 39%; Finance 17%; Food/lodging 11%,0.01,0.67,0.84,0.63,060730093083002
+2195,1,"Redondo Beach city, CA","Los Angeles County, CA",33.8893,-118.3765,Manufacturing 46%; Professional services 39%; Real estate 8%,0.0,0.89,0.99,0.95,060376205016002
+2191,1,"Los Angeles city, CA","Los Angeles County, CA",34.06147,-118.33125,Finance 100%; Admin/support 0%,0.0,0.99,0.99,0.94,060372127023003
+2186,1,"Roseville city, CA","Placer County, CA",38.7554,-121.25112,Management of companies 63%; Health care 23%; Professional services 9%,0.0,0.88,0.97,0.92,060610207171014
+2184,1,"Sacramento city, CA","Sacramento County, CA",38.57872,-121.50376,Public administration 97%; Professional services 1%; Wholesale 1%,0.97,0.31,0.94,0.96,060670008001001
+2183,1,"Oakland city, CA","Alameda County, CA",37.73809,-122.20941,Transport/warehousing 90%; Information 4%; Food/lodging 2%,0.0,0.94,0.97,0.61,060014090003006
+2183,1,"El Segundo city, CA","Los Angeles County, CA",33.90333,-118.38747,Finance 40%; Professional services 19%; Admin/support 9%,0.0,0.59,0.81,0.85,060379800131038
+2183,1,"Chula Vista city, CA","San Diego County, CA",32.60855,-117.07848,Education 74%; Health care 17%; Admin/support 3%,0.74,0.18,0.7,0.71,060730131043001
+2178,1,"Corona city, CA","Riverside County, CA",33.88647,-117.51238,Wholesale 78%; Manufacturing 17%; Construction 2%,0.0,0.91,0.97,0.93,060650414121002
+2177,1,"Pasadena city, CA","Los Angeles County, CA",34.14394,-118.1185,Education 100%; Other services 0%; Admin/support 0%,0.99,0.57,1.0,0.68,060374634003001
+2177,1,"Irvine city, CA","Orange County, CA",33.67621,-117.79369,Education 78%; Health care 17%; Finance 2%,0.78,0.43,0.71,0.65,060590525135004
+2177,1,"Oxnard city, CA","Ventura County, CA",34.21601,-119.134,Manufacturing 41%; Transport/warehousing 40%; Wholesale 8%,0.0,0.87,0.98,0.71,061110049021002
+2176,1,"Los Angeles city, CA","Los Angeles County, CA",34.04059,-118.2554,Management of companies 40%; Admin/support 33%; Retail 14%,0.0,0.85,0.91,0.5,060372079021007
+2176,1,"Temecula city, CA","Riverside County, CA",33.50922,-117.14461,Retail 39%; Professional services 17%; Health care 13%,0.06,0.29,0.59,0.43,060650432161004
+2175,1,"Los Angeles city, CA","Los Angeles County, CA",34.04468,-118.26616,Food/lodging 77%; Management of companies 9%; Information 7%,0.0,0.81,0.89,0.57,060372077111018
+2173,1,"Burbank city, CA","Los Angeles County, CA",34.18461,-118.3096,Professional services 91%; Information 5%; Finance 3%,0.0,0.94,0.98,0.38,060373107043010
+2171,1,"Stockton city, CA","San Joaquin County, CA",37.95698,-121.29166,Public administration 51%; Utilities 22%; Arts/recreation 17%,0.94,0.96,0.99,0.83,060770001021027
+2170,1,"San Diego city, CA","San Diego County, CA",32.87548,-117.20651,Professional services 30%; Wholesale 28%; Finance 14%,0.0,0.68,0.82,0.91,060730083391043
+2168,1,"Sacramento city, CA","Sacramento County, CA",38.55727,-121.48161,Public administration 97%; Admin/support 2%; Food/lodging 0%,0.97,0.9,0.98,0.89,060670026001014
+2167,1,"Fullerton city, CA","Orange County, CA",33.87708,-117.97072,Manufacturing 65%; Construction 19%; Wholesale 13%,0.0,0.11,0.94,0.72,060591106054007
+2165,1,"Monterey Park city, CA","Los Angeles County, CA",34.05296,-118.15859,Public administration 42%; Admin/support 42%; Health care 4%,0.42,0.83,0.92,0.68,060374820011010
+2162,1,"San Buenaventura (Ventura) city, CA","Ventura County, CA",34.27437,-119.25893,Health care 96%; Retail 2%; Food/lodging 1%,0.0,0.94,0.97,0.81,061110019012016
+2159,1,"San Jose city, CA","Santa Clara County, CA",37.25168,-121.93275,Manufacturing 90%; Education 9%; Food/lodging 1%,0.0,0.99,1.0,0.96,060855027043000
+2158,1,"San Ramon city, CA","Contra Costa County, CA",37.77386,-121.9607,Finance 34%; Admin/support 20%; Professional services 18%,0.04,0.67,0.91,0.88,060133451181010
+2155,1,"Industry city, CA","Los Angeles County, CA",34.00318,-117.92189,Retail 33%; Manufacturing 32%; Wholesale 26%,0.0,0.03,0.86,0.6,060379800351133
+2153,1,"Laguna Hills city, CA","Orange County, CA",33.60904,-117.71009,Health care 90%; Professional services 6%; Retail 2%,0.0,0.11,0.97,0.8,060590626471014
+2152,1,"Chino city, CA","San Bernardino County, CA",33.97804,-117.65772,Transport/warehousing 100%,0.0,1.0,1.0,0.3,060710122021003
+2151,1,"Temecula city, CA","Riverside County, CA",33.52492,-117.15826,Retail 50%; Food/lodging 43%; Information 3%,0.0,0.83,0.9,0.28,060650432162007
+2150,1,"Los Angeles city, CA","Los Angeles County, CA",34.04685,-118.26137,Public administration 29%; Retail 20%; Professional services 16%,0.29,0.7,0.89,0.86,060372077111009
+2150,1,"South San Francisco city, CA","San Mateo County, CA",37.65632,-122.4027,Professional services 30%; Transport/warehousing 25%; Admin/support 18%,0.0,0.55,0.8,0.84,060816023002028
+2146,1,"Concord city, CA","Contra Costa County, CA",37.97522,-122.03302,Finance 81%; Construction 15%; Professional services 3%,0.0,0.98,0.98,0.92,060133280001026
+2144,1,"Hayward city, CA","Alameda County, CA",37.65136,-122.10374,Admin/support 48%; Retail 18%; Food/lodging 15%,0.0,0.69,0.74,0.42,060014370003000
+2144,1,"Temecula city, CA","Riverside County, CA",33.48007,-117.11027,Health care 86%; Education 9%; Transport/warehousing 1%,0.0,0.69,0.88,0.66,060650432222034
+2141,1,"Bakersfield city, CA","Kern County, CA",35.38216,-118.96911,Health care 97%; Admin/support 2%; Food/lodging 0%,0.94,0.57,0.78,0.86,060290012012001
+2139,1,"San Diego city, CA","San Diego County, CA",32.8719,-117.21237,Food/lodging 45%; Retail 35%; Real estate 10%,0.0,0.57,0.57,0.41,060730083762002
+2137,1,"San Bernardino CCD (San Bernardino, CA)","San Bernardino County, CA",34.07388,-117.20515,Retail 58%; Food/lodging 33%; Information 8%,0.0,0.77,0.88,0.21,060710078001019
+2136,1,"Walnut Creek city, CA","Contra Costa County, CA",37.92715,-122.03196,Health care 45%; Finance 22%; Professional services 19%,0.01,0.53,0.73,0.77,060133382012016
+2135,1,"Sunnyvale city, CA","Santa Clara County, CA",37.40836,-122.02886,Professional services 97%; Real estate 1%; Admin/support 1%,0.0,0.97,0.98,0.98,060855046021086
+2134,1,"El Segundo city, CA","Los Angeles County, CA",33.92989,-118.39882,Professional services 38%; Admin/support 23%; Information 15%,0.0,0.68,0.96,0.72,060376200011000
+2133,1,"Anaheim city, CA","Orange County, CA",33.86251,-117.85599,Manufacturing 71%; Transport/warehousing 6%; Wholesale 6%,0.0,0.66,0.92,0.72,060590117141015
+2132,1,"Concord city, CA","Contra Costa County, CA",37.97444,-122.05432,Construction 39%; Finance 21%; Retail 19%,0.0,0.83,0.89,0.84,060133270012035
+2130,1,"Los Angeles city, CA","Los Angeles County, CA",34.15283,-118.46399,Professional services 22%; Health care 11%; Information 11%,0.0,0.26,0.72,0.66,060371413062000
+2127,1,"Fremont city, CA","Alameda County, CA",37.50665,-121.95402,Education 60%; Manufacturing 23%; Arts/recreation 6%,0.58,0.3,0.85,0.77,060014415032006
+2125,1,"Eastvale city, CA","Riverside County, CA",33.97931,-117.55048,Retail 51%; Food/lodging 24%; Professional services 5%,0.03,0.71,0.83,0.35,060650406181000
+2124,1,"Ontario city, CA","San Bernardino County, CA",34.07681,-117.55273,Retail 78%; Food/lodging 17%; Other services 2%,0.0,0.81,0.89,0.23,060710021092002
+2122,1,"Dublin city, CA","Alameda County, CA",37.70368,-121.8754,Retail 28%; Health care 26%; Professional services 12%,0.0,0.52,0.91,0.84,060014501012017
+2121,1,"Perris city, CA","Riverside County, CA",33.78896,-117.23181,Public administration 100%,1.0,,,0.93,060650428011007
+2119,1,"Brea city, CA","Orange County, CA",33.91533,-117.85079,Construction 45%; Education 26%; Manufacturing 12%,0.0,0.77,0.97,0.64,060590218144000
+2117,1,"San Diego city, CA","San Diego County, CA",32.8256,-117.1396,Management of companies 90%; Food/lodging 5%; Health care 3%,0.0,0.92,0.97,0.84,060730085113008
+2117,1,"San Mateo city, CA","San Mateo County, CA",37.55432,-122.29819,Health care 23%; Professional services 22%; Admin/support 21%,0.0,0.47,0.51,0.67,060816076001010
+2109,1,"Fresno city, CA","Fresno County, CA",36.82477,-119.78228,Admin/support 56%; Health care 33%; Real estate 9%,0.0,0.83,0.95,0.39,060190045041018
+2109,1,"Sacramento city, CA","Sacramento County, CA",38.57982,-121.48819,Public administration 100%; Other services 0%,1.0,0.0,1.0,0.93,060670011031023
+2107,1,"Diamond Bar city, CA","Los Angeles County, CA",34.00111,-117.83072,Public administration 48%; Finance 31%; Wholesale 13%,0.48,0.84,0.92,0.96,060374033231013
+2107,1,"Lake Forest city, CA","Orange County, CA",33.66117,-117.6813,Construction 51%; Finance 16%; Real estate 9%,0.0,0.68,0.94,0.84,060590524252000
+2106,1,"Perris city, CA","Riverside County, CA",33.8356,-117.23934,Transport/warehousing 100%,0.0,1.0,1.0,0.27,060650426251053
+2105,1,"El Monte city, CA","Los Angeles County, CA",34.07028,-118.07032,Management of companies 54%; Finance 34%; Health care 9%,0.0,0.89,0.98,0.78,060374331034005
+2100,1,"Bakersfield city, CA","Kern County, CA",35.34305,-119.06504,Education 100%,1.0,1.0,1.0,0.73,060290028041016
+2095,1,"Newport Beach city, CA","Orange County, CA",33.61176,-117.8732,Admin/support 38%; Health care 38%; Professional services 9%,0.0,0.41,0.41,0.4,060590630082014
+2089,1,"Thousand Oaks city, CA","Ventura County, CA",34.15934,-118.83079,Professional services 29%; Health care 22%; Finance 13%,0.0,0.27,0.63,0.65,061110059061003
+2086,1,"Solvang-Santa Ynez CCD (Santa Barbara, CA)","Santa Barbara County, CA",34.60693,-120.08754,Food/lodging 95%; Arts/recreation 5%,0.97,0.01,0.58,0.61,060830019084009
+2085,1,"Fountain Valley city, CA","Orange County, CA",33.69978,-117.95562,Health care 94%; Admin/support 4%; Other services 2%,0.0,0.87,0.98,0.76,060590992321001
+2085,1,"Mountain View city, CA","Santa Clara County, CA",37.37734,-122.06584,Health care 94%; Retail 5%; Food/lodging 1%,0.0,0.98,0.99,0.88,060855091102001
+2084,1,"Atascadero city, CA","San Luis Obispo County, CA",35.46311,-120.63432,Health care 100%; Professional services 0%,0.99,0.39,0.57,0.91,060790131003016
+2083,1,"Murrieta city, CA","Riverside County, CA",33.56085,-117.18277,Health care 63%; Food/lodging 11%; Admin/support 9%,0.0,0.66,0.83,0.63,060650432065001
+2082,1,"Sacramento city, CA","Sacramento County, CA",38.55802,-121.38278,Public administration 39%; Health care 37%; Admin/support 11%,0.39,0.67,0.9,0.74,060670052043001
+2078,1,"San Diego city, CA","San Diego County, CA",32.83895,-117.12145,Manufacturing 30%; Professional services 18%; Construction 13%,0.0,0.68,0.95,0.83,060730085111009
+2076,1,"Downey city, CA","Los Angeles County, CA",33.91899,-118.12602,Health care 95%; Manufacturing 4%; Food/lodging 1%,0.0,0.94,0.99,0.9,060375511011007
+2074,1,"San Diego city, CA","San Diego County, CA",32.82468,-117.11748,Health care 39%; Other services 14%; Admin/support 13%,0.0,0.47,0.79,0.7,060730085111019
+2074,1,"Palo Alto city, CA","Santa Clara County, CA",37.44165,-122.16069,Health care 69%; Professional services 28%; Admin/support 2%,0.0,0.93,0.99,0.91,060855113013012
+2071,1,"Temescal Valley CDP, CA","Riverside County, CA",33.80169,-117.50041,Construction 55%; Manufacturing 11%; Professional services 11%,0.0,0.09,0.76,0.73,060650419103016
+2070,1,"Bakersfield CCD (Kern, CA)","Kern County, CA",35.3968,-119.07741,Agriculture 89%; Construction 4%; Mining 2%,0.0,0.0,0.95,0.28,060290005061004
+2070,1,"Riverside city, CA","Riverside County, CA",33.99404,-117.34634,Admin/support 40%; Construction 17%; Manufacturing 11%,0.02,0.38,0.78,0.42,060650422091028
+2069,1,"Cabazon CDP, CA","Riverside County, CA",33.93006,-116.81368,Retail 86%; Food/lodging 6%; Wholesale 5%,0.0,0.84,0.86,0.39,060650438132058
+2063,1,"San Francisco city, CA","San Francisco County, CA",37.78657,-122.4106,Admin/support 46%; Food/lodging 19%; Arts/recreation 15%,0.0,0.78,0.97,0.65,060750123013001
+2061,1,"Orange city, CA","Orange County, CA",33.77981,-117.86826,Management of companies 40%; Admin/support 29%; Transport/warehousing 19%,0.18,0.97,0.98,0.6,060590760014016
+2060,1,"Los Angeles city, CA","Los Angeles County, CA",34.06269,-118.29475,Health care 63%; Admin/support 8%; Other services 7%,0.07,0.57,0.94,0.49,060372121012004
+2059,1,"Fresno city, CA","Fresno County, CA",36.77318,-119.77929,Health care 99%; Admin/support 1%; Professional services 0%,0.98,0.35,0.63,0.94,060190034022020
+2059,1,"Redondo Beach city, CA","Los Angeles County, CA",33.89009,-118.36674,Transport/warehousing 23%; Manufacturing 21%; Food/lodging 18%,0.0,0.59,0.85,0.81,060376205013003
+2059,1,"Anaheim city, CA","Orange County, CA",33.85813,-117.84533,Manufacturing 22%; Wholesale 17%; Management of companies 16%,0.0,0.5,0.94,0.74,060590117141013
+2058,1,"Tustin city, CA","Orange County, CA",33.71986,-117.83251,Information 57%; Professional services 11%; Manufacturing 7%,0.0,0.6,0.78,0.77,060590755171012
+2056,1,"San Gorgonio Pass CCD (Riverside, CA)","Riverside County, CA",33.92567,-116.79929,Food/lodging 99%; Finance 1%; Retail 0%,0.88,0.65,0.91,0.61,060650438132098
+2055,1,"San Jose city, CA","Santa Clara County, CA",37.33354,-121.90278,Arts/recreation 64%; Food/lodging 36%; Admin/support 0%,0.0,0.99,1.0,0.27,060855003001043
+2050,1,"San Leandro city, CA","Alameda County, CA",37.72707,-122.18601,Real estate 25%; Manufacturing 21%; Construction 12%,0.0,0.47,0.87,0.83,060014324003000
+2050,1,"Wildomar city, CA","Riverside County, CA",33.5959,-117.23878,Health care 46%; Food/lodging 11%; Construction 9%,0.02,0.67,0.83,0.65,060650432274002
+2048,1,"San Bruno city, CA","San Mateo County, CA",37.62715,-122.42353,Management of companies 75%; Professional services 14%; Retail 3%,0.01,0.97,0.99,0.53,060816041021008
+2045,1,"Sacramento city, CA","Sacramento County, CA",38.57144,-121.47994,Admin/support 33%; Professional services 21%; Other services 7%,0.0,0.05,0.23,0.52,060670013003004
+2044,1,"Irwindale city, CA","Los Angeles County, CA",34.10006,-117.93557,Utilities 44%; Information 22%; Wholesale 13%,0.0,0.82,0.96,0.88,060374046001102
+2042,1,"Sacramento city, CA","Sacramento County, CA",38.50695,-121.40495,Transport/warehousing 84%; Admin/support 5%; Manufacturing 4%,0.0,0.82,0.93,0.39,060670092013030
+2041,1,"San Diego city, CA","San Diego County, CA",32.94264,-117.09088,Manufacturing 65%; Professional services 13%; Health care 9%,0.01,0.74,0.94,0.89,060730170682000
+2040,1,"Pasadena city, CA","Los Angeles County, CA",34.14825,-118.0775,Transport/warehousing 56%; Health care 13%; Retail 8%,0.03,0.7,0.89,0.79,060374630002012
+2040,1,"Avocado Heights CDP, CA","Los Angeles County, CA",34.04086,-117.98495,Admin/support 100%; Health care 0%,0.0,0.98,0.98,0.93,060379800351013
+2040,1,"Redwood City city, CA","San Mateo County, CA",37.48833,-122.22414,Health care 90%; Information 6%; Professional services 4%,0.0,0.9,0.96,0.93,060816102022014
+2039,1,"Los Angeles city, CA","Los Angeles County, CA",34.04832,-118.25997,Admin/support 44%; Professional services 18%; Wholesale 9%,0.01,0.5,0.69,0.81,060372077111006
+2037,1,"Ione city, CA","Amador County, CA",38.37487,-120.95064,Public administration 89%; Health care 3%; Professional services 3%,0.93,0.16,0.8,0.95,060050003012007
+2036,1,"San Francisco city, CA","San Francisco County, CA",37.78664,-122.401,Admin/support 35%; Professional services 35%; Food/lodging 15%,0.0,0.74,0.94,0.82,060750615012003
+2033,1,"Irvine city, CA","Orange County, CA",33.66326,-117.77225,Health care 91%; Professional services 7%; Food/lodging 1%,0.0,0.75,0.96,0.83,060590525181025
+2033,1,"San Jose city, CA","Santa Clara County, CA",37.20205,-121.7587,Professional services 99%; Food/lodging 0%; Real estate 0%,0.0,0.98,0.98,0.98,060855121001016
+2032,1,"Fountain Valley city, CA","Orange County, CA",33.70465,-117.93097,Manufacturing 38%; Retail 32%; Professional services 10%,0.0,0.78,0.96,0.78,060590992294010
+2030,1,"Chino city, CA","San Bernardino County, CA",33.98645,-117.68652,Public administration 98%; Health care 2%,0.99,1.0,1.0,0.95,060710122021007
+2029,1,"San Diego city, CA","San Diego County, CA",32.76067,-117.18253,Admin/support 42%; Professional services 29%; Food/lodging 10%,0.0,0.69,0.92,0.61,060730089021003
+2028,1,"Livermore city, CA","Alameda County, CA",37.70757,-121.81286,Admin/support 34%; Information 22%; Other services 18%,0.0,0.35,0.74,0.77,060014507521032
+2028,1,"Brea city, CA","Orange County, CA",33.92638,-117.90379,Admin/support 48%; Professional services 12%; Manufacturing 11%,0.0,0.58,0.86,0.57,060590015071005
+2027,1,"Rancho Cucamonga city, CA","San Bernardino County, CA",34.09736,-117.56567,Construction 57%; Manufacturing 31%; Wholesale 10%,0.0,0.68,0.94,0.57,060710021122022
+2023,1,"Los Angeles city, CA","Los Angeles County, CA",34.2409,-118.59972,Admin/support 38%; Manufacturing 28%; Construction 12%,0.0,0.38,0.41,0.69,060371132371024
+2022,1,"Santa Monica city, CA","Los Angeles County, CA",34.02674,-118.4731,Information 62%; Wholesale 14%; Retail 9%,0.0,0.81,0.93,0.93,060377018014000
+2022,1,"Irvine city, CA","Orange County, CA",33.65828,-117.77453,Health care 100%; Agriculture 0%,0.0,0.99,0.99,0.89,060590525181035
+2021,1,"Santa Maria city, CA","Santa Barbara County, CA",34.95142,-120.41701,Health care 100%; Professional services 0%,0.0,0.96,0.99,0.85,060830022114005
+2020,1,"South San Francisco city, CA","San Mateo County, CA",37.63713,-122.39512,Food/lodging 75%; Transport/warehousing 24%; Other services 1%,0.15,0.96,0.98,0.85,060816023002084
+2019,1,"Los Angeles city, CA","Los Angeles County, CA",34.06148,-118.35414,Professional services 70%; Information 19%; Arts/recreation 5%,0.0,0.51,0.86,0.9,060372163021001
+2019,1,"Garden Grove city, CA","Orange County, CA",33.77875,-118.0083,Manufacturing 54%; Food/lodging 28%; Utilities 5%,0.0,0.65,0.99,0.76,060590881011043
+2018,1,"Monterey city, CA","Monterey County, CA",36.61463,-121.89909,Food/lodging 59%; Arts/recreation 28%; Professional services 9%,0.0,0.68,0.93,0.66,060530125042004
+2017,1,"Los Angeles city, CA","Los Angeles County, CA",34.05427,-118.25716,Finance 50%; Professional services 29%; Real estate 7%,0.0,0.57,0.82,0.84,060372075022009
+2017,1,"Irvine city, CA","Orange County, CA",33.66854,-117.76976,Information 45%; Management of companies 42%; Health care 8%,0.0,0.87,0.99,0.94,060590525321017
+2016,1,"Los Angeles city, CA","Los Angeles County, CA",33.85403,-118.30712,Real estate 40%; Transport/warehousing 27%; Manufacturing 22%,0.0,0.43,0.58,0.89,060372920011007
+2015,1,"Los Angeles city, CA","Los Angeles County, CA",34.048,-118.24089,Other services 50%; Construction 12%; Food/lodging 8%,0.01,0.5,0.62,0.46,060372062021002
+2014,1,"Aliso Viejo city, CA","Orange County, CA",33.58861,-117.72849,Transport/warehousing 50%; Health care 37%; Other services 5%,0.0,0.92,0.99,0.74,060590626344010
+2013,1,"Moreno Valley city, CA","Riverside County, CA",33.91193,-117.27607,Transport/warehousing 46%; Manufacturing 25%; Admin/support 13%,0.0,0.67,0.79,0.47,060650467002005
+2013,1,"Arden-Arcade CDP, CA","Sacramento County, CA",38.59419,-121.38784,Health care 73%; Retail 13%; Food/lodging 7%,0.02,0.96,0.97,0.74,060670056052000
+2012,1,"Roseville city, CA","Placer County, CA",38.76995,-121.26719,Retail 78%; Food/lodging 17%; Other services 2%,0.0,0.85,0.92,0.29,060610210034004
+2010,1,"Rancho Santa Margarita city, CA","Orange County, CA",33.62876,-117.6082,Construction 54%; Admin/support 32%; Wholesale 7%,0.0,0.77,0.96,0.48,060590320531027
+2006,1,"Glendale city, CA","Los Angeles County, CA",34.15762,-118.25655,Finance 36%; Professional services 22%; Information 12%,0.0,0.49,0.82,0.72,060373018013006
+2006,1,"San Diego CCD (San Diego, CA)","San Diego County, CA",32.58457,-116.93334,Public administration 83%; Admin/support 4%; Finance 3%,0.84,0.49,0.72,0.94,060730100161015
+2005,1,"Long Beach city, CA","Los Angeles County, CA",33.86517,-118.15775,Construction 35%; Health care 23%; Wholesale 15%,0.0,0.85,0.95,0.8,060375701002002
+2005,1,"Santa Clara city, CA","Santa Clara County, CA",37.39782,-121.97658,Arts/recreation 72%; Real estate 13%; Food/lodging 11%,0.0,0.98,1.0,0.21,060855050102040
+2004,1,"Los Angeles city, CA","Los Angeles County, CA",34.03603,-118.44298,Professional services 35%; Management of companies 25%; Wholesale 8%,0.0,0.51,0.81,0.89,060372677002027
+2004,1,"Irvine city, CA","Orange County, CA",33.66854,-117.76276,Finance 64%; Utilities 14%; Admin/support 9%,0.0,0.81,0.99,0.9,060590525181015
+2002,1,"Inglewood city, CA","Los Angeles County, CA",33.94971,-118.3335,Arts/recreation 37%; Retail 33%; Food/lodging 15%,0.0,0.92,0.63,0.33,060376007023000
+2001,1,"Orange city, CA","Orange County, CA",33.77864,-117.89082,Finance 33%; Admin/support 25%; Health care 12%,0.05,0.64,0.91,0.71,060590761023000
+2000,1,"Oakland city, CA","Alameda County, CA",37.80821,-122.26531,Professional services 47%; Admin/support 20%; Finance 17%,0.0,0.34,0.77,0.82,060014029001020

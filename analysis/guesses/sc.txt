@@ -1,0 +1,90 @@
+# rank|guess 1|guess 2|confidence (high, medium, low, mixed)|note
+1|MUSC (Medical University of South Carolina)||high|medical district, Charleston
+2|BlueCross BlueShield of South Carolina||high|Columbia headquarters campus
+3|University of South Carolina||high|Columbia campus
+4|BMW (Plant Spartanburg)||high|Greer
+5|Boeing South Carolina||high|787 plant by Charleston airport
+6|Prisma Health Greenville Memorial||high|
+7|Lexington Medical Center||high|West Columbia
+8|Savannah River Site||high|DOE site; contractors' admin and support jobs
+9|Clemson University||high|
+10|Horry County Schools|Coastal Carolina University|medium|Conway
+11|McLeod Regional Medical Center||medium|Florence
+12|Lexington School District Two|Midlands Technical College|low|Cayce
+13|State of South Carolina||medium|Columbia
+14|Charleston County School District||low|West Ashley
+15|Charleston County||medium|North Charleston county offices
+16|||mixed|Greenville east side
+17|Richland School District One||low|Forest Acres
+18|Prisma Health Richland Hospital||high|Columbia
+19|State of South Carolina||high|Capitol complex
+20|||mixed|North Charleston
+21|Aiken County Public Schools||low|
+22|Amazon (fulfilment centre)||medium|West Columbia
+23|SC Department of Corrections||medium|Broad River Road
+24|Trident Medical Center||medium|North Charleston
+25|Staffing agency (unidentified)||low|Greenville
+26|Beaufort County School District||medium|Burton
+27|Savannah River Site (construction contractor)||medium|
+28|||mixed|Greenville east side
+29|Ralph H. Johnson VA Medical Center||medium|Charleston
+30|||mixed|northeast Columbia
+31|Fort Mill School District||medium|
+32|||mixed|Fort Mill warehouses
+33|Horry County||high|Conway
+34|||low|Greenville finance
+35|||mixed|downtown Columbia
+36|Grand Strand Medical Center||medium|Myrtle Beach
+37|||mixed|Greenville east side
+38|Dorn VA Medical Center||high|Columbia
+39|Michelin North America||medium|Greenville headquarters
+40|Volvo Cars (Ridgeville plant)||medium|
+41|Self Regional Healthcare||high|Greenwood
+42|||low|Anderson manufacturing
+43|||mixed|Daniel Island
+44|City of Charleston||medium|
+45|AnMed Health Medical Center||high|Anderson
+46|||mixed|Greenville
+47|Mercedes-Benz Vans||medium|Ladson
+48|||mixed|Spartanburg industrial
+49|Michelin (Lexington plant)||medium|
+50|||mixed|North Charleston
+51|Florence School District One||medium|
+52|||mixed|St. Andrews
+53|Red Ventures||low|Indian Land
+54|||low|Spartanburg education
+55|||mixed|Mount Pleasant
+56|||low|West Columbia information
+57|State of South Carolina||low|Columbia
+58|Rock Hill Schools||low|
+59|||mixed|Columbia
+60|||low|Piedmont manufacturing
+61|Haywood Mall retailers||mixed|
+62|||low|Mauldin information
+63|||mixed|Florence
+64|||mixed|downtown Columbia
+65|Piedmont Medical Center||high|Rock Hill
+66|Savannah River National Laboratory||medium|
+67|||mixed|Columbia
+68|LPL Financial||low|Fort Mill
+69|||low|Columbia public, by Fort Jackson
+70|UPS (Columbia air hub)||low|by the airport
+71|||low|Fountain Inn manufacturing
+72|||low|Conway education
+73|||low|northeast Columbia health care
+74|Bon Secours St. Francis||medium|Greenville
+75|Roper St. Francis (Bon Secours St. Francis Hospital)||medium|West Ashley
+76|||mixed|North Charleston
+77|||mixed|Greenville retail
+78|||low|Valley Falls retail
+79|Greenville County Schools||medium|
+80|||mixed|Seven Oaks
+81|||low|Simpsonville manufacturing
+82|||mixed|Greenville
+83|||mixed|Blythewood
+84|||low|Cheraw manufacturing
+85|||mixed|West Columbia
+86|||low|Greenville manufacturing
+87|||mixed|Greenville
+88|||mixed|North Charleston
+89|||mixed|North Charleston

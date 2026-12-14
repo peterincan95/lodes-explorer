@@ -1,0 +1,783 @@
+# rank|guess 1|guess 2|confidence (high, medium, low, mixed)|note
+1|UT Southwestern Medical Center|Parkland Hospital|high|Dallas medical district
+2|Houston Methodist Hospital|Memorial Hermann TMC|medium|Texas Medical Center
+3|Dallas ISD||low|public education, Dallas
+4|Harris County|City of Houston|medium|downtown Houston
+5|||mixed|Downtown Dallas
+6|American Airlines||high|DFW Airport hub
+7|MD Anderson Cancer Center||high|Texas Medical Center
+8|Houston ISD||low|public education, Greenway
+9|University of Texas at Austin||high|
+10|Texas A&M University||high|College Station
+11|Northside ISD||medium|Leon Valley headquarters
+12|City of San Antonio|Bexar County|medium|downtown
+13|United Airlines||medium|Houston IAH hub
+14|USAA||high|San Antonio headquarters
+15|Lockheed Martin Aeronautics||high|Fort Worth plant
+16|Texas Tech University||high|Lubbock
+17|UTMB (University of Texas Medical Branch)||high|Galveston
+18|Cypress-Fairbanks ISD||medium|
+19|Memorial Hermann Memorial City||medium|
+20|||mixed|Downtown Austin
+21|Dell Technologies||high|Round Rock headquarters
+22|Southwest Airlines (headquarters)||medium|Love Field
+23|Austin ISD||low|
+24|Texas Children's Hospital||medium|Texas Medical Center
+25|Katy ISD||medium|
+26|City of Dallas||high|City Hall
+27|Apple (Austin campus)||medium|north Austin
+28|Fort Worth ISD||medium|
+29|||low|Bryan education, food and public
+30|Frisco ISD||low|
+31|University Health (University Hospital)||high|San Antonio medical center
+32|Texas Health Harris Methodist Fort Worth|Cook Children's|medium|Fort Worth medical district
+33|||mixed|Addison
+34|State Farm||medium|Richardson CityLine
+35|Michael E. DeBakey VA Medical Center||high|
+36|Baylor College of Medicine||high|
+37|Conroe ISD||medium|
+38|||mixed|Downtown Houston
+39|Baylor Scott & White Medical Center Temple||high|
+40|Home care agency (unidentified)||low|low-paid health care, San Antonio
+41|||mixed|North Dallas
+42|Baylor University Medical Center (Baylor Scott & White)||high|Dallas
+43|Aldine ISD||medium|
+44|||mixed|Downtown Austin
+45|Fort Bend ISD||medium|
+46|State of Texas||high|Capitol complex
+47|UTHealth Houston||high|
+48|Charles Schwab|Fidelity Investments|medium|Westlake
+49|Garland ISD||medium|
+50|Texas Department of Criminal Justice||high|Huntsville prisons
+51|||mixed|Addison
+52|UT Arlington||high|
+53|University of North Texas||high|
+54|ExxonMobil (Spring campus)||high|
+55|North East ISD||medium|San Antonio
+56|Klein ISD||medium|
+57|Toyota Motor Manufacturing Texas||high|San Antonio
+58|Socorro ISD||low|east El Paso
+59|||low|Las Colinas finance, high pay
+60|San Antonio ISD||medium|
+61|Texas Instruments||medium|Dallas headquarters
+62|Plano ISD||medium|
+63|Ascension Seton Medical Center||medium|Austin
+64|Methodist Hospital (San Antonio)||medium|
+65|||mixed|Downtown Austin
+66|UT Dallas||high|Richardson
+67|El Paso Community College||low|
+68|Occidental Petroleum||low|Greenway Plaza
+69|UT Health San Antonio||high|
+70|Leander ISD||medium|
+71|||low|Legacy, Plano professional services
+72|Harris County||low|downtown Houston
+73|Galleria retailers||mixed|Houston
+74|Pasadena ISD||medium|
+75|Chevron||medium|downtown Houston
+76|Humble ISD||medium|
+77|Ysleta ISD||medium|
+78|Lewisville ISD||medium|Flower Mound
+79|Staffing agency (unidentified)||low|Arlington entertainment district
+80|Southwest Airlines||high|Love Field operations
+81|Capital One||low|Plano finance
+82|||mixed|Houston
+83|Round Rock ISD||medium|
+84|||low|east Fort Worth retail
+85|||low|North Dallas professional services
+86|||mixed|Las Colinas
+87|Alief ISD||medium|
+88|||low|northwest Houston manufacturing
+89|||mixed|Greenway
+90|||mixed|El Paso airport
+91|CenterPoint Energy||low|downtown Houston utilities
+92|University of Houston||high|
+93|American Airlines (headquarters)||medium|Skyview, Fort Worth
+94|Clear Creek ISD||medium|League City
+95|Texas Southern University||medium|
+96|Conroe ISD||low|The Woodlands
+97|State of Texas||medium|Austin
+98|Lamar CISD||medium|Rosenberg
+99|||mixed|Greenway
+100|Medical City Dallas||high|
+101|||mixed|DFW Airport
+102|Brownsville ISD||medium|
+103|State Farm||low|Richardson finance
+104|MD Anderson Cancer Center||medium|Texas Medical Center
+105|JPS Health Network||high|Fort Worth county hospital
+106|United ISD||medium|Laredo
+107|Texas State University||high|San Marcos
+108|Richardson ISD||medium|
+109|Staffing agency (unidentified)||low|North Dallas
+110|NorthPark Center retailers||mixed|
+111|Texas Health and Human Services||medium|Austin
+112|Toyota Motor North America||medium|Plano headquarters
+113|Corpus Christi ISD||medium|
+114|General Motors (Arlington Assembly)||high|
+115|JPMorgan Chase||medium|Legacy, Plano
+116|||mixed|Houston
+117|||low|north Austin finance
+118|||low|north Austin health care, low pay
+119|||mixed|Downtown Houston
+120|Pharr-San Juan-Alamo ISD||medium|
+121|City of Fort Worth||medium|
+122|DHR Health (Doctors Hospital at Renaissance)||medium|Edinburg
+123|||mixed|The Woodlands
+124|Dallas College||low|
+125|||low|Addison professional services
+126|Mesquite ISD||medium|
+127|VA North Texas (Dallas VA Medical Center)||high|
+128|Galleria Dallas retailers||mixed|
+129|USAA||medium|San Antonio
+130|Home care agency (unidentified)||low|very low-paid admin, southwest Houston
+131|||mixed|North Dallas
+132|Rice University||high|
+133|Home care agency (unidentified)||low|low-paid health care, Tyler
+134|||mixed|Deer Park refining
+135|Audie L. Murphy VA Hospital||high|San Antonio
+136|City of Houston||medium|City Hall
+137|Spring Branch ISD||medium|
+138|Texas Woman's University||high|Denton
+139|Frito-Lay (PepsiCo)||medium|Plano headquarters
+140|||low|central Austin health care
+141|||mixed|Galleria offices
+142|Tarrant County||medium|Fort Worth
+143|||mixed|Downtown Houston
+144|Comal ISD|New Braunfels ISD|low|
+145|||mixed|Galleria offices
+146|||low|southwest Austin professional services
+147|H-E-B||high|San Antonio headquarters; store staff reported there
+148|||mixed|Las Colinas
+149|University Medical Center of El Paso||medium|
+150|||mixed|North Dallas
+151|||mixed|Downtown Houston
+152|Texas Health Arlington Memorial||medium|
+153|||mixed|Las Colinas
+154|||low|Plano finance headquarters
+155|Baylor University||high|Waco
+156|Samsung Austin Semiconductor||high|
+157|||low|south Austin professional services
+158|||mixed|Dallas
+159|||mixed|Galleria
+160|BP (Westlake campus)||low|Energy Corridor
+161|||mixed|Energy Corridor
+162|UMC Health System||high|Lubbock
+163|||mixed|San Antonio medical center
+164|||mixed|Downtown Houston
+165|Amarillo ISD||medium|
+166|||mixed|Downtown Dallas
+167|UT Rio Grande Valley||high|Edinburg
+168|||low|Round Rock finance
+169|Pflugerville ISD||medium|
+170|Methodist Dallas Medical Center||medium|
+171|||low|Austin education
+172|||mixed|Downtown Houston
+173|Dell Seton Medical Center||high|Austin
+174|||low|west San Antonio finance
+175|||low|Las Colinas information
+176|||mixed|El Paso
+177|||low|northeast Austin manufacturing
+178|Spring ISD||medium|
+179|Harris County||medium|downtown Houston
+180|L3Harris||high|Greenville
+181|Lubbock ISD||medium|
+182|Alvin ISD||medium|
+183|||mixed|southwest Houston
+184|||mixed|Houston
+185|Edinburg CISD||low|
+186|Dow Chemical (Texas Operations)||high|Freeport
+187|Southwest Airlines||medium|Houston Hobby
+188|||mixed|north Houston
+189|IBM||medium|north Austin
+190|Grand Prairie ISD||medium|
+191|State of Texas||medium|north Austin
+192|||mixed|Houston
+193|Staffing agency (unidentified)||low|McAllen
+194|Birdville ISD||low|Haltom City
+195|||low|north San Antonio finance
+196|||mixed|Uptown Dallas
+197|||mixed|Houston
+198|Northwest ISD||medium|
+199|||low|Plano manufacturing
+200|City of Austin||medium|
+201|Tarrant County College||low|downtown Fort Worth
+202|||low|San Antonio food service, very low pay
+203|Carrollton-Farmers Branch ISD||medium|
+204|||low|north Houston manufacturing
+205|||mixed|Plano
+206|||low|west San Antonio finance
+207|||low|San Antonio transport
+208|||mixed|Galleria
+209|Mansfield ISD||medium|
+210|Hendrick Medical Center||high|Abilene
+211|||low|Uptown Dallas professional services
+212|Judson ISD||medium|Live Oak
+213|American Airlines||medium|DFW maintenance
+214|||mixed|north San Antonio
+215|||low|Addison finance
+216|Northwest Texas Hospital||medium|Amarillo
+217|St. David's Medical Center||high|Austin
+218|Keller ISD||medium|
+219|Irving ISD||medium|
+220|Texas Health Presbyterian Hospital Dallas||high|
+221|||mixed|Plano
+222|NASA Johnson Space Center||high|
+223|Fidelity Investments||medium|Westlake
+224|||low|Farmers Branch construction
+225|||mixed|downtown Fort Worth
+226|||mixed|Memorial City
+227|||mixed|Galleria
+228|Alcon||medium|Fort Worth
+229|||low|Energy Corridor headquarters
+230|St. Joseph Regional Health Center||medium|Bryan
+231|||mixed|Frisco
+232|McKinney ISD||medium|
+233|||mixed|Farmers Branch
+234|ConocoPhillips||medium|Energy Corridor headquarters
+235|||mixed|Galleria
+236|||mixed|Downtown Houston
+237|||mixed|Deer Park
+238|AT&T||high|Whitacre Tower headquarters
+239|||low|Corpus Christi construction
+240|Medical City Plano||high|
+241|Prosper ISD||medium|
+242|||low|east Fort Worth finance
+243|Arlington ISD||medium|
+244|State of Texas||medium|Austin
+245|||low|north Fort Worth professional services
+246|Ector County ISD||medium|Odessa
+247|||mixed|DFW Airport cargo
+248|||mixed|north Austin
+249|||low|McKinney education
+250|San Antonio ISD||low|
+251|Houston Community College||low|
+252|||mixed|west Austin
+253|Goose Creek CISD||medium|Baytown
+254|Pantex Plant||high|
+255|DFW International Airport||medium|public transport jobs
+256|||low|Downtown Houston professional services
+257|||low|south Arlington transport
+258|||mixed|Downtown Dallas
+259|||low|northwest Dallas transport
+260|||low|Las Colinas other services
+261|||mixed|Las Colinas
+262|||mixed|north Houston
+263|Hurst-Euless-Bedford ISD||medium|
+264|Home care agency (unidentified)||low|low-paid health care, San Antonio
+265|||mixed|Addison
+266|||low|Downtown Austin tech
+267|||mixed|Farmers Branch
+268|Lockheed Martin Missiles and Fire Control||medium|Grand Prairie
+269|||low|northeast Austin professional services
+270|||low|far west San Antonio finance
+271|Northside ISD||low|
+272|||mixed|Memorial City
+273|Laredo ISD||medium|
+274|||low|Frisco information
+275|||mixed|Westchase
+276|Texas Christian University||high|
+277|||mixed|North Dallas
+278|CPS Energy||high|San Antonio
+279|JBS (Cactus beef plant)||high|
+280|State of Texas||medium|Austin
+281|Pearland ISD||medium|
+282|||low|southwest Houston health care, low pay
+283|Central Texas VA (Temple)||high|
+284|||mixed|Plano
+285|Galena Park ISD||low|
+286|||mixed|north Austin
+287|||mixed|north Austin
+288|Baylor Scott & White (Dallas)||medium|
+289|Peterbilt Motors||high|Denton
+290|||mixed|Las Colinas
+291|||mixed|Plano
+292|Baptist Medical Center||medium|downtown San Antonio
+293|||mixed|Pasadena
+294|||low|Keene oil and gas
+295|Midland ISD||medium|
+296|||mixed|north Fort Worth
+297|Home care agency (unidentified)||low|very low-paid admin, San Antonio
+298|||mixed|Downtown Dallas
+299|||mixed|north Austin
+300|||mixed|Dallas
+301|||mixed|Sugar Land retail
+302|||low|northwest Austin manufacturing
+303|||mixed|North Dallas
+304|Tomball ISD||medium|
+305|||mixed|north Austin
+306|||low|southwest San Antonio manufacturing
+307|||low|public construction, Austin
+308|McAllen ISD||medium|
+309|||mixed|Carrollton
+310|||mixed|Carrollton
+311|La Joya ISD||medium|
+312|||mixed|Galleria
+313|||mixed|Dallas
+314|||mixed|Plano
+315|||mixed|Las Colinas
+316|CHRISTUS Spohn Hospital Corpus Christi||low|
+317|Weslaco ISD||medium|
+318|||mixed|Alliance
+319|Tyson Foods (Amarillo beef plant)||high|
+320|Cielo Vista Mall retailers||mixed|
+321|New Caney ISD||low|
+322|||low|Waco manufacturing
+323|||mixed|Austin airport
+324|||mixed|San Antonio retail
+325|Allen ISD||medium|
+326|||mixed|Houston
+327|Academy Sports + Outdoors||medium|Katy headquarters
+328|||mixed|Plano
+329|||mixed|north Houston
+330|||mixed|Plano
+331|||mixed|west Austin
+332|||mixed|Dallas
+333|||low|Plano professional services
+334|||mixed|Memorial City
+335|Tyler ISD||medium|
+336|||mixed|Farmers Branch
+337|Hewlett Packard Enterprise||medium|Houston campus
+338|||mixed|Uptown Dallas
+339|||mixed|Addison
+340|UTEP||high|
+341|||low|Richardson manufacturing
+342|Pilgrim's Pride||high|Mount Pleasant
+343|||low|Plano information
+344|Texas A&M Corpus Christi||medium|
+345|||mixed|Downtown Dallas
+346|Eagle Mountain-Saginaw ISD||medium|
+347|||mixed|San Antonio
+348|||low|north Austin admin
+349|||mixed|northwest Houston
+350|Houston Methodist Willowbrook||medium|
+351|||mixed|north Houston
+352|||mixed|Farmers Branch
+353|The Woodlands Mall retailers||mixed|
+354|||mixed|Memorial City
+355|DART||medium|Dallas transit
+356|||mixed|south Fort Worth
+357|||low|Mansfield wholesale
+358|Baybrook Mall retailers||mixed|
+359|Covenant Medical Center||medium|Lubbock
+360|Belton ISD||medium|
+361|||mixed|Dallas
+362|Sharyland ISD|Mission CISD|low|
+363|HCA Houston Healthcare Clear Lake||medium|Webster
+364|Baylor Scott & White All Saints||medium|Fort Worth
+365|||mixed|Energy Corridor
+366|||low|San Antonio medical center
+367|State of Texas||low|Austin
+368|St. David's North Austin Medical Center||medium|
+369|||mixed|Dallas
+370|||low|north Houston oil and gas
+371|||mixed|south Austin
+372|||mixed|Plano
+373|City of McAllen||medium|
+374|||mixed|Farmers Branch
+375|||low|north Houston transport
+376|||mixed|Westchase
+377|||low|northwest Houston transport
+378|Houston Methodist Sugar Land||low|
+379|Valero Energy||medium|San Antonio headquarters
+380|Baylor Scott & White Hillcrest||medium|Waco
+381|||mixed|west Dallas
+382|Staffing agency (unidentified)||low|Irving
+383|||mixed|El Paso
+384|||low|west San Antonio professional services
+385|||mixed|Mission
+386|||mixed|Galleria
+387|Donna ISD||medium|
+388|Valley Baptist Medical Center||medium|Harlingen
+389|Home care agency (unidentified)||low|very low-paid admin, Harlingen
+390|||mixed|Downtown Dallas
+391|||low|Richardson finance
+392|||mixed|north Austin
+393|||mixed|Arlington stadiums
+394|||mixed|Galleria
+395|||low|west Austin
+396|||mixed|Galleria
+397|Home care agency (unidentified)||low|very low-paid health care, southwest Houston
+398|||mixed|northeast Austin
+399|||mixed|North Dallas
+400|Harlingen CISD||medium|
+401|||mixed|North Dallas
+402|||mixed|Plano
+403|Copperas Cove ISD||medium|
+404|||mixed|San Antonio medical center
+405|||low|Coppell health care
+406|||mixed|southwest Austin
+407|||mixed|Dallas
+408|Dallas County||medium|downtown Dallas
+409|||mixed|San Antonio
+410|||mixed|Westchase
+411|||mixed|Pasadena
+412|||low|Plano manufacturing
+413|||mixed|North Dallas
+414|Brookshire Grocery Company||medium|Tyler
+415|||mixed|Frisco
+416|La Plaza Mall retailers||mixed|McAllen
+417|||mixed|southwest Houston
+418|||mixed|west Austin
+419|Southwest ISD||low|San Antonio
+420|||mixed|Las Colinas
+421|||mixed|Houston
+422|||mixed|McAllen
+423|||mixed|San Antonio
+424|Michaels Companies||medium|Irving headquarters; store staff reported there
+425|||low|Houston construction, unidentified
+426|||mixed|Plano
+427|||low|Pflugerville transport/warehousing, unidentified
+428|NXP Semiconductors||medium|Oak Hill, Austin
+429|Austin Energy||medium|
+430|||mixed|San Antonio
+431|||low|Live Oak finance, unidentified
+432|||mixed|Houston
+433|||mixed|Houston
+434|||low|Austin construction, unidentified
+435|||low|Dallas transport/warehousing, unidentified
+436|||low|Grapevine transport/warehousing, unidentified
+437|Victoria ISD||medium|
+438|Waco ISD||medium|
+439|||mixed|Houston
+440|Wylie ISD||medium|
+441|||low|Irving wholesale, unidentified
+442|||mixed|Austin
+443|||mixed|Addison town
+444|||low|Baytown transport/warehousing, unidentified
+445|Tarleton State University||high|Stephenville
+446|Parks Mall retailers||mixed|Arlington
+447|||low|Sugar Land health care, unidentified
+448|Deer Park ISD||medium|
+449|Magnolia ISD||medium|
+450|||mixed|San Antonio
+451|||low|El Paso professional services, unidentified
+452|Abilene ISD||low|
+453|||low|Hutchins transport/warehousing, unidentified
+454|||mixed|Austin
+455|||mixed|Fort Worth
+456|||mixed|Houston
+457|Texas Health Huguley||medium|south Fort Worth
+458|||mixed|Houston
+459|Southern Methodist University||high|University Park
+460|||low|Houston construction, unidentified
+461|||mixed|Irving
+462|Rockwall ISD||medium|
+463|||mixed|San Antonio
+464|||mixed|Plano
+465|||mixed|Houston
+466|||mixed|The Woodlands
+467|||low|Dallas finance, unidentified
+468|||mixed|Houston
+469|Montgomery County||medium|Conroe
+470|||mixed|Farmers Branch
+471|||mixed|Houston
+472|||mixed|San Antonio
+473|||mixed|Dallas
+474|Las Palmas Medical Center||low|El Paso
+475|||mixed|Nassau Bay
+476|||mixed|Austin
+477|||low|Grand Prairie manufacturing, unidentified
+478|||mixed|San Marcos
+479|||low|San Antonio transport/warehousing, unidentified
+480|||mixed|San Antonio
+481|||low|Houston transport/warehousing, unidentified
+482|||low|Houston professional services, unidentified
+483|||low|Houston professional services, unidentified
+484|Bell Textron||medium|Fort Worth
+485|||mixed|Coppell
+486|||low|Pasadena construction, unidentified
+487|||mixed|Dallas
+488|||mixed|Rockwall
+489|Bryan ISD||medium|
+490|Minute Maid Park (Houston Astros)||medium|
+491|||low|Austin admin/support, unidentified
+492|||mixed|Austin
+493|||low|Houston education, unidentified
+494|State of Texas||medium|Capitol area
+495|||low|Flower Mound town admin/support, unidentified
+496|Collin County||medium|McKinney
+497|||mixed|Houston
+498|||low|Fort Worth public administration, unidentified
+499|||mixed|Houston
+500|||mixed|Austin
+501|||mixed|San Antonio
+502|||mixed|McKinney
+503|||low|Fort Worth health care, unidentified
+504|||mixed|San Antonio
+505|||mixed|San Antonio
+506|Home care agency (unidentified)||low|very low-paid health care, Houston
+507|Del Valle ISD||medium|
+508|||mixed|Austin
+509|||low|Houston transport/warehousing, unidentified
+510|||mixed|Austin
+511|College Station ISD||medium|
+512|||low|Southeast Harris manufacturing, unidentified
+513|San Angelo ISD||medium|
+514|Sam Houston State University||high|Huntsville
+515|||mixed|Irving
+516|||mixed|Fort Worth
+517|Home care agency (unidentified)||low|very low-paid health care, Mission
+518|||low|Schertz transport/warehousing, unidentified
+519|||mixed|Dallas
+520|Crowley ISD||medium|
+521|||low|Alvin-Pearland construction, unidentified
+522|||low|Dallas admin/support, unidentified
+523|||low|Bryan education, unidentified
+524|||low|Plano health care, unidentified
+525|||mixed|San Antonio
+526|||low|Austin arts/recreation, unidentified
+527|||low|Deer Park construction, unidentified
+528|||mixed|Dallas
+529|||mixed|Dallas
+530|Wichita Falls ISD||medium|
+531|Home care agency (unidentified)||low|very low-paid health care, Bellaire
+532|St. David's South Austin Medical Center||medium|
+533|||mixed|Irving
+534|||mixed|Houston
+535|||low|El Paso public administration, unidentified
+536|||mixed|Houston
+537|||mixed|Dallas
+538|||low|Bee Cave education, unidentified
+539|Methodist Charlton Medical Center||medium|Dallas
+540|CHRISTUS Mother Frances Hospital||medium|Tyler
+541|||mixed|Austin
+542|||mixed|Midland
+543|||mixed|Carrollton
+544|Beaumont ISD||medium|
+545|Grapevine-Colleyville ISD||medium|
+546|||mixed|Houston
+547|||mixed|Stafford
+548|||low|Austin professional services, unidentified
+549|Harlandale ISD||low|San Antonio
+550|Williamson County||medium|Georgetown
+551|||low|Denison health care, unidentified
+552|Cleveland ISD||medium|
+553|||mixed|The Woodlands
+554|||mixed|El Paso
+555|||mixed|Richardson
+556|||low|Aldine construction, unidentified
+557|||low|Angleton construction, unidentified
+558|||mixed|Grapevine
+559|||low|Houston retail, unidentified
+560|||mixed|Houston
+561|Midland Memorial Hospital||high|public hospital district
+562|||mixed|Houston
+563|||low|McAllen health care, unidentified
+564|||mixed|Fort Worth
+565|||mixed|Austin
+566|||mixed|Dallas
+567|||low|Plano health care, unidentified
+568|||low|El Paso transport/warehousing, unidentified
+569|City of El Paso||low|
+570|||mixed|Fort Worth
+571|||low|Carrollton construction, unidentified
+572|||mixed|Houston
+573|||low|Austin wholesale, unidentified
+574|||mixed|Mont Belvieu
+575|||low|Dallas transport/warehousing, unidentified
+576|||mixed|Cedar Hill
+577|||low|Texarkana health care, unidentified
+578|Texas A&M University-Commerce||high|
+579|||mixed|Austin
+580|||mixed|Houston
+581|||mixed|San Antonio
+582|||mixed|Plano
+583|||low|Austin public administration, unidentified
+584|||mixed|Sugar Land
+585|||mixed|San Antonio
+586|Shannon Medical Center||high|San Angelo
+587|||mixed|The Woodlands
+588|City of Denton||medium|
+589|||mixed|San Antonio
+590|McKesson||medium|Las Colinas headquarters
+591|Hidalgo County||medium|Edinburg
+592|||low|Round Rock admin/support, unidentified
+593|||mixed|Houston
+594|McLane Company||medium|Temple headquarters and distribution
+595|||mixed|Webster
+596|||low|Corpus Christi health care, unidentified
+597|||mixed|Pearland
+598|||mixed|Houston
+599|||low|North Richland Hills admin/support, unidentified
+600|||mixed|League City
+601|||mixed|San Antonio
+602|||mixed|Irving
+603|Harris Health System||low|
+604|||low|Houston professional services, unidentified
+605|||low|Beaumont health care, unidentified
+606|||mixed|Dallas
+607|||low|Houston construction, unidentified
+608|||mixed|Irving
+609|Cargill (Friona beef plant)||medium|
+610|||mixed|Pasadena
+611|||low|Houston admin/support, unidentified
+612|||mixed|Houston
+613|||mixed|Spring Valley Village
+614|||mixed|Dallas
+615|||mixed|Beaumont
+616|||mixed|Lewisville
+617|||low|Houston health care, unidentified
+618|Houston Methodist West||medium|Katy
+619|State of Texas||medium|Capitol area
+620|||low|Corpus Christi health care, unidentified
+621|Houston Methodist Baytown||medium|
+622|||low|San Antonio health care, unidentified
+623|||mixed|Farmers Branch
+624|||mixed|Longview
+625|Baylor Scott & White Round Rock||medium|
+626|||mixed|Irving
+627|||mixed|Dallas
+628|||mixed|Houston
+629|Formosa Plastics||high|Point Comfort
+630|||low|Sugar Land construction, unidentified
+631|||low|Horizon City education, unidentified
+632|||mixed|Longview
+633|San Antonio Water System||medium|
+634|||mixed|Houston
+635|||mixed|Plano
+636|||mixed|Grapevine
+637|||mixed|Houston
+638|||low|Mesquite transport/warehousing, unidentified
+639|||low|Southeast Harris construction, unidentified
+640|Canyon ISD||medium|
+641|Home care agency (unidentified)||low|very low-paid admin, Houston
+642|Georgetown ISD||medium|
+643|||mixed|San Antonio
+644|||low|Arlington professional services, unidentified
+645|||mixed|Round Rock
+646|||low|Grapevine transport/warehousing, unidentified
+647|||low|Houston professional services, unidentified
+648|||mixed|San Antonio
+649|||mixed|Westlake town
+650|||low|Ingleside construction, unidentified
+651|West Texas A&M University||high|Canyon
+652|||mixed|Houston
+653|||mixed|Frisco
+654|||low|Dallas transport/warehousing, unidentified
+655|||low|Addison town finance, unidentified
+656|Austin State Hospital||high|
+657|||low|Fort Worth transport/warehousing, unidentified
+658|Bastrop ISD||medium|
+659|||mixed|Arlington
+660|||low|Jersey Village construction, unidentified
+661|||mixed|Houston
+662|||low|San Antonio transport/warehousing, unidentified
+663|||mixed|Addison town
+664|||low|San Antonio retail, unidentified
+665|||mixed|Dallas
+666|||low|Coppell transport/warehousing, unidentified
+667|||mixed|Seagoville
+668|||low|Beaumont health care, unidentified
+669|Frost Bank||medium|downtown San Antonio
+670|Home care agency (unidentified)||low|very low-paid health care, Robstown
+671|||low|Lewisville construction, unidentified
+672|||low|Houston management of companies, unidentified
+673|||mixed|Austin
+674|||mixed|Irving
+675|||mixed|Farmers Branch
+676|||mixed|Plano
+677|||low|El Paso public administration, unidentified
+678|||low|Pasadena transport/warehousing, unidentified
+679|||low|Houston construction, unidentified
+680|||low|Houston transport/warehousing, unidentified
+681|Channelview ISD||medium|
+682|||mixed|Houston
+683|||low|Irving transport/warehousing, unidentified
+684|||low|San Antonio food/lodging, unidentified
+685|||mixed|Houston
+686|Brazosport ISD||medium|
+687|||low|Dallas retail, unidentified
+688|||low|San Antonio information, unidentified
+689|||low|Seguin manufacturing, unidentified
+690|||mixed|Houston
+691|||mixed|Sugar Land
+692|||mixed|San Antonio
+693|||mixed|Fort Worth
+694|||low|Haslet transport/warehousing, unidentified
+695|Los Fresnos CISD||medium|
+696|||mixed|Dallas
+697|||mixed|Cibolo
+698|||mixed|San Antonio
+699|Schertz-Cibolo-Universal City ISD||medium|
+700|University of the Incarnate Word||medium|
+701|||mixed|San Antonio
+702|||low|Northwest Harris manufacturing, unidentified
+703|||mixed|Dallas
+704|||mixed|Houston
+705|||mixed|Dallas
+706|||mixed|Austin
+707|||mixed|Plano
+708|||mixed|Austin
+709|||mixed|Houston
+710|||mixed|Houston
+711|||low|Edinburg health care, unidentified
+712|Eastman Chemical||high|Longview
+713|||mixed|Fort Worth
+714|||mixed|Dallas
+715|United Regional Health Care System||medium|Wichita Falls
+716|||low|Irving food/lodging, unidentified
+717|||mixed|Austin
+718|||low|Longview health care, unidentified
+719|||low|Bellaire health care, unidentified
+720|||mixed|Houston
+721|||mixed|The Woodlands
+722|||mixed|Houston
+723|||mixed|Houston
+724|||mixed|San Antonio
+725|||mixed|Sugar Land
+726|Texas Instruments||medium|Dallas
+727|||low|San Marcos retail, unidentified
+728|||low|Buda education, unidentified
+729|||low|Plano information, unidentified
+730|||mixed|Carrollton
+731|||mixed|Houston
+732|||low|Liberty Hill education, unidentified
+733|Texas A&M University-Kingsville||high|
+734|||mixed|Lubbock
+735|||mixed|Coppell
+736|||low|Fort Worth health care, unidentified
+737|||low|Katy retail, unidentified
+738|Rio Grande City CISD||medium|
+739|||mixed|San Antonio
+740|||low|San Antonio health care, unidentified
+741|||low|Fort Worth transport/warehousing, unidentified
+742|Eagle Pass ISD||medium|
+743|||low|Lufkin education, unidentified
+744|||mixed|Farmers Branch
+745|||mixed|San Antonio
+746|||low|Denton health care, unidentified
+747|||mixed|Austin
+748|||mixed|Dallas
+749|||mixed|Lewisville
+750|||mixed|Austin
+751|||mixed|Fort Worth
+752|||mixed|Irving
+753|||mixed|Flower Mound town
+754|||mixed|Dallas
+755|||mixed|Baytown
+756|Medical City Arlington||medium|
+757|||low|Fort Worth transport/warehousing, unidentified
+758|||low|Central Gardens construction, unidentified
+759|||low|Houston retail, unidentified
+760|||mixed|Farmers Branch
+761|||low|El Paso health care, unidentified
+762|||mixed|Dallas
+763|||low|Austin health care, unidentified
+764|||low|Humble health care, unidentified
+765|||mixed|Irving
+766|||low|Sherman education, unidentified
+767|||mixed|Arlington
+768|Hunt Regional Medical Center||medium|Greenville
+769|||mixed|Coppell
+770|Motiva (Port Arthur refinery)||medium|
+771|Frenship ISD||medium|Wolfforth
+772|||mixed|Houston
+773|||mixed|San Antonio
+774|||mixed|Plano
+775|||low|Southeast Harris transport/warehousing, unidentified
+776|||low|Houston health care, unidentified
+777|||low|Dallas admin/support, unidentified
+778|||mixed|Austin
+779|||mixed|Farmers Branch
+780|||low|San Antonio finance, unidentified
+781|||mixed|Lewisville
+782|||mixed|Irving
