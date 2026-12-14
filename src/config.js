@@ -80,6 +80,7 @@ export const CONFIG = {
   employerLabelMinJobs: 500000, // at the home view, workplaces with fewer jobs get no label
   employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
   employerLabelScale: 0.95, // size, relative to a town's label
+  employerLabelOffset: 7, // CSS px between a workplace and its label
 
   // View
   background: "#000000",

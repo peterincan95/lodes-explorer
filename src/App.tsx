@@ -437,6 +437,7 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
           "CONFIG.employerLabelMinJobs": { min: 0, max: 2000000, step: 10000 },
           "CONFIG.employerLabelZoomPower": { min: 0, max: 3, step: 0.1 },
           "CONFIG.employerLabelScale": { min: 0.5, max: 1.5, step: 0.05 },
+          "CONFIG.employerLabelOffset": { min: 0, max: 30, step: 1, unit: "px" },
           "CONFIG.mapFill": { min: 0.5, max: 1, step: 0.01 },
           "CONFIG.maxZoom": { min: 10, max: 2000, step: 10 },
           "CONFIG.panMomentum": { min: 0, max: 500, step: 10, unit: "ms" },
