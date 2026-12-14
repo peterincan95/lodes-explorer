@@ -2,7 +2,14 @@
 
 Commute lines from the Census LODES8 origin-destination data: one line per home block → work block pair, blue at home, fading in the middle, orange at the workplace. Lines add up as light (WebGL2, half-float buffer, tone-mapped), so busy job centres glow.
 
-Starts with California (2024, all jobs), projected to California Albers (EPSG:3310).
+Each state is its own map, picked from a menu (2024, all jobs), in a projection suited to it:
+
+| State | Projection |
+|---|---|
+| California | California Albers (EPSG:3310) |
+| South Carolina | South Carolina state plane (EPSG:32133) |
+| Texas | Texas Centric Albers (EPSG:3083) |
+| Washington | Lambert conic over the North and South state plane zones (PROJ string in `prep_data.py`) |
 
 ## Data
 
@@ -14,10 +21,12 @@ npm run prep -- ca
 
 | File | Contents |
 |---|---|
-| `meta.json` | projection, extent, counts, chunk list, simplified state outline |
+| `meta.json` | projection, extent, counts, chunk list, simplified state outline, cities and towns (TIGER/Line places with 2024 population estimates) |
 | `blocks.bin` | Uint16 x, y per block, quantized over the extent |
 | `points.bin` | Uint32 workers, then Uint32 residents, per block, over all pairs (not the sample) |
 | `lines-NNN.bin` | 1M lines each, 6 bytes a line: 20-bit home and work block indexes and the worker count |
+| `sectors.bin` | Each block's jobs by NAICS sector, from the WAC table: offsets, job counts, sector ids |
+| `links.bin` | Every block's lines from the full table, read one block at a time with Range requests, so it's uploaded uncompressed |
 
 The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown.
 
@@ -28,7 +37,7 @@ Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
 
 ```powershell
-.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-13
 ```
 
 ## App

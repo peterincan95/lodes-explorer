@@ -7,8 +7,11 @@
 # changing the data, upload to a new folder and point VITE_DATA_URL in
 # .github/workflows/deploy-pages.yml at it. -State uploads one state's folder only.
 #
+# links.bin is the exception: the app reads slices of it with Range requests, which need
+# the file as it is, so it goes up uncompressed.
+#
 # Needs a one-time `npx wrangler login`. Run from the repo root:
-#   .\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12
+#   .\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-13
 
 param(
   [Parameter(Mandatory = $true)][string]$Bucket,
@@ -19,6 +22,7 @@ param(
 $ErrorActionPreference = "Stop"
 $env:WRANGLER_HIDE_BANNER = "true"  # it prints as an error, which would stop the script
 
+$ranged = @("links.bin")
 $types = @{ ".bin" = "application/octet-stream"; ".json" = "application/json" }
 $source = (Resolve-Path (Join-Path $PSScriptRoot "..\public\data")).Path
 $staging = Join-Path ([System.IO.Path]::GetTempPath()) "lodes-explorer-upload"
@@ -32,6 +36,15 @@ foreach ($file in $files) {
   $type = $types[$file.Extension]
   if (-not $type) { throw "No content type for $($file.Name)" }
   $key = $file.FullName.Substring($source.Length + 1).Replace("\", "/")
+
+  if ($ranged -contains $file.Name) {
+    $size = [math]::Round($file.Length / 1MB, 1)
+    Write-Host "[$n/$($files.Count)] Uploading $key ($size MB, uncompressed for Range requests) to $Bucket/$Version/"
+    npx wrangler r2 object put "$Bucket/$Version/$key" --file $file.FullName --remote `
+      --content-type $type --cache-control "public, max-age=31536000, immutable"
+    if ($LASTEXITCODE -ne 0) { throw "Upload of $key failed" }
+    continue
+  }
 
   $zipped = Join-Path $staging "upload.gz"
   $reader = [System.IO.File]::OpenRead($file.FullName)
