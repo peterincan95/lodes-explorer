@@ -1,0 +1,5 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Vermont Medical Center||high|
+2|University of Vermont||high|
+3|State of Vermont||high|Montpelier
+4|Home care agency||low|low pay

@@ -1,0 +1,14 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,19856,Bentonville,36.36677,-94.18739,Walmart,,high,Bentonville headquarters,Management of companies 99%; Health care 0%; Admin/support 0%,0.0,1.0,0.62,050070205012000
+2,17831,Little Rock,34.74793,-92.32015,University of Arkansas for Medical Sciences,,high,,Health care 98%; Transport/warehousing 1%; Wholesale 1%,0.97,0.74,0.82,051199802001016 051199802001018
+3,10517,Fayetteville,36.03288,-94.14033,University of Arkansas,,medium,,Education 92%; Manufacturing 6%; Wholesale 1%,0.91,0.72,0.46,051430111072016
+4,6490,Little Rock,34.7442,-92.38147,Baptist Health Medical Center,,high,,Health care 63%; Management of companies 27%; Admin/support 4%,0.02,0.9,0.67,051190024092009
+5,6022,Paragould,36.05807,-90.50579,Staffing company,,low,,Admin/support 89%; Education 10%; Health care 1%,0.1,0.97,0.12,050554804022012
+6,5319,Lowell,36.2428,-94.14487,J.B. Hunt,,high,Lowell headquarters,Transport/warehousing 88%; Manufacturing 7%; Wholesale 2%,0.0,0.97,0.85,050070213153008
+7,4712,Little Rock,34.74254,-92.2927,Arkansas Children's Hospital,,high,,Health care 88%; Professional services 6%; Admin/support 4%,0.03,0.91,0.74,051190045002041
+8,4184,Springdale,36.18819,-94.13604,Springdale Public Schools,,high,,Education 100%; Other services 0%,0.99,0.73,0.61,051430112001007
+9,4155,Little Rock,34.69551,-92.20258,Amazon (fulfilment centre),,high,Little Rock,Transport/warehousing 100%,0.0,0.99,0.33,051190040072051
+10,3655,Little Rock,34.74933,-92.27559,City of Little Rock,Pulaski County,low,,Public administration 78%; Construction 11%; Arts/recreation 11%,0.99,0.47,0.73,051190044001012
+11,3645,Bentonville,36.36791,-94.21893,Walmart,,medium,,Management of companies 81%; Food/lodging 11%; Professional services 3%,0.0,0.95,0.59,050070206042005
+12,3561,Springdale,36.14891,-94.14909,Tyson Foods,,high,Springdale headquarters,Management of companies 76%; Retail 9%; Wholesale 8%,0.0,0.97,0.87,051430104053010
+13,3462,Jonesboro,35.8367,-90.70246,St. Bernards Medical Center,,high,,Health care 99%; Education 1%; Professional services 0%,0.04,0.97,0.64,050310001014034

@@ -1,0 +1,50 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,37227,Trenton,40.22082,-74.76746,State of New Jersey,,high,Trenton,Public administration 76%; Health care 19%; Construction 2%,0.99,0.49,0.84,340210009003004
+2,16483,Jersey City,40.7263,-74.03516,JPMorgan Chase,,medium,Jersey City waterfront,Finance 85%; Information 5%; Professional services 4%,0.0,0.91,0.95,340170077011005 340170077012002
+3,15788,Morristown town,40.78934,-74.46561,Morristown Medical Center,,high,,Health care 99%; Professional services 0%; Food/lodging 0%,0.0,0.99,0.8,340270436022003
+4,14151,Newark,40.69286,-74.1835,Newark Airport,,high,airlines and airport services,Transport/warehousing 97%; Professional services 1%; Admin/support 1%,0.0,0.98,0.73,340139802001112
+5,11290,Florham Park borough,40.77655,-74.42376,Mixed (many employers),,mixed,,Professional services 55%; Management of companies 10%; Finance 9%,0.0,0.81,0.93,340270426012001
+6,10392,Hackensack,40.88379,-74.05633,Hackensack University Medical Center,,high,,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.97,0.84,340030234021000
+7,9359,Princeton,40.34687,-74.66241,Princeton University,,high,,Education 100%; Admin/support 0%; Information 0%,0.0,1.0,0.9,340210045012000
+8,9160,New Brunswick,40.50378,-74.45383,Rutgers University,,high,,Education 100%; Other services 0%; Admin/support 0%,0.99,0.62,0.83,340230051003001
+9,8579,Jersey City,40.731,-74.03661,JPMorgan Chase,DTCC,low,,Finance 67%; Arts/recreation 5%; Food/lodging 5%,0.03,0.94,0.89,340170077021003
+10,8277,New Brunswick,40.49337,-74.44874,Robert Wood Johnson University Hospital,,high,,Health care 99%; Other services 1%; Retail 0%,0.0,0.99,0.76,340230093002015
+11,8002,Rahway,40.60894,-74.25738,Merck (Rahway),,high,,Manufacturing 89%; Wholesale 6%; Admin/support 2%,0.0,0.99,0.97,340390360002009
+12,7916,Basking Ridge,40.72593,-74.53717,Verizon,,high,Basking Ridge campus,Information 69%; Management of companies 17%; Professional services 12%,0.0,0.95,0.96,340350524001000
+13,7735,Newark,40.73751,-74.16893,Newark Public Schools,,medium,,Education 68%; Management of companies 28%; Utilities 1%,0.63,0.96,0.83,340130080001010
+14,7669,"Robbinsville township (Mercer, NJ)",40.19586,-74.57554,Amazon (fulfilment centre),,high,Robbinsville,Transport/warehousing 64%; Wholesale 28%; Admin/support 2%,0.0,0.96,0.6,340210043092003
+15,7592,"Edison township (Middlesex, NJ)",40.55821,-74.33726,Mixed (many employers),,mixed,,Professional services 67%; Finance 9%; Information 8%,0.0,0.78,0.9,340230014192007
+16,7283,Camden,39.94147,-75.11728,Cooper University Hospital,,high,,Health care 98%; Admin/support 1%; Food/lodging 1%,0.0,0.98,0.75,340076104003022
+17,6637,Rainbow Lakes,40.87269,-74.44477,Mixed (many employers),,mixed,,Professional services 33%; Manufacturing 26%; Wholesale 12%,0.0,0.86,0.93,340270416021018
+18,6563,Atlantic City,39.36097,-74.42287,Hard Rock Atlantic City,Resorts Casino,low,Boardwalk,Food/lodging 81%; Arts/recreation 17%; Other services 1%,0.0,0.9,0.44,340010024002003
+19,6541,"Hopewell township (Mercer, NJ)",40.30107,-74.80579,Bank of America,,high,Hopewell campus,Finance 74%; Management of companies 20%; Professional services 3%,0.0,0.98,0.95,340210038004008
+20,6263,Paterson,40.90277,-74.1657,St. Joseph's University Medical Center,,high,,Health care 99%; Real estate 0%; Admin/support 0%,0.0,0.99,0.8,340311829001000
+21,6225,Jersey City,40.71908,-74.03261,Mixed (many employers),,mixed,,Professional services 26%; Information 24%; Finance 20%,0.0,0.84,0.93,340170076022003
+22,5815,"Burlington township (Burlington, NJ)",40.08775,-74.81918,Burlington Stores,,medium,headquarters town,Transport/warehousing 56%; Management of companies 44%; Food/lodging 0%,0.0,0.99,0.47,340057011034011
+23,5621,Iselin,40.56034,-74.32706,Mixed (many employers),,mixed,,Finance 57%; Professional services 16%; Admin/support 15%,0.0,0.85,0.85,340230031012005
+24,5437,Jersey City,40.71606,-74.03415,Goldman Sachs,,low,,Finance 56%; Professional services 15%; Management of companies 12%,0.01,0.55,0.56,340170074003001
+25,5416,"Millburn township (Essex, NJ)",40.7454,-74.34575,Mixed (many employers),,mixed,,Information 78%; Professional services 10%; Finance 5%,0.0,0.94,0.96,340130200006008
+26,5368,Whippany,40.81251,-74.43524,Barclays,,high,Whippany campus,Finance 81%; Professional services 16%; Admin/support 2%,0.0,0.96,0.95,340270421001006
+27,5305,Newark,40.73358,-74.1716,City of Newark,,medium,,Public administration 63%; Arts/recreation 18%; Food/lodging 16%,0.64,0.89,0.66,340130080001025
+28,5281,Bridgewater Center,40.58761,-74.62419,Sanofi,,low,,Professional services 44%; Wholesale 21%; Management of companies 17%,0.0,0.92,0.96,340350507032017
+29,5269,"East Hanover township (Morris, NJ)",40.80328,-74.38673,Novartis,,high,East Hanover,Professional services 86%; Admin/support 3%; Food/lodging 2%,0.0,0.88,0.92,340270419021007
+30,5266,Newark,40.73386,-74.15997,Prudential,,low,,Finance 67%; Public administration 31%; Transport/warehousing 1%,0.32,0.98,0.95,340130079001001
+31,5125,Jersey City,40.73118,-74.04369,Jersey City Public Schools,,medium,,Education 85%; Public administration 15%; Professional services 1%,0.98,0.65,0.84,340170078001014
+32,5101,"Neptune township (Monmouth, NJ)",40.21358,-74.04334,Jersey Shore University Medical Center,,high,,Health care 92%; Public administration 6%; Food/lodging 2%,0.06,0.97,0.8,340258077003003
+33,5089,Bridgewater Center,40.58263,-74.60988,Mixed (many employers),,mixed,,Manufacturing 30%; Retail 23%; Professional services 18%,0.0,0.86,0.71,340350507032019
+34,5034,Englewood,40.90466,-73.96836,Englewood Hospital,,high,,Health care 92%; Admin/support 8%; Other services 0%,0.0,0.93,0.73,340030152001009
+35,5021,"Livingston township (Essex, NJ)",40.76406,-74.30454,Cooperman Barnabas Medical Center,,high,,Health care 95%; Food/lodging 3%; Real estate 0%,0.0,0.93,0.81,340130206002010
+36,4935,Summit,40.71182,-74.35374,Overlook Medical Center,,high,,Health care 100%; Food/lodging 0%; Wholesale 0%,0.0,0.99,0.79,340390380004005
+37,4931,Newark,40.73514,-74.16765,Mixed (many employers),,mixed,,Professional services 42%; Finance 23%; Admin/support 17%,0.0,0.75,0.85,340130080001015
+38,4930,Newark,40.73701,-74.17226,Prudential,,high,Broad Street headquarters,Finance 96%; Professional services 2%; Food/lodging 1%,0.0,0.98,0.96,340130081001009
+39,4919,Newark,40.70413,-74.16676,Newark Airport,Port Newark,low,,Transport/warehousing 64%; Public administration 19%; Admin/support 9%,0.19,0.98,0.69,340139802001034
+40,4893,Iselin,40.56646,-74.32799,Mixed (many employers),,mixed,,Professional services 81%; Finance 12%; Wholesale 4%,0.0,0.85,0.95,340230031012002
+41,4601,Secaucus town,40.78473,-74.04577,Mixed (many employers),,mixed,,Management of companies 43%; Other services 20%; Food/lodging 10%,0.0,0.84,0.78,340170198001073
+42,4535,Hoboken,40.73763,-74.02808,Mixed (many employers),,mixed,,Professional services 58%; Information 20%; Finance 14%,0.0,0.85,0.93,340170183012004
+43,4515,"Teaneck township (Bergen, NJ)",40.87236,-74.00551,Mixed (many employers),,mixed,,Admin/support 58%; Professional services 9%; Information 8%,0.0,0.79,0.86,340030546022018
+44,4471,"West Windsor township (Mercer, NJ)",40.31841,-74.64811,Mixed (many employers),,mixed,,Professional services 52%; Wholesale 16%; Information 12%,0.0,0.78,0.94,340210043145009
+45,4383,Paramus borough,40.96062,-74.07485,The Valley Hospital,,high,Paramus,Health care 97%; Admin/support 2%; Professional services 1%,0.0,0.9,0.82,340030423023012
+46,4327,Secaucus town,40.78301,-74.05883,Mixed (many employers),,mixed,,Transport/warehousing 84%; Health care 13%; Admin/support 2%,0.07,0.9,0.52,340170200004010
+47,4314,Newark,40.71052,-74.21306,Newark Beth Israel Medical Center,,high,,Health care 99%; Food/lodging 1%; Real estate 0%,0.0,0.99,0.81,340130046003004
+48,4255,Paterson,40.91771,-74.1694,Paterson Public Schools,,high,,Education 100%; Admin/support 0%,0.99,0.76,0.87,340311832002009
+49,4239,Elizabeth,40.67451,-74.21403,Elizabeth Public Schools,,high,,Education 98%; Health care 1%; Information 0%,0.96,0.84,0.85,340390317002003

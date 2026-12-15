@@ -1,0 +1,31 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,16632,"Tucson CCD (Pima, AZ)",32.09248,-110.81039,Raytheon,,high,beside Tucson airport,Manufacturing 92%; Professional services 4%; Admin/support 3%,0.0,0.99,0.97,040190040732076
+2,15925,Phoenix,33.4466,-112.07829,City of Phoenix,,high,City Hall area,Public administration 100%; Health care 0%; Admin/support 0%,1.0,0.09,0.84,040131141001045
+3,15690,Phoenix,33.46454,-112.05696,Banner University Medical Center Phoenix,,high,,Health care 96%; Retail 3%; Finance 0%,0.0,0.99,0.87,040131132042004 040131132042017
+4,15358,Tempe,33.43049,-111.9332,State Farm,,high,Tempe lakefront campus,Finance 71%; Construction 10%; Admin/support 4%,0.0,0.96,0.9,040133187001005
+5,15162,Tempe,33.41934,-111.93197,Arizona State University,,high,,Education 96%; Health care 1%; Food/lodging 1%,0.95,0.72,0.82,040133190011002
+6,15076,Tucson,32.222,-110.97374,Pima County,City of Tucson,low,,Education 57%; Public administration 43%; Management of companies 0%,1.0,0.59,0.71,040190001002009
+7,14038,Tucson,32.23233,-110.9587,University of Arizona,,high,,Education 97%; Food/lodging 2%; Retail 0%,0.97,0.49,0.78,040190005012004
+8,11402,Phoenix,33.66806,-112.11182,American Express,,medium,north Phoenix campus,Finance 97%; Wholesale 1%; Professional services 1%,0.0,0.97,0.9,040136147002022 040136165002000
+9,11179,Phoenix,33.4388,-112.01085,Phoenix Sky Harbor Airport,,high,airlines and airport services,Transport/warehousing 86%; Food/lodging 7%; Health care 4%,0.07,0.97,0.77,040131138006007
+10,10566,Mesa,33.414,-111.83018,Mesa Public Schools,,high,,Education 99%; Professional services 0%; Public administration 0%,0.99,0.41,0.6,040134214002003
+11,10452,Tempe,33.41218,-111.97738,Maricopa Community Colleges,,high,"district offices, Tempe",Education 88%; Other services 7%; Finance 1%,0.87,0.65,0.5,040133197101010
+12,10374,Phoenix,33.50778,-112.03273,Mixed (many employers),,mixed,,Admin/support 58%; Health care 9%; Professional services 8%,0.0,0.89,0.71,040131085024000
+13,10068,Scottsdale,33.58824,-111.79279,Mayo Clinic,,high,Scottsdale,Health care 100%; Professional services 0%; Information 0%,0.0,0.99,0.91,040132168581001
+14,9191,Chandler,33.23881,-111.88506,Intel (Ocotillo campus),,high,Chandler,Manufacturing 55%; Construction 38%; Wholesale 4%,0.0,0.84,0.92,040139805001004
+15,8562,Phoenix,33.47934,-112.04054,Phoenix Children's Hospital,,high,,Health care 96%; Food/lodging 3%; Admin/support 0%,0.0,0.99,0.76,040131116021001
+16,8067,"Salt River CCD (Maricopa, AZ)",33.51719,-111.88977,Mixed (many employers),,mixed,,Admin/support 54%; Wholesale 17%; Information 15%,0.0,0.94,0.68,040139413001023
+17,8020,Chandler,33.30969,-111.93247,Intel (Chandler campus),Microchip Technology,medium,,Manufacturing 73%; Professional services 10%; Admin/support 6%,0.0,0.86,0.9,040138105002000
+18,7305,Phoenix,33.45291,-112.06875,Arizona Public Service,,high,downtown Phoenix,Utilities 74%; Professional services 8%; Management of companies 7%,0.02,0.95,0.91,040131131003010
+19,7144,Tucson,32.24024,-110.94567,Banner University Medical Center Tucson,,high,,Health care 100%; Admin/support 0%; Information 0%,0.0,1.0,0.84,040190015004000
+20,6938,Tempe,33.33778,-111.9627,Mixed (many employers),,mixed,,Manufacturing 32%; Management of companies 18%; Finance 16%,0.0,0.82,0.75,040133199102015
+21,6739,Phoenix,33.43411,-112.04059,Wells Fargo,,low,,Finance 96%; Admin/support 3%; Real estate 1%,0.0,0.98,0.89,040131172003000
+22,6639,Phoenix,33.44978,-112.09362,State of Arizona,,high,Capitol Mall,Public administration 81%; Health care 19%; Professional services 1%,0.99,0.81,0.91,040131143011009
+23,6435,Scottsdale,33.62084,-111.91905,Mixed (many employers),,mixed,,Manufacturing 17%; Health care 12%; Construction 11%,0.0,0.34,0.72,040132168161002
+24,6388,Phoenix,33.41514,-112.07093,City of Phoenix,,low,,Public administration 97%; Construction 3%; Finance 0%,0.97,0.05,0.89,040131154001005
+25,6355,Chandler,33.29686,-111.8698,Chandler Unified School District,,high,,Education 99%; Health care 1%; Information 0%,0.99,0.68,0.67,040135231034012
+26,6344,Chandler,33.35298,-111.87736,Home care agency,,low,very low pay,Health care 99%; Education 1%; Professional services 0%,0.0,0.99,0.22,040134222181006
+27,6297,Tempe,33.4288,-111.96968,Mixed (many employers),,mixed,,Retail 39%; Finance 14%; Health care 13%,0.0,0.92,0.82,040133197101002
+28,6275,Chandler,33.26507,-111.89111,Wells Fargo,,high,Chandler campus,Finance 100%; Admin/support 0%; Real estate 0%,0.0,0.99,0.89,040138122002004
+29,6081,Phoenix,33.48201,-112.07959,St. Joseph's Hospital and Medical Center,,high,,Health care 100%; Professional services 0%; Admin/support 0%,0.0,0.99,0.87,040131105013010
+30,5892,Phoenix,33.51017,-112.03168,Mixed (many employers),,mixed,,Professional services 20%; Finance 18%; Information 16%,0.0,0.78,0.77,040131077002013

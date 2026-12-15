@@ -1,0 +1,7 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,10095,Providence,41.81303,-71.40994,Rhode Island Hospital,,high,,Health care 96%; Management of companies 1%; Other services 1%,0.0,0.94,0.75,440070006001065
+2,7816,"North Kingstown town (Washington, RI)",41.5743,-71.47924,General Dynamics Electric Boat,,high,Quonset Point,Manufacturing 99%; Retail 1%; Professional services 0%,0.0,0.99,0.9,440090503012011
+3,5885,Providence,41.8282,-71.40196,Brown University,,high,,Education 100%; Information 0%; Professional services 0%,0.0,0.99,0.7,440070036023028
+4,3903,Providence,41.85204,-71.39843,The Miriam Hospital,,high,,Health care 100%; Food/lodging 0%,0.0,0.98,0.58,440070033004027
+5,3398,Warwick,41.70545,-71.47827,Kent Hospital,,high,,Health care 99%; Food/lodging 1%; Admin/support 0%,0.0,0.99,0.81,440030221003022
+6,3368,Providence,41.83362,-71.4342,Providence VA Medical Center,Roger Williams Medical Center,medium,over half public,Health care 89%; Management of companies 7%; Admin/support 2%,0.55,0.92,0.81,440070022001001 440070023002010

@@ -1,0 +1,16 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+44044,1,"Las Vegas city, NV","Clark County, NV",36.14636,-115.21029,Education 97%; Admin/support 2%; Health care 1%,0.95,0.86,0.88,0.72,320030010033015
+26328,1,"Paradise CDP, NV","Clark County, NV",36.11979,-115.16884,Food/lodging 86%; Retail 4%; Real estate 3%,0.0,0.74,0.83,0.57,320030067001000
+17201,1,"Paradise CDP, NV","Clark County, NV",36.12006,-115.17547,Food/lodging 77%; Retail 10%; Management of companies 6%,0.16,0.87,0.94,0.7,320030067001001
+16827,1,"Paradise CDP, NV","Clark County, NV",36.11428,-115.17525,Food/lodging 93%; Arts/recreation 3%; Retail 2%,0.0,0.92,0.97,0.71,320030067001011
+13530,1,"Clark CCD (Storey, NV)","Storey County, NV",39.54473,-119.42636,Manufacturing 94%; Transport/warehousing 3%; Construction 2%,0.0,0.97,0.97,0.92,320299702001039
+12723,1,"Sunrise Manor CDP, NV","Clark County, NV",36.22786,-115.06839,Food/lodging 61%; Management of companies 34%; Arts/recreation 3%,0.0,0.91,0.97,0.65,320030047122001
+12576,1,"Paradise CDP, NV","Clark County, NV",36.12436,-115.16546,Food/lodging 91%; Retail 5%; Arts/recreation 2%,0.0,0.95,0.96,0.72,320030023021015
+12265,3,"Las Vegas city, NV","Clark County, NV",36.16084,-115.16954,Health care 98%; Admin/support 1%; Real estate 1%,0.78,0.76,0.89,0.86,320030002033007 320030002033015 320030002033018
+12019,1,"Paradise CDP, NV","Clark County, NV",36.11128,-115.16844,Food/lodging 78%; Admin/support 9%; Retail 7%,0.0,0.77,0.91,0.59,320030067001018
+11956,1,"Paradise CDP, NV","Clark County, NV",36.10676,-115.17667,Food/lodging 90%; Retail 6%; Admin/support 1%,0.0,0.91,0.94,0.71,320030067001016
+10809,1,"Paradise CDP, NV","Clark County, NV",36.08457,-115.14973,Transport/warehousing 61%; Food/lodging 21%; Management of companies 5%,0.03,0.82,0.95,0.55,320030068004000
+10069,1,"North Las Vegas city, NV","Clark County, NV",36.28139,-115.02795,Transport/warehousing 97%; Manufacturing 1%; Other services 1%,0.0,0.98,0.99,0.37,320030036491023
+9565,1,"Paradise CDP, NV","Clark County, NV",36.10278,-115.16744,Food/lodging 88%; Arts/recreation 9%; Admin/support 1%,0.0,0.94,0.97,0.64,320030067001021
+9342,1,"Reno city, NV","Washoe County, NV",39.5385,-119.8091,Education 100%; Professional services 0%; Management of companies 0%,0.99,0.65,0.69,0.74,320310015031011
+8106,1,"Las Vegas city, NV","Clark County, NV",36.16292,-115.15381,Public administration 99%; Admin/support 0%; Professional services 0%,0.99,0.86,0.73,0.81,320030003012034

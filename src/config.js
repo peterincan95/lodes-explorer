@@ -2,10 +2,20 @@
 export const CONFIG = {
   // Data
   state: "ca", // the state shown first (a folder under data/), unless the URL names one
-  states: ["ca", "fl", "sc", "tx", "wa"], // the states in the menu, each with data from prep
+  states: [
+    "al", "ak", "az", "ar", "ca", "co", "ct", "de", "dc", "fl", "ga", "hi", "id",
+    "il", "in", "ia", "ks", "ky", "la", "me", "md", "ma", "mi", "mn", "ms", "mo",
+    "mt", "ne", "nv", "nh", "nj", "nm", "ny", "nc", "nd", "oh", "ok", "or", "pa",
+    "ri", "sc", "sd", "tn", "tx", "ut", "vt", "va", "wa", "wv", "wi", "wy",
+  ], // the states in the menu, each with data from prep
+  olderYears: { ak: 2016, mi: 2021 }, // states whose newest data is older than the rest, shown beside their names
   view: "lines", // lines or points; the view the map opens on
   lineBudget: 1000000, // lines drawn: the first this many of the shuffled pairs, a random sample
   motionLineShare: 0.35, // 0–1; share of those drawn while the map moves, for speed
+  // How much of the view the lines cover: their lengths added up, in heights of the view
+  coverageMax: 116000, // past this, fewer lines are drawn, as that's what takes the GPU's time
+  coverageMin: 50000, // under this at the home view, the lines are brightened to match
+  coverageBoostFade: 0.5, // zoomed in, that brightening shrinks as zoom to this power
   settleMs: 150, // ms after the map stops before all the lines are drawn again
 
   // Lines
@@ -32,6 +42,7 @@ export const CONFIG = {
   pointSizeFor: 100, // people
   pointSizePower: 0.5, // size grows as people to this power (0.5 makes area follow people)
   pointGrowth: 0.5, // zoomed in, size grows as zoom to this power
+  pointSmallView: 400, // km; states whose home view is less tall than this get points as if zoomed in from there
   pointSizeMax: 24, // CSS px
   pointOpacity: 0.1, // 0–1; every point, at the home view
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
@@ -40,6 +51,7 @@ export const CONFIG = {
   // Hover and popup
   pickRadius: 6, // CSS px; how far from a point's edge the pointer can be and still pick it
   pickMinZoom: 20, // zoom (1 = whole state) from which hovering and clicking show a point's details
+  pickMaxView: 25, // km; they also do once the view is this tall or less, as small states start close in
 
   // Glow
   // Lines add up as light, then a tone curve brings bright hubs back in range.
@@ -50,7 +62,7 @@ export const CONFIG = {
   // Basemap
   showBasemap: true,
   coastColor: "rgb(255 255 255 / 30%)",
-  coastWidth: 1, // CSS px
+  coastWidth: 1.5, // CSS px
   stateLineColor: "rgb(255 255 255 / 30%)",
   stateLineWidth: 1, // CSS px
 
@@ -81,6 +93,7 @@ export const CONFIG = {
   fieldOfView: 40, // degrees, top to bottom; wider brings the camera closer, so the globe curves away more
   mapFill: 0.94, // share of the map's width or height the state fills at the home view (and the US, zoomed right out)
   maxZoom: 400, // 1 is the home view
+  closestView: 0.7, // km; the view never gets less tall than this, which small states reach before maxZoom
   panMargin: 0.25, // how far past the US the view can go, as a share of the view
   flightMs: 2200, // ms to fly from one state to another
   fadeMs: 900, // ms for a state's lines to fade in or out

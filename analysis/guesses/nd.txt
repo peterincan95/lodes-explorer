@@ -1,0 +1,6 @@
+# rank|guess 1|guess 2|confidence|note
+1|Sanford Medical Center Fargo||high|
+2|Sanford Medical Center Bismarck|CHI St. Alexius Health|high|
+3|Bismarck Public Schools||high|
+4|North Dakota State University||high|
+5|Fargo Public Schools||high|

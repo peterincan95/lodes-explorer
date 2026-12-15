@@ -1,0 +1,51 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,43237,College Park,33.63859,-84.44452,Atlanta Airport,,high,airlines and airport services,Transport/warehousing 94%; Food/lodging 2%; Admin/support 2%,0.0,0.98,0.73,130639800001020
+2,23807,Atlanta,33.78965,-84.32655,Emory University,,high,,Education 99%; Professional services 0%; Information 0%,0.0,0.99,0.71,130890224041027
+3,17614,Atlanta,33.65551,-84.42166,Delta Air Lines,,high,headquarters,Management of companies 94%; Admin/support 3%; Real estate 1%,0.0,0.99,0.75,131219800001003
+4,17146,Atlanta,33.84638,-84.36203,Mixed (many employers),,mixed,,Retail 19%; Finance 18%; Information 13%,0.0,0.8,0.74,131210096061002
+5,16585,Sandy Springs,33.91145,-84.35312,Northside Hospital Atlanta,,high,,Health care 99%; Professional services 0%; Food/lodging 0%,0.0,0.98,0.71,131210101152002
+6,15736,Atlanta,33.76161,-84.38679,AT&T,,low,,Information 59%; Professional services 23%; Food/lodging 5%,0.01,0.83,0.66,131210019023012
+7,14673,"Vinings CCD (Cobb, GA)",33.86391,-84.48082,The Home Depot,,high,Vinings headquarters,Professional services 61%; Management of companies 37%; Health care 0%,0.0,0.96,0.76,130670312162004
+8,14641,East Point,33.64327,-84.4973,Amazon,UPS,low,,Transport/warehousing 98%; Admin/support 2%; Wholesale 0%,0.0,0.99,0.25,131210113063000
+9,14138,Sandy Springs,33.91496,-84.34985,Mixed (many employers),,mixed,,Finance 40%; Admin/support 21%; Professional services 12%,0.0,0.83,0.83,131210101333016
+10,13807,Athens-Clarke County unified government (balance),33.95072,-83.40906,University of Georgia,,high,,Education 99%; Food/lodging 1%; Retail 0%,0.98,0.74,0.75,130590009001020
+11,11580,Augusta-Richmond County consolidated government (balance),33.47194,-81.99187,Wellstar MCG Health,,high,Augusta University,Health care 59%; Education 41%; Food/lodging 0%,0.4,0.99,0.75,132450010003032
+12,11445,Dunwoody,33.91771,-84.34635,State Farm,,high,Dunwoody campus,Finance 94%; Admin/support 3%; Professional services 2%,0.0,0.96,0.88,130890212302014
+13,11377,"Port Wentworth CCD (Chatham, GA)",32.13884,-81.19059,Gulfstream,,high,Savannah,Manufacturing 94%; Admin/support 4%; Public administration 1%,0.01,0.97,0.94,130510107013136
+14,10780,"Northeast Cobb CCD (Cobb, GA)",33.88298,-84.46384,Mixed (many employers),,mixed,,Professional services 29%; Finance 19%; Admin/support 18%,0.02,0.76,0.77,130670303551006
+15,9788,Atlanta,33.75345,-84.39061,State of Georgia,,medium,,Public administration 95%; Health care 4%; Admin/support 1%,0.99,0.64,0.85,131210035002030 131210119011043
+16,9682,Alpharetta,34.08395,-84.25152,Mixed (many employers),,mixed,,Information 33%; Finance 18%; Professional services 14%,0.0,0.93,0.89,131210116521023
+17,9492,Smyrna,33.83222,-84.50449,UPS,,low,,Transport/warehousing 57%; Manufacturing 13%; Professional services 8%,0.04,0.89,0.42,130670312213003
+18,9279,Atlanta,33.84965,-84.36647,Mixed (many employers),,mixed,,Professional services 24%; Finance 20%; Health care 18%,0.0,0.67,0.81,131210100062004
+19,9031,Atlanta,33.79825,-84.39373,Mixed (many employers),,mixed,,Public administration 88%; Real estate 4%; Information 3%,0.88,0.38,0.97,131210005014001
+20,8854,Alpharetta,34.0908,-84.25536,Mixed (many employers),,mixed,,Professional services 51%; Real estate 10%; Admin/support 8%,0.0,0.91,0.8,131210116521007
+21,8815,Atlanta,33.77261,-84.39355,Georgia Tech,,high,,Education 100%; Professional services 0%; Information 0%,0.98,0.66,0.9,131210010022022
+22,8466,Atlanta,33.75059,-84.39384,Sam Nunn Atlanta Federal Center,,medium,,Public administration 99%; Professional services 0%; Food/lodging 0%,0.99,0.08,0.95,131210035002026
+23,8259,Atlanta,33.79232,-84.32217,Emory University Hospital,,high,,Health care 95%; Food/lodging 3%; Admin/support 1%,0.0,0.98,0.8,130890224041030
+24,8234,Lawrenceville,33.95112,-83.99318,Gwinnett County,,high,,Public administration 100%; Professional services 0%; Food/lodging 0%,1.0,0.26,0.78,131350505211020
+25,8211,Gainesville,34.30359,-83.81748,Northeast Georgia Medical Center,,high,,Health care 90%; Management of companies 6%; Admin/support 4%,0.0,0.98,0.77,131390008003005
+26,8120,Decatur,33.77406,-84.29965,DeKalb County,,high,,Public administration 96%; Information 4%; Mining 0%,0.99,0.57,0.86,130890225011010
+27,7951,Atlanta,33.78381,-84.39594,Mixed (many employers),,mixed,,Construction 39%; Information 32%; Management of companies 22%,0.02,0.97,0.55,131210010011001
+28,7902,Vinings,33.8669,-84.47296,Mixed (many employers),,mixed,,Health care 32%; Management of companies 13%; Professional services 9%,0.0,0.79,0.73,130670312071017
+29,7733,Dunwoody,33.9236,-84.34125,Mixed (many employers),,mixed,,Admin/support 52%; Retail 23%; Food/lodging 10%,0.0,0.88,0.6,130890212302010
+30,7603,Atlanta,33.75336,-84.37949,Grady Memorial Hospital,,high,,Health care 96%; Food/lodging 2%; Admin/support 1%,0.0,0.98,0.76,131210119013018
+31,7521,Braselton town,34.1074,-83.77821,Amazon,,low,,Transport/warehousing 94%; Retail 5%; Wholesale 1%,0.0,0.99,0.27,131570101061003
+32,7415,North Druid Hills,33.80165,-84.31161,Atlanta VA Medical Center,,high,,Health care 98%; Professional services 2%; Public administration 0%,0.96,0.55,0.96,130890215061007
+33,7264,Atlanta,33.80932,-84.39503,Piedmont Atlanta Hospital,,high,,Health care 98%; Finance 1%; Food/lodging 1%,0.0,0.96,0.73,131210091042003
+34,7070,Sandy Springs,33.92633,-84.35042,Cox Enterprises,,high,Sandy Springs,Information 80%; Management of companies 14%; Admin/support 3%,0.0,0.96,0.94,131210101333005
+35,6942,Lawrenceville,33.96407,-84.01583,Northside Hospital Gwinnett,,high,,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.98,0.7,131350505362003
+36,6912,Marietta,33.96946,-84.55291,Wellstar Kennestone Hospital,,high,,Health care 98%; Admin/support 1%; Professional services 1%,0.0,0.97,0.82,130670306023031
+37,6461,"Marietta CCD (Cobb, GA)",33.9222,-84.50717,Lockheed Martin,,high,Marietta,Manufacturing 94%; Transport/warehousing 5%; Admin/support 1%,0.0,0.99,0.97,130670308002044
+38,6373,Atlanta,33.76034,-84.38681,Film and TV payroll company,,low,information jobs on low pay,Information 85%; Other services 6%; Professional services 4%,0.02,0.91,0.2,131210019023015
+39,6191,Brookhaven,33.82935,-84.32945,Children's Healthcare of Atlanta,,high,Arthur M. Blank Hospital,Health care 83%; Manufacturing 6%; Information 4%,0.0,0.97,0.76,130890216071008
+40,5897,Marietta,33.95426,-84.54853,Cobb County,,high,,Public administration 86%; Health care 14%; Professional services 0%,0.86,0.98,0.84,130670307003022
+41,5868,Atlanta,33.78706,-84.38001,Mixed (many employers),,mixed,,Professional services 29%; Admin/support 20%; Information 11%,0.0,0.55,0.66,131210004002009
+42,5845,Atlanta,33.84826,-84.37317,Mixed (many employers),,mixed,,Professional services 44%; Information 13%; Health care 11%,0.0,0.78,0.9,131210100032001
+43,5760,"Northeast Cobb CCD (Cobb, GA)",33.90554,-84.47922,Mixed (many employers),,mixed,,Information 67%; Admin/support 13%; Food/lodging 12%,0.0,0.89,0.47,130670303442003
+44,5425,Macon-Bibb County,32.83384,-83.63594,Atrium Health Navicent,,high,Macon,Health care 96%; Food/lodging 3%; Retail 0%,0.0,0.94,0.65,130210137011089
+45,5418,Atlanta,33.7875,-84.38491,Mixed (many employers),,mixed,,Professional services 77%; Finance 6%; Admin/support 6%,0.0,0.74,0.94,131210004001015
+46,5401,"Acworth-Kennesaw CCD (Cobb, GA)",34.03607,-84.57195,Kennesaw State University,,high,,Education 77%; Wholesale 12%; Health care 7%,0.75,0.89,0.77,130670302471009
+47,5377,Atlanta,33.79402,-84.38846,Staffing company,,low,,Admin/support 96%; Professional services 2%; Finance 1%,0.0,0.95,0.32,131210005013003
+48,5191,Jonesboro,33.52383,-84.35574,Clayton County,,high,,Public administration 78%; Education 21%; Professional services 1%,0.99,0.26,0.64,130630406351032
+49,5089,Chamblee,33.88381,-84.28988,CDC (Chamblee campus),IRS,medium,,Public administration 92%; Admin/support 3%; Professional services 2%,0.92,0.56,0.96,130890212043015
+50,5047,Atlanta,33.74958,-84.38631,State of Georgia,,high,Capitol Hill,Public administration 87%; Health care 13%; Admin/support 0%,0.99,0.54,0.76,131210035001006

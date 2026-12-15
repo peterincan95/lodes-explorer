@@ -1,0 +1,7 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+10095,1,"Providence city, RI","Providence County, RI",41.81303,-71.40994,Health care 96%; Management of companies 1%; Other services 1%,0.0,0.94,0.99,0.75,440070006001065
+7816,1,"North Kingstown town (Washington, RI)","Washington County, RI",41.5743,-71.47924,Manufacturing 99%; Retail 1%; Professional services 0%,0.0,0.99,1.0,0.9,440090503012011
+5885,1,"Providence city, RI","Providence County, RI",41.8282,-71.40196,Education 100%; Information 0%; Professional services 0%,0.0,0.99,1.0,0.7,440070036023028
+3903,1,"Providence city, RI","Providence County, RI",41.85204,-71.39843,Health care 100%; Food/lodging 0%,0.0,0.98,1.0,0.58,440070033004027
+3398,1,"Warwick city, RI","Kent County, RI",41.70545,-71.47827,Health care 99%; Food/lodging 1%; Admin/support 0%,0.0,0.99,1.0,0.81,440030221003022
+3368,2,"Providence city, RI","Providence County, RI",41.83362,-71.4342,Health care 89%; Management of companies 7%; Admin/support 2%,0.55,0.92,0.95,0.81,440070022001001 440070023002010

@@ -1,0 +1,45 @@
+# rank|guess 1|guess 2|confidence|note
+1|General Motors (Warren Tech Center)||high|
+2|University of Michigan||high|
+3|State home care programme||low|very low pay, public
+4|Rocket Mortgage||high|downtown Detroit
+5|Corewell Health Butterworth Hospital||high|
+6|Staffing company||low|Kentwood
+7|Michigan Medicine||high|
+8|Stellantis||high|Auburn Hills headquarters
+9|Henry Ford Hospital||high|
+10|Corewell Health William Beaumont University Hospital||high|
+11|Michigan State University||high|
+12|United Wholesale Mortgage||high|Pontiac
+13|Stellantis (Warren Truck Assembly)||high|
+14|||mixed|
+15|||mixed|
+16|Ford (Rouge Complex)||high|
+17|Henry Ford Health||low|
+18|Detroit Public Schools||high|Fisher Building
+19|University of Michigan Health-Sparrow||high|
+20|Fifth Third Bank||low|
+21|City of Detroit|Wayne County|high|municipal centre
+22|Detroit Airport||high|airlines and airport services
+23|Detroit Medical Center||high|
+24|||mixed|
+25|||mixed|
+26|||mixed|
+27|General Motors (Flint Assembly)||high|
+28|Gentex||medium|Zeeland
+29|Trinity Health Grand Rapids Hospital||high|
+30|||mixed|
+31|||mixed|
+32|Stellantis (Detroit Assembly Complex)||high|
+33|Western Michigan University||high|
+34|Wayne State University||high|
+35|||mixed|
+36|||mixed|
+37|Munson Medical Center||high|
+38|General Motors (Milford Proving Ground)||high|
+39|||mixed|
+40|Henry Ford Jackson Hospital||high|
+41|Ford (Michigan Assembly Plant)||high|Wayne
+42|||mixed|
+43|Bosch||medium|Farmington Hills
+44|Corewell Health Beaumont Troy Hospital||high|

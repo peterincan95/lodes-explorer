@@ -1,0 +1,7 @@
+# rank|guess 1|guess 2|confidence|note
+1|ChristianaCare (Christiana Hospital)||high|
+2|Amazon (fulfilment centre)||medium|New Castle
+3|Nemours Children's Hospital||high|
+4|JPMorgan Chase||medium|Christiana
+5|Bank of America|JPMorgan Chase|low|downtown Wilmington
+6|Bank of America|JPMorgan Chase|medium|Newark

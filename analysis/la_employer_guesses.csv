@@ -1,0 +1,22 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,10175,Jefferson,29.9614,-90.1457,Ochsner Medical Center,,high,,Health care 97%; Food/lodging 2%; Admin/support 1%,0.01,1.0,0.64,220510249001009
+2,9894,Baton Rouge,30.4039,-91.10712,Our Lady of the Lake Regional Medical Center,,high,,Health care 59%; Admin/support 34%; Professional services 5%,0.01,0.97,0.64,220330038061026
+3,9692,St. George,30.36008,-91.04756,Performance Contractors,Turner Industries,low,industrial construction,Construction 98%; Utilities 1%; Manufacturing 1%,0.0,0.99,0.81,220330040212019
+4,8068,Baton Rouge,30.41643,-91.18326,Louisiana State University,,high,,Education 99%; Public administration 1%; Food/lodging 0%,1.0,1.0,0.53,220330028011003
+5,6215,Covington,30.47341,-90.10513,St. Tammany Parish Public Schools,,high,,Education 100%; Admin/support 0%; Public administration 0%,1.0,0.87,0.58,221030406023019
+6,5563,Marrero,29.90394,-90.10326,Jefferson Parish Schools,,high,,Education 99%; Manufacturing 1%; Wholesale 0%,0.99,0.7,0.64,220510269001005
+7,5388,New Orleans,29.94168,-90.12203,Tulane University,,high,,Education 100%; Other services 0%; Public administration 0%,0.0,1.0,0.75,220710121021004
+8,5322,St. George,30.35861,-91.00528,Industrial construction company,,low,,Construction 88%; Manufacturing 7%; Food/lodging 2%,0.0,0.97,0.77,220330045093005 220330045093006
+9,5300,Baton Rouge,30.45719,-91.13856,East Baton Rouge Parish Schools,,high,,Education 100%; Health care 0%; Professional services 0%,1.0,0.35,0.64,220330011032008
+10,5259,Luling,29.93014,-90.33927,Industrial construction company,,low,,Construction 100%,0.0,1.0,0.82,220890629001001
+11,4964,Shreveport,32.46942,-93.77187,Caddo Parish Public Schools,,high,,Education 100%,1.0,1.0,0.54,220170225004000
+12,4906,Lake Charles,30.21721,-93.21051,Calcasieu Parish Schools,,high,,Education 100%,1.0,,0.56,220190005002010
+13,4537,Baton Rouge,30.45037,-91.17054,State of Louisiana,,medium,downtown Baton Rouge,Public administration 61%; Information 14%; Construction 11%,0.98,0.95,0.62,220330053003058
+14,4478,New Orleans,29.9501,-90.07855,Caesars Superdome,,low,,Health care 52%; Arts/recreation 47%; Food/lodging 1%,0.01,0.98,0.41,220710134002018
+15,4349,Lafayette,30.21147,-91.99342,Lafayette Parish Schools,,high,,Education 100%,1.0,1.0,0.57,220550014082055
+16,4244,Shreveport,32.48491,-93.77948,Willis-Knighton Medical Center,,high,,Health care 100%; Admin/support 0%; Information 0%,0.01,1.0,0.64,220170218002025
+17,4108,Donaldsonville,30.09955,-90.98237,Ascension Parish Schools,,high,,Education 100%; Admin/support 0%,1.0,1.0,0.61,220050310012053
+18,4058,Shreveport,32.47933,-93.76142,Ochsner LSU Health Shreveport,,high,,Health care 96%; Food/lodging 3%; Admin/support 1%,0.47,0.99,0.72,220170217002004
+19,3911,Baton Rouge,30.41839,-91.04759,Mixed (many employers),,mixed,,Admin/support 26%; Construction 16%; Professional services 16%,0.0,0.67,0.62,220330039072000
+20,3786,Lake Charles,30.19697,-93.25046,L'Auberge Casino Resort,Golden Nugget Lake Charles,medium,,Food/lodging 96%; Admin/support 2%; Management of companies 1%,0.0,0.94,0.38,220190019012000
+21,3756,New Orleans,29.95904,-90.08288,University Medical Center New Orleans,,high,,Health care 82%; Admin/support 16%; Food/lodging 1%,0.01,0.99,0.59,220710049002018

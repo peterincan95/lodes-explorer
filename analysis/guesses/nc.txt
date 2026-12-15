@@ -1,0 +1,49 @@
+# rank|guess 1|guess 2|confidence|note
+1|Duke University Hospital||high|
+2|Atrium Health Wake Forest Baptist||high|
+3|Wells Fargo||medium|Uptown, South Tryon Street
+4|State of North Carolina||medium|south Raleigh
+5|Mecklenburg County|City of Charlotte|medium|government centre, Uptown
+6|UNC Chapel Hill||high|
+7|Charlotte Airport||high|airlines and airport services
+8|Wells Fargo||high|University City campus
+9|Atrium Health Carolinas Medical Center||high|
+10|||mixed|
+11|Food Lion||high|Salisbury headquarters
+12|ECU Health Medical Center||high|
+13|UNC Health||medium|offices, Chapel Hill
+14|WakeMed Raleigh Campus||high|
+15|UNC Health Rex||high|
+16|Novant Health Presbyterian Medical Center||high|
+17|Fidelity Investments||high|Research Triangle Park
+18|Duke University||high|
+19|NC State University||high|
+20|City of Greensboro|Guilford County|medium|
+21|Moses H. Cone Memorial Hospital||high|
+22|||mixed|
+23|Bank of America||medium|Uptown headquarters
+24|Novant Health New Hanover Regional Medical Center||high|
+25|||mixed|
+26|Cape Fear Valley Medical Center||high|
+27|||mixed|
+28|||mixed|
+29|Durham Public Schools||high|
+30|CaroMont Regional Medical Center||high|
+31|City of Raleigh|State of North Carolina|medium|
+32|Mission Hospital||high|
+33|Blue Cross NC||medium|Durham
+34|||mixed|
+35|Amazon (fulfilment centre)||high|Garner
+36|||mixed|
+37|Novant Health Forsyth Medical Center||high|
+38|||mixed|
+39|Novant Health||low|
+40|City of Durham|Durham County|medium|
+41|East Carolina University||high|
+42|||mixed|
+43|City of Winston-Salem|Forsyth County|medium|
+44|Smithfield Foods||high|Tar Heel plant
+45|Lenovo||medium|Morrisville
+46|IBM||low|
+47|Staffing company||low|
+48|||mixed|

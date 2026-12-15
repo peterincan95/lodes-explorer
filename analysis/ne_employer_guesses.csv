@@ -1,0 +1,12 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,11195,Omaha,41.25572,-95.97975,Nebraska Medicine,University of Nebraska Medical Center,high,,Health care 59%; Education 37%; Professional services 2%,0.37,0.98,0.79,310550044001009
+2,8548,Lincoln,40.81244,-96.64002,Lincoln Public Schools,,high,,Education 97%; Food/lodging 1%; Retail 1%,0.97,0.56,0.63,311090013011002
+3,8110,Lincoln,40.82658,-96.66541,University of Nebraska-Lincoln,,high,,Education 100%; Professional services 0%; Admin/support 0%,0.99,0.58,0.8,311090009003002
+4,7485,Omaha,41.26743,-95.95904,Omaha Public Schools,,high,,Education 99%; Health care 1%,0.99,0.26,0.67,310550051002000
+5,5607,Omaha,41.25918,-96.04134,Nebraska Methodist Hospital,,high,,Health care 94%; Management of companies 4%; Other services 0%,0.0,0.91,0.7,310550067011020 310550067012014
+6,5556,"Dakota precinct (Dakota, NE)",42.42262,-96.41809,Tyson Foods,,high,Dakota City plant,Manufacturing 95%; Admin/support 4%; Health care 1%,0.0,0.99,0.78,310430103003046
+7,5454,Omaha,41.25709,-95.93979,City of Omaha,Douglas County,medium,,Public administration 98%; Professional services 2%; Food/lodging 0%,0.99,0.4,0.83,310550018003019
+8,5113,"Richland VIII precinct (Sarpy, NE)",41.15799,-96.14174,Werner Enterprises,Amazon,medium,,Transport/warehousing 87%; Management of companies 12%; Retail 0%,0.0,0.99,0.68,311530106291074
+9,4089,Omaha,41.26037,-96.07859,Mixed (many employers),,mixed,,Finance 60%; Professional services 26%; Health care 6%,0.0,0.75,0.84,310550067031006
+10,3882,Lincoln,40.80846,-96.70777,State of Nebraska,,high,Lincoln,Public administration 100%; Finance 0%,1.0,1.0,0.82,311090020023004
+11,3589,Lincoln,40.79777,-96.6501,Bryan Medical Center,,high,,Health care 96%; Management of companies 4%; Food/lodging 1%,0.0,0.91,0.67,311090015001001

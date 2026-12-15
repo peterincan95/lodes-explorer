@@ -1,0 +1,30 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+31631,3,"St. Louis city, MO","St. Louis city, MO",38.63545,-90.26336,Health care 99%; Food/lodging 0%; Admin/support 0%,0.0,0.98,0.98,0.75,295101124003010 295101124003011 295101186001024
+17061,1,"Berkeley city, MO","St. Louis County, MO",38.75079,-90.34718,Manufacturing 99%; Education 1%; Food/lodging 0%,0.0,0.99,1.0,0.98,291892218003031
+14634,1,"Columbia city, MO","Boone County, MO",38.94318,-92.33574,Education 89%; Public administration 11%; Admin/support 0%,0.98,0.81,0.89,0.32,290190005001016
+12817,1,"Springfield city, MO","Greene County, MO",37.14093,-93.28274,Health care 89%; Finance 8%; Food/lodging 1%,0.0,0.97,0.98,0.59,290770028002002
+11709,2,"Kansas City city, MO","Jackson County, MO",39.08369,-94.57662,Health care 98%; Professional services 1%; Retail 0%,0.22,0.93,0.97,0.77,290950043001003 290950043001004
+11585,1,"Hadley township (St. Louis, MO)","St. Louis County, MO",38.64696,-90.30961,Education 99%; Food/lodging 1%; Admin/support 0%,0.0,0.99,1.0,0.74,291892163001004
+10673,2,"Columbia city, MO","Boone County, MO",38.93822,-92.3276,Health care 99%; Food/lodging 0%; Other services 0%,0.97,0.48,0.59,0.44,290190022001002 290190022003007
+8487,1,"Claycomo village, MO","Clay County, MO",39.20248,-94.48436,Manufacturing 97%; Transport/warehousing 3%; Health care 0%,0.0,0.99,1.0,0.95,290470223023015
+7737,1,"Maryland Heights city, MO","St. Louis County, MO",38.74897,-90.47349,Finance 39%; Admin/support 31%; Food/lodging 10%,0.0,0.87,0.9,0.77,291892151431009
+7557,1,"Clayton city, MO","St. Louis County, MO",38.64936,-90.33557,Finance 82%; Professional services 10%; Food/lodging 3%,0.0,0.9,0.98,0.85,291892164011009
+7226,3,"St. Louis city, MO","St. Louis city, MO",38.62291,-90.23921,Health care 90%; Food/lodging 7%; Professional services 1%,0.0,0.98,0.98,0.76,295101273003035 295101273003043 295101273003044
+6686,1,"Kansas City city, MO","Jackson County, MO",38.86142,-94.54984,Manufacturing 99%; Professional services 1%; Wholesale 0%,0.0,0.99,0.99,0.99,290950134051003
+6235,1,"Creve Coeur city, MO","St. Louis County, MO",38.66744,-90.44428,Health care 99%; Real estate 0%; Food/lodging 0%,0.0,0.95,0.97,0.72,291892152012011
+6100,1,"Kansas City city, MO","Jackson County, MO",38.95806,-94.52194,Professional services 99%; Finance 1%; Arts/recreation 0%,0.0,0.95,0.97,0.94,290950174003002
+6086,1,"Des Peres city, MO","St. Louis County, MO",38.6057,-90.44648,Management of companies 97%; Finance 2%; Retail 1%,0.0,0.99,1.0,0.93,291892177012010
+5616,1,"Maryland Heights city, MO","St. Louis County, MO",38.70034,-90.44579,Wholesale 39%; Food/lodging 11%; Finance 11%,0.0,0.8,0.94,0.79,291892150011015
+5441,1,"Kansas City city, MO","Jackson County, MO",38.95373,-94.52063,Public administration 98%; Management of companies 1%; Health care 1%,0.98,0.47,0.99,0.88,290950174003022
+5117,1,"Kansas City city, MO","Jackson County, MO",39.04797,-94.59009,Health care 99%; Professional services 0%; Retail 0%,0.0,0.92,0.97,0.73,290950069001001
+4787,1,"Kansas City city, MO","Jackson County, MO",39.00939,-94.55981,Health care 52%; Public administration 38%; Admin/support 4%,0.38,0.92,0.97,0.8,290950087001001
+4706,1,"Richmond Heights city, MO","St. Louis County, MO",38.63211,-90.31073,Admin/support 51%; Health care 43%; Food/lodging 5%,0.0,0.96,0.97,0.6,291892168002001
+4646,1,"O'Fallon city, MO","St. Charles County, MO",38.7489,-90.74359,Information 87%; Health care 3%; Management of companies 3%,0.0,0.92,0.96,0.94,291833111533027
+4631,1,"Kansas City city, MO","Jackson County, MO",38.9578,-94.5986,Professional services 82%; Management of companies 17%; Information 1%,0.0,0.95,0.97,0.96,290950099002017
+4578,1,"North Kansas City city, MO","Clay County, MO",39.14992,-94.54952,Health care 94%; Management of companies 5%; Admin/support 1%,0.68,0.62,0.94,0.76,290470221004011
+4370,1,"Springfield city, MO","Greene County, MO",37.17943,-93.27467,Health care 99%; Professional services 1%; Admin/support 0%,0.0,0.97,0.97,0.68,290770011001007
+4210,1,"Chesterfield city, MO","St. Louis County, MO",38.65108,-90.5015,Health care 100%; Professional services 0%; Education 0%,0.0,0.96,0.98,0.59,291892152341014
+4078,1,"Creve Coeur city, MO","St. Louis County, MO",38.67293,-90.4385,Admin/support 42%; Professional services 18%; Management of companies 8%,0.0,0.77,0.91,0.63,291892151022009
+4009,1,"Wentzville city, MO","St. Charles County, MO",38.82248,-90.81609,Manufacturing 89%; Retail 11%; Construction 0%,0.0,0.99,0.99,0.92,291833120953027
+3958,1,"Jefferson City city, MO","Cole County, MO",38.57926,-92.17689,Public administration 100%; Food/lodging 0%; Finance 0%,1.0,0.35,0.88,0.71,290510207002036
+3916,1,"Sappington CDP, MO","St. Louis County, MO",38.50678,-90.38041,Health care 99%; Retail 0%; Real estate 0%,0.0,0.92,0.97,0.73,291892212023004

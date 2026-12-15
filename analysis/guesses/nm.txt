@@ -1,0 +1,10 @@
+# rank|guess 1|guess 2|confidence|note
+1|Sandia National Laboratories||high|
+2|Los Alamos National Laboratory||high|
+3|Presbyterian Hospital||high|
+4|University of New Mexico Hospital||high|
+5|City of Albuquerque||high|
+6|University of New Mexico||high|
+7|New Mexico State University||high|
+8|Amazon (fulfilment centre)||high|west of Albuquerque
+9|Intel||high|Rio Rancho

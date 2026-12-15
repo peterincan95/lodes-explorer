@@ -1,0 +1,9 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,9294,Lebanon,43.67628,-72.27326,Dartmouth Hitchcock Medical Center,,high,,Health care 96%; Finance 2%; Management of companies 1%,0.0,0.99,0.87,330099617014005
+2,6548,"Merrimack town (Hillsborough, NH)",42.81506,-71.50828,Fidelity Investments,,high,Merrimack,Finance 64%; Professional services 33%; Food/lodging 1%,0.0,0.95,0.96,330110143011014
+3,4880,Portsmouth,43.06494,-70.78772,Mixed (many employers),,mixed,,Professional services 34%; Health care 33%; Finance 15%,0.0,0.87,0.86,330151074001001
+4,4658,Durham,43.13577,-70.94482,University of New Hampshire,,high,,Education 99%; Information 0%; Professional services 0%,0.97,0.77,0.75,330170802031006
+5,4141,Hanover,43.70062,-72.28829,Dartmouth College,,high,,Education 97%; Food/lodging 1%; Finance 1%,0.0,0.98,0.87,330099616042003
+6,3976,Manchester,42.98366,-71.43665,Elliot Hospital,,high,,Health care 99%; Food/lodging 1%; Other services 1%,0.0,0.87,0.75,330110017001009
+7,3963,Nashua,42.70379,-71.44664,BAE Systems,,medium,Nashua,Manufacturing 48%; Retail 26%; Admin/support 8%,0.01,0.85,0.72,330110111022012
+8,3944,Concord,43.20743,-71.5697,Concord Hospital,,high,,Health care 97%; Professional services 3%; Admin/support 0%,0.0,0.91,0.77,330130325001006

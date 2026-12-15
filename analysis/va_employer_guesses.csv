@@ -1,0 +1,41 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,40842,Springfield,38.80191,-77.17547,Fairfax County Public Schools,,high,,Education 97%; Health care 1%; Professional services 1%,0.96,0.42,0.71,510594525011000
+2,22272,Newport News,36.99936,-76.4466,Newport News Shipbuilding,,high,,Manufacturing 100%; Professional services 0%; Information 0%,0.0,0.99,0.94,517000311002000
+3,17503,University of Virginia,38.03409,-78.5048,University of Virginia,,high,,Education 100%; Other services 0%; Professional services 0%,0.99,0.54,0.76,510030109041006
+4,14634,Virginia Beach,36.75171,-76.0598,Virginia Beach City Public Schools,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.59,0.59,518100454332024
+5,14094,Independent Hill,38.63821,-77.43809,Prince William County Public Schools,,high,,Education 100%; Admin/support 0%; Other services 0%,0.99,0.5,0.67,511539013063004
+6,13146,Woodburn,38.85665,-77.22778,Inova Fairfax Hospital,,high,,Health care 89%; Admin/support 9%; Food/lodging 2%,0.0,0.98,0.8,510594402021008
+7,13006,Tysons,38.92149,-77.23135,Mixed (many employers),,mixed,,Professional services 43%; Admin/support 20%; Construction 19%,0.0,0.86,0.87,510594802052010
+8,11416,"Dulles district (Loudoun, VA)",38.95556,-77.4674,Dulles Airport,,high,airlines and airport services,Transport/warehousing 74%; Food/lodging 20%; Admin/support 2%,0.14,0.93,0.64,511079801001010
+9,11265,Tysons,38.92729,-77.21181,Capital One,,high,Tysons headquarters,Management of companies 59%; Finance 36%; Food/lodging 4%,0.0,0.98,0.94,510594712041005
+10,9880,Norfolk,36.86315,-76.30314,Sentara Norfolk General Hospital,,high,,Health care 98%; Admin/support 1%; Other services 1%,0.0,0.98,0.72,517100040023023
+11,9494,"District 5 (Goochland, VA)",37.62998,-77.67237,Capital One,,high,West Creek campus,Finance 97%; Food/lodging 2%; Admin/support 0%,0.0,0.98,0.94,510754001011006
+12,9443,Roanoke,37.26252,-79.94491,Carilion Roanoke Memorial Hospital,,high,,Health care 100%; Admin/support 0%; Professional services 0%,0.01,0.99,0.63,517700012001032
+13,9362,Arlington,38.8976,-77.07045,Deloitte,,low,Rosslyn,Professional services 91%; Retail 4%; Management of companies 1%,0.0,0.93,0.98,510131016033000
+14,9263,"Dale district (Chesterfield, VA)",37.37661,-77.50388,Chesterfield County Public Schools,,high,,Education 100%; Admin/support 0%,0.99,0.69,0.68,510411008172025
+15,8854,Blacksburg town,37.23061,-80.43604,Virginia Tech,,high,,Education 98%; Professional services 1%; Food/lodging 0%,0.98,0.46,0.72,511210201001009
+16,8460,Fair Oaks,38.85473,-77.35698,Fairfax County Government,,high,,Public administration 82%; Admin/support 8%; Information 7%,0.93,0.85,0.79,510594917032009
+17,8442,Arlington,38.88007,-77.1153,Mixed (many employers),,mixed,,Professional services 95%; Other services 2%; Construction 1%,0.0,0.87,0.96,510131014011010
+18,8434,"Varina district (Henrico, VA)",37.54454,-77.38449,Henrico County Public Schools,,high,,Education 98%; Public administration 1%; Wholesale 0%,0.99,0.59,0.62,510872011041018
+19,8189,McNair,38.95767,-77.42031,Mixed (many employers),,mixed,,Admin/support 71%; Professional services 17%; Wholesale 5%,0.02,0.88,0.95,510594825062003
+20,8106,Reston,38.95907,-77.35703,Mixed (many employers),,mixed,,Professional services 62%; Food/lodging 11%; Admin/support 6%,0.0,0.78,0.82,510594822034007
+21,7932,Richmond,37.5087,-77.52504,Chippenham Hospital,,medium,,Health care 52%; Admin/support 30%; Public administration 14%,0.15,0.91,0.62,517600710042000
+22,7659,Chesapeake,36.71489,-76.25017,Chesapeake Public Schools,,high,,Education 83%; Public administration 13%; Construction 2%,0.99,0.68,0.65,515500210051023
+23,7640,Tysons,38.92421,-77.22985,Mixed (many employers),,mixed,,Professional services 57%; Information 10%; Finance 9%,0.0,0.67,0.9,510594802052005
+24,7532,Broadlands,39.0355,-77.52155,Loudoun County Public Schools,,high,,Education 83%; Public administration 14%; Food/lodging 3%,0.96,0.87,0.68,511076110231000
+25,7446,Charlottesville,38.03146,-78.49938,UVA Health University Hospital,,high,,Health care 93%; Admin/support 6%; Professional services 0%,0.7,0.98,0.77,515400006003003
+26,7420,Richmond,37.54782,-77.44878,Virginia Commonwealth University,,high,,Education 100%; Admin/support 0%; Real estate 0%,0.99,0.59,0.71,517600403002010
+27,7366,George Mason,38.83091,-77.30704,George Mason University,,high,,Education 82%; Food/lodging 11%; Arts/recreation 4%,0.81,0.94,0.56,510594405031011
+28,7119,"Bermuda district (Chesterfield, VA)",37.351,-77.3305,Amazon (fulfilment centre),,high,Chester,Transport/warehousing 99%; Manufacturing 1%; Retail 0%,0.01,0.99,0.36,510411004031015
+29,6575,Tysons,38.92443,-77.22354,Mixed (many employers),,mixed,,Professional services 61%; Finance 11%; Food/lodging 9%,0.0,0.77,0.89,510594802052008
+30,6456,Arlington,38.85371,-77.0437,Reagan National Airport,,high,,Transport/warehousing 88%; Food/lodging 7%; Public administration 4%,0.1,0.95,0.67,510139802001008
+31,6358,Norfolk,36.84685,-76.2836,Norfolk Public Schools,,high,,Education 99%; Food/lodging 1%; Admin/support 0%,0.99,0.39,0.63,517100048001031
+32,6304,Richmond,37.5402,-77.43033,VCU Medical Center,,high,,Health care 88%; Management of companies 8%; Admin/support 4%,0.0,0.99,0.78,517600302002044 517600302002052
+33,5914,Richmond,37.54097,-77.43298,Richmond Public Schools,,high,,Education 88%; Public administration 10%; Professional services 1%,0.98,0.82,0.75,517600302002047
+34,5850,Arlington,38.88747,-77.10967,Arlington Public Schools,,medium,,Education 100%; Admin/support 0%; Arts/recreation 0%,0.98,0.57,0.72,510131014022000
+35,5800,Vienna town,38.90678,-77.24674,Navy Federal Credit Union,,high,Vienna headquarters,Management of companies 96%; Admin/support 2%; Finance 1%,0.0,0.99,0.93,510594608001011
+36,5616,Tysons,38.92133,-77.2054,MITRE,,high,McLean campus,Professional services 91%; Management of companies 7%; Real estate 0%,0.0,0.96,0.96,510594712042004
+37,5598,Chantilly,38.89827,-77.45473,Mixed (many employers),,mixed,,Information 94%; Admin/support 2%; Other services 1%,0.0,0.93,0.95,510594901042044
+38,5557,Reston,38.95068,-77.36545,Mixed (many employers),,mixed,,Professional services 50%; Admin/support 27%; Construction 6%,0.0,0.73,0.83,510594812023001
+39,5532,Norfolk,36.84557,-76.28355,City of Norfolk,,medium,,Public administration 61%; Health care 15%; Utilities 9%,0.98,0.72,0.78,517100049002000
+40,5451,Reston,38.95667,-77.35837,Leidos,,low,,Professional services 66%; Wholesale 32%; Food/lodging 1%,0.0,0.95,0.97,510594822032001

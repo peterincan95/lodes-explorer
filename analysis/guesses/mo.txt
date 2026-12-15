@@ -1,0 +1,30 @@
+# rank|guess 1|guess 2|confidence|note
+1|Barnes-Jewish Hospital||high|
+2|Boeing||high|beside Lambert Airport
+3|University of Missouri||high|
+4|Cox Medical Center South||high|
+5|Children's Mercy|University Health|high|Hospital Hill
+6|Washington University in St. Louis||high|
+7|MU Health Care University Hospital||high|
+8|Ford (Kansas City Assembly Plant)||high|
+9|||mixed|
+10|Centene||high|Clayton headquarters
+11|SSM Health Saint Louis University Hospital||high|
+12|Kansas City National Security Campus||high|run by Honeywell
+13|||mixed|
+14|Oracle Health (Cerner)||high|south Kansas City
+15|Edward Jones||high|Des Peres headquarters
+16|||mixed|
+17|||mixed|
+18|Saint Luke's Hospital of Kansas City||high|
+19|Research Medical Center||medium|
+20|||mixed|
+21|Mastercard||high|O'Fallon
+22|Burns & McDonnell||high|Ward Parkway headquarters
+23|North Kansas City Hospital||high|
+24|Mercy Hospital Springfield||high|
+25|St. Luke's Hospital||high|Chesterfield
+26|||mixed|
+27|General Motors (Wentzville Assembly)||high|
+28|State of Missouri||high|Jefferson City
+29|Mercy Hospital South||high|

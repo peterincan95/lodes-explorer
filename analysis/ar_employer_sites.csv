@@ -1,0 +1,14 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+19856,1,"Bentonville city, AR","Benton County, AR",36.36677,-94.18739,Management of companies 99%; Health care 0%; Admin/support 0%,0.0,1.0,1.0,0.62,050070205012000
+17831,2,"Little Rock city, AR","Pulaski County, AR",34.74793,-92.32015,Health care 98%; Transport/warehousing 1%; Wholesale 1%,0.97,0.74,0.85,0.82,051199802001016 051199802001018
+10517,1,"Fayetteville city, AR","Washington County, AR",36.03288,-94.14033,Education 92%; Manufacturing 6%; Wholesale 1%,0.91,0.72,0.9,0.46,051430111072016
+6490,1,"Little Rock city, AR","Pulaski County, AR",34.7442,-92.38147,Health care 63%; Management of companies 27%; Admin/support 4%,0.02,0.9,0.99,0.67,051190024092009
+6022,1,"Paragould city, AR","Greene County, AR",36.05807,-90.50579,Admin/support 89%; Education 10%; Health care 1%,0.1,0.97,0.98,0.12,050554804022012
+5319,1,"Lowell city, AR","Benton County, AR",36.2428,-94.14487,Transport/warehousing 88%; Manufacturing 7%; Wholesale 2%,0.0,0.97,0.99,0.85,050070213153008
+4712,1,"Little Rock city, AR","Pulaski County, AR",34.74254,-92.2927,Health care 88%; Professional services 6%; Admin/support 4%,0.03,0.91,0.98,0.74,051190045002041
+4184,1,"Springdale city, AR","Washington County, AR",36.18819,-94.13604,Education 100%; Other services 0%,0.99,0.73,0.86,0.61,051430112001007
+4155,1,"Little Rock city, AR","Pulaski County, AR",34.69551,-92.20258,Transport/warehousing 100%,0.0,0.99,1.0,0.33,051190040072051
+3655,1,"Little Rock city, AR","Pulaski County, AR",34.74933,-92.27559,Public administration 78%; Construction 11%; Arts/recreation 11%,0.99,0.47,0.58,0.73,051190044001012
+3645,1,"Bentonville city, AR","Benton County, AR",36.36791,-94.21893,Management of companies 81%; Food/lodging 11%; Professional services 3%,0.0,0.95,0.98,0.59,050070206042005
+3561,1,"Springdale city, AR","Washington County, AR",36.14891,-94.14909,Management of companies 76%; Retail 9%; Wholesale 8%,0.0,0.97,0.98,0.87,051430104053010
+3462,1,"Jonesboro city, AR","Craighead County, AR",35.8367,-90.70246,Health care 99%; Education 1%; Professional services 0%,0.04,0.97,1.0,0.64,050310001014034

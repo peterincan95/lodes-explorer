@@ -1,0 +1,49 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+38122,1,"Durham city, NC","Durham County, NC",36.00604,-78.93787,Health care 69%; Education 30%; Admin/support 1%,0.0,1.0,1.0,0.86,370630015011001
+21857,1,"Winston-Salem city, NC","Forsyth County, NC",36.08987,-80.26872,Health care 90%; Education 9%; Admin/support 0%,0.0,1.0,1.0,0.75,370670022002019
+18829,3,"Charlotte city, NC","Mecklenburg County, NC",35.22378,-80.84778,Finance 89%; Food/lodging 3%; Professional services 1%,0.01,0.97,0.98,0.91,371190001012003 371190001012018 371190001022004
+18120,1,"Garner town, NC","Wake County, NC",35.71701,-78.66364,Public administration 93%; Retail 5%; Food/lodging 1%,0.93,0.82,0.92,0.81,371830530091016
+16415,1,"Charlotte city, NC","Mecklenburg County, NC",35.22042,-80.83825,Public administration 100%; Education 0%; Health care 0%,1.0,0.18,0.78,0.85,371199803001000
+16145,1,"Chapel Hill town, NC","Orange County, NC",35.91317,-79.05182,Education 99%; Food/lodging 1%; Other services 0%,0.99,0.1,0.94,0.83,371350116011001
+16022,1,"Charlotte city, NC","Mecklenburg County, NC",35.2183,-80.94596,Transport/warehousing 89%; Food/lodging 3%; Admin/support 3%,0.0,0.97,0.99,0.57,371199801001010
+15457,1,"Charlotte city, NC","Mecklenburg County, NC",35.31342,-80.77197,Finance 96%; Management of companies 3%; Food/lodging 1%,0.0,0.99,1.0,0.92,371190055361000
+14505,1,"Charlotte city, NC","Mecklenburg County, NC",35.19972,-80.83889,Health care 95%; Food/lodging 3%; Other services 1%,0.93,0.8,0.9,0.75,371190035001013
+13981,1,"Raleigh city, NC","Wake County, NC",35.87525,-78.64284,Professional services 24%; Admin/support 22%; Construction 20%,0.0,0.62,0.75,0.71,371830540061004
+13153,1,"Salisbury city, NC","Rowan County, NC",35.68304,-80.51285,Retail 77%; Transport/warehousing 10%; Management of companies 10%,0.0,0.99,1.0,0.14,371590512021000
+12578,1,"Greenville city, NC","Pitt County, NC",35.60776,-77.40422,Health care 84%; Admin/support 12%; Utilities 3%,0.98,0.88,0.9,0.8,371470006052009
+12134,1,"Chapel Hill town, NC","Orange County, NC",35.89809,-79.01592,Health care 97%; Professional services 2%; Finance 1%,0.96,0.55,0.76,0.8,371350122013000
+11413,1,"Raleigh city, NC","Wake County, NC",35.78408,-78.58531,Health care 95%; Public administration 4%; Professional services 0%,0.04,0.99,0.99,0.8,371830520012000
+11386,1,"Raleigh city, NC","Wake County, NC",35.81809,-78.70252,Health care 98%; Other services 1%; Real estate 0%,0.0,0.96,0.98,0.68,371830525041002
+11228,1,"Charlotte city, NC","Mecklenburg County, NC",35.21219,-80.82405,Health care 93%; Food/lodging 6%; Admin/support 1%,0.0,1.0,0.99,0.76,371190025001016
+10738,1,"Triangle township (Durham, NC)","Durham County, NC",35.88447,-78.86095,Finance 62%; Professional services 35%; Admin/support 3%,0.0,0.99,1.0,0.96,370639801001065
+10445,1,"Durham city, NC","Durham County, NC",35.99933,-78.93522,Education 97%; Food/lodging 2%; Admin/support 0%,0.0,0.98,0.98,0.85,370630015011003
+10379,1,"Raleigh city, NC","Wake County, NC",35.78672,-78.66565,Education 100%; Information 0%; Construction 0%,1.0,0.79,0.83,0.78,371830511021001
+9909,2,"Greensboro city, NC","Guilford County, NC",36.07123,-79.79206,Public administration 97%; Admin/support 1%; Food/lodging 1%,0.97,0.48,0.88,0.66,370810108003026 370810108003030
+9656,1,"Greensboro city, NC","Guilford County, NC",36.09143,-79.78678,Health care 98%; Other services 1%; Food/lodging 1%,0.0,0.97,1.0,0.6,370810103002028
+8570,1,"Charlotte city, NC","Mecklenburg County, NC",35.06199,-80.84629,Finance 51%; Professional services 16%; Management of companies 10%,0.0,0.92,0.97,0.92,371190058401003
+8466,1,"Charlotte city, NC","Mecklenburg County, NC",35.22712,-80.84196,Management of companies 53%; Professional services 31%; Finance 7%,0.0,0.93,0.99,0.91,371190001041019
+8086,1,"Wilmington city, NC","New Hanover County, NC",34.20536,-77.92207,Health care 98%; Education 1%; Professional services 1%,0.0,0.97,0.98,0.69,371290106002005
+8072,1,"Raleigh city, NC","Wake County, NC",35.82134,-78.65795,Admin/support 49%; Professional services 17%; Wholesale 8%,0.0,0.81,0.7,0.66,371830517003018
+7080,1,"Fayetteville city, NC","Cumberland County, NC",35.03242,-78.93613,Health care 97%; Admin/support 2%; Food/lodging 0%,0.94,0.81,0.9,0.6,370510018001022
+6823,1,"Raleigh city, NC","Wake County, NC",35.77893,-78.63965,Admin/support 58%; Professional services 22%; Health care 6%,0.0,0.81,0.92,0.7,371830501003046
+6782,1,"Charlotte city, NC","Mecklenburg County, NC",35.14922,-80.83977,Finance 34%; Admin/support 16%; Professional services 14%,0.01,0.66,0.82,0.74,371190030221000
+6601,1,"Durham city, NC","Durham County, NC",35.99723,-78.89767,Education 100%; Health care 0%; Public administration 0%,1.0,0.18,1.0,0.58,370630022002039
+6596,1,"Gastonia city, NC","Gaston County, NC",35.27248,-81.14044,Health care 89%; Admin/support 5%; Public administration 5%,0.05,0.95,0.97,0.59,370710321003003
+6582,1,"Raleigh city, NC","Wake County, NC",35.77904,-78.6426,Public administration 100%; Information 0%; Professional services 0%,1.0,0.5,0.25,0.68,371830501003044
+6463,1,"Asheville city, NC","Buncombe County, NC",35.57818,-82.55007,Health care 98%; Admin/support 1%; Food/lodging 0%,0.0,0.96,1.0,0.64,370210008003006
+6204,1,"Durham city, NC","Durham County, NC",35.95532,-78.95886,Finance 83%; Health care 7%; Retail 3%,0.0,0.88,0.26,0.89,370630020311001
+6079,1,"Charlotte city, NC","Mecklenburg County, NC",35.17565,-80.92613,Finance 49%; Health care 23%; Transport/warehousing 6%,0.23,0.81,0.93,0.83,371190038052012
+6049,1,"Garner town, NC","Wake County, NC",35.71387,-78.58679,Transport/warehousing 93%; Other services 5%; Education 1%,0.01,1.0,1.0,0.29,371830528152010
+5866,1,"Morrisville town, NC","Wake County, NC",35.86299,-78.82949,Professional services 27%; Public administration 19%; Information 17%,0.19,0.86,0.99,0.93,371830536091025
+5857,1,"Winston-Salem city, NC","Forsyth County, NC",36.07593,-80.29763,Health care 86%; Food/lodging 13%; Admin/support 0%,0.0,0.99,0.99,0.67,370670021001004
+5725,1,"Morrisville town, NC","Wake County, NC",35.84578,-78.82678,Construction 18%; Admin/support 17%; Professional services 16%,0.0,0.59,0.86,0.66,371830536091053
+5593,1,"Winston-Salem city, NC","Forsyth County, NC",36.05969,-80.29813,Health care 92%; Finance 5%; Food/lodging 2%,0.0,0.84,0.95,0.81,370670038041021
+5556,2,"Durham city, NC","Durham County, NC",35.99519,-78.89935,Public administration 98%; Food/lodging 1%; Construction 1%,0.98,0.21,0.46,0.84,370630022002043 370630022002053
+5543,1,"Greenville city, NC","Pitt County, NC",35.61448,-77.3705,Education 98%; Professional services 1%; Finance 1%,0.98,0.41,0.98,0.73,371470001013010
+5413,1,"Raleigh city, NC","Wake County, NC",35.77404,-78.63959,Professional services 40%; Admin/support 19%; Finance 12%,0.03,0.82,0.91,0.8,371830501002023
+5406,2,"Winston-Salem city, NC","Forsyth County, NC",36.09603,-80.24212,Public administration 98%; Professional services 1%; Manufacturing 0%,0.98,0.11,0.59,0.79,370670001002044 370670001002051
+5363,1,"Hollow township (Bladen, NC)","Bladen County, NC",34.74655,-78.80521,Manufacturing 89%; Admin/support 5%; Transport/warehousing 4%,0.0,0.99,1.0,0.73,370179503023066
+5304,1,"Cedar Fork township (Wake, NC)","Wake County, NC",35.85496,-78.87739,Management of companies 77%; Wholesale 23%; Professional services 0%,0.0,0.99,1.0,0.98,371830536191004
+5257,1,"Durham city, NC","Durham County, NC",35.90653,-78.83779,Manufacturing 80%; Health care 18%; Professional services 2%,0.0,1.0,1.0,0.88,370630020382018
+5177,1,"Charlotte city, NC","Mecklenburg County, NC",35.21636,-80.84798,Admin/support 86%; Construction 5%; Professional services 4%,0.0,0.92,0.96,0.4,371190004011003
+5156,1,"Triangle township (Durham, NC)","Durham County, NC",35.9368,-78.85712,Management of companies 89%; Manufacturing 7%; Admin/support 3%,0.0,1.0,1.0,0.96,370639801001001

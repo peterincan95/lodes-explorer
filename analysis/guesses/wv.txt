@@ -1,0 +1,7 @@
+# rank|guess 1|guess 2|confidence|note
+1|WVU Medicine J.W. Ruby Memorial Hospital||high|
+2|West Virginia University||high|
+3|CAMC Memorial Hospital||high|
+4|State of West Virginia||high|Capitol complex
+5|St. Mary's Medical Center||high|Huntington
+6|CAMC General Hospital||high|

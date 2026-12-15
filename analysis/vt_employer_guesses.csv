@@ -1,0 +1,5 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,6328,Burlington,44.47884,-73.19534,University of Vermont Medical Center,,high,,Health care 95%; Admin/support 3%; Food/lodging 2%,0.02,0.99,0.87,500070039003001
+2,5449,Burlington,44.47926,-73.20191,University of Vermont,,high,,Education 80%; Health care 20%; Other services 0%,0.8,0.96,0.77,500070039003003
+3,4888,Montpelier,44.26123,-72.58201,State of Vermont,,high,Montpelier,Public administration 72%; Health care 12%; Professional services 9%,0.98,0.46,0.92,500239546002010
+4,3250,Wilder,43.67612,-72.31302,Home care agency,,low,low pay,Health care 98%; Manufacturing 1%; Professional services 1%,0.01,0.98,0.08,500279656002005

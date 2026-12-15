@@ -1,0 +1,6 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+25296,2,"Washington city, DC","District of Columbia, DC",38.89462,-77.03047,Public administration 84%; Admin/support 4%; Professional services 4%,0.84,0.57,0.87,0.95,110010058022007 110019800001028
+15879,2,"Washington city, DC","District of Columbia, DC",38.92958,-77.01464,Health care 98%; Professional services 1%; Admin/support 1%,0.0,0.99,1.0,0.85,110010023021000 110010023021003
+13345,2,"Washington city, DC","District of Columbia, DC",38.88687,-77.0112,Public administration 97%; Professional services 2%; Admin/support 1%,0.97,0.52,0.93,0.97,110019800001075 110019800001076
+12624,1,"Washington city, DC","District of Columbia, DC",38.89674,-77.02651,Public administration 90%; Professional services 5%; Health care 1%,0.91,0.7,0.99,0.98,110010058025016
+11499,2,"Washington city, DC","District of Columbia, DC",38.88393,-77.02136,Public administration 91%; Health care 5%; Food/lodging 2%,0.91,0.78,0.97,0.93,110010102024002 110010102026000

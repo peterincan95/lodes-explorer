@@ -1,0 +1,20 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Alabama||high|with the adjacent hospital
+2|Huntsville Hospital||high|
+3|University of Alabama at Birmingham||high|
+4|UAB Hospital||high|
+5|Mercedes-Benz||high|Vance plant
+6|Honda||high|Lincoln plant
+7|||mixed|
+8|Amazon (fulfilment centre)||high|Bessemer
+9|Auburn University||high|
+10|Children's of Alabama||high|
+11|Staffing company||low|
+12|Northrop Grumman|Boeing|low|
+13|Grandview Medical Center||medium|
+14|Regions Bank||medium|downtown Birmingham
+15|Polaris||low|
+16|Regions Bank||medium|Riverchase
+17|Hyundai||medium|Montgomery plant
+18|Princeton Baptist Medical Center||medium|
+19|Blue Cross and Blue Shield of Alabama||medium|Riverchase

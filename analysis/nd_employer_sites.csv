@@ -1,0 +1,6 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+10009,1,"Fargo city, ND","Cass County, ND",46.84541,-96.87648,Health care 100%; Admin/support 0%; Construction 0%,0.0,1.0,1.0,0.68,380170407001001
+3908,1,"Bismarck city, ND","Burleigh County, ND",46.80748,-100.78231,Health care 99%; Other services 1%; Wholesale 0%,0.0,0.99,0.99,0.72,380150101004019
+3137,1,"Bismarck city, ND","Burleigh County, ND",46.81488,-100.79534,Education 100%; Real estate 0%; Information 0%,1.0,0.36,1.0,0.55,380150105002004
+3136,1,"Fargo city, ND","Cass County, ND",46.89586,-96.80617,Education 99%; Public administration 1%; Other services 0%,1.0,0.25,0.25,0.74,380170003004001
+3055,1,"Fargo city, ND","Cass County, ND",46.8806,-96.7839,Education 98%; Admin/support 2%; Other services 0%,0.97,0.04,0.99,0.62,380170007001002

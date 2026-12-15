@@ -1,0 +1,18 @@
+# rank|guess 1|guess 2|confidence|note
+1|UPS (Worldport)||high|
+2|UK HealthCare (Chandler Hospital)||high|
+3|Jefferson County Public Schools||high|
+4|University of Kentucky||high|
+5|Cincinnati Airport|Amazon Air Hub|high|airlines and cargo hubs
+6|University of Louisville||high|
+7|Toyota||high|Georgetown plant
+8|Humana||high|Louisville headquarters
+9|GE Appliances (Appliance Park)||high|
+10|Norton Hospital|UofL Hospital|medium|downtown medical district
+11|Ford (Kentucky Truck Plant)||high|
+12|Fayette County Public Schools||high|
+13|Baptist Health Louisville||high|
+14|Louisville Metro Government||high|
+15|King's Daughters Medical Center||high|
+16|Baptist Health Lexington||high|
+17|St. Elizabeth Edgewood Hospital||high|

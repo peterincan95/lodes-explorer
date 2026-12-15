@@ -1,0 +1,13 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+7818,1,"Boise City city, ID","Ada County, ID",43.61279,-116.19228,Health care 99%; Admin/support 0%; Food/lodging 0%,0.0,0.98,0.99,0.76,160010001023052
+6752,1,"Boise City city, ID","Ada County, ID",43.60432,-116.20448,Education 98%; Food/lodging 1%; Admin/support 0%,0.97,0.72,0.84,0.44,160010009022004
+6549,1,"Boise City city, ID","Ada County, ID",43.526,-116.14297,Manufacturing 94%; Wholesale 2%; Admin/support 1%,0.0,0.95,0.98,0.98,160010105034048
+5554,1,"Idaho Falls city, ID","Bonneville County, ID",43.51953,-112.04583,Professional services 100%; Information 0%; Admin/support 0%,0.0,0.95,0.98,0.97,160199712001006
+4655,1,"Boise City city, ID","Ada County, ID",43.61257,-116.25659,Health care 98%; Retail 1%; Wholesale 0%,0.0,0.93,0.99,0.65,160010020001007
+4504,1,"Coeur d'Alene city, ID","Kootenai County, ID",47.69732,-116.79776,Health care 92%; Admin/support 4%; Education 3%,0.04,0.9,0.96,0.75,160550009021000
+3920,1,"Nampa city, ID","Canyon County, ID",43.60036,-116.51091,Transport/warehousing 88%; Retail 12%,0.0,0.96,0.99,0.29,160270207001002
+3382,1,"Moscow city, ID","Latah County, ID",46.72927,-117.00315,Education 97%; Food/lodging 1%; Professional services 0%,0.96,0.19,0.72,0.68,160570054003001
+3338,1,"Boise City city, ID","Ada County, ID",43.61584,-116.21988,Professional services 33%; Admin/support 18%; Construction 14%,0.02,0.73,0.86,0.81,160010001012009
+3202,1,"Idaho Falls city, ID","Bonneville County, ID",43.47351,-111.98816,Health care 97%; Other services 1%; Professional services 0%,0.0,0.83,0.92,0.46,160199706031016
+2849,1,"Boise City city, ID","Ada County, ID",43.61544,-116.20447,Professional services 27%; Arts/recreation 18%; Food/lodging 12%,0.0,0.56,0.85,0.67,160010001024001
+2636,1,"Boise City city, ID","Ada County, ID",43.61843,-116.20341,Finance 38%; Admin/support 27%; Professional services 23%,0.0,0.88,0.79,0.85,160010001021063

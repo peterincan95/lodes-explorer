@@ -1,0 +1,20 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+12120,1,"Oklahoma City city, OK","Oklahoma County, OK",35.53088,-97.57831,Health care 100%; Real estate 0%; Wholesale 0%,0.0,0.97,0.99,0.67,401099800021001
+9322,1,"Tulsa CCD (Tulsa, OK)","Tulsa County, OK",36.20317,-95.88377,Manufacturing 89%; Transport/warehousing 5%; Wholesale 4%,0.0,0.99,1.0,0.89,401430113002040
+8973,1,"Tulsa city, OK","Tulsa County, OK",36.06767,-95.92396,Health care 99%; Arts/recreation 1%; Retail 0%,0.0,1.0,1.0,0.64,401430076131004
+8461,1,"Stillwater city, OK","Payne County, OK",36.12479,-97.06988,Education 97%; Other services 2%; Arts/recreation 0%,0.97,0.12,0.98,0.61,401190104001002
+8023,1,"Oklahoma City city, OK","Oklahoma County, OK",35.48132,-97.50101,Health care 94%; Admin/support 3%; Food/lodging 3%,0.0,0.93,0.07,0.73,401099800081002
+6511,1,"Oklahoma City city, OK","Oklahoma County, OK",35.42526,-97.64948,Transport/warehousing 74%; Management of companies 18%; Retail 6%,0.0,0.97,0.99,0.66,401091086045027
+6270,1,"Oklahoma City city, OK","Oklahoma County, OK",35.61643,-97.64543,Professional services 96%; Transport/warehousing 1%; Admin/support 1%,0.0,0.97,0.97,0.88,401091085341000
+6044,1,"Tulsa city, OK","Tulsa County, OK",36.15507,-95.99122,Public administration 28%; Management of companies 23%; Finance 16%,0.42,0.97,0.98,0.92,401430025001038
+5743,1,"Oklahoma City city, OK","Oklahoma County, OK",35.46894,-97.52064,Public administration 75%; Utilities 13%; Construction 6%,1.0,0.43,0.57,0.89,401091099004001
+5711,1,"Norman CCD (Cleveland, OK)","Cleveland County, OK",35.20921,-97.44246,Education 100%; Admin/support 0%; Arts/recreation 0%,0.99,0.68,0.88,0.72,400272012022012
+5627,1,"Tulsa city, OK","Tulsa County, OK",36.12053,-95.9321,Education 99%; Health care 1%; Admin/support 0%,0.99,0.28,0.75,0.63,401430039004009
+5552,1,"Oklahoma City city, OK","Oklahoma County, OK",35.47801,-97.5235,Health care 92%; Food/lodging 7%; Admin/support 0%,0.0,0.99,1.0,0.62,401099800061000
+4721,1,"Oklahoma City city, OK","Oklahoma County, OK",35.40223,-97.41474,Manufacturing 65%; Transport/warehousing 31%; Education 1%,0.0,0.92,0.92,0.84,401091074064000
+4595,1,"Oklahoma City city, OK","Oklahoma County, OK",35.6071,-97.60051,Health care 96%; Admin/support 3%; Professional services 1%,0.0,0.97,0.99,0.72,401099800041000
+4390,1,"Oklahoma City city, OK","Oklahoma County, OK",35.47729,-97.53102,Education 100%; Finance 0%; Professional services 0%,0.99,0.57,0.85,0.67,401091033002000
+4182,1,"Oklahoma City city, OK","Oklahoma County, OK",35.39723,-97.61726,Public administration 80%; Professional services 18%; Admin/support 2%,0.8,0.82,0.96,0.97,401091071011014
+4155,1,"Tulsa city, OK","Tulsa County, OK",36.14687,-95.96845,Health care 84%; Admin/support 8%; Food/lodging 5%,0.0,0.98,0.99,0.62,401430034001000
+4122,1,"Tulsa city, OK","Tulsa County, OK",36.13418,-95.96592,Health care 73%; Professional services 13%; Food/lodging 8%,0.03,0.94,0.97,0.67,401430033001020
+4095,1,"Oklahoma City city, OK","Oklahoma County, OK",35.48235,-97.49618,Health care 83%; Professional services 15%; Admin/support 1%,0.81,0.13,0.94,0.9,401099800051003

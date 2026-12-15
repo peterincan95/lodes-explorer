@@ -16,6 +16,7 @@ medium ones into map labels.
 """
 
 import csv
+import json
 import sys
 from collections import Counter
 from pathlib import Path
@@ -72,8 +73,9 @@ def main():
         writer.writerows(rows)
 
     total = sum(int(r["jobs"]) for r in rows)
+    year = json.loads((ANALYSIS.parent / "public" / "data" / state / "meta.json").read_text(encoding="utf-8"))["year"]
     lines = [f"# {state.upper()} employer guesses", "",
-             f"Sites with 2,000+ jobs in the 2024 LODES workplace table: {len(rows)} sites, {total:,} jobs.",
+             f"The biggest workplace sites in the {year} LODES table, down to {min(int(r['jobs']) for r in rows):,} jobs: {len(rows)} sites, {total:,} jobs.",
              "Guesses come from each site's LODES profile (sector mix, public share, share at 500+ employee firms, pay) and its location, with no web lookups.",
              f"Built by `scripts/employer_sites.py` and `scripts/employer_guesses.py`; full evidence in `{out.name}`.", ""]
     for level in LEVELS:

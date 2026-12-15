@@ -1,0 +1,20 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+10774,1,"Tuscaloosa city, AL","Tuscaloosa County, AL",33.20771,-87.54655,Education 62%; Health care 37%; Admin/support 0%,0.97,0.57,0.86,0.71,011250112002034
+10514,1,"Huntsville city, AL","Madison County, AL",34.72107,-86.58063,Health care 99%; Construction 1%; Admin/support 0%,0.97,0.56,0.78,0.72,010890031003027
+9721,1,"Birmingham city, AL","Jefferson County, AL",33.49677,-86.81085,Education 99%; Health care 0%; Professional services 0%,0.98,0.82,0.81,0.73,010730045011009
+9119,1,"Birmingham city, AL","Jefferson County, AL",33.50835,-86.80989,Health care 98%; Food/lodging 1%; Arts/recreation 1%,0.96,0.68,0.84,0.64,010730045023015
+7765,1,"Coaling-Vance CCD (Tuscaloosa, AL)","Tuscaloosa County, AL",33.18089,-87.25721,Manufacturing 90%; Admin/support 4%; Professional services 3%,0.0,0.99,0.99,0.91,011250107031100
+6353,1,"Lincoln CCD (Talladega, AL)","Talladega County, AL",33.6168,-86.14418,Manufacturing 87%; Admin/support 8%; Wholesale 1%,0.0,0.99,0.95,0.89,011210102011038
+6130,1,"Huntsville city, AL","Madison County, AL",34.72182,-86.67549,Professional services 59%; Retail 12%; Food/lodging 11%,0.01,0.85,0.94,0.7,010890014032029
+6123,1,"Bessemer city, AL","Jefferson County, AL",33.38394,-86.99362,Transport/warehousing 93%; Retail 3%; Food/lodging 2%,0.02,0.98,0.99,0.29,010730141042020
+5887,1,"Auburn city, AL","Lee County, AL",32.60621,-85.48547,Education 97%; Admin/support 2%; Health care 1%,0.97,0.95,0.97,0.74,010810407002004
+5784,1,"Birmingham city, AL","Jefferson County, AL",33.50344,-86.80658,Health care 98%; Admin/support 1%; Professional services 0%,0.0,0.98,0.99,0.73,010730045023038
+5577,1,"Homewood city, AL","Jefferson County, AL",33.46852,-86.78129,Admin/support 88%; Professional services 4%; Health care 3%,0.0,0.93,0.18,0.14,010730107041014
+5562,1,"Huntsville city, AL","Madison County, AL",34.72836,-86.6581,Manufacturing 88%; Professional services 11%; Admin/support 1%,0.0,0.89,0.12,0.91,010890014043020
+5255,1,"Birmingham city, AL","Jefferson County, AL",33.43441,-86.72396,Health care 70%; Utilities 9%; Professional services 8%,0.01,0.86,0.92,0.64,010730129102009
+5248,1,"Birmingham city, AL","Jefferson County, AL",33.51835,-86.80923,Finance 77%; Professional services 20%; Arts/recreation 1%,0.0,0.94,0.99,0.87,010730027025027
+5104,1,"Huntsville city, AL","Madison County, AL",34.63876,-86.77272,Manufacturing 67%; Admin/support 10%; Construction 6%,0.0,0.95,0.98,0.86,010890112031019
+4928,1,"Hoover city, AL","Shelby County, AL",33.35505,-86.79016,Finance 75%; Real estate 5%; Professional services 4%,0.02,0.93,0.99,0.91,011170303141000
+4917,1,"Montgomery city, AL","Montgomery County, AL",32.29351,-86.33594,Manufacturing 73%; Transport/warehousing 13%; Admin/support 7%,0.0,0.96,1.0,0.84,011010059041004
+4892,1,"Birmingham city, AL","Jefferson County, AL",33.49546,-86.82675,Health care 99%; Retail 1%; Admin/support 0%,0.0,1.0,1.0,0.75,010730042001053
+4701,1,"Hoover city, AL","Shelby County, AL",33.36451,-86.78493,Finance 74%; Wholesale 11%; Professional services 5%,0.0,0.88,0.98,0.84,011170303142002

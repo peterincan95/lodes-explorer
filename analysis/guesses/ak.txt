@@ -1,0 +1,5 @@
+# rank|guess 1|guess 2|confidence|note
+1|Anchorage School District||high|
+2|Providence Alaska Medical Center||high|
+3|Alaska Native Medical Center||high|
+4|Anchorage International Airport||high|airlines and airport services

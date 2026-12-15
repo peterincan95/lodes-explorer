@@ -1,0 +1,59 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,30075,Philadelphia,39.94962,-75.19629,Penn Medicine (HUP),Children's Hospital of Philadelphia,high,University City,Health care 90%; Admin/support 5%; Management of companies 4%,0.0,0.99,0.86,421010369013000
+2,25227,Philadelphia,39.95331,-75.19354,University of Pennsylvania,,high,,Education 99%; Admin/support 0%; Food/lodging 0%,0.0,0.99,0.87,421010369024004
+3,18563,Pittsburgh,40.4412,-80.00128,PNC Bank,,high,downtown Pittsburgh,Finance 84%; Professional services 8%; Food/lodging 2%,0.0,0.92,0.91,420030201003006 420030201003016 420030201003021
+4,17720,Pittsburgh,40.44462,-79.95261,University of Pittsburgh,,high,,Education 100%; Food/lodging 0%; Professional services 0%,0.0,0.99,0.78,420039822001004
+5,16272,"Tredyffrin township (Chester, PA)",40.05377,-75.50512,Vanguard,,high,Malvern campus,Finance 95%; Professional services 5%; Admin/support 0%,0.0,0.98,0.98,420293001074006
+6,16235,"College township (Centre, PA)",40.81844,-77.84084,Penn State University,,high,,Education 99%; Admin/support 1%; Construction 0%,0.98,0.77,0.84,420270116001034
+7,14749,Hershey,40.27399,-76.67618,Penn State Health Milton S. Hershey Medical Center,,high,,Health care 85%; Education 7%; Manufacturing 6%,0.07,0.99,0.82,420430241011044
+8,13079,Philadelphia,39.9549,-75.16938,Comcast,,high,,Information 91%; Management of companies 6%; Admin/support 1%,0.0,0.94,0.94,421010004043000 421010004043001
+9,12136,Pittsburgh,40.4413,-79.9949,UPMC (headquarters),BNY,medium,US Steel Tower area,Finance 50%; Management of companies 40%; Health care 4%,0.0,0.95,0.82,420030201004012
+10,11575,Philadelphia,39.89341,-75.22453,Philadelphia Airport,UPS,medium,,Transport/warehousing 90%; Food/lodging 5%; Retail 2%,0.06,0.93,0.66,421019809012002
+11,11382,"Salisbury township (Lehigh, PA)",40.56523,-75.52323,Lehigh Valley Hospital-Cedar Crest,,high,,Health care 92%; Admin/support 5%; Food/lodging 3%,0.0,0.99,0.79,420770067033024
+12,10651,Philadelphia,39.95417,-75.17403,Mixed (many employers),,mixed,,Professional services 69%; Finance 16%; Admin/support 5%,0.0,0.76,0.94,421010004011016
+13,10600,Fountain Hill borough,40.60972,-75.39316,St. Luke's University Hospital,,high,Fountain Hill,Health care 100%; Food/lodging 0%; Admin/support 0%,0.0,0.98,0.79,420770068001003
+14,10530,Philadelphia,39.95209,-75.1678,Mixed (many employers),,mixed,,Finance 50%; Professional services 31%; Health care 4%,0.0,0.75,0.89,421010004032003
+15,9871,Pittsburgh,40.45701,-80.00336,Allegheny General Hospital,,high,,Health care 96%; Professional services 3%; Finance 0%,0.0,0.96,0.77,420035651001046
+16,9589,Philadelphia,39.95275,-75.16929,Aramark,,low,,Admin/support 61%; Professional services 33%; Finance 3%,0.0,0.9,0.58,421010004041000
+17,9046,"Mahoning township (Montour, PA)",40.96979,-76.60007,Geisinger Medical Center,,high,Danville,Health care 79%; Management of companies 12%; Finance 5%,0.0,0.99,0.72,420930502001055
+18,8789,Philadelphia,39.95402,-75.16415,City of Philadelphia,,high,City Hall area,Public administration 57%; Construction 43%; Other services 0%,0.98,0.31,0.86,421010004031001
+19,8693,"Findlay township (Allegheny, PA)",40.49447,-80.25701,Pittsburgh Airport,Dick's Sporting Goods,medium,,Transport/warehousing 48%; Management of companies 38%; Food/lodging 3%,0.05,0.97,0.69,420034520001031
+20,8052,"Maxatawny township (Berks, PA)",40.53986,-75.73617,East Penn Manufacturing,,high,near Kutztown,Manufacturing 100%; Admin/support 0%; Construction 0%,0.0,1.0,0.95,420110141021027
+21,7729,"Upper Gwynedd township (Montgomery, PA)",40.21463,-75.30187,Merck (West Point),,high,,Manufacturing 87%; Professional services 5%; Admin/support 3%,0.0,0.98,0.96,420912010053000
+22,7699,Philadelphia,39.94973,-75.15793,Thomas Jefferson University Hospital,,high,,Health care 99%; Finance 0%; Food/lodging 0%,0.0,0.99,0.83,421010006002003
+23,7628,Pittsburgh,40.44277,-79.96089,UPMC Presbyterian,,high,Oakland,Health care 96%; Admin/support 3%; Professional services 1%,0.0,0.99,0.77,420030402002001
+24,7321,Lancaster,40.04714,-76.30421,Penn Medicine Lancaster General Hospital,,high,,Health care 99%; Food/lodging 1%; Other services 0%,0.0,0.98,0.82,420710004002011
+25,7123,Philadelphia,39.95159,-75.16067,SEPTA,,high,Market Street headquarters,Transport/warehousing 80%; Public administration 10%; Food/lodging 4%,0.88,0.8,0.91,421010005001008
+26,7110,Philadelphia,39.95448,-75.15204,Philadelphia Police Department,City of Philadelphia,medium,,Public administration 98%; Health care 2%; Admin/support 0%,0.98,0.03,0.86,421010002002007
+27,6646,Philadelphia,39.94802,-75.1583,Thomas Jefferson University,,high,,Education 99%; Health care 1%; Information 0%,0.0,0.98,0.77,421010009022001
+28,6523,Pittsburgh,40.43829,-79.96234,City of Pittsburgh,,low,,Public administration 99%; Food/lodging 0%; Health care 0%,0.99,0.25,0.85,420030409001000
+29,6452,Pittsburgh,40.43977,-79.99544,BNY,,medium,downtown Pittsburgh,Finance 83%; Professional services 11%; Management of companies 3%,0.0,0.94,0.95,420030201004016 420030201004017
+30,6441,Philadelphia,40.00556,-75.15079,Temple University Hospital,,high,,Health care 99%; Finance 0%; Food/lodging 0%,0.0,0.99,0.87,421010200002002 421010200002003
+31,6190,"Cranberry township (Butler, PA)",40.6775,-80.09083,Westinghouse,,medium,Cranberry,Management of companies 55%; Professional services 10%; Manufacturing 9%,0.0,0.91,0.79,420199123042013
+32,6017,Pittsburgh,40.44279,-79.94293,Carnegie Mellon University,,high,,Education 89%; Admin/support 6%; Food/lodging 3%,0.0,0.98,0.82,420031401001015
+33,6003,Philadelphia,39.95339,-75.16753,Mixed (many employers),,mixed,,Professional services 47%; Information 14%; Health care 11%,0.03,0.65,0.87,421010004032002
+34,6000,York,39.94591,-76.71829,WellSpan York Hospital,,high,,Health care 93%; Management of companies 7%; Professional services 0%,0.0,0.99,0.76,421330008002056
+35,5881,West Reading borough,40.33041,-75.95018,Reading Hospital,,high,,Health care 99%; Other services 1%; Professional services 0%,0.0,0.99,0.81,420110112003011
+36,5807,Philadelphia,39.95184,-75.15096,William J. Green Federal Building,,medium,near Independence Mall,Public administration 87%; Other services 5%; Professional services 3%,0.87,0.19,0.95,421010001011001
+37,5553,Pittsburgh,40.46718,-79.95339,UPMC Children's Hospital of Pittsburgh,,high,,Health care 91%; Admin/support 7%; Food/lodging 2%,0.0,0.99,0.72,420030902002014
+38,5191,Philadelphia,40.0365,-75.14269,Jefferson Einstein Hospital,,high,,Health care 97%; Professional services 2%; Other services 0%,0.0,0.99,0.79,421010282003023
+39,5158,"Plains township (Luzerne, PA)",41.2564,-75.80918,Geisinger Wyoming Valley Medical Center,,medium,,Health care 69%; Professional services 10%; Admin/support 8%,0.0,0.87,0.72,420792118001007
+40,5114,"Upper Gwynedd township (Montgomery, PA)",40.21568,-75.28293,Merck (Upper Gwynedd),,medium,,Wholesale 82%; Professional services 7%; Construction 3%,0.0,0.86,0.95,420912010032013
+41,5098,Media borough,39.91942,-75.39037,Home care or staffing agency,,low,low pay,Admin/support 98%; Health care 1%; Finance 1%,0.0,0.96,0.13,420454075022000
+42,5000,Philadelphia,39.95359,-75.16911,Mixed (many employers),,mixed,,Professional services 38%; Finance 28%; Admin/support 25%,0.0,0.86,0.86,421010004043004
+43,4994,Philadelphia,39.98236,-75.15643,Temple University,,high,,Education 97%; Food/lodging 2%; Retail 0%,0.0,0.97,0.73,421010377001013
+44,4864,Pittsburgh,40.47837,-79.89935,VA Pittsburgh Healthcare System,,high,,Health care 96%; Education 3%; Professional services 0%,0.95,0.84,0.96,420039818001003
+45,4778,Philadelphia,39.95518,-75.16551,City of Philadelphia,,medium,Centre City offices,Public administration 100%; Admin/support 0%; Other services 0%,1.0,0.83,0.86,421010003003012
+46,4691,Horsham,40.16265,-75.14278,Mixed (many employers),,mixed,,Transport/warehousing 44%; Professional services 23%; Health care 11%,0.0,0.9,0.65,420912005072002
+47,4671,Philadelphia,39.9536,-75.17072,Mixed (many employers),,mixed,,Professional services 33%; Admin/support 19%; Finance 17%,0.0,0.61,0.85,421010004043003
+48,4657,King of Prussia,40.08802,-75.39243,King of Prussia Mall,,high,many shops,Retail 75%; Food/lodging 17%; Admin/support 4%,0.01,0.85,0.32,420919803002001
+49,4656,"Lower Swatara township (Dauphin, PA)",40.24312,-76.72964,FedEx,UPS,low,Middletown,Transport/warehousing 89%; Manufacturing 6%; Professional services 3%,0.0,0.95,0.64,420430236011001
+50,4587,Jenkintown borough,40.09418,-75.1249,Mixed (many employers),,mixed,,Health care 66%; Admin/support 22%; Retail 5%,0.0,0.74,0.45,420912021003014
+51,4483,Harrisburg,40.26393,-76.87915,Commonwealth of Pennsylvania,,high,Harrisburg,Public administration 98%; Health care 2%; Information 0%,1.0,0.0,0.94,420430201002012
+52,4436,Pittsburgh,40.45451,-79.9398,UPMC Shadyside,,high,,Health care 93%; Professional services 4%; Admin/support 2%,0.0,0.99,0.75,420030709001003
+53,4362,Penn Wynne,39.98891,-75.25615,Lankenau Medical Center,,high,,Health care 83%; Admin/support 9%; Professional services 3%,0.0,0.86,0.77,420912055031022
+54,4276,King of Prussia,40.1011,-75.40435,Mixed (many employers),,mixed,,Admin/support 34%; Wholesale 13%; Manufacturing 11%,0.0,0.75,0.67,420912058105000
+55,4258,Philadelphia,39.95379,-75.17231,Independence Blue Cross,,high,Market Street,Finance 97%; Admin/support 2%; Retail 1%,0.0,0.98,0.93,421010004042003
+56,4248,Philadelphia,39.95967,-75.1428,City of Philadelphia,,low,,Public administration 76%; Health care 20%; Information 2%,0.76,0.9,0.78,421010367003029
+57,4158,Plymouth Meeting,40.11877,-75.28444,Mixed (many employers),,mixed,,Admin/support 73%; Professional services 11%; Finance 4%,0.0,0.76,0.48,420912040091015
+58,4105,"Abington township (Montgomery, PA)",40.12001,-75.11987,Jefferson Abington Hospital,,high,,Health care 98%; Food/lodging 1%; Finance 1%,0.0,0.93,0.77,420912016072025

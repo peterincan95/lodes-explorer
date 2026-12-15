@@ -1,0 +1,59 @@
+# rank|guess 1|guess 2|confidence|note
+1|Penn Medicine (HUP)|Children's Hospital of Philadelphia|high|University City
+2|University of Pennsylvania||high|
+3|PNC Bank||high|downtown Pittsburgh
+4|University of Pittsburgh||high|
+5|Vanguard||high|Malvern campus
+6|Penn State University||high|
+7|Penn State Health Milton S. Hershey Medical Center||high|
+8|Comcast||high|
+9|UPMC (headquarters)|BNY|medium|US Steel Tower area
+10|Philadelphia Airport|UPS|medium|
+11|Lehigh Valley Hospital-Cedar Crest||high|
+12|||mixed|
+13|St. Luke's University Hospital||high|Fountain Hill
+14|||mixed|
+15|Allegheny General Hospital||high|
+16|Aramark||low|
+17|Geisinger Medical Center||high|Danville
+18|City of Philadelphia||high|City Hall area
+19|Pittsburgh Airport|Dick's Sporting Goods|medium|
+20|East Penn Manufacturing||high|near Kutztown
+21|Merck (West Point)||high|
+22|Thomas Jefferson University Hospital||high|
+23|UPMC Presbyterian||high|Oakland
+24|Penn Medicine Lancaster General Hospital||high|
+25|SEPTA||high|Market Street headquarters
+26|Philadelphia Police Department|City of Philadelphia|medium|
+27|Thomas Jefferson University||high|
+28|City of Pittsburgh||low|
+29|BNY||medium|downtown Pittsburgh
+30|Temple University Hospital||high|
+31|Westinghouse||medium|Cranberry
+32|Carnegie Mellon University||high|
+33|||mixed|
+34|WellSpan York Hospital||high|
+35|Reading Hospital||high|
+36|William J. Green Federal Building||medium|near Independence Mall
+37|UPMC Children's Hospital of Pittsburgh||high|
+38|Jefferson Einstein Hospital||high|
+39|Geisinger Wyoming Valley Medical Center||medium|
+40|Merck (Upper Gwynedd)||medium|
+41|Home care or staffing agency||low|low pay
+42|||mixed|
+43|Temple University||high|
+44|VA Pittsburgh Healthcare System||high|
+45|City of Philadelphia||medium|Centre City offices
+46|||mixed|
+47|||mixed|
+48|King of Prussia Mall||high|many shops
+49|FedEx|UPS|low|Middletown
+50|||mixed|
+51|Commonwealth of Pennsylvania||high|Harrisburg
+52|UPMC Shadyside||high|
+53|Lankenau Medical Center||high|
+54|||mixed|
+55|Independence Blue Cross||high|Market Street
+56|City of Philadelphia||low|
+57|||mixed|
+58|Jefferson Abington Hospital||high|

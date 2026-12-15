@@ -1,0 +1,18 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,19141,Louisville,38.17469,-85.72707,UPS (Worldport),,high,,Transport/warehousing 100%; Wholesale 0%; Professional services 0%,0.0,1.0,0.51,211119801001020
+2,16694,Lexington-Fayette urban county,38.02969,-84.50665,UK HealthCare (Chandler Hospital),,high,,Health care 93%; Admin/support 4%; Food/lodging 2%,0.92,0.83,0.78,210670008011000
+3,14566,Watterson Park,38.19898,-85.68521,Jefferson County Public Schools,,high,,Education 100%; Finance 0%; Health care 0%,0.98,0.93,0.81,211110113011021
+4,12865,Lexington-Fayette urban county,38.02335,-84.49978,University of Kentucky,,high,,Education 96%; Admin/support 3%; Public administration 1%,1.0,0.94,0.78,210670024001001
+5,11102,"Florence CCD (Boone, KY)",39.04409,-84.65689,Cincinnati Airport,Amazon Air Hub,high,airlines and cargo hubs,Transport/warehousing 96%; Admin/support 2%; Food/lodging 2%,0.05,0.97,0.78,210159801001006
+6,10842,Louisville,38.21983,-85.75323,University of Louisville,,high,,Education 100%; Manufacturing 0%; Admin/support 0%,0.99,0.54,0.59,211110053002019
+7,10734,Georgetown,38.25308,-84.53833,Toyota,,high,Georgetown plant,Manufacturing 82%; Management of companies 9%; Admin/support 4%,0.0,0.98,0.93,212090403031009
+8,10366,Louisville,38.25619,-85.75913,Humana,,high,Louisville headquarters,Finance 96%; Management of companies 1%; Professional services 1%,0.0,0.99,0.93,211110049003039
+9,10019,Watterson Park,38.19168,-85.68597,GE Appliances (Appliance Park),,high,,Manufacturing 96%; Transport/warehousing 1%; Professional services 1%,0.0,0.97,0.71,211110113011033
+10,9104,Louisville,38.24887,-85.74685,Norton Hospital,UofL Hospital,medium,downtown medical district,Health care 91%; Food/lodging 5%; Admin/support 3%,0.0,0.98,0.75,211110059011019 211110059011020
+11,8615,Louisville/Jefferson County metro government (balance),38.29702,-85.54266,Ford (Kentucky Truck Plant),,high,,Manufacturing 92%; Wholesale 5%; Transport/warehousing 1%,0.0,0.99,0.93,211110103141019
+12,7148,Lexington-Fayette urban county,38.03612,-84.48453,Fayette County Public Schools,,high,,Education 100%; Food/lodging 0%,0.99,0.29,0.7,210670005001016
+13,6471,St. Matthews,38.23763,-85.639,Baptist Health Louisville,,high,,Health care 92%; Admin/support 8%; Food/lodging 0%,0.0,0.96,0.7,211110106011019
+14,5229,Louisville,38.25465,-85.76109,Louisville Metro Government,,high,,Public administration 99%; Professional services 0%; Food/lodging 0%,0.99,1.0,0.87,211110049003043
+15,4986,Ashland,38.47085,-82.6344,King's Daughters Medical Center,,high,,Health care 97%; Retail 2%; Admin/support 1%,0.0,0.98,0.58,210190303001037
+16,4843,Lexington-Fayette urban county,38.01731,-84.51279,Baptist Health Lexington,,high,,Health care 98%; Admin/support 2%; Food/lodging 0%,0.0,0.92,0.72,210670024001026
+17,4755,Edgewood,39.01146,-84.56801,St. Elizabeth Edgewood Hospital,,high,,Health care 99%; Public administration 0%; Other services 0%,0.0,0.98,0.71,211170654001039

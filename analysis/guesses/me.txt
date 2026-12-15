@@ -1,0 +1,10 @@
+# rank|guess 1|guess 2|confidence|note
+1|Maine Medical Center||high|
+2|Bath Iron Works||high|
+3|Eastern Maine Medical Center||high|
+4|Unum||high|Portland campus
+5|IDEXX||high|Westbrook
+6|State of Maine||medium|Augusta
+7|MaineGeneral Medical Center||medium|
+8|University of Maine||high|
+9|||mixed|

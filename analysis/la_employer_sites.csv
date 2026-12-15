@@ -1,0 +1,22 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+10175,1,"Jefferson CDP, LA","Jefferson Parish, LA",29.9614,-90.1457,Health care 97%; Food/lodging 2%; Admin/support 1%,0.01,1.0,0.99,0.64,220510249001009
+9894,1,"Baton Rouge city, LA","East Baton Rouge Parish, LA",30.4039,-91.10712,Health care 59%; Admin/support 34%; Professional services 5%,0.01,0.97,1.0,0.64,220330038061026
+9692,1,"St. George city, LA","East Baton Rouge Parish, LA",30.36008,-91.04756,Construction 98%; Utilities 1%; Manufacturing 1%,0.0,0.99,1.0,0.81,220330040212019
+8068,1,"Baton Rouge city, LA","East Baton Rouge Parish, LA",30.41643,-91.18326,Education 99%; Public administration 1%; Food/lodging 0%,1.0,1.0,1.0,0.53,220330028011003
+6215,1,"Covington city, LA","St. Tammany Parish, LA",30.47341,-90.10513,Education 100%; Admin/support 0%; Public administration 0%,1.0,0.87,1.0,0.58,221030406023019
+5563,1,"Marrero CDP, LA","Jefferson Parish, LA",29.90394,-90.10326,Education 99%; Manufacturing 1%; Wholesale 0%,0.99,0.7,0.99,0.64,220510269001005
+5388,1,"New Orleans city, LA","Orleans Parish, LA",29.94168,-90.12203,Education 100%; Other services 0%; Public administration 0%,0.0,1.0,1.0,0.75,220710121021004
+5322,2,"St. George city, LA","East Baton Rouge Parish, LA",30.35861,-91.00528,Construction 88%; Manufacturing 7%; Food/lodging 2%,0.0,0.97,0.98,0.77,220330045093005 220330045093006
+5300,1,"Baton Rouge city, LA","East Baton Rouge Parish, LA",30.45719,-91.13856,Education 100%; Health care 0%; Professional services 0%,1.0,0.35,1.0,0.64,220330011032008
+5259,1,"Luling CDP, LA","St. Charles Parish, LA",29.93014,-90.33927,Construction 100%,0.0,1.0,1.0,0.82,220890629001001
+4964,1,"Shreveport city, LA","Caddo Parish, LA",32.46942,-93.77187,Education 100%,1.0,1.0,1.0,0.54,220170225004000
+4906,1,"Lake Charles city, LA","Calcasieu Parish, LA",30.21721,-93.21051,Education 100%,1.0,,,0.56,220190005002010
+4537,1,"Baton Rouge city, LA","East Baton Rouge Parish, LA",30.45037,-91.17054,Public administration 61%; Information 14%; Construction 11%,0.98,0.95,0.99,0.62,220330053003058
+4478,1,"New Orleans city, LA","Orleans Parish, LA",29.9501,-90.07855,Health care 52%; Arts/recreation 47%; Food/lodging 1%,0.01,0.98,1.0,0.41,220710134002018
+4349,1,"Lafayette city, LA","Lafayette Parish, LA",30.21147,-91.99342,Education 100%,1.0,1.0,1.0,0.57,220550014082055
+4244,1,"Shreveport city, LA","Caddo Parish, LA",32.48491,-93.77948,Health care 100%; Admin/support 0%; Information 0%,0.01,1.0,1.0,0.64,220170218002025
+4108,1,"Donaldsonville city, LA","Ascension Parish, LA",30.09955,-90.98237,Education 100%; Admin/support 0%,1.0,1.0,1.0,0.61,220050310012053
+4058,1,"Shreveport city, LA","Caddo Parish, LA",32.47933,-93.76142,Health care 96%; Food/lodging 3%; Admin/support 1%,0.47,0.99,1.0,0.72,220170217002004
+3911,1,"Baton Rouge city, LA","East Baton Rouge Parish, LA",30.41839,-91.04759,Admin/support 26%; Construction 16%; Professional services 16%,0.0,0.67,0.73,0.62,220330039072000
+3786,1,"Lake Charles city, LA","Calcasieu Parish, LA",30.19697,-93.25046,Food/lodging 96%; Admin/support 2%; Management of companies 1%,0.0,0.94,0.98,0.38,220190019012000
+3756,1,"New Orleans city, LA","Orleans Parish, LA",29.95904,-90.08288,Health care 82%; Admin/support 16%; Food/lodging 1%,0.01,0.99,1.0,0.59,220710049002018

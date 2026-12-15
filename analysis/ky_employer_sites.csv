@@ -1,0 +1,18 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+19141,1,"Louisville city, KY","Jefferson County, KY",38.17469,-85.72707,Transport/warehousing 100%; Wholesale 0%; Professional services 0%,0.0,1.0,1.0,0.51,211119801001020
+16694,1,"Lexington-Fayette urban county, KY","Fayette County, KY",38.02969,-84.50665,Health care 93%; Admin/support 4%; Food/lodging 2%,0.92,0.83,0.95,0.78,210670008011000
+14566,1,"Watterson Park city, KY","Jefferson County, KY",38.19898,-85.68521,Education 100%; Finance 0%; Health care 0%,0.98,0.93,0.98,0.81,211110113011021
+12865,1,"Lexington-Fayette urban county, KY","Fayette County, KY",38.02335,-84.49978,Education 96%; Admin/support 3%; Public administration 1%,1.0,0.94,0.94,0.78,210670024001001
+11102,1,"Florence CCD (Boone, KY)","Boone County, KY",39.04409,-84.65689,Transport/warehousing 96%; Admin/support 2%; Food/lodging 2%,0.05,0.97,0.97,0.78,210159801001006
+10842,1,"Louisville city, KY","Jefferson County, KY",38.21983,-85.75323,Education 100%; Manufacturing 0%; Admin/support 0%,0.99,0.54,0.68,0.59,211110053002019
+10734,1,"Georgetown city, KY","Scott County, KY",38.25308,-84.53833,Manufacturing 82%; Management of companies 9%; Admin/support 4%,0.0,0.98,0.99,0.93,212090403031009
+10366,1,"Louisville city, KY","Jefferson County, KY",38.25619,-85.75913,Finance 96%; Management of companies 1%; Professional services 1%,0.0,0.99,0.99,0.93,211110049003039
+10019,1,"Watterson Park city, KY","Jefferson County, KY",38.19168,-85.68597,Manufacturing 96%; Transport/warehousing 1%; Professional services 1%,0.0,0.97,1.0,0.71,211110113011033
+9104,2,"Louisville city, KY","Jefferson County, KY",38.24887,-85.74685,Health care 91%; Food/lodging 5%; Admin/support 3%,0.0,0.98,0.98,0.75,211110059011019 211110059011020
+8615,1,"Louisville/Jefferson County metro government (balance), KY","Jefferson County, KY",38.29702,-85.54266,Manufacturing 92%; Wholesale 5%; Transport/warehousing 1%,0.0,0.99,1.0,0.93,211110103141019
+7148,1,"Lexington-Fayette urban county, KY","Fayette County, KY",38.03612,-84.48453,Education 100%; Food/lodging 0%,0.99,0.29,1.0,0.7,210670005001016
+6471,1,"St. Matthews city, KY","Jefferson County, KY",38.23763,-85.639,Health care 92%; Admin/support 8%; Food/lodging 0%,0.0,0.96,1.0,0.7,211110106011019
+5229,1,"Louisville city, KY","Jefferson County, KY",38.25465,-85.76109,Public administration 99%; Professional services 0%; Food/lodging 0%,0.99,1.0,1.0,0.87,211110049003043
+4986,1,"Ashland city, KY","Boyd County, KY",38.47085,-82.6344,Health care 97%; Retail 2%; Admin/support 1%,0.0,0.98,0.99,0.58,210190303001037
+4843,1,"Lexington-Fayette urban county, KY","Fayette County, KY",38.01731,-84.51279,Health care 98%; Admin/support 2%; Food/lodging 0%,0.0,0.92,1.0,0.72,210670024001026
+4755,1,"Edgewood city, KY","Kenton County, KY",39.01146,-84.56801,Health care 99%; Public administration 0%; Other services 0%,0.0,0.98,1.0,0.71,211170654001039

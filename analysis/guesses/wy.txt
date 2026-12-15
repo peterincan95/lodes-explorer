@@ -1,0 +1,6 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Wyoming||high|
+2|Natrona County School District||high|
+3|Cheyenne Regional Medical Center||high|
+4|Laramie County School District 1||high|
+5|Jackson Hole Mountain Resort||high|Teton Village

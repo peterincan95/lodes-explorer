@@ -1,0 +1,38 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+27516,1,"Denver city, CO","Denver County, CO",39.84743,-104.67519,Transport/warehousing 84%; Food/lodging 10%; Admin/support 2%,0.0,0.97,0.98,0.7,080319800011005
+22488,1,"Aurora city, CO","Adams County, CO",39.74257,-104.8415,Education 56%; Health care 41%; Admin/support 3%,0.96,0.84,0.91,0.86,080010081001028
+16825,1,"Denver city, CO","Denver County, CO",39.74077,-104.99005,Public administration 100%; Admin/support 0%; Professional services 0%,1.0,0.53,1.0,0.85,080310017072017
+13055,1,"Lakewood city, CO","Jefferson County, CO",39.73836,-105.16355,Education 98%; Health care 1%; Admin/support 1%,0.97,0.46,0.99,0.64,080590101003010
+12525,1,"Denver city, CO","Denver County, CO",39.74553,-104.98548,Education 99%; Professional services 0%; Food/lodging 0%,0.99,0.23,0.64,0.67,080310026031004
+10038,3,"Denver city, CO","Denver County, CO",39.74667,-104.96886,Health care 97%; Admin/support 2%; Real estate 0%,0.0,0.98,1.0,0.77,080310031011027 080310031011028 080310031024007
+9541,1,"Fort Collins city, CO","Larimer County, CO",40.56978,-105.07964,Education 100%; Manufacturing 0%; Information 0%,1.0,0.4,1.0,0.77,080690006004002
+9229,1,"Denver city, CO","Denver County, CO",39.7273,-104.99156,Health care 100%; Admin/support 0%; Construction 0%,1.0,0.78,0.69,0.84,080310018002025
+9055,1,"Boulder city, CO","Boulder County, CO",40.01266,-105.25055,Education 98%; Public administration 1%; Information 0%,0.99,0.62,0.89,0.85,080130126051001
+8350,1,"Greenwood Village city, CO","Arapahoe County, CO",39.61112,-104.89126,Finance 51%; Professional services 19%; Admin/support 10%,0.0,0.84,0.92,0.84,080050068592002
+7885,1,"Greenwood Village city, CO","Arapahoe County, CO",39.62894,-104.8802,Education 100%; Finance 0%; Public administration 0%,1.0,0.63,1.0,0.61,080050068542012
+7132,1,"Denver city, CO","Denver County, CO",39.67663,-104.96232,Education 99%; Food/lodging 1%; Retail 0%,0.0,0.99,1.0,0.41,080310030041000
+7022,1,"Castle Rock town, CO","Douglas County, CO",39.37591,-104.8593,Education 100%; Health care 0%; Public administration 0%,1.0,0.5,0.9,0.61,080350145032017
+6770,1,"Greenwood Village city, CO","Arapahoe County, CO",39.60213,-104.89124,Information 28%; Professional services 26%; Finance 26%,0.0,0.85,0.93,0.93,080050067123005
+6625,1,"Aurora city, CO","Adams County, CO",39.74234,-104.83543,Health care 90%; Admin/support 4%; Food/lodging 4%,0.0,1.0,0.98,0.84,080010081001034
+6343,1,"South Jefferson CCD (Jefferson, CO)","Jefferson County, CO",39.51183,-105.09354,Manufacturing 98%; Professional services 1%; Wholesale 1%,0.0,0.99,1.0,0.97,080590120363023
+5631,1,"Aurora city, CO","Arapahoe County, CO",39.73129,-104.8496,Education 100%,1.0,0.43,1.0,0.73,080050074002000
+5321,1,"Longmont city, CO","Boulder County, CO",40.15566,-105.10686,Education 100%; Manufacturing 0%; Construction 0%,0.99,0.09,0.77,0.61,080130132101005
+4925,1,"Inverness CDP, CO","Arapahoe County, CO",39.57324,-104.86489,Professional services 26%; Construction 18%; Management of companies 14%,0.0,0.64,0.92,0.82,080050068641023
+4918,1,"Greeley city, CO","Weld County, CO",40.44379,-104.69132,Manufacturing 96%; Admin/support 3%; Food/lodging 1%,0.0,1.0,1.0,0.81,081230006001022
+4864,1,"Thornton city, CO","Adams County, CO",39.92498,-104.96623,Education 99%; Manufacturing 1%; Professional services 0%,0.98,0.01,1.0,0.65,080010085553001
+4701,1,"Denver city, CO","Denver County, CO",39.68069,-104.93834,Finance 37%; Professional services 18%; Admin/support 17%,0.0,0.88,0.95,0.88,080310053001000
+4700,1,"Englewood city, CO","Arapahoe County, CO",39.65414,-104.97984,Health care 98%; Other services 0%; Professional services 0%,0.0,0.95,0.99,0.75,080050059513003
+4680,1,"Denver city, CO","Denver County, CO",39.74692,-104.99081,Professional services 29%; Admin/support 20%; Management of companies 11%,0.0,0.88,0.99,0.9,080310017061008
+4537,1,"Brighton CCD (Adams, CO)","Adams County, CO",39.97395,-104.99224,Transport/warehousing 100%; Construction 0%; Professional services 0%,0.0,1.0,1.0,0.42,080010600021045
+4451,1,"Golden city, CO","Jefferson County, CO",39.75183,-105.22111,Education 100%; Admin/support 0%,1.0,0.75,0.75,0.33,080590099011028
+4425,1,"Aurora city, CO","Adams County, CO",39.76769,-104.74626,Admin/support 75%; Transport/warehousing 12%; Wholesale 8%,0.0,0.94,0.98,0.5,080010083541060
+4407,1,"Lone Tree city, CO","Douglas County, CO",39.53424,-104.87496,Finance 97%; Food/lodging 3%; Professional services 0%,0.0,0.98,0.98,0.95,080350141254001
+4325,1,"Commerce City city, CO","Adams County, CO",39.79348,-104.91974,Transport/warehousing 87%; Wholesale 5%; Real estate 2%,0.0,0.93,0.96,0.62,080010087096000
+4324,1,"Colorado Springs city, CO","El Paso County, CO",38.95632,-104.78781,Education 95%; Professional services 2%; Other services 1%,0.95,0.7,1.0,0.51,080410039061003
+4248,1,"Greenwood Village city, CO","Arapahoe County, CO",39.60049,-104.89274,Finance 64%; Information 23%; Health care 7%,0.0,0.99,1.0,0.95,080050067123008
+4194,1,"Denver city, CO","Denver County, CO",39.67015,-104.97586,Health care 98%; Wholesale 1%; Admin/support 0%,0.0,0.9,0.95,0.78,080310030022013
+4182,1,"Lone Tree city, CO","Douglas County, CO",39.56243,-104.87645,Retail 67%; Food/lodging 30%; Professional services 1%,0.0,0.91,0.92,0.32,080350141163001
+4056,1,"Broomfield city, CO","Broomfield County, CO",39.92732,-105.11869,Management of companies 43%; Professional services 19%; Construction 12%,0.0,0.81,0.96,0.66,080140311041003
+4050,1,"Avon town, CO","Eagle County, CO",39.63533,-106.52453,Arts/recreation 92%; Real estate 3%; Food/lodging 3%,0.0,0.95,0.99,0.3,080370005042002
+4031,1,"Denver city, CO","Denver County, CO",39.74786,-104.98961,Manufacturing 31%; Professional services 28%; Information 26%,0.0,0.8,0.87,0.92,080310017061004
+4026,1,"Centennial city, CO","Arapahoe County, CO",39.60048,-104.89725,Finance 43%; Professional services 25%; Admin/support 18%,0.0,0.82,0.89,0.89,080050067131000

@@ -1,0 +1,51 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+43237,1,"College Park city, GA","Clayton County, GA",33.63859,-84.44452,Transport/warehousing 94%; Food/lodging 2%; Admin/support 2%,0.0,0.98,0.99,0.73,130639800001020
+23807,1,"Atlanta city, GA","DeKalb County, GA",33.78965,-84.32655,Education 99%; Professional services 0%; Information 0%,0.0,0.99,1.0,0.71,130890224041027
+17614,1,"Atlanta city, GA","Fulton County, GA",33.65551,-84.42166,Management of companies 94%; Admin/support 3%; Real estate 1%,0.0,0.99,0.99,0.75,131219800001003
+17146,1,"Atlanta city, GA","Fulton County, GA",33.84638,-84.36203,Retail 19%; Finance 18%; Information 13%,0.0,0.8,0.91,0.74,131210096061002
+16585,1,"Sandy Springs city, GA","Fulton County, GA",33.91145,-84.35312,Health care 99%; Professional services 0%; Food/lodging 0%,0.0,0.98,0.99,0.71,131210101152002
+15736,1,"Atlanta city, GA","Fulton County, GA",33.76161,-84.38679,Information 59%; Professional services 23%; Food/lodging 5%,0.01,0.83,0.96,0.66,131210019023012
+14673,1,"Vinings CCD (Cobb, GA)","Cobb County, GA",33.86391,-84.48082,Professional services 61%; Management of companies 37%; Health care 0%,0.0,0.96,0.98,0.76,130670312162004
+14641,1,"East Point city, GA","Fulton County, GA",33.64327,-84.4973,Transport/warehousing 98%; Admin/support 2%; Wholesale 0%,0.0,0.99,1.0,0.25,131210113063000
+14138,1,"Sandy Springs city, GA","Fulton County, GA",33.91496,-84.34985,Finance 40%; Admin/support 21%; Professional services 12%,0.0,0.83,0.94,0.83,131210101333016
+13807,1,"Athens-Clarke County unified government (balance), GA","Clarke County, GA",33.95072,-83.40906,Education 99%; Food/lodging 1%; Retail 0%,0.98,0.74,0.76,0.75,130590009001020
+11580,1,"Augusta-Richmond County consolidated government (balance), GA","Richmond County, GA",33.47194,-81.99187,Health care 59%; Education 41%; Food/lodging 0%,0.4,0.99,0.78,0.75,132450010003032
+11445,1,"Dunwoody city, GA","DeKalb County, GA",33.91771,-84.34635,Finance 94%; Admin/support 3%; Professional services 2%,0.0,0.96,0.98,0.88,130890212302014
+11377,1,"Port Wentworth CCD (Chatham, GA)","Chatham County, GA",32.13884,-81.19059,Manufacturing 94%; Admin/support 4%; Public administration 1%,0.01,0.97,0.99,0.94,130510107013136
+10780,1,"Northeast Cobb CCD (Cobb, GA)","Cobb County, GA",33.88298,-84.46384,Professional services 29%; Finance 19%; Admin/support 18%,0.02,0.76,0.85,0.77,130670303551006
+9788,2,"Atlanta city, GA","Fulton County, GA",33.75345,-84.39061,Public administration 95%; Health care 4%; Admin/support 1%,0.99,0.64,0.92,0.85,131210035002030 131210119011043
+9682,1,"Alpharetta city, GA","Fulton County, GA",34.08395,-84.25152,Information 33%; Finance 18%; Professional services 14%,0.0,0.93,0.97,0.89,131210116521023
+9492,1,"Smyrna city, GA","Cobb County, GA",33.83222,-84.50449,Transport/warehousing 57%; Manufacturing 13%; Professional services 8%,0.04,0.89,0.97,0.42,130670312213003
+9279,1,"Atlanta city, GA","Fulton County, GA",33.84965,-84.36647,Professional services 24%; Finance 20%; Health care 18%,0.0,0.67,0.83,0.81,131210100062004
+9031,1,"Atlanta city, GA","Fulton County, GA",33.79825,-84.39373,Public administration 88%; Real estate 4%; Information 3%,0.88,0.38,0.5,0.97,131210005014001
+8854,1,"Alpharetta city, GA","Fulton County, GA",34.0908,-84.25536,Professional services 51%; Real estate 10%; Admin/support 8%,0.0,0.91,0.97,0.8,131210116521007
+8815,1,"Atlanta city, GA","Fulton County, GA",33.77261,-84.39355,Education 100%; Professional services 0%; Information 0%,0.98,0.66,0.75,0.9,131210010022022
+8466,1,"Atlanta city, GA","Fulton County, GA",33.75059,-84.39384,Public administration 99%; Professional services 0%; Food/lodging 0%,0.99,0.08,0.38,0.95,131210035002026
+8259,1,"Atlanta city, GA","DeKalb County, GA",33.79232,-84.32217,Health care 95%; Food/lodging 3%; Admin/support 1%,0.0,0.98,0.99,0.8,130890224041030
+8234,1,"Lawrenceville city, GA","Gwinnett County, GA",33.95112,-83.99318,Public administration 100%; Professional services 0%; Food/lodging 0%,1.0,0.26,0.96,0.78,131350505211020
+8211,1,"Gainesville city, GA","Hall County, GA",34.30359,-83.81748,Health care 90%; Management of companies 6%; Admin/support 4%,0.0,0.98,0.98,0.77,131390008003005
+8120,1,"Decatur city, GA","DeKalb County, GA",33.77406,-84.29965,Public administration 96%; Information 4%; Mining 0%,0.99,0.57,0.78,0.86,130890225011010
+7951,1,"Atlanta city, GA","Fulton County, GA",33.78381,-84.39594,Construction 39%; Information 32%; Management of companies 22%,0.02,0.97,0.98,0.55,131210010011001
+7902,1,"Vinings CDP, GA","Cobb County, GA",33.8669,-84.47296,Health care 32%; Management of companies 13%; Professional services 9%,0.0,0.79,0.91,0.73,130670312071017
+7733,1,"Dunwoody city, GA","DeKalb County, GA",33.9236,-84.34125,Admin/support 52%; Retail 23%; Food/lodging 10%,0.0,0.88,0.75,0.6,130890212302010
+7603,1,"Atlanta city, GA","Fulton County, GA",33.75336,-84.37949,Health care 96%; Food/lodging 2%; Admin/support 1%,0.0,0.98,0.98,0.76,131210119013018
+7521,1,"Braselton town, GA","Jackson County, GA",34.1074,-83.77821,Transport/warehousing 94%; Retail 5%; Wholesale 1%,0.0,0.99,1.0,0.27,131570101061003
+7415,1,"North Druid Hills CDP, GA","DeKalb County, GA",33.80165,-84.31161,Health care 98%; Professional services 2%; Public administration 0%,0.96,0.55,0.75,0.96,130890215061007
+7264,1,"Atlanta city, GA","Fulton County, GA",33.80932,-84.39503,Health care 98%; Finance 1%; Food/lodging 1%,0.0,0.96,0.99,0.73,131210091042003
+7070,1,"Sandy Springs city, GA","Fulton County, GA",33.92633,-84.35042,Information 80%; Management of companies 14%; Admin/support 3%,0.0,0.96,0.97,0.94,131210101333005
+6942,1,"Lawrenceville city, GA","Gwinnett County, GA",33.96407,-84.01583,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.98,0.99,0.7,131350505362003
+6912,1,"Marietta city, GA","Cobb County, GA",33.96946,-84.55291,Health care 98%; Admin/support 1%; Professional services 1%,0.0,0.97,0.99,0.82,130670306023031
+6461,1,"Marietta CCD (Cobb, GA)","Cobb County, GA",33.9222,-84.50717,Manufacturing 94%; Transport/warehousing 5%; Admin/support 1%,0.0,0.99,0.99,0.97,130670308002044
+6373,1,"Atlanta city, GA","Fulton County, GA",33.76034,-84.38681,Information 85%; Other services 6%; Professional services 4%,0.02,0.91,0.93,0.2,131210019023015
+6191,1,"Brookhaven city, GA","DeKalb County, GA",33.82935,-84.32945,Health care 83%; Manufacturing 6%; Information 4%,0.0,0.97,0.96,0.76,130890216071008
+5897,1,"Marietta city, GA","Cobb County, GA",33.95426,-84.54853,Public administration 86%; Health care 14%; Professional services 0%,0.86,0.98,0.99,0.84,130670307003022
+5868,1,"Atlanta city, GA","Fulton County, GA",33.78706,-84.38001,Professional services 29%; Admin/support 20%; Information 11%,0.0,0.55,0.78,0.66,131210004002009
+5845,1,"Atlanta city, GA","Fulton County, GA",33.84826,-84.37317,Professional services 44%; Information 13%; Health care 11%,0.0,0.78,0.81,0.9,131210100032001
+5760,1,"Northeast Cobb CCD (Cobb, GA)","Cobb County, GA",33.90554,-84.47922,Information 67%; Admin/support 13%; Food/lodging 12%,0.0,0.89,0.83,0.47,130670303442003
+5425,1,"Macon-Bibb County, GA","Bibb County, GA",32.83384,-83.63594,Health care 96%; Food/lodging 3%; Retail 0%,0.0,0.94,0.99,0.65,130210137011089
+5418,1,"Atlanta city, GA","Fulton County, GA",33.7875,-84.38491,Professional services 77%; Finance 6%; Admin/support 6%,0.0,0.74,0.91,0.94,131210004001015
+5401,1,"Acworth-Kennesaw CCD (Cobb, GA)","Cobb County, GA",34.03607,-84.57195,Education 77%; Wholesale 12%; Health care 7%,0.75,0.89,0.91,0.77,130670302471009
+5377,1,"Atlanta city, GA","Fulton County, GA",33.79402,-84.38846,Admin/support 96%; Professional services 2%; Finance 1%,0.0,0.95,0.97,0.32,131210005013003
+5191,1,"Jonesboro city, GA","Clayton County, GA",33.52383,-84.35574,Public administration 78%; Education 21%; Professional services 1%,0.99,0.26,0.74,0.64,130630406351032
+5089,1,"Chamblee city, GA","DeKalb County, GA",33.88381,-84.28988,Public administration 92%; Admin/support 3%; Professional services 2%,0.92,0.56,0.97,0.96,130890212043015
+5047,1,"Atlanta city, GA","Fulton County, GA",33.74958,-84.38631,Public administration 87%; Health care 13%; Admin/support 0%,0.99,0.54,0.71,0.76,131210035001006

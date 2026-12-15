@@ -1,0 +1,10 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,4523,Billings,45.78781,-108.51229,Billings Clinic,,high,,Health care 100%; Admin/support 0%; Education 0%,0.0,1.0,0.82,301110004022012
+2,4343,Bozeman,45.66745,-111.05296,Montana State University,,high,,Education 100%; Information 0%; Professional services 0%,0.99,0.59,0.78,300310011013005
+3,2990,Billings,45.79397,-108.51847,St. Vincent Regional Hospital,,high,,Health care 98%; Admin/support 2%; Other services 0%,0.0,0.94,0.78,301110004021000
+4,2979,Kalispell,48.21385,-114.32352,Logan Health Medical Center,,high,Kalispell,Health care 98%; Admin/support 2%; Food/lodging 0%,0.0,0.97,0.76,300290009031016
+5,2755,Missoula,46.86067,-113.98487,University of Montana,,high,,Education 99%; Finance 0%; Other services 0%,0.99,0.61,0.69,300630005022003
+6,2746,Billings,45.78462,-108.51098,Billings Public Schools,,high,,Education 99%; Other services 1%; Information 0%,0.97,0.15,0.65,301110004023008
+7,2343,Missoula,46.87467,-114.00057,Providence St. Patrick Hospital,,high,,Health care 97%; Public administration 3%; Admin/support 0%,0.03,0.91,0.77,300630003002031
+8,2312,Bozeman,45.66961,-111.01988,Bozeman Health Deaconess Regional Medical Center,,high,,Health care 99%; Other services 1%; Admin/support 0%,0.0,0.93,0.7,300310010022017
+9,2189,Great Falls,47.4912,-111.2609,Benefis Health System,,high,,Health care 85%; Admin/support 11%; Food/lodging 2%,0.0,0.99,0.72,300130021004016

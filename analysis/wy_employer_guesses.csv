@@ -1,0 +1,6 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,3415,Laramie,41.31048,-105.57586,University of Wyoming,,high,,Education 98%; Construction 0%; Professional services 0%,0.98,0.63,0.67,560019635002021
+2,2986,Casper,42.86053,-106.34109,Natrona County School District,,high,,Education 94%; Construction 3%; Wholesale 1%,0.94,0.36,0.6,560250012001055
+3,2542,Cheyenne,41.14041,-104.81585,Cheyenne Regional Medical Center,,high,,Health care 96%; Construction 2%; Admin/support 1%,0.81,0.74,0.77,560210007021000
+4,2494,Cheyenne,41.1448,-104.81913,Laramie County School District 1,,high,,Education 100%; Professional services 0%; Other services 0%,0.99,0.87,0.6,560210010004000
+5,1876,Teton Village,43.58796,-110.82986,Jackson Hole Mountain Resort,,high,Teton Village,Food/lodging 79%; Real estate 7%; Retail 3%,0.02,0.54,0.38,560399676021007

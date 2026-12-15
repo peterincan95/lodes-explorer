@@ -1,0 +1,47 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,44223,Cleveland,41.5021,-81.62085,Cleveland Clinic,,high,,Health care 97%; Food/lodging 2%; Other services 1%,0.0,0.99,0.78,390351972001010
+2,39690,Columbus,40.00477,-83.01484,Ohio State University,,high,,Education 100%; Professional services 0%; Information 0%,0.99,0.57,0.85,390490011212004
+3,19168,Cincinnati,39.1406,-84.50159,Cincinnati Children's Hospital,,high,,Health care 97%; Admin/support 3%; Food/lodging 0%,0.0,0.99,0.77,390610032001000
+4,17554,Columbus,40.14512,-82.98282,JPMorgan Chase,,high,Polaris campus,Management of companies 77%; Retail 9%; Finance 6%,0.0,0.97,0.84,390410124003039
+5,14410,Cleveland,41.50534,-81.60543,University Hospitals Cleveland Medical Center,,high,,Health care 91%; Management of companies 8%; Food/lodging 1%,0.0,0.99,0.74,390351968001015
+6,12362,Columbus,40.03168,-83.03542,OhioHealth Riverside Methodist Hospital,,high,,Health care 98%; Professional services 2%; Food/lodging 0%,0.0,0.94,0.8,390490078122014
+7,11600,Cincinnati,39.1688,-84.46672,Mercy Health,,medium,Bond Hill offices,Health care 98%; Professional services 2%; Real estate 0%,0.0,0.99,0.68,390610063004004
+8,10470,Columbus,40.03987,-82.918,JPMorgan Chase,Huntington Bank,low,Easton,Finance 77%; Management of companies 18%; Wholesale 2%,0.0,0.99,0.87,390490101001010
+9,9372,Cleveland,41.49265,-81.6795,KeyBank,,low,,Finance 100%,0.0,0.99,0.92,390359801001004
+10,9245,Columbus,39.96858,-83.00079,Nationwide,,high,downtown headquarters,Finance 91%; Food/lodging 4%; Admin/support 2%,0.0,0.95,0.92,390490030004015
+11,7948,Akron,41.07925,-81.52534,Akron Children's Hospital,,high,,Health care 100%; Other services 0%; Admin/support 0%,0.0,1.0,0.68,391535083011035
+12,7868,"Allen township (Union, OH)",40.27909,-83.50793,Honda (Marysville Auto Plant),,high,,Manufacturing 91%; Transport/warehousing 5%; Wholesale 2%,0.0,0.98,0.95,391590503013013
+13,7731,Cincinnati,39.13102,-84.52014,University of Cincinnati,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.62,0.6,390610030003004
+14,7728,Columbus,40.04727,-82.89998,Mixed (many employers),,mixed,,Retail 35%; Transport/warehousing 25%; Management of companies 23%,0.0,0.98,0.73,390490074941000
+15,7627,Cleveland,41.46178,-81.69701,MetroHealth Medical Center,,high,,Health care 100%; Admin/support 0%; Retail 0%,0.99,0.66,0.8,390351048003000
+16,7622,"Etna township (Licking, OH)",39.95695,-82.7092,Amazon (fulfilment centre),,high,Etna,Transport/warehousing 99%; Admin/support 1%; Wholesale 0%,0.0,0.99,0.38,390897574014001
+17,7621,Columbus,40.00811,-82.90496,Columbus Airport,,high,airlines and airport services,Transport/warehousing 84%; Health care 14%; Wholesale 1%,0.09,0.94,0.92,390499800001016
+18,7444,Columbus,40.0433,-82.90281,Mixed (many employers),,mixed,,Finance 53%; Manufacturing 31%; Admin/support 7%,0.0,0.92,0.88,390490101001030
+19,7240,Euclid,41.59678,-81.50525,Amazon (fulfilment centre),,high,Euclid,Transport/warehousing 98%; Admin/support 1%; Food/lodging 0%,0.0,0.99,0.33,390351523031013
+20,7204,Dayton,39.74585,-84.18604,Miami Valley Hospital,,high,,Health care 91%; Food/lodging 5%; Admin/support 3%,0.0,0.94,0.67,391130034041074
+21,7158,Dublin,40.09329,-83.13459,Mixed (many employers),,mixed,,Finance 56%; Professional services 14%; Health care 5%,0.0,0.73,0.8,390490062381051
+22,6638,North Randall village,41.43114,-81.53542,Amazon (fulfilment centre),,high,North Randall,Transport/warehousing 96%; Admin/support 2%; Real estate 0%,0.0,0.99,0.31,390351970002003
+23,6533,Cincinnati,39.13809,-84.50316,UC Medical Center,,high,,Health care 95%; Food/lodging 4%; Admin/support 0%,0.0,0.98,0.78,390610032001005
+24,6437,Cleveland,41.49959,-81.68508,Cuyahoga County,,medium,,Public administration 63%; Health care 26%; Information 4%,0.96,0.67,0.83,390351077012026
+25,6213,Canton,40.7961,-81.4036,Aultman Hospital,,high,,Health care 85%; Finance 7%; Management of companies 6%,0.0,0.96,0.63,391517013001020
+26,5755,Cleveland,41.51338,-81.61375,Cleveland VA Medical Center,,high,,Health care 99%; Professional services 1%; Admin/support 0%,0.98,0.37,0.97,390351968003011
+27,5747,Cincinnati,39.11406,-84.49774,Mixed (many employers),,mixed,,Finance 50%; Management of companies 28%; Health care 19%,0.0,0.98,0.79,390610019002009
+28,5738,Columbus,39.96278,-82.99893,State of Ohio,,medium,downtown Columbus,Public administration 91%; Professional services 3%; Finance 2%,0.91,0.46,0.95,390490030004088
+29,5716,Cleveland,41.50289,-81.60732,Case Western Reserve University,,high,,Education 96%; Management of companies 3%; Food/lodging 0%,0.0,0.99,0.8,390351968001013
+30,5666,Toledo,41.69095,-83.51959,Stellantis (Toledo Assembly Complex),,high,,Manufacturing 96%; Admin/support 4%; Food/lodging 0%,0.0,1.0,0.89,390950011001013
+31,5529,Toledo,41.66833,-83.54304,Mercy Health St. Vincent Medical Center,,high,,Health care 94%; Admin/support 3%; Food/lodging 2%,0.0,0.96,0.68,390950105004000
+32,5452,Toledo,41.67302,-83.59537,ProMedica Toledo Hospital,,high,,Health care 98%; Management of companies 1%; Food/lodging 1%,0.0,0.97,0.69,390950013032004
+33,5310,Columbus,39.96082,-82.99141,OhioHealth Grant Medical Center,,high,,Health care 100%; Admin/support 0%; Retail 0%,0.0,0.99,0.8,390490040011021
+34,5284,Oxford,39.50887,-84.73401,Miami University,,high,,Education 98%; Food/lodging 2%; Professional services 0%,0.97,0.18,0.49,390170101041002
+35,5216,Blue Ash,39.23991,-84.38128,Mixed (many employers),,mixed,,Health care 23%; Admin/support 18%; Manufacturing 15%,0.0,0.68,0.71,390610235221001
+36,5194,Cincinnati,39.10384,-84.50501,Procter & Gamble,,high,Cincinnati headquarters,Manufacturing 58%; Management of companies 21%; Wholesale 17%,0.0,0.99,0.95,390610007001028
+37,5070,Cleveland,41.5014,-81.689,Mixed (many employers),,mixed,,Professional services 57%; Finance 38%; Admin/support 1%,0.01,0.87,0.92,390351077011012
+38,5069,Youngstown,41.09909,-80.6459,Mercy Health St. Elizabeth Youngstown Hospital,,high,,Health care 97%; Professional services 2%; Management of companies 1%,0.0,0.98,0.6,390998137004046
+39,5013,Columbus,39.95396,-82.99978,Franklin County,,high,downtown Columbus,Public administration 60%; Health care 36%; Admin/support 3%,0.98,0.51,0.91,390490040022057
+40,4867,Cleveland,41.50414,-81.68849,Cleveland Metropolitan School District,,high,,Education 65%; Professional services 19%; Finance 12%,0.01,0.18,0.53,390351077011000
+41,4855,Dublin,40.1091,-83.11903,Cardinal Health,,high,Dublin headquarters,Professional services 43%; Wholesale 41%; Management of companies 16%,0.0,0.95,0.94,390490105021015
+42,4777,Independence,41.40178,-81.6459,Mixed (many employers),,mixed,,Admin/support 29%; Management of companies 16%; Food/lodging 15%,0.01,0.8,0.53,390351561011069
+43,4708,Evendale village,39.24277,-84.44891,GE Aerospace,,high,Evendale,Manufacturing 97%; Admin/support 1%; Professional services 0%,0.0,0.99,0.96,390610231001047
+44,4696,Akron,41.08092,-81.50053,Summa Health Akron City Hospital,,high,,Health care 95%; Management of companies 2%; Other services 1%,0.0,0.98,0.62,391535089004008
+45,4658,Cleveland,41.51071,-81.68267,Mixed (many employers),,mixed,,Utilities 27%; Professional services 27%; Health care 14%,0.43,0.82,0.82,390351078021000
+46,4580,Rossford,41.5412,-83.58132,Amazon (fulfilment centre),,medium,Rossford,Transport/warehousing 76%; Retail 8%; Finance 8%,0.0,0.94,0.23,391730207011082

@@ -1,0 +1,20 @@
+# rank|guess 1|guess 2|confidence|note
+1|Integris Health Baptist Medical Center||high|
+2|American Airlines (maintenance base)|Spirit AeroSystems|medium|beside Tulsa airport
+3|Saint Francis Hospital||high|
+4|Oklahoma State University||high|
+5|OU Health University of Oklahoma Medical Center||high|
+6|Amazon||low|
+7|Paycom||high|Oklahoma City headquarters
+8|||mixed|
+9|City of Oklahoma City||medium|
+10|University of Oklahoma||high|
+11|Tulsa Public Schools||high|
+12|SSM Health St. Anthony Hospital||high|
+13|Boeing||medium|beside Tinker Air Force Base
+14|Mercy Hospital Oklahoma City||high|
+15|Oklahoma City Public Schools||high|
+16|FAA (Monroney Aeronautical Center)||high|
+17|Hillcrest Medical Center||high|
+18|Ascension St. John Medical Center||high|
+19|Oklahoma City VA Medical Center||medium|

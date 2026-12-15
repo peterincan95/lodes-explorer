@@ -1,0 +1,13 @@
+# rank|guess 1|guess 2|confidence|note
+1|St. Luke's Boise Medical Center||high|
+2|Boise State University||high|
+3|Micron||high|Boise headquarters
+4|Idaho National Laboratory||high|Idaho Falls campus
+5|Saint Alphonsus Regional Medical Center||high|
+6|Kootenai Health||high|
+7|Amazon (fulfilment centre)||high|Nampa
+8|University of Idaho||high|
+9|||mixed|
+10|Eastern Idaho Regional Medical Center||medium|
+11|||mixed|
+12|||mixed|
