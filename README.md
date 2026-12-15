@@ -2,15 +2,9 @@
 
 Commute lines from the Census LODES8 origin-destination data: one line per home block → work block pair, blue at home, fading in the middle, orange at the workplace. Lines add up as light (WebGL2, half-float buffer, tone-mapped), so busy job centres glow.
 
-Each state is its own map, picked from a menu (2024, all jobs), in a projection suited to it:
+The map is a globe, seen from straight above with north up (`src/globe.ts`). One state's commutes show at a time (2024, all jobs): picking another from the menu flies there while the last one fades out. Lines lie flat on the surface. Zoomed right out shows the lower 48, and panning stays near them.
 
-| State | Projection |
-|---|---|
-| California | California Albers (EPSG:3310) |
-| Florida | Florida GDL Albers (EPSG:3086) |
-| South Carolina | South Carolina state plane (EPSG:32133) |
-| Texas | Texas Centric Albers (EPSG:3083) |
-| Washington | Lambert conic over the North and South state plane zones (PROJ string in `prep_data.py`) |
+States so far: California, Florida, South Carolina, Texas and Washington.
 
 ## Data
 
@@ -18,16 +12,25 @@ Each state is its own map, picked from a menu (2024, all jobs), in a projection 
 npm run prep -- ca
 ```
 
-`scripts/prep_data.py` reads `Data/ca_od_main_JT00_2024.csv` (or downloads it), downloads the state's block crosswalk (block internal points) and the Census state outline into `Data/downloads/`, and writes `public/data/ca/`:
+`scripts/prep_data.py` reads `Data/ca_od_main_JT00_2024.csv` (or downloads it), downloads the state's block crosswalk (block internal points) into `Data/downloads/`, and writes `public/data/ca/`:
 
 | File | Contents |
 |---|---|
-| `meta.json` | projection, extent, counts, chunk list, simplified state outline, cities and towns (TIGER/Line places with 2024 population estimates) |
-| `blocks.bin` | Uint16 x, y per block, quantized over the extent |
+| `meta.json` | bounds, counts, chunk list, county names, cities and towns (TIGER/Line places with 2024 population estimates) |
+| `blocks.bin` | Uint16 longitude, latitude per block, quantized over the bounds |
+| `fips.bin` | Float64 per block: its 15-digit FIPS code, read one at a time with Range requests, so it's uploaded uncompressed |
 | `points.bin` | Uint32 workers, then Uint32 residents, per block, over all pairs (not the sample) |
 | `lines-NNN.bin` | 1M lines each, 6 bytes a line: 20-bit home and work block indexes and the worker count |
 | `sectors.bin` | Each block's jobs by NAICS sector, from the WAC table: offsets, job counts, sector ids |
 | `links.bin` | Every block's lines from the full table, read one block at a time with Range requests, so it's uploaded uncompressed |
+
+The basemap is shared by all states: coastlines worldwide and US state lines, from the shapefiles in `Data/World-Base-Map-Shapefiles/`. Build it once with
+
+```powershell
+npm run prep:basemap
+```
+
+which writes `public/data/basemap.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m around the lower 48 and coarse elsewhere.
 
 The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown. Clicking a block opens a popup of its jobs by sector; in the lines view, its button shows only that block's lines.
 
@@ -49,7 +52,7 @@ Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
 
 ```powershell
-.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-14b
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-15
 ```
 
 ## App

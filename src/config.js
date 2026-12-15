@@ -47,10 +47,12 @@ export const CONFIG = {
   exposure: 0.45, // brightness before the tone curve
   saturation: 1.2, // 0–2; colour after the tone curve (1 leaves it)
 
-  // State boundary
-  showOutline: true,
-  outlineColor: "rgb(255 255 255 / 30%)",
-  outlineWidth: 1, // CSS px
+  // Basemap
+  showBasemap: true,
+  coastColor: "rgb(255 255 255 / 30%)",
+  coastWidth: 1, // CSS px
+  stateLineColor: "rgb(255 255 255 / 30%)",
+  stateLineWidth: 1, // CSS px
 
   // City and town labels
   // Placed most populous first, skipping any that would overlap one already placed.
@@ -59,8 +61,8 @@ export const CONFIG = {
   labelZoomPower: 1.1, // zoomed in, the minimum shrinks as zoom to this power
   labelColor: "rgb(0 0 0 / 60%)", // semibold caps
   labelHalo: "rgb(255 255 255 / 35%)", // needed where the map is dark
-  labelHaloWidth: 3, // CSS px; 0 for none
-  labelTracking: 0.12, // letter spacing, relative to the size
+  labelHaloWidth: 2, // CSS px; 0 for none
+  labelTracking: 0.11, // letter spacing, relative to the size
   labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger type
   labelGap: 6, // CSS px kept clear around each label
   labelWrapChars: 16, // longer labels wrap onto more lines, at spaces
@@ -72,11 +74,15 @@ export const CONFIG = {
   employerLabelOffset: 7, // CSS px between a workplace and its label
   employerLabelColor: "rgb(255 255 255)", // bold italic
   employerLabelHalo: "rgb(0 0 0 / 50%)",
-  employerLabelHaloWidth: 3, // CSS px
+  employerLabelHaloWidth: 2, // CSS px
 
   // View
   background: "#000000",
-  mapFill: 0.94, // share of the map's width or height the state fills at the home view
-  maxZoom: 400,
+  fieldOfView: 40, // degrees, top to bottom; wider brings the camera closer, so the globe curves away more
+  mapFill: 0.94, // share of the map's width or height the state fills at the home view (and the US, zoomed right out)
+  maxZoom: 400, // 1 is the home view
+  panMargin: 0.25, // how far past the US the view can go, as a share of the view
+  flightMs: 2200, // ms to fly from one state to another
+  fadeMs: 900, // ms for a state's lines to fade in or out
   panMomentum: 120, // ms; how long the map glides on after a drag (0 for none)
 };

@@ -4,7 +4,11 @@
   --text-soft: #d8d8d8;
   --text-muted: #b4b4b4;
   --menu: #2c2c2c;
-  --font: system-ui, sans-serif;
+  --panel: rgb(34 32 36 / 86%);
+  --panel-line: #8a8a8a;
+  --panel-outline: 2px solid rgb(255 255 255 / 35%);
+  --panel-shadow: 0 3px 10px rgb(0 0 0 / 45%);
+  --font: "Roboto Variable", Roboto, system-ui, sans-serif;
   font-family: var(--font);
   color: var(--text);
   background: var(--background);
@@ -48,42 +52,84 @@ body,
   position: absolute;
   top: 16px;
   left: 16px;
+  right: 16px;
   display: flex;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 12px 16px;
   align-items: center;
+  pointer-events: none; /* the gaps between buttons still move the map */
 }
 
-.view-toggle {
+.view-buttons {
   display: flex;
-  padding: 3px;
-  gap: 2px;
-  background: rgb(30 30 30 / 85%);
-  border: 1px solid rgb(255 255 255 / 12%);
-  border-radius: 8px;
+  gap: 16px;
 }
 
-.state-select {
+.map-button {
+  position: relative;
+  display: flex;
+  gap: 6px;
+  align-items: center;
   min-height: 40px;
-  padding: 0 32px 0 14px;
+  padding: 0 14px 0 12px;
+  border: var(--panel-outline);
+  border-radius: 4px 4px 14px;
   color: var(--text);
   font: inherit;
-  font-size: 14px;
-  background: rgb(30 30 30 / 85%)
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 4.5l3 3 3-3' fill='none' stroke='%23d8d8d8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
-    no-repeat right 12px center / 12px;
-  border: 1px solid rgb(255 255 255 / 12%);
-  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: var(--panel);
+  box-shadow: var(--panel-shadow);
+  backdrop-filter: blur(6px);
   cursor: pointer;
-  appearance: none;
+  pointer-events: auto;
 }
 
-.state-select:hover {
-  border-color: rgb(255 255 255 / 30%);
+.map-button:hover {
+  background: rgb(72 70 76 / 90%);
 }
 
-.state-select:focus-visible {
+.map-button[aria-pressed="true"] {
+  color: #111;
+  background: #e8e8e8;
+}
+
+.map-button:focus-visible,
+.state-select:has(select:focus-visible) {
   outline: 2px solid var(--text);
   outline-offset: 2px;
+}
+
+.map-button svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  opacity: 0.85;
+}
+
+.map-button svg.stroked {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.state-select svg {
+  width: 13px;
+  height: 13px;
+  opacity: 1;
+}
+
+.state-select select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  font: inherit;
+  font-weight: 400;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .state-select option {
@@ -91,43 +137,22 @@ body,
   background: #1e1e1e;
 }
 
-.view-toggle button,
-.map-button {
-  min-height: 32px;
-  padding: 0 14px;
-  font: inherit;
-  font-size: 14px;
-  color: rgb(255 255 255 / 75%);
-  background: none;
-  border: 0;
-  border-radius: 5px;
-  cursor: pointer;
-}
+@media (max-width: 480px) {
+  .map-controls,
+  .view-buttons {
+    gap: 8px;
+  }
 
-.map-button {
-  min-height: 40px;
-  padding: 0 16px;
-  background: rgb(30 30 30 / 85%);
-  border: 1px solid rgb(255 255 255 / 12%);
-  border-radius: 8px;
-}
+  .map-button {
+    gap: 5px;
+    padding: 0 10px;
+    font-size: 15px;
+  }
 
-.view-toggle button:hover,
-.map-button:hover {
-  color: #fff;
-  background: rgb(255 255 255 / 8%);
-}
-
-.view-toggle button[aria-pressed="true"],
-.map-button[aria-pressed="true"] {
-  color: #111;
-  background: #e8e8e8;
-}
-
-.view-toggle button:focus-visible,
-.map-button:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 1px;
+  .map-button svg {
+    width: 15px;
+    height: 15px;
+  }
 }
 
 /* Hover tooltip and the ring around the hovered point (as in LA Parcels) */
@@ -194,13 +219,16 @@ body,
   top: 0;
   left: 0;
   display: none;
-  width: 320px;
-  padding: 12px 14px 10px;
-  border-radius: 10px;
-  color: var(--text-soft);
+  width: 310px;
+  padding: 16px 22px 18px;
+  border: var(--panel-outline);
+  border-radius: 4px 4px 22px;
+  color: var(--text);
   font-size: 14px;
-  background: rgb(24 24 24 / 96%);
-  box-shadow: 0 8px 24px rgb(0 0 0 / 60%);
+  line-height: 1.3;
+  background: var(--panel);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 55%);
+  backdrop-filter: blur(8px);
   cursor: auto;
   transform: translate(calc(var(--x) - 50%), calc(var(--y) - 100% - 12px));
 }
@@ -213,65 +241,73 @@ body,
   display: block;
 }
 
-.popup-head {
-  display: flex;
-  gap: 8px;
-  align-items: flex-start;
-  justify-content: space-between;
+.popup-head,
+.popup-totals {
   margin-bottom: 8px;
   padding-bottom: 8px;
-  border-bottom: 1px solid #383838;
+  border-bottom: 2px solid var(--panel-line);
 }
 
 .popup-title {
-  margin: 0;
-  color: var(--text);
-  font-size: 18px;
+  margin: 0 24px 2px 0;
+  font-size: 20px;
   font-weight: 700;
-  line-height: 1.2;
+  white-space: nowrap;
 }
 
-.popup-subtitle {
-  margin: 2px 0 0;
-  color: var(--text);
-  line-height: 1.3;
-  font-variant-numeric: tabular-nums;
+.popup-county,
+.popup-workers,
+.popup-residents {
+  margin: 0;
+  font-size: 16px;
 }
 
-.popup-note {
-  margin: 6px 0 0;
-  color: var(--text-muted);
-  font-size: 13px;
-  line-height: 1.3;
-  font-variant-numeric: tabular-nums;
+.popup-workers {
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.popup-residents strong {
+  font-weight: inherit;
+}
+
+/* With no sectors or button after them, the totals end the popup. */
+.popup-totals:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
 .popup-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
   display: grid;
-  flex: none;
   place-items: center;
-  width: 26px;
-  height: 26px;
-  margin: -4px -6px 0 0;
+  width: 32px;
+  height: 32px;
   padding: 0;
   border: 0;
   border-radius: 50%;
-  color: var(--text-muted);
   background: none;
   cursor: pointer;
 }
 
 .popup-close svg {
-  width: 14px;
-  height: 14px;
-  stroke: currentColor;
+  width: 20px;
+  height: 20px;
+  fill: var(--text);
+  stroke: #222;
   stroke-width: 1.8;
   stroke-linecap: round;
 }
 
-.popup-close:hover {
-  color: var(--text);
-  background: var(--menu);
+.popup-close circle {
+  stroke: none;
+}
+
+.popup-close:hover svg {
+  fill: #cfcfcf;
 }
 
 .popup-close:focus-visible {
@@ -279,59 +315,64 @@ body,
 }
 
 .popup-values {
-  max-height: min(320px, 50vh);
-  /* Room for the rows' highlight, which reaches 6px past the text */
-  margin: 0 -6px;
-  padding: 0 6px;
+  max-height: 172px;
+  /* The scroll bar sits in the popup's padding, so the numbers keep their edge. */
+  margin: 0 -22px 0 0;
+  padding: 0 12px 0 0;
   overflow: hidden auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--panel-line) transparent;
+  scrollbar-gutter: stable;
+}
+
+/* Touch screens' scroll bars take no room. */
+@media (hover: none) {
+  .popup-values {
+    padding-right: 22px;
+  }
 }
 
 .popup-values div {
   display: flex;
-  gap: 12px;
+  gap: 16px;
   justify-content: space-between;
-  padding: 3px 6px;
-  margin: 0 -6px;
-  border-radius: 4px;
+  padding: 4px 0;
 }
 
-.popup-values dt {
-  color: inherit;
+.popup-values dd {
+  margin: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 
 .popup-action {
-  margin-top: 10px;
-  padding: 6px 12px;
-  border: 1px solid #4a4a4a;
-  border-radius: 6px;
+  margin-top: 12px;
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 5px;
   color: var(--text);
   font: inherit;
-  font-size: 13px;
-  background: none;
+  background: #5a5a5c;
   cursor: pointer;
 }
 
+.popup-totals + .popup-action {
+  margin-top: 0;
+}
+
 .popup-action:hover {
-  background: var(--menu);
+  background: #6e6e70;
 }
 
 .popup-action[aria-pressed="true"] {
   color: #111;
   background: var(--text);
-  border-color: var(--text);
 }
 
 .popup-action:focus-visible {
   outline: 2px solid var(--text);
   outline-offset: 2px;
-}
-
-.popup-values dd {
-  margin: 0;
-  color: var(--text);
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  text-align: right;
 }
 
 .error {

@@ -3,7 +3,7 @@ export const COPY = {
   // {state} is the chosen state's name
   pageTitle: "{state} Commutes",
   mapLabel: "Map of {state}'s commutes from home to work, by census block, 2024",
-  stateLabel: "State",
+  stateLabel: "Select State",
   states: {
     ca: "California",
     fl: "Florida",
@@ -53,6 +53,13 @@ export const COPY = {
     residents: "{count} residents",
     oneResident: "1 resident",
     noWorkers: "No workers",
+    // The popup's title, then the county
+    block: "Block {fips}",
+    // The popup's totals. {count} is drawn in the map's work or home colour
+    workHere: "{count} people work here",
+    oneWorksHere: "{count} person works here",
+    liveHere: "{count} people live here",
+    oneLivesHere: "{count} person lives here",
     close: "Close",
     // Lines view: shows only the block's commutes
     showConnections: "Show connections",

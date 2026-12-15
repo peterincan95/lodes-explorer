@@ -1,8 +1,5 @@
-import type { Camera } from "./camera";
-
-export const HOME: Camera = { zoom: 1, x: 0.5, y: 0.5 };
-// How far past its edges the data can be panned, as a share of its size.
-const PAN_MARGIN = 0.12;
+import { CONFIG } from "./config.js";
+import { US, angleAt, clamp, fit, flightPath, holdAt, unproject, type Camera } from "./globe";
 
 // Zoom change per pixel of wheel movement. Trackpad pinches report far smaller steps.
 const WHEEL_SPEED = 0.002;
@@ -18,49 +15,36 @@ const THROW_HOLD_MS = 50;
 // Slower than this (px per ms), a release doesn't drift, and a drift ends.
 const THROW_MIN_SPEED = 0.1;
 const DRIFT_END_SPEED = 0.02;
-// How long fitBox takes to fly there.
-const FLY_MS = 800;
 
 interface Pointer {
   x: number;
   y: number;
 }
 
-export const isHome = ({ zoom, x, y }: Camera) =>
-  zoom === HOME.zoom && x === HOME.x && y === HOME.y;
-
-const clamp = (value: number, low: number, high: number) =>
-  Math.min(high, Math.max(low, value));
+const prefersLessMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /**
- * A plot's camera, moved by the wheel, by dragging and by pinching. The camera's
- * `x` and `y` are the share of the data at the plot's center.
+ * The globe's camera, moved by the wheel, by dragging and by pinching, and flown from state
+ * to state. It stays near the US: zoomed right out shows the lower 48, and the view can only
+ * go a little past them.
  */
 export class PanZoom {
-  camera = HOME;
-  private width = 1;
-  private height = 1;
-  private fill: readonly [number, number] = [1, 1];
-  private isEnabled = true;
-  private isLocked = false;
+  camera: Camera = fit(US, { width: 1, height: 1 });
+  /** The open state's view, which is zoom 1. */
+  private home: Camera | null = null;
+  private size = { width: 1, height: 1 };
   private pointers = new Map<number, Pointer>();
   /** The frame of a flight or a drift; only one runs at a time. */
-  private flight = 0;
+  private motion = 0;
+  /** Where the flight under way ends. */
+  private flyingTo: Camera | null = null;
   /** Where a one-finger drag has just been, for its speed at release. */
   private trail: (Pointer & { time: number })[] = [];
   private wasPinched = false;
   /** Wheel zoom still to come, as a log of the zoom factor, and where it's centred. */
-  private glide = { frame: 0, remaining: 0, shareX: 0.5, shareY: 0.5, last: 0 };
+  private glide = { frame: 0, remaining: 0, x: 0, y: 0, last: 0 };
 
-  /** `yDirection` is 1 if the data's y runs down the plot, and -1 if it runs up. */
-  constructor(
-    private plot: HTMLElement,
-    private yDirection: 1 | -1,
-    private maxZoom: number,
-    private onChange: (camera: Camera) => void,
-    /** How long a drag's momentum lasts, as a time constant in ms; 0 for none. */
-    private momentum: () => number = () => 0,
-  ) {
+  constructor(private plot: HTMLElement, private onChange: (camera: Camera) => void) {
     plot.addEventListener("wheel", this.onWheel, { passive: false });
     plot.addEventListener("pointerdown", this.onPointerDown);
     plot.addEventListener("pointermove", this.onPointerMove);
@@ -69,8 +53,7 @@ export class PanZoom {
   }
 
   destroy() {
-    this.stopFlight();
-    this.stopGlide();
+    this.stop();
     this.plot.removeEventListener("wheel", this.onWheel);
     this.plot.removeEventListener("pointerdown", this.onPointerDown);
     this.plot.removeEventListener("pointermove", this.onPointerMove);
@@ -78,72 +61,71 @@ export class PanZoom {
     this.plot.removeEventListener("pointercancel", this.onPointerEnd);
   }
 
-  /** `fill` is how much of the plot's width and height the data covers at the home view. */
-  setLayout(width: number, height: number, fill: readonly [number, number]) {
-    this.width = width;
-    this.height = height;
-    this.fill = fill;
-    this.moveTo(this.camera);
+  get isFlying() {
+    return this.flyingTo !== null;
   }
 
-  /** Panning gives way to drawing a box. */
-  setPanEnabled(isEnabled: boolean) {
-    this.isEnabled = isEnabled;
-    this.pointers.clear();
-    this.plot.classList.remove("panning");
+  /** Takes the map's size in CSS px and the open state's view at that size. A view showing the whole state still does. */
+  setLayout(width: number, height: number, home: Camera | null) {
+    const wasHome = this.flyingTo === this.home || this.camera === this.home;
+    this.size = { width, height };
+    this.home = home;
+    if (home && wasHome) {
+      this.stopMotion();
+      this.go(home);
+    } else if (!this.flyingTo) this.moveTo(this.camera);
   }
 
-  /** A locked camera ignores the wheel, dragging and pinching, as for the week grid. */
-  setLocked(isLocked: boolean) {
-    this.isLocked = isLocked;
-    this.pointers.clear();
-    this.plot.classList.remove("panning");
-  }
-
-  reset() {
-    this.stopFlight();
-    this.stopGlide();
-    this.moveTo(HOME);
-  }
-
-  /**
-   * Flies to show a box of the data (shares, y as the data runs), filling `padding` of
-   * the plot. The wheel or a drag takes over at once.
-   */
-  fitBox(x0: number, y0: number, x1: number, y1: number, padding = 0.8) {
-    this.stopFlight();
-    this.stopGlide();
-    const zoom = clamp(
-      Math.min(padding / (Math.max(x1 - x0, 1e-6) * this.fill[0]), padding / (Math.max(y1 - y0, 1e-6) * this.fill[1])),
-      1,
-      this.maxZoom,
-    );
-    const start = this.camera;
-    const end = this.limited({ zoom, x: (x0 + x1) / 2, y: (y0 + y1) / 2 });
+  /** Opens a state's view: flies there, or with `isInstant` (or reduced motion) goes straight to it. */
+  open(home: Camera, isInstant = false) {
+    this.stop();
+    this.home = home;
+    if (isInstant || prefersLessMotion() || !(CONFIG.flightMs > 0)) return this.go(home);
+    const path = flightPath(this.camera, home, this.ceiling);
     const began = performance.now();
+    this.flyingTo = home;
+    this.plot.classList.add("drifting");
     const step = (now: number) => {
-      const t = Math.min(1, (now - began) / FLY_MS);
-      const eased = t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
-      // Zoom moves evenly in scale; the centre moves so the view's edges glide rather than lurch.
-      const z = start.zoom * (end.zoom / start.zoom) ** eased;
-      const along = start.zoom === end.zoom ? eased : (1 / start.zoom - 1 / z) / (1 / start.zoom - 1 / end.zoom);
-      this.moveTo({ zoom: z, x: start.x + (end.x - start.x) * along, y: start.y + (end.y - start.y) * along });
-      this.flight = t < 1 ? requestAnimationFrame(step) : 0;
+      const t = clamp((now - began) / CONFIG.flightMs, 0, 1);
+      if (t >= 1) {
+        this.stop();
+        this.go(home);
+        return;
+      }
+      this.motion = requestAnimationFrame(step);
+      this.go(path((1 - Math.cos(Math.PI * t)) / 2));
     };
-    this.flight = requestAnimationFrame(step);
+    this.motion = requestAnimationFrame(step);
   }
 
-  private stopFlight() {
-    cancelAnimationFrame(this.flight);
-    this.flight = 0;
+  /** The highest the camera goes: where it shows the lower 48. */
+  private get ceiling() {
+    return Math.max(fit(US, this.size).altitude, this.home?.altitude ?? 0);
+  }
+
+  /** The lowest it goes: CONFIG.maxZoom on the open state. */
+  private get floor() {
+    return this.home ? this.home.altitude / CONFIG.maxZoom : 0;
+  }
+
+  /** Stops every motion under way. */
+  private stop() {
+    this.stopMotion();
+    this.stopGlide();
+  }
+
+  private stopMotion() {
+    cancelAnimationFrame(this.motion);
+    this.motion = 0;
+    this.flyingTo = null;
     this.plot.classList.remove("drifting");
   }
 
   /** Moves the map on after a drag, slowing from the drag's speed (px per ms). */
   private drift(speedX: number, speedY: number) {
-    const lasts = this.momentum();
+    const lasts = prefersLessMotion() ? 0 : CONFIG.panMomentum;
     if (!(lasts > 0) || Math.hypot(speedX, speedY) < THROW_MIN_SPEED) return;
-    this.stopFlight();
+    this.stopMotion();
     this.plot.classList.add("drifting");
     let last = performance.now();
     const step = (now: number) => {
@@ -154,11 +136,11 @@ export class PanZoom {
       const [moveX, moveY] = [speedX * reach, speedY * reach];
       speedX *= slowed;
       speedY *= slowed;
-      if (Math.hypot(speedX, speedY) < DRIFT_END_SPEED) this.stopFlight();
-      else this.flight = requestAnimationFrame(step);
-      this.panBy(moveX, moveY);
+      if (Math.hypot(speedX, speedY) < DRIFT_END_SPEED) this.stopMotion();
+      else this.motion = requestAnimationFrame(step);
+      this.panBy(this.size.width / 2, this.size.height / 2, moveX, moveY);
     };
-    this.flight = requestAnimationFrame(step);
+    this.motion = requestAnimationFrame(step);
   }
 
   private stopGlide() {
@@ -168,11 +150,11 @@ export class PanZoom {
   }
 
   /** Adds wheel zoom to the glide: it eases in over the next few frames, around the pointer. */
-  private glideZoom(shareX: number, shareY: number, logFactor: number) {
+  private glideZoom(x: number, y: number, logFactor: number) {
     const glide = this.glide;
     glide.remaining += logFactor;
-    glide.shareX = shareX;
-    glide.shareY = shareY;
+    glide.x = x;
+    glide.y = y;
     if (glide.frame) return;
     glide.last = performance.now();
     const step = (now: number) => {
@@ -183,120 +165,110 @@ export class PanZoom {
       // Finish once what's left is too small to see.
       if (Math.abs(glide.remaining - part) < 1e-3) part = glide.remaining;
       glide.remaining -= part;
-      const before = this.camera.zoom;
-      this.zoomAround(glide.shareX, glide.shareY, Math.exp(part));
+      const before = this.camera.altitude;
+      this.zoomAround(glide.x, glide.y, Math.exp(part));
       // At the zoom limits there's nowhere left to go.
-      if (part !== 0 && this.camera.zoom === before) glide.remaining = 0;
+      if (part !== 0 && this.camera.altitude === before) glide.remaining = 0;
       glide.frame = glide.remaining !== 0 ? requestAnimationFrame(step) : 0;
     };
     glide.frame = requestAnimationFrame(step);
   }
 
-  /** The share of the data under a share of the plot's width. */
-  dataX(share: number) {
-    const { x, zoom } = this.camera;
-    return x + (share - 0.5) / (this.fill[0] * zoom);
-  }
-
-  /** The share of the data under a share of the plot's height, from its top. */
-  dataY(share: number) {
-    const { y, zoom } = this.camera;
-    return y + (this.yDirection * (share - 0.5)) / (this.fill[1] * zoom);
-  }
-
-  /** Keeps the data in view: its edges can only move a little inside the plot's edges. */
-  private limited({ zoom, x, y }: Camera): Camera {
-    const limit = (center: number, fill: number) => {
-      const halfView = Math.min(0.5 / (fill * zoom), 0.5);
-      // A plot laid out at no size (in a hidden window, say) mustn't lose the camera for good.
-      if (!Number.isFinite(center) || !Number.isFinite(halfView)) return 0.5;
-      return clamp(center, halfView - PAN_MARGIN, 1 - halfView + PAN_MARGIN);
+  /**
+   * Keeps the view near the US: its edges can go past the lower 48 by CONFIG.panMargin of
+   * the view. That closes in to nothing zoomed right out, so the whole US is always what
+   * shows there. The open state's own view is always within reach.
+   */
+  private limited(camera: Camera): Camera {
+    const { width, height } = this.size;
+    const home = this.home ?? camera;
+    camera = { ...camera, altitude: clamp(camera.altitude, this.floor, this.ceiling) };
+    const { ceiling } = this;
+    const out = camera.altitude / ceiling;
+    const homeward = ceiling > home.altitude ? clamp((ceiling - camera.altitude) / (ceiling - home.altitude), 0, 1) : 1;
+    const reach = (pixels: number) => (angleAt(camera, height, pixels) * 180) / Math.PI;
+    const limit = (center: number, start: number, span: number, half: number, homeCenter: number) => {
+      const inset = Math.min(half, span / 2) - CONFIG.panMargin * 2 * half * (1 - out * out);
+      const [low, high] = [start + inset, start + span - inset];
+      return clamp(center, low + Math.min(0, homeCenter - low) * homeward, high + Math.max(0, homeCenter - high) * homeward);
     };
-    return { zoom, x: limit(x, this.fill[0]), y: limit(y, this.fill[1]) };
+    return {
+      altitude: camera.altitude,
+      lon: limit(camera.lon, US.west, US.lonSpan, reach(width / 2) / Math.cos((camera.lat * Math.PI) / 180), home.lon),
+      lat: limit(camera.lat, US.south, US.latSpan, reach(height / 2), home.lat),
+    };
+  }
+
+  private go(camera: Camera) {
+    this.camera = camera;
+    this.onChange(camera);
   }
 
   private moveTo(camera: Camera) {
-    this.camera = this.limited(camera);
-    this.onChange(this.camera);
+    this.go(this.limited(camera));
   }
 
-  /** Moves the map by CSS px. */
-  private panBy(moveX: number, moveY: number) {
-    const { zoom, x, y } = this.camera;
-    this.moveTo({
-      zoom,
-      x: x - moveX / (this.width * this.fill[0] * zoom),
-      y: y - (this.yDirection * moveY) / (this.height * this.fill[1] * zoom),
-    });
+  /** Moves what's at (x, y) on the map by CSS px. */
+  private panBy(x: number, y: number, moveX: number, moveY: number) {
+    this.moveTo(holdAt(this.camera, this.size, unproject(this.camera, this.size, x, y), x + moveX, y + moveY));
   }
 
-  /** Zooms while keeping the data under a point on the plot still. */
-  private zoomAround(shareX: number, shareY: number, factor: number) {
-    const zoom = clamp(this.camera.zoom * factor, 1, this.maxZoom);
-    const dataX = this.dataX(shareX);
-    const dataY = this.dataY(shareY);
-    this.moveTo({
-      zoom,
-      x: dataX - (shareX - 0.5) / (this.fill[0] * zoom),
-      y: dataY - (this.yDirection * (shareY - 0.5)) / (this.fill[1] * zoom),
-    });
+  /** Zooms while keeping the place at a point on the map still. */
+  private zoomAround(x: number, y: number, factor: number) {
+    const altitude = clamp(this.camera.altitude / factor, this.floor, this.ceiling);
+    if (altitude === this.camera.altitude) return;
+    this.moveTo(holdAt({ ...this.camera, altitude }, this.size, unproject(this.camera, this.size, x, y), x, y));
   }
 
-  private share(x: number, y: number) {
+  /** Where a pointer is on the map, in CSS px from its top left. */
+  private at(event: MouseEvent): Pointer {
     const { left, top } = this.plot.getBoundingClientRect();
-    return [(x - left) / this.width, (y - top) / this.height] as const;
+    return { x: event.clientX - left, y: event.clientY - top };
   }
 
   private onWheel = (event: WheelEvent) => {
-    if (this.isLocked) return;
     event.preventDefault();
-    this.stopFlight();
+    this.stopMotion();
     const pixels = event.deltaMode === WheelEvent.DOM_DELTA_LINE
       ? event.deltaY * LINE_HEIGHT_PIXELS
       : event.deltaY;
-    const speed = event.ctrlKey ? PINCH_WHEEL_SPEED : WHEEL_SPEED;
-    const [shareX, shareY] = this.share(event.clientX, event.clientY);
+    const { x, y } = this.at(event);
     // Trackpad pinches (ctrlKey) already move smoothly and should follow the fingers exactly.
     if (event.ctrlKey) {
       this.stopGlide();
-      this.zoomAround(shareX, shareY, Math.exp(-pixels * speed));
+      this.zoomAround(x, y, Math.exp(-pixels * PINCH_WHEEL_SPEED));
     } else {
-      this.glideZoom(shareX, shareY, -pixels * speed);
+      this.glideZoom(x, y, -pixels * WHEEL_SPEED);
     }
   };
 
   private onPointerDown = (event: PointerEvent) => {
-    if (!this.isEnabled || this.isLocked || event.button !== 0) return;
-    // A plot's axis labels sit outside it but can be part of its element.
-    const { left, right, top, bottom } = this.plot.getBoundingClientRect();
-    const { clientX: x, clientY: y } = event;
-    if (x < left || x > right || y < top || y > bottom) return;
+    if (event.button !== 0) return;
     event.preventDefault();
-    this.stopFlight();
-    this.stopGlide();
+    this.stop();
     this.plot.setPointerCapture(event.pointerId);
-    this.pointers.set(event.pointerId, { x, y });
+    const at = this.at(event);
+    this.pointers.set(event.pointerId, at);
     this.wasPinched = this.pointers.size > 1;
-    this.trail = [{ x, y, time: event.timeStamp }];
+    this.trail = [{ ...at, time: event.timeStamp }];
     this.plot.classList.add("panning");
   };
 
   private onPointerMove = (event: PointerEvent) => {
     const pointer = this.pointers.get(event.pointerId);
     if (!pointer) return;
-    const next = { x: event.clientX, y: event.clientY };
+    const next = this.at(event);
     const other = [...this.pointers].find(([id]) => id !== event.pointerId)?.[1];
-
     if (other) {
       // Two fingers: follow the middle of the pinch and the distance between them.
       const before = Math.hypot(pointer.x - other.x, pointer.y - other.y);
       const after = Math.hypot(next.x - other.x, next.y - other.y);
-      const [shareX, shareY] = this.share((next.x + other.x) / 2, (next.y + other.y) / 2);
-      if (before > 0) this.zoomAround(shareX, shareY, after / before);
+      const [x, y] = [(pointer.x + other.x) / 2, (pointer.y + other.y) / 2];
+      this.panBy(x, y, (next.x - pointer.x) / 2, (next.y - pointer.y) / 2);
+      if (before > 0) this.zoomAround((next.x + other.x) / 2, (next.y + other.y) / 2, after / before);
+    } else if (next.x !== pointer.x || next.y !== pointer.y) {
+      this.panBy(pointer.x, pointer.y, next.x - pointer.x, next.y - pointer.y);
     }
-    // Each finger moves the middle of a pinch by half its own movement.
-    const weight = other ? 0.5 : 1;
-    this.panBy((next.x - pointer.x) * weight, (next.y - pointer.y) * weight);
     this.pointers.set(event.pointerId, next);
     this.trail.push({ ...next, time: event.timeStamp });
     while (event.timeStamp - this.trail[0]!.time > THROW_WINDOW_MS) this.trail.shift();

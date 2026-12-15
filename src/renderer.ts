@@ -5,12 +5,16 @@
  *
  * Lines add up as light in a half-float framebuffer (order doesn't matter), and a tone
  * pass maps that light back into range, so where thousands of lines meet they bloom
- * towards white rather than clipping flat. The state outline is drawn on a 2D canvas above.
+ * towards white rather than clipping flat. The coast and state lines go over that, and the
+ * labels on a 2D canvas above.
+ *
+ * Everything is on a globe (see globe.ts). Each state is a layer of its own, so one can fade
+ * out while the next fades in.
  */
-import type { Camera } from "./camera";
 import { CONFIG } from "./config.js";
-import { type Employer, type Lines, type Meta, type Points } from "./data";
+import { type Basemap, type Lines, type Meta, type Points } from "./data";
 import { createPass, type Pass } from "./gl";
+import { GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, type Camera } from "./globe";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
 // no vertex attributes or index buffer, so the GPU holds only 9 bytes a line. Vertex work
@@ -20,10 +24,9 @@ precision highp float;
 precision highp usampler2D;
 uniform usampler2D u_ends;   // home x, y, work x, y per line, quantized 0–65535
 uniform usampler2D u_counts; // workers per line
-uniform vec2 u_toShare;  // quantized 0–1 to the share of the data's width and height
-uniform vec2 u_center;
-uniform vec2 u_scale;    // share to clip space
-uniform vec2 u_viewport; // device px
+uniform vec2 u_origin;   // the bounds' corner, radians from the camera's centre
+uniform vec2 u_span;     // the bounds' size, radians
+uniform float u_gain;    // the layer's exposure and fade
 uniform float u_halfWidth; // device px, the quad's half width, room for smoothing included
 uniform float u_alpha;
 uniform float u_countPower;
@@ -31,6 +34,7 @@ uniform float u_alphaMax;
 out float v_t;
 out float v_side;
 out float v_alpha;
+${GLOBE_GLSL}
 const vec2 CORNERS[6] = vec2[6](vec2(0, -1), vec2(0, 1), vec2(1, -1), vec2(1, -1), vec2(0, 1), vec2(1, 1));
 void main() {
   int line = gl_VertexID / 6;
@@ -39,17 +43,22 @@ void main() {
   ivec2 at = ivec2(line % width, line / width);
   vec4 ends = vec4(texelFetch(u_ends, at, 0)) / 65535.0;
   float count = float(texelFetch(u_counts, at, 0).r);
-  vec2 home = (ends.xy * u_toShare - u_center) * u_scale * 0.5 * u_viewport;
-  vec2 work = (ends.zw * u_toShare - u_center) * u_scale * 0.5 * u_viewport;
+  // Straight between its ends on screen: within a state that's a pixel or two at most from
+  // the line along the globe.
+  vec3 homeAt = onGlobe(u_origin + ends.xy * u_span);
+  vec3 workAt = onGlobe(u_origin + ends.zw * u_span);
+  vec2 home = homeAt.xy;
+  vec2 work = workAt.xy;
   vec2 along = work - home;
   float len = length(along);
   vec2 dir = len > 1e-4 ? along / len : vec2(1.0, 0.0);
   vec2 normal = vec2(-dir.y, dir.x);
   vec2 p = mix(home, work, corner.x) + normal * corner.y * u_halfWidth;
-  gl_Position = vec4(p / (0.5 * u_viewport), 0.0, 1.0);
+  bool isSeen = min(homeAt.z, workAt.z) > 0.0;
+  gl_Position = isSeen ? vec4(p / (0.5 * u_viewport), 0.0, 1.0) : vec4(2.0, 2.0, 2.0, 1.0);
   v_t = corner.x;
   v_side = corner.y * u_halfWidth;
-  v_alpha = min(u_alphaMax, u_alpha * pow(count, u_countPower));
+  v_alpha = min(u_alphaMax, u_alpha * pow(count, u_countPower)) * u_gain;
 }`;
 
 const LINE_FRAGMENT = `#version 300 es
@@ -85,11 +94,11 @@ void main() {
 // Points: one per block, at its internal point. Colour blends homeColor and workColor by
 // the block's share of residents and workers, and size follows the two together.
 const POINT_VERTEX = `#version 300 es
-layout(location = 0) in vec2 a_position; // 0–1 over the quantized extent
+layout(location = 0) in vec2 a_position; // 0–1 over the state's bounds
 layout(location = 1) in vec2 a_people;   // workers, residents
-uniform vec2 u_toShare;
-uniform vec2 u_center;
-uniform vec2 u_scale;
+uniform vec2 u_origin;
+uniform vec2 u_span;
+uniform float u_gain;
 uniform float u_size;      // device px across for a block of u_sizeFor people
 uniform float u_sizeFor;
 uniform float u_sizePower; // size grows as people to this power (0.5 makes area follow people)
@@ -100,15 +109,17 @@ uniform vec3 u_work;
 out vec3 v_color;
 out float v_alpha;
 out float v_size;
+${GLOBE_GLSL}
 void main() {
   float total = a_people.x + a_people.y;
   float wanted = min(u_sizeMax, u_size * pow(total / u_sizeFor, u_sizePower));
   // Under a pixel across, a point is drawn a pixel wide and fades by the share it would cover.
   v_size = max(wanted, 1.0);
-  gl_Position = vec4((a_position * u_toShare - u_center) * u_scale, 0.0, 1.0);
+  vec3 at = onGlobe(u_origin + a_position * u_span);
+  gl_Position = at.z > 0.0 ? vec4(at.xy / (0.5 * u_viewport), 0.0, 1.0) : vec4(2.0, 2.0, 2.0, 1.0);
   gl_PointSize = total > 0.0 ? v_size + 1.0 : 0.0;
   v_color = mix(u_home, u_work, a_people.x / max(total, 1.0));
-  v_alpha = u_alpha * pow(wanted / v_size, 2.0);
+  v_alpha = u_alpha * pow(wanted / v_size, 2.0) * u_gain;
 }`;
 
 const POINT_FRAGMENT = `#version 300 es
@@ -124,6 +135,45 @@ void main() {
   color = vec4(v_color * (v_alpha * cover), 0.0);
 }`;
 
+// Coast and state lines: an instanced quad per pair of neighbouring vertices. A vertex with
+// an impossible latitude ends a line, so pairs with one aren't drawn.
+const BASEMAP_VERTEX = `#version 300 es
+precision highp float;
+layout(location = 0) in vec2 a_from; // degrees
+layout(location = 1) in vec2 a_to;
+uniform vec4 u_center; // the camera's centre in degrees: as floats, then what those leave off
+uniform float u_halfWidth;
+out float v_side;
+${GLOBE_GLSL}
+const vec2 CORNERS[6] = vec2[6](vec2(0, -1), vec2(0, 1), vec2(1, -1), vec2(1, -1), vec2(0, 1), vec2(1, 1));
+vec2 fromCenter(vec2 place) {
+  vec2 d = (place - u_center.xy) - u_center.zw;
+  d.x -= 360.0 * floor((d.x + 180.0) / 360.0);
+  return radians(d);
+}
+void main() {
+  vec2 corner = CORNERS[gl_VertexID];
+  vec3 from = onGlobe(fromCenter(a_from));
+  vec3 to = onGlobe(fromCenter(a_to));
+  vec2 along = to.xy - from.xy;
+  float len = length(along);
+  vec2 dir = len > 1e-4 ? along / len : vec2(1.0, 0.0);
+  vec2 p = mix(from.xy, to.xy, corner.x) + vec2(-dir.y, dir.x) * corner.y * u_halfWidth;
+  bool isDrawn = max(a_from.y, a_to.y) < 100.0 && min(from.z, to.z) > 0.0;
+  gl_Position = isDrawn ? vec4(p / (0.5 * u_viewport), 0.0, 1.0) : vec4(2.0, 2.0, 2.0, 1.0);
+  v_side = corner.y * u_halfWidth;
+}`;
+
+const BASEMAP_FRAGMENT = `#version 300 es
+precision highp float;
+in float v_side;
+uniform highp float u_halfWidth;
+uniform vec4 u_color;
+out vec4 color;
+void main() {
+  color = vec4(u_color.rgb, u_color.a * clamp(u_halfWidth - abs(v_side), 0.0, 1.0));
+}`;
+
 const TONE_VERTEX = `#version 300 es
 out vec2 v_uv;
 void main() {
@@ -136,13 +186,12 @@ const TONE_FRAGMENT = `#version 300 es
 precision highp float;
 in vec2 v_uv;
 uniform sampler2D u_light;
-uniform float u_exposure;
 uniform float u_saturation;
 uniform vec3 u_background;
 out vec4 color;
 void main() {
   vec3 light = texture(u_light, v_uv).rgb;
-  vec3 c = 1.0 - exp(-light * u_exposure);
+  vec3 c = 1.0 - exp(-light);
   float grey = dot(c, vec3(0.2126, 0.7152, 0.0722));
   c = clamp(mix(vec3(grey), c, u_saturation), 0.0, 1.0);
   // Screened over the background, so a black one leaves the light as it is.
@@ -169,6 +218,24 @@ interface LineTextures {
   counts: WebGLTexture;
   count: number;
 }
+
+/** One state on the map: its lines, points and labels, and how far it has faded in. */
+export interface StateLayer {
+  meta: Meta;
+  /** The view that shows the whole state; zoom 1. */
+  home: Camera;
+  /** The line sample, and the one block's lines shown instead while a block is chosen. */
+  sample: LineTextures;
+  focus: LineTextures;
+  isFocused: boolean;
+  pointVao: WebGLVertexArrayObject;
+  pointBuffers: WebGLBuffer[];
+  pointCount: number;
+  /** 0–1. It rises once there's something to show, and falls once another state is opened. */
+  shown: number;
+  isClosed: boolean;
+}
+
 export interface FrameStats {
   /** CPU time spent issuing the last frame, in ms. */
   cpuMs: number;
@@ -177,47 +244,38 @@ export interface FrameStats {
 }
 
 export class Renderer {
-  camera: Camera = { zoom: 1, x: 0.5, y: 0.5 };
-  fill: [number, number] = [1, 1];
+  camera: Camera = { lon: -96, lat: 37, altitude: 1 };
   stats: FrameStats = { cpuMs: 0, linesDrawn: 0, pointsDrawn: 0 };
   view: View = "lines";
   /** Scratch canvas the label halos are drawn on before being laid down (paintLabels). */
   private haloLayer: HTMLCanvasElement | null = null;
   /** City and town labels, switched by the Labels button. */
   showLabels = CONFIG.showLabels;
-  /** Likely employers of the biggest workplaces, labelled with the cities: name, x, y, jobs. */
-  employers: Employer[] = [];
   onStats?: (stats: FrameStats) => void;
 
   private gl: WebGL2RenderingContext;
-  private outline: CanvasRenderingContext2D;
+  private labels: CanvasRenderingContext2D;
+  /** The open state's layer last, after any still fading out. */
+  private layers: StateLayer[] = [];
+  private fadedAt = 0;
+  private basemapPass: Pass;
+  private basemap: { vao: WebGLVertexArrayObject; buffer: WebGLBuffer; coast: number; states: number } | null = null;
   private linePass: Pass;
   private tonePass: Pass;
   private lineVao: WebGLVertexArrayObject;
-  /** The line sample, and the one block's lines shown instead while a block is chosen. */
-  private sample: LineTextures;
-  private focus: LineTextures;
-  private isFocused = false;
-  private lineCount = 0;
   private pointPass: Pass;
-  private pointVao: WebGLVertexArrayObject;
-  private pointCount = 0;
   private light: { texture: WebGLTexture; framebuffer: WebGLFramebuffer; width: number; height: number } | null = null;
   private lightFormat: number;
   private frame = 0;
   /** While the camera moves, frames draw only part of the lines; a full frame follows once it settles. */
   private isMoving = false;
   private settleTimer = 0;
-  private meta: Meta | null = null;
-  /** Quantized 0–1 to the share of the data's width and height. */
-  toShare: [number, number] = [1, 1];
-  private dataAspect = 1;
 
-  constructor(private canvas: HTMLCanvasElement, outlineCanvas: HTMLCanvasElement) {
+  constructor(private canvas: HTMLCanvasElement, labelCanvas: HTMLCanvasElement) {
     const gl = canvas.getContext("webgl2", { antialias: false, alpha: false, preserveDrawingBuffer: false });
     if (!gl) throw new Error("WebGL2 is not available");
     this.gl = gl;
-    this.outline = outlineCanvas.getContext("2d")!;
+    this.labels = labelCanvas.getContext("2d")!;
     // The canvas draws labels with whatever font is loaded, so redraw once Roboto is in.
     Promise.all([document.fonts.load(`600 12px ${LABEL_FONT}`), document.fonts.load(`italic 700 12px ${LABEL_FONT}`)])
       .then(() => this.requestRender())
@@ -226,41 +284,126 @@ export class Renderer {
     this.lightFormat = gl.getExtension("EXT_color_buffer_float") ? gl.RGBA16F : gl.RGBA8;
 
     this.linePass = createPass(gl, LINE_VERTEX, LINE_FRAGMENT, [
-      "u_ends", "u_counts", "u_toShare", "u_center", "u_scale", "u_viewport", "u_halfWidth", "u_alpha", "u_countPower", "u_alphaMax",
+      ...GLOBE_UNIFORMS, "u_origin", "u_span", "u_gain", "u_ends", "u_counts", "u_halfWidth", "u_alpha", "u_countPower", "u_alphaMax",
       "u_home", "u_work", "u_homeFadeTo", "u_workFadeFrom", "u_mid", "u_coreHalf", "u_thinness",
     ]);
     this.pointPass = createPass(gl, POINT_VERTEX, POINT_FRAGMENT, [
-      "u_toShare", "u_center", "u_scale", "u_size", "u_sizeFor", "u_sizePower", "u_sizeMax", "u_alpha", "u_home", "u_work",
+      ...GLOBE_UNIFORMS, "u_origin", "u_span", "u_gain", "u_size", "u_sizeFor", "u_sizePower", "u_sizeMax", "u_alpha", "u_home", "u_work",
     ]);
-    this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_exposure", "u_saturation", "u_background"]);
+    this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_saturation", "u_background"]);
+    this.basemapPass = createPass(gl, BASEMAP_VERTEX, BASEMAP_FRAGMENT, [...GLOBE_UNIFORMS, "u_center", "u_halfWidth", "u_color"]);
 
     // An empty vertex array: the line shader reads everything from textures.
     this.lineVao = gl.createVertexArray()!;
-    this.sample = { ends: gl.createTexture()!, counts: gl.createTexture()!, count: 0 };
-    this.focus = { ends: gl.createTexture()!, counts: gl.createTexture()!, count: 0 };
-    this.pointVao = gl.createVertexArray()!;
   }
 
-  setMeta(meta: Meta) {
-    this.employers = meta.employers ?? [];
-    this.meta = meta;
-    const { x0, y0, x1, y1, span } = meta.extent;
-    this.toShare = [span / (x1 - x0), span / (y1 - y0)];
-    this.dataAspect = (x1 - x0) / (y1 - y0);
-    this.resize();
+  /** The open state's layer. */
+  get layer(): StateLayer | undefined {
+    return this.layers.at(-1);
   }
 
-  /** Hands the GPU the lines; later draws use the first CONFIG.lineBudget of them. */
-  setLines(lines: Lines) {
-    this.upload(this.sample, lines);
-    this.lineCount = lines.length;
+  /** CSS px. */
+  get size() {
+    return { width: this.canvas.clientWidth, height: this.canvas.clientHeight };
+  }
+
+  /** How far in the view is on the open state: 1 shows all of it, 2 is twice as close. */
+  get zoom() {
+    return this.layer ? this.zoomOf(this.layer) : 1;
+  }
+
+  private zoomOf(layer: StateLayer) {
+    return layer.home.altitude / this.camera.altitude;
+  }
+
+  /** Starts every state on the map fading out. */
+  closeStates() {
+    for (const layer of this.layers) layer.isClosed = true;
+    this.requestRender();
+  }
+
+  /** Opens a state as a new layer; the ones before it fade out. */
+  openState(meta: Meta): StateLayer {
+    const gl = this.gl;
+    const textures = () => ({ ends: gl.createTexture()!, counts: gl.createTexture()!, count: 0 });
+    this.closeStates();
+    const layer: StateLayer = {
+      meta,
+      home: fit(meta.bounds, this.size),
+      sample: textures(),
+      focus: textures(),
+      isFocused: false,
+      pointVao: gl.createVertexArray()!,
+      pointBuffers: [],
+      pointCount: 0,
+      shown: 0,
+      isClosed: false,
+    };
+    this.layers.push(layer);
+    this.requestRender();
+    return layer;
+  }
+
+  /** Frees a layer that has faded out. */
+  private drop(layer: StateLayer) {
+    const gl = this.gl;
+    for (const { ends, counts } of [layer.sample, layer.focus]) {
+      gl.deleteTexture(ends);
+      gl.deleteTexture(counts);
+    }
+    for (const buffer of layer.pointBuffers) gl.deleteBuffer(buffer);
+    gl.deleteVertexArray(layer.pointVao);
+    this.layers = this.layers.filter((l) => l !== layer);
+  }
+
+  /** Moves each layer's fade on by the time since the last frame. */
+  private fade() {
+    const now = performance.now();
+    const step = CONFIG.fadeMs > 0 ? Math.min(50, now - this.fadedAt) / CONFIG.fadeMs : 1;
+    this.fadedAt = now;
+    for (const layer of [...this.layers]) {
+      const isReady = (this.view === "lines" ? layer.sample.count : layer.pointCount) > 0;
+      if (layer.isClosed) {
+        layer.shown -= step;
+        if (layer.shown <= 0) this.drop(layer);
+        else this.requestRender();
+      } else if (isReady && layer.shown < 1) {
+        layer.shown = Math.min(1, layer.shown + step);
+        this.requestRender();
+      }
+    }
+  }
+
+  /** Hands the GPU a state's lines; later draws use the first CONFIG.lineBudget of them. */
+  setLines(layer: StateLayer, lines: Lines) {
+    if (!this.layers.includes(layer)) return;
+    this.upload(layer.sample, lines);
     this.requestRender();
   }
 
   /** Shows only these lines (one block's) in the lines view, or the sample again with null. */
-  setFocus(lines: Lines | null) {
-    if (lines) this.upload(this.focus, lines);
-    this.isFocused = lines !== null;
+  setFocus(layer: StateLayer, lines: Lines | null) {
+    // A state on its way out keeps showing what it did.
+    if (layer.isClosed || !this.layers.includes(layer)) return;
+    if (lines) this.upload(layer.focus, lines);
+    layer.isFocused = lines !== null;
+    this.requestRender();
+  }
+
+  /** Hands the GPU the coast and state lines. */
+  setBasemap({ vertices, coast, states }: Basemap) {
+    const gl = this.gl;
+    const vao = gl.createVertexArray()!;
+    const buffer = gl.createBuffer()!;
+    gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
+    for (const k of [0, 1]) {
+      gl.enableVertexAttribArray(k);
+      gl.vertexAttribDivisor(k, 1);
+    }
+    gl.bindVertexArray(null);
+    this.basemap = { vao, buffer, coast, states };
     this.requestRender();
   }
 
@@ -285,10 +428,11 @@ export class Renderer {
     target.count = lines.length;
   }
 
-  /** Hands the GPU the block points. */
-  setPoints(points: Points) {
+  /** Hands the GPU a state's block points. */
+  setPoints(layer: StateLayer, points: Points) {
+    if (!this.layers.includes(layer)) return;
     const gl = this.gl;
-    gl.bindVertexArray(this.pointVao);
+    gl.bindVertexArray(layer.pointVao);
     const positions = gl.createBuffer()!;
     gl.bindBuffer(gl.ARRAY_BUFFER, positions);
     gl.bufferData(gl.ARRAY_BUFFER, points.positions, gl.STATIC_DRAW);
@@ -300,7 +444,8 @@ export class Renderer {
     gl.enableVertexAttribArray(1);
     gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 0, 0);
     gl.bindVertexArray(null);
-    this.pointCount = points.length;
+    layer.pointBuffers = [positions, people];
+    layer.pointCount = points.length;
     this.requestRender();
   }
 
@@ -313,24 +458,20 @@ export class Renderer {
     const dpr = window.devicePixelRatio || 1;
     const css = Math.min(
       CONFIG.pointSizeMax,
-      CONFIG.pointSize * this.camera.zoom ** CONFIG.pointGrowth * (people / CONFIG.pointSizeFor) ** CONFIG.pointSizePower,
+      CONFIG.pointSize * this.zoom ** CONFIG.pointGrowth * (people / CONFIG.pointSizeFor) ** CONFIG.pointSizePower,
     );
     return Math.max(css, 1 / dpr);
   }
 
-  /** Sizes the canvases to their element and works out the home view's fill. */
+  /** Sizes the canvases to their element and works out each state's home view. */
   resize() {
     const dpr = window.devicePixelRatio || 1;
     const { clientWidth, clientHeight } = this.canvas;
-    for (const c of [this.canvas, this.outline.canvas]) {
+    for (const c of [this.canvas, this.labels.canvas]) {
       c.width = Math.max(1, Math.round(clientWidth * dpr));
       c.height = Math.max(1, Math.round(clientHeight * dpr));
     }
-    const plotAspect = clientWidth / Math.max(1, clientHeight);
-    const fill = CONFIG.mapFill;
-    this.fill = plotAspect > this.dataAspect
-      ? [(fill * this.dataAspect) / plotAspect, fill]
-      : [fill, (fill * plotAspect) / this.dataAspect];
+    for (const layer of this.layers) layer.home = fit(layer.meta.bounds, this.size);
     this.requestRender();
   }
 
@@ -370,6 +511,7 @@ export class Renderer {
     const started = performance.now();
     const gl = this.gl;
     const { width, height } = this.canvas;
+    this.fade();
 
     // Light can gather at a lower resolution than the screen: thin lines cost about the
     // same per pixel of length however narrow they are, so this is the main speed lever.
@@ -383,52 +525,15 @@ export class Renderer {
     gl.clearColor(0, 0, 0, 0);
     gl.clear(gl.COLOR_BUFFER_BIT);
 
-    const full = Math.min(this.lineCount, CONFIG.lineBudget);
-    // The lines are in random order, so any first share of them is a random sample;
-    // it's brightened by the same share so the picture keeps its density.
-    const share = this.isMoving ? Math.min(1, Math.max(0.01, CONFIG.motionLineShare)) : 1;
-    const lines = this.isFocused ? this.focus : this.sample;
-    // A block's lines are few, so they're all drawn, and at their own opacity.
-    const count = this.view !== "lines" ? 0 : this.isFocused ? this.focus.count : Math.round(full * share);
-    const alpha = this.isFocused
-      ? CONFIG.focusLineOpacity * this.camera.zoom ** CONFIG.zoomOpacityPower
-      : (CONFIG.lineOpacity * this.camera.zoom ** CONFIG.zoomOpacityPower) / (count / Math.max(1, full));
-    const points = this.view === "points" ? this.pointCount : 0;
-    if (points > 0) this.drawPoints(points, lightWidth / width);
-    if (count > 0) {
-      const dpr = window.devicePixelRatio || 1;
-      const wanted = CONFIG.lineWidth * dpr * (lightWidth / width);
-      const drawn = Math.max(wanted, 1);
-      const { program, uniforms: u } = this.linePass;
-      gl.useProgram(program);
-      gl.activeTexture(gl.TEXTURE0);
-      gl.bindTexture(gl.TEXTURE_2D, lines.ends);
-      gl.activeTexture(gl.TEXTURE1);
-      gl.bindTexture(gl.TEXTURE_2D, lines.counts);
-      gl.uniform1i(u.u_ends!, 0);
-      gl.uniform1i(u.u_counts!, 1);
-      gl.uniform2f(u.u_toShare!, ...this.toShare);
-      gl.uniform2f(u.u_center!, this.camera.x, this.camera.y);
-      gl.uniform2f(u.u_scale!, 2 * this.fill[0] * this.camera.zoom, 2 * this.fill[1] * this.camera.zoom);
-      gl.uniform2f(u.u_viewport!, lightWidth, lightHeight);
-      gl.uniform1f(u.u_halfWidth!, drawn / 2 + CONFIG.lineSoftEdge);
-      gl.uniform1f(u.u_coreHalf!, drawn / 2);
-      gl.uniform1f(u.u_thinness!, wanted / drawn);
-      gl.uniform1f(u.u_alpha!, alpha);
-      gl.uniform1f(u.u_countPower!, CONFIG.countOpacityPower);
-      gl.uniform1f(u.u_alphaMax!, CONFIG.lineOpacityMax);
-      gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
-      gl.uniform3f(u.u_work!, ...rgba(CONFIG.workColor).slice(0, 3) as [number, number, number]);
-      gl.uniform1f(u.u_homeFadeTo!, CONFIG.homeFadeTo);
-      gl.uniform1f(u.u_workFadeFrom!, CONFIG.workFadeFrom);
-      gl.uniform1f(u.u_mid!, CONFIG.midOpacity);
-      gl.enable(gl.BLEND);
-      gl.blendFunc(gl.ONE, gl.ONE);
-      gl.bindVertexArray(this.lineVao);
-      gl.drawArrays(gl.TRIANGLES, 0, count * 6);
-      gl.bindVertexArray(null);
-      gl.disable(gl.BLEND);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE);
+    let [linesDrawn, pointsDrawn] = [0, 0];
+    for (const layer of this.layers) {
+      if (layer.shown <= 0) continue;
+      if (this.view === "points") pointsDrawn += this.drawPoints(layer, lightWidth, lightHeight);
+      else linesDrawn += this.drawLines(layer, lightWidth, lightHeight);
     }
+    gl.disable(gl.BLEND);
 
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     if (!toScreen) return;
@@ -438,42 +543,111 @@ export class Renderer {
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, light.texture);
     gl.uniform1i(u.u_light!, 0);
-    const exposure = this.view === "lines"
-      ? this.isFocused ? CONFIG.focusExposure : CONFIG.exposure
-      : CONFIG.pointExposure;
-    gl.uniform1f(u.u_exposure!, exposure);
     gl.uniform1f(u.u_saturation!, CONFIG.saturation);
     gl.uniform3f(u.u_background!, ...rgba(CONFIG.background).slice(0, 3) as [number, number, number]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
 
+    this.drawBasemap();
     this.drawOverlay();
-    this.stats = { ...this.stats, cpuMs: performance.now() - started, linesDrawn: count, pointsDrawn: points };
+    this.stats = { cpuMs: performance.now() - started, linesDrawn, pointsDrawn };
     this.onStats?.(this.stats);
   }
 
-  /** Draws the block points into the light buffer (bound). `scale` is light px per device px. */
-  private drawPoints(count: number, scale: number) {
+  /** Draws a state's lines into the light buffer (bound, `width` × `height`). Returns how many. */
+  private drawLines(layer: StateLayer, width: number, height: number) {
     const gl = this.gl;
+    const lines = layer.isFocused ? layer.focus : layer.sample;
+    const full = layer.isFocused ? lines.count : Math.min(lines.count, CONFIG.lineBudget);
+    // The lines are in random order, so any first share of them is a random sample;
+    // it's brightened by the same share so the picture keeps its density.
+    // A block's lines are few, so they're all drawn, and at their own opacity.
+    const share = this.isMoving && !layer.isFocused ? Math.min(1, Math.max(0.01, CONFIG.motionLineShare)) : 1;
+    const count = Math.round(full * share);
+    if (count === 0) return 0;
+    const opacity = layer.isFocused ? CONFIG.focusLineOpacity : CONFIG.lineOpacity / (count / full);
+    const wanted = CONFIG.lineWidth * (window.devicePixelRatio || 1) * (width / this.canvas.width);
+    const drawn = Math.max(wanted, 1);
+    const { program, uniforms: u } = this.linePass;
+    gl.useProgram(program);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, lines.ends);
+    gl.activeTexture(gl.TEXTURE1);
+    gl.bindTexture(gl.TEXTURE_2D, lines.counts);
+    gl.uniform1i(u.u_ends!, 0);
+    gl.uniform1i(u.u_counts!, 1);
+    setGlobe(gl, u, this.camera, width, height);
+    setBounds(gl, u, this.camera, layer.meta.bounds);
+    gl.uniform1f(u.u_gain!, eased(layer.shown) * (layer.isFocused ? CONFIG.focusExposure : CONFIG.exposure));
+    gl.uniform1f(u.u_halfWidth!, drawn / 2 + CONFIG.lineSoftEdge);
+    gl.uniform1f(u.u_coreHalf!, drawn / 2);
+    gl.uniform1f(u.u_thinness!, wanted / drawn);
+    gl.uniform1f(u.u_alpha!, opacity * this.zoomOf(layer) ** CONFIG.zoomOpacityPower);
+    gl.uniform1f(u.u_countPower!, CONFIG.countOpacityPower);
+    gl.uniform1f(u.u_alphaMax!, CONFIG.lineOpacityMax);
+    gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
+    gl.uniform3f(u.u_work!, ...rgba(CONFIG.workColor).slice(0, 3) as [number, number, number]);
+    gl.uniform1f(u.u_homeFadeTo!, CONFIG.homeFadeTo);
+    gl.uniform1f(u.u_workFadeFrom!, CONFIG.workFadeFrom);
+    gl.uniform1f(u.u_mid!, CONFIG.midOpacity);
+    gl.bindVertexArray(this.lineVao);
+    gl.drawArrays(gl.TRIANGLES, 0, count * 6);
+    gl.bindVertexArray(null);
+    return count;
+  }
+
+  /** Draws the coast and state lines over the map, on the screen. */
+  private drawBasemap() {
+    if (!this.basemap || !CONFIG.showBasemap) return;
+    const gl = this.gl;
+    const { width, height } = this.canvas;
     const dpr = window.devicePixelRatio || 1;
-    const px = dpr * scale;
+    const { lon, lat } = this.camera;
+    const { vao, buffer, coast, states } = this.basemap;
+    const { program, uniforms: u } = this.basemapPass;
+    gl.useProgram(program);
+    setGlobe(gl, u, this.camera, width, height);
+    gl.uniform4f(u.u_center!, Math.fround(lon), Math.fround(lat), lon - Math.fround(lon), lat - Math.fround(lat));
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    for (const [first, count, color, lineWidth] of [
+      [0, coast, CONFIG.coastColor, CONFIG.coastWidth],
+      [coast, states, CONFIG.stateLineColor, CONFIG.stateLineWidth],
+    ] as const) {
+      if (count < 2) continue;
+      gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, first * 8);
+      gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, (first + 1) * 8);
+      gl.uniform4f(u.u_color!, ...rgba(color));
+      gl.uniform1f(u.u_halfWidth!, (lineWidth * dpr) / 2 + 0.5);
+      gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
+    }
+    gl.bindVertexArray(null);
+    gl.disable(gl.BLEND);
+  }
+
+  /** Draws a state's block points into the light buffer (bound, `width` × `height`). Returns how many. */
+  private drawPoints(layer: StateLayer, width: number, height: number) {
+    if (layer.pointCount === 0) return 0;
+    const gl = this.gl;
+    const px = (window.devicePixelRatio || 1) * (width / this.canvas.width); // light px per CSS px
+    const zoom = this.zoomOf(layer);
     const { program, uniforms: u } = this.pointPass;
     gl.useProgram(program);
-    gl.uniform2f(u.u_toShare!, ...this.toShare);
-    gl.uniform2f(u.u_center!, this.camera.x, this.camera.y);
-    gl.uniform2f(u.u_scale!, 2 * this.fill[0] * this.camera.zoom, 2 * this.fill[1] * this.camera.zoom);
-    gl.uniform1f(u.u_size!, CONFIG.pointSize * this.camera.zoom ** CONFIG.pointGrowth * px);
+    setGlobe(gl, u, this.camera, width, height);
+    setBounds(gl, u, this.camera, layer.meta.bounds);
+    gl.uniform1f(u.u_gain!, eased(layer.shown) * CONFIG.pointExposure);
+    gl.uniform1f(u.u_size!, CONFIG.pointSize * zoom ** CONFIG.pointGrowth * px);
     gl.uniform1f(u.u_sizeFor!, CONFIG.pointSizeFor);
     gl.uniform1f(u.u_sizePower!, CONFIG.pointSizePower);
     gl.uniform1f(u.u_sizeMax!, CONFIG.pointSizeMax * px);
-    gl.uniform1f(u.u_alpha!, CONFIG.pointOpacity * this.camera.zoom ** CONFIG.pointZoomOpacityPower);
+    gl.uniform1f(u.u_alpha!, CONFIG.pointOpacity * zoom ** CONFIG.pointZoomOpacityPower);
     gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
     gl.uniform3f(u.u_work!, ...rgba(CONFIG.workColor).slice(0, 3) as [number, number, number]);
-    gl.enable(gl.BLEND);
-    gl.blendFunc(gl.ONE, gl.ONE);
-    gl.bindVertexArray(this.pointVao);
-    gl.drawArrays(gl.POINTS, 0, count);
+    gl.bindVertexArray(layer.pointVao);
+    gl.drawArrays(gl.POINTS, 0, layer.pointCount);
     gl.bindVertexArray(null);
-    gl.disable(gl.BLEND);
+    return layer.pointCount;
   }
 
   /**
@@ -526,49 +700,29 @@ export class Renderer {
     return this.light;
   }
 
-  /** Draws the state boundary and the city and town labels over the map. */
+  /** Draws the city, town and employer labels over the map, each state's fading with it. */
   private drawOverlay() {
-    const ctx = this.outline;
+    const ctx = this.labels;
     const { width, height } = ctx.canvas;
     ctx.clearRect(0, 0, width, height);
-    if (!this.meta) return;
+    if (!this.showLabels) return;
     const dpr = window.devicePixelRatio || 1;
-    const { x, y, zoom } = this.camera;
-    const [sx, sy] = this.toShare;
-    const scaleX = this.fill[0] * zoom * width;
-    const scaleY = this.fill[1] * zoom * height;
-    const toScreen = (qx: number, qy: number) => [
-      width / 2 + ((qx / 65535) * sx - x) * scaleX,
-      height / 2 - ((qy / 65535) * sy - y) * scaleY,
-    ] as const;
-
-    if (CONFIG.showOutline) {
-      ctx.beginPath();
-      for (const ring of this.meta.outline) {
-        for (let i = 0; i < ring.length; i += 2) {
-          const [px, py] = toScreen(ring[i]!, ring[i + 1]!);
-          if (i === 0) ctx.moveTo(px, py);
-          else ctx.lineTo(px, py);
-        }
-        ctx.closePath();
-      }
-      ctx.strokeStyle = CONFIG.outlineColor;
-      ctx.lineWidth = CONFIG.outlineWidth * dpr;
-      ctx.lineJoin = "round";
-      ctx.stroke();
-    }
-
-    if (this.showLabels) this.drawLabels(ctx, toScreen, dpr);
+    for (const layer of this.layers) if (layer.shown > 0) this.drawLabels(ctx, layer, dpr);
   }
 
   /**
    * Labels the cities and towns, most populous first, leaving out any that would overlap
    * a label already placed or that fall under the population shown at this zoom.
    */
-  private drawLabels(ctx: CanvasRenderingContext2D, toScreen: (qx: number, qy: number) => readonly [number, number], dpr: number) {
+  private drawLabels(ctx: CanvasRenderingContext2D, layer: StateLayer, dpr: number) {
     const { width, height } = ctx.canvas;
-    const largest = this.meta!.places[0]?.[3] ?? 0;
-    const minPopulation = (largest * CONFIG.labelMinShare) / this.camera.zoom ** CONFIG.labelZoomPower;
+    const { places, employers: workplaces = [], bounds } = layer.meta;
+    const zoom = this.zoomOf(layer);
+    const toScreen = (qx: number, qy: number) =>
+      project(this.camera, ctx.canvas, bounds.west + (qx / 65535) * bounds.lonSpan, bounds.south + (qy / 65535) * bounds.latSpan)
+        ?? [-1e6, -1e6]; // on the far side, so off the map
+    const largest = places[0]?.[3] ?? 0;
+    const minPopulation = (largest * CONFIG.labelMinShare) / zoom ** CONFIG.labelZoomPower;
     const gap = CONFIG.labelGap * dpr;
     const placed: number[] = []; // left, top, right, bottom of each placed label
     // Labels are placed first, then painted by paintLabels, a style at a time.
@@ -578,7 +732,7 @@ export class Renderer {
     ctx.textBaseline = "middle";
     // Cities: semibold caps, tracked out.
     let font = "";
-    for (const [name, qx, qy, population] of this.meta!.places) {
+    for (const [name, qx, qy, population] of places) {
       if (population < minPopulation) break;
       const [px, py] = toScreen(qx, qy);
       if (px < -200 || px > width + 200 || py < -50 || py > height + 50) continue;
@@ -608,14 +762,14 @@ export class Renderer {
     // in by jobs, later than the cities do. Each label sits beside its workplace, not on it:
     // the workplaces being labelled are kept clear first, then each label takes the first
     // free side of right, left, below and above.
-    const minJobs = CONFIG.employerLabelMinJobs / this.camera.zoom ** CONFIG.employerLabelZoomPower;
+    const minJobs = CONFIG.employerLabelMinJobs / zoom ** CONFIG.employerLabelZoomPower;
     const size = CONFIG.labelSize * CONFIG.employerLabelScale * dpr;
     const offset = CONFIG.employerLabelOffset * dpr;
     const employerFont = `italic 700 ${size}px ${LABEL_FONT}`;
     ctx.font = employerFont;
     const dot = 3 * dpr; // half the clear square kept around each workplace
     const shown: [string, number, number, number][] = []; // name, x, y, its square in placed
-    for (const [name, qx, qy, jobs] of this.employers) {
+    for (const [name, qx, qy, jobs] of workplaces) {
       if (jobs < minJobs) break;
       const [px, py] = toScreen(qx, qy);
       if (px < -300 || px > width + 300 || py < -50 || py > height + 50) continue;
@@ -651,8 +805,9 @@ export class Renderer {
       }
     }
 
-    this.paintLabels(ctx, cities, CONFIG.labelColor, CONFIG.labelHalo, CONFIG.labelHaloWidth * dpr);
-    this.paintLabels(ctx, employers, CONFIG.employerLabelColor, CONFIG.employerLabelHalo, CONFIG.employerLabelHaloWidth * dpr);
+    const opacity = eased(layer.shown);
+    this.paintLabels(ctx, cities, CONFIG.labelColor, CONFIG.labelHalo, CONFIG.labelHaloWidth * dpr, opacity);
+    this.paintLabels(ctx, employers, CONFIG.employerLabelColor, CONFIG.employerLabelHalo, CONFIG.employerLabelHaloWidth * dpr, opacity);
     ctx.textAlign = "center";
   }
 
@@ -661,7 +816,7 @@ export class Renderer {
    * full strength, and that layer is laid down once at the halo's opacity: stroking a see-through
    * halo letter by letter would darken it wherever neighbouring letters' halos overlap.
    */
-  private paintLabels(ctx: CanvasRenderingContext2D, labels: LabelDraw[], fill: string, halo: string, haloWidth: number) {
+  private paintLabels(ctx: CanvasRenderingContext2D, labels: LabelDraw[], fill: string, halo: string, haloWidth: number, opacity: number) {
     if (!labels.length) return;
     if (haloWidth > 0) {
       const [solid, alpha] = splitAlpha(halo);
@@ -686,10 +841,10 @@ export class Renderer {
           hctx.fillText(line, x, y);
         });
       }
-      ctx.globalAlpha = alpha;
+      ctx.globalAlpha = alpha * opacity;
       ctx.drawImage(layer, 0, 0);
-      ctx.globalAlpha = 1;
     }
+    ctx.globalAlpha = opacity;
     ctx.fillStyle = fill;
     for (const label of labels) {
       ctx.font = label.font;
@@ -697,9 +852,13 @@ export class Renderer {
       ctx.textAlign = label.align;
       eachLine(label, (line, x, y) => ctx.fillText(line, x, y));
     }
+    ctx.globalAlpha = 1;
     ctx.letterSpacing = "0px";
   }
 }
+
+/** A 0–1 fade with a soft start and end. */
+const eased = (t: number) => t * t * (3 - 2 * t);
 
 /** A label's lines: words joined while a line stays within CONFIG.labelWrapChars characters. */
 const wrapped = new Map<string, string[]>();
