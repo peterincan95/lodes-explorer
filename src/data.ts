@@ -1,7 +1,7 @@
 /**
  * Loads a state's data, built by scripts/prep_data.py: its meta, the block points and as
  * many line chunks as the line budget needs. Lines were shuffled in prep, so the first N
- * are a random sample. Also loads the basemap, which all states share.
+ * are a random sample. Also loads the state lines, which all states share.
  */
 import type { Bounds } from "./globe";
 
@@ -59,18 +59,9 @@ async function fetchBuffer(path: string) {
   return buffer;
 }
 
-/** The coast and state lines: longitude, latitude pairs in degrees, the coast's first (see prep_basemap.py). */
-export interface Basemap {
-  vertices: Float32Array;
-  /** Vertices in each. */
-  coast: number;
-  states: number;
-}
-
-export async function loadBasemap(): Promise<Basemap> {
-  const buffer = await fetchBuffer("basemap.bin");
-  const [coast, states] = new Uint32Array(buffer, 0, 2);
-  return { vertices: new Float32Array(buffer, 8), coast: coast!, states: states! };
+/** Loads the state lines: longitude, latitude pairs in degrees (see prep_basemap.py). */
+export async function loadStateLines() {
+  return new Float32Array(await fetchBuffer("state-lines.bin"));
 }
 
 export async function loadMeta(state: string): Promise<Meta> {

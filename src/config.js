@@ -61,8 +61,6 @@ export const CONFIG = {
 
   // Basemap
   showBasemap: true,
-  coastColor: "rgb(255 255 255 / 30%)",
-  coastWidth: 1.5, // CSS px
   stateLineColor: "rgb(255 255 255 / 30%)",
   stateLineWidth: 1, // CSS px
 
@@ -71,9 +69,14 @@ export const CONFIG = {
   showLabels: true, // whether the Labels button starts on
   labelMinShare: 0.25, // at the home view, places under this share of the state's largest get no label
   labelZoomPower: 1.1, // zoomed in, the minimum shrinks as zoom to this power
-  labelColor: "rgb(0 0 0 / 60%)", // semibold caps
-  labelHalo: "rgb(255 255 255 / 35%)", // needed where the map is dark
-  labelHaloWidth: 2, // CSS px; 0 for none
+  labelColor: "rgb(229 229 229 / 80%)", // semibold caps
+  labelBlend: "color-dodge", // how they mix with the map: color-dodge, plus-lighter, screen, overlay or normal
+  labelHalo: "rgb(255 255 255 / 35%)",
+  labelHaloWidth: 0, // CSS px; 0 for none
+  labelShadow: "rgb(0 0 0 / 90%)",
+  labelShadowBlur: 4, // CSS px
+  labelShadowX: 0, // CSS px right
+  labelShadowY: 1.5, // CSS px down
   labelTracking: 0.11, // letter spacing, relative to the size
   labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger type
   labelGap: 6, // CSS px kept clear around each label
@@ -86,10 +89,14 @@ export const CONFIG = {
   employerLabelOffset: 7, // CSS px between a workplace and its label
   employerLabelColor: "rgb(255 255 255)", // bold italic
   employerLabelHalo: "rgb(0 0 0 / 50%)",
-  employerLabelHaloWidth: 2, // CSS px
+  employerLabelHaloWidth: 0, // CSS px; 0 for none
+  employerLabelShadow: "rgb(0 0 0 / 90%)",
+  employerLabelShadowBlur: 5, // CSS px
+  employerLabelShadowX: 1, // CSS px right
+  employerLabelShadowY: 1.5, // CSS px down
 
   // View
-  background: "#000000",
+  background: "#131313",
   fieldOfView: 40, // degrees, top to bottom; wider brings the camera closer, so the globe curves away more
   mapFill: 0.94, // share of the map's width or height the state fills at the home view (and the US, zoomed right out)
   maxZoom: 400, // 1 is the home view
