@@ -4,11 +4,13 @@ Builds the app's data for one state from LODES8 origin-destination files.
     python -P -u scripts/prep_data.py ca
 
 Reads the state's main OD file (all jobs, JT00) from Data/, downloading it if it's missing,
-along with the state's block crosswalk (block internal points) and the Census state outline.
+along with the state's block crosswalk (block internal points).
 Writes public/data/<state>/:
 
-  meta.json      projection, extent, counts, chunk list and the state outline
-  blocks.bin     Uint16 x, y per block, quantized over the extent (projected metres)
+  meta.json      bounds, counts, chunk list, cities and towns, county names
+  blocks.bin     Uint16 longitude, latitude per block, quantized over the bounds
+  fips.bin       Float64 per block: its 15-digit FIPS code. Read one at a time with Range requests,
+                 so it's uploaded without gzip.
   points.bin     Uint32 workers, then Uint32 residents, per block (all pairs, not a sample)
   sectors.bin    each block's jobs by NAICS sector, from the WAC table, sparse:
                  Uint32 offsets (blocks + 1), Uint32 jobs, then Uint8 sector (0–19 for CNS01–CNS20)
@@ -39,7 +41,6 @@ import pyarrow.compute as pc
 import pyarrow.csv as pcsv
 import shapefile  # pyshp
 from pyproj import Transformer
-from shapely.geometry import MultiPolygon, Polygon, shape
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "Data"
@@ -47,15 +48,15 @@ DOWNLOADS = RAW / "downloads"
 OUT = ROOT / "public" / "data"
 
 LODES = "https://lehd.ces.census.gov/data/lodes/LODES8"
-STATE_OUTLINES = "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip"
 # TIGER/Line places (names and internal points) and the Census population estimates, whose
 # summary level 162 rows are the incorporated places: cities and towns.
 PLACES = "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_{fips}_place.zip"
 POPULATIONS = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{fips_number}.csv"
 
-# Each state's projection, chosen to suit its shape.
+# Each state's projection, only for measuring distances in metres (the map is a globe).
 STATES = {
     "ca": {"fips": "06", "crs": "EPSG:3310", "year": 2024},  # California Albers
+    "fl": {"fips": "12", "crs": "EPSG:3086", "year": 2024},  # Florida GDL Albers
     "sc": {"fips": "45", "crs": "EPSG:32133", "year": 2024},  # South Carolina state plane (one zone)
     "tx": {"fips": "48", "crs": "EPSG:3083", "year": 2024},  # Texas Centric Albers
     # Washington's state plane has two zones, so a Lambert conic over both, its standard
@@ -70,7 +71,6 @@ SECTORS = [f"CNS{i:02d}" for i in range(1, 21)]
 CHUNK_SIZE = 1_000_000
 SEED = 20261212
 INDEX_BITS = 20  # bits per block index in a packed line
-OUTLINE_TOLERANCE = 250  # metres; the outline is simplified to this
 
 
 def stage(text):
@@ -267,46 +267,34 @@ def main():
 
     stage("3/7 placing blocks")
     xwalk_path = download(f"{LODES}/{state}/{state}_xwalk.csv.gz", DOWNLOADS / state / f"{state}_xwalk.csv.gz")
-    xwalk = read_csv(xwalk_path, ["tabblk2020", "blklatdd", "blklondd", "stplc"],
-                     {"tabblk2020": pa.string(), "blklatdd": pa.float64(), "blklondd": pa.float64(), "stplc": pa.string()})
+    xwalk = read_csv(xwalk_path, ["tabblk2020", "blklatdd", "blklondd", "stplc", "cty", "ctyname"],
+                     {"tabblk2020": pa.string(), "blklatdd": pa.float64(), "blklondd": pa.float64(), "stplc": pa.string(),
+                      "cty": pa.string(), "ctyname": pa.string()})
     at = pc.index_in(blocks, value_set=xwalk["tabblk2020"])
     if at.null_count:
         raise SystemExit(f"{at.null_count:,} blocks are missing from the crosswalk")
     at = at.to_numpy().astype(np.int64)
     lat = xwalk["blklatdd"].to_numpy()[at]
     lon = xwalk["blklondd"].to_numpy()[at]
+    # A 15-digit code is under 2^53, so a Float64 holds it exactly.
+    np.array(blocks.to_pylist(), dtype="<f8").tofile(out / "fips.bin")
+    # County names without their ", CA".
+    counties = {code: name.rsplit(",", 1)[0] for code, name in
+                sorted(set(zip(xwalk["cty"].to_pylist(), xwalk["ctyname"].to_pylist())))}
     to_map = Transformer.from_crs("EPSG:4269", info["crs"], always_xy=True)
     x, y = to_map.transform(lon, lat)
 
-    stage("4/7 outline, cities and towns")
-    zip_path = download(STATE_OUTLINES, DOWNLOADS / "cb_2024_us_state_500k.zip")
-    with zipfile.ZipFile(zip_path) as z:
-        files = {n.rsplit(".", 1)[1]: io.BytesIO(z.read(n)) for n in z.namelist() if n.startswith("cb_2024_us_state_500k.")}
-    reader = shapefile.Reader(shp=files["shp"], dbf=files["dbf"], shx=files["shx"])
-    record = next(r for r in reader.iterShapeRecords() if r.record["STATEFP"] == info["fips"])
-    outline = shape(record.shape.__geo_interface__)
-    outline = MultiPolygon([Polygon([to_map.transform(*p) for p in poly.exterior.coords])
-                            for poly in getattr(outline, "geoms", [outline])])
-    outline = outline.simplify(OUTLINE_TOLERANCE)
-
-    # The extent covers the blocks and the outline, so both quantize alike.
-    x0, y0, x1, y1 = outline.bounds
-    x0, y0 = min(x0, x.min()), min(y0, y.min())
-    x1, y1 = max(x1, x.max()), max(y1, y.max())
-    span = max(x1 - x0, y1 - y0)
-    quantize = lambda v, lo: np.round((np.asarray(v) - lo) / span * 65535).astype("<u2")
-    qx, qy = quantize(x, x0), quantize(y, y0)
-    np.stack([qx, qy], axis=1).tofile(out / "blocks.bin")
-    rings = []
-    for poly in getattr(outline, "geoms", [outline]):
-        cx, cy = poly.exterior.xy
-        if len(cx) < 4:
-            continue
-        rings.append(np.stack([quantize(cx, x0), quantize(cy, y0)], axis=1).ravel().tolist())
+    stage("4/7 cities and towns")
+    west, south = float(lon.min()), float(lat.min())
+    lon_span, lat_span = float(lon.max()) - west, float(lat.max()) - south
+    # The states' places can lie just past the blocks' bounds (some are out at sea).
+    quantize = lambda v, lo, span: np.clip(np.round((np.asarray(v) - lo) / span * 65535), 0, 65535).astype("<u2")
+    np.stack([quantize(lon, west, lon_span), quantize(lat, south, lat_span)], axis=1).tofile(out / "blocks.bin")
     block_place = xwalk["stplc"].to_numpy(zero_copy_only=False)[at]
     places = []
     for name, px, py, pop in place_points(read_places(state, info["fips"]), block_place, x, y, workers + residents, to_map):
-        places.append([name, int(quantize(px, x0)), int(quantize(py, y0)), pop])
+        plon, plat = to_map.transform(px, py, direction="INVERSE")
+        places.append([name, int(quantize(plon, west, lon_span)), int(quantize(plat, south, lat_span)), pop])
     stage(f"  {len(places):,} cities and towns, largest {places[0][0]} ({places[0][3]:,})")
 
     stage("5/7 indexing each block's lines")
@@ -332,9 +320,8 @@ def main():
     meta = {
         "state": state,
         "year": year,
-        "crs": info["crs"],
-        # Quantized 0–65535 values map to x0 + q / 65535 * span (and the same for y).
-        "extent": {"x0": x0, "y0": y0, "x1": x1, "y1": y1, "span": span},
+        # Degrees. Quantized 0–65535 values map to west + q / 65535 * lonSpan, and south + q / 65535 * latSpan.
+        "bounds": {"west": west, "south": south, "lonSpan": lon_span, "latSpan": lat_span},
         "blockCount": len(blocks),
         "lineCount": total,
         "jobCount": int(count.sum()),
@@ -344,9 +331,10 @@ def main():
         "sectorEntries": sector_entries,
         "chunkSize": CHUNK_SIZE,
         "chunks": chunks,
-        "outline": rings,
-        # Cities and towns, most populous first: name, quantized x, y, 2024 population.
+        # Cities and towns, most populous first: name, quantized longitude, latitude, 2024 population.
         "places": places,
+        # Names by 5-digit FIPS code, the start of each block's.
+        "counties": counties,
     }
     (out / "meta.json").write_text(json.dumps(meta))
     size = sum(f.stat().st_size for f in out.iterdir())

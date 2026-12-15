@@ -1,18 +1,18 @@
 /**
  * Loads a state's data, built by scripts/prep_data.py: its meta, the block points and as
  * many line chunks as the line budget needs. Lines were shuffled in prep, so the first N
- * are a random sample.
+ * are a random sample. Also loads the basemap, which all states share.
  */
+import type { Bounds } from "./globe";
 
-import { GROUPS, SECTORS, groupIndex } from "./sectors";
 
 export interface Meta {
   state: string;
   year: number;
-  /** The projection the blocks are in: an EPSG code or a PROJ string. */
-  crs: string;
-  /** Quantized 0–65535 values map to x0 + q / 65535 * span, and the same for y. */
-  extent: { x0: number; y0: number; x1: number; y1: number; span: number };
+  /** What the quantized positions below, and in blocks.bin, run over. */
+  bounds: Bounds;
+  /** County names by 5-digit FIPS code. */
+  counties: Record<string, string>;
   blockCount: number;
   lineCount: number;
   jobCount: number;
@@ -21,23 +21,21 @@ export interface Meta {
   sectorEntries: number;
   chunkSize: number;
   chunks: { file: string; count: number }[];
-  /** Rings of quantized x, y pairs. */
-  outline: number[][];
-  /** Cities and towns, most populous first: name, quantized x, y, 2024 population. */
+  /** Cities and towns, most populous first: name, quantized longitude, latitude, 2024 population. */
   places: [string, number, number, number][];
   /** Likely employers of the biggest workplaces, most jobs first; only where employer_labels.py has run. */
   employers?: Employer[];
 }
 
 export interface Lines {
-  /** Home x, home y, work x, work y per line, quantized. */
+  /** Home longitude, latitude, then work longitude, latitude per line, quantized. */
   ends: Uint16Array;
   /** Workers per line, capped at 255. */
   counts: Uint8Array;
   length: number;
 }
 
-/** Per block: quantized x, y, then its worker and resident totals. */
+/** Per block: quantized longitude, latitude, then its worker and resident totals. */
 export interface Points {
   positions: Uint16Array;
   people: Float32Array;
@@ -55,6 +53,20 @@ async function fetchBuffer(path: string) {
   const buffer = await response.arrayBuffer();
   loaded.bytes += buffer.byteLength;
   return buffer;
+}
+
+/** The coast and state lines: longitude, latitude pairs in degrees, the coast's first (see prep_basemap.py). */
+export interface Basemap {
+  vertices: Float32Array;
+  /** Vertices in each. */
+  coast: number;
+  states: number;
+}
+
+export async function loadBasemap(): Promise<Basemap> {
+  const buffer = await fetchBuffer("basemap.bin");
+  const [coast, states] = new Uint32Array(buffer, 0, 2);
+  return { vertices: new Float32Array(buffer, 8), coast: coast!, states: states! };
 }
 
 export async function loadMeta(state: string): Promise<Meta> {
@@ -88,15 +100,11 @@ export interface Sectors {
   jobs: Uint32Array;
   /** 0–19, CNS01–CNS20 (see sectors.ts). */
   sector: Uint8Array;
-  /** Per block: all its jobs, its predominant group (NO_GROUP if none) and top sector. */
+  /** Per block: all its jobs. */
   workers: Float32Array;
-  group: Uint8Array;
-  top: Uint8Array;
 }
 
-export const NO_GROUP = 255;
-
-/** Loads the sparse sector table (see write_sectors in prep) and works out each block's predominant group. */
+/** Loads the sparse sector table (see write_sectors in prep) and totals each block's jobs. */
 export async function loadSectors(state: string, meta: Meta): Promise<Sectors> {
   const buffer = await fetchBuffer(`${state}/sectors.bin`);
   const n = meta.blockCount;
@@ -105,35 +113,15 @@ export async function loadSectors(state: string, meta: Meta): Promise<Sectors> {
   const jobs = new Uint32Array(buffer, (n + 1) * 4, m);
   const sector = new Uint8Array(buffer, (n + 1 + m) * 4, m);
   const workers = new Float32Array(n);
-  const group = new Uint8Array(n).fill(NO_GROUP);
-  const top = new Uint8Array(n).fill(NO_GROUP);
-  const groupOf = SECTORS.map(([, g]) => groupIndex(g));
-  const byGroup = new Float64Array(GROUPS.length);
   for (let i = 0; i < n; i++) {
-    byGroup.fill(0);
     let total = 0;
-    let most = 0;
-    for (let k = offsets[i]!; k < offsets[i + 1]!; k++) {
-      const s = sector[k]!;
-      const count = jobs[k]!;
-      total += count;
-      byGroup[groupOf[s]!]! += count;
-      if (count > most) {
-        most = count;
-        top[i] = s;
-      }
-    }
+    for (let k = offsets[i]!; k < offsets[i + 1]!; k++) total += jobs[k]!;
     workers[i] = total;
-    if (total > 0) {
-      let best = 0;
-      for (let g = 1; g < GROUPS.length; g++) if (byGroup[g]! > byGroup[best]!) best = g;
-      group[i] = best;
-    }
   }
-  return { offsets, jobs, sector, workers, group, top };
+  return { offsets, jobs, sector, workers };
 }
 
-/** A likely employer at a big workplace: name, quantized x, y, jobs there (from employer_labels.py). */
+/** A likely employer at a big workplace: name, quantized longitude, latitude, jobs there (from employer_labels.py). */
 export type Employer = [string, number, number, number];
 
 /** Fetches bytes [start, end) of a file, refusing a server that sends the whole file instead. */
@@ -146,6 +134,12 @@ async function fetchRange(path: string, start: number, end: number) {
   const buffer = await response.arrayBuffer();
   loaded.bytes += buffer.byteLength;
   return buffer;
+}
+
+/** A block's 15-digit FIPS code, with a small Range request. */
+export async function loadFips(state: string, block: number) {
+  const [code] = new Float64Array(await fetchRange(`${state}/fips.bin`, block * 8, block * 8 + 8));
+  return String(code).padStart(15, "0");
 }
 
 /** A block's lines from links.bin, and how many of them it is the home end of. */

@@ -22,7 +22,7 @@ param(
 $ErrorActionPreference = "Stop"
 $env:WRANGLER_HIDE_BANNER = "true"  # it prints as an error, which would stop the script
 
-$ranged = @("links.bin")
+$ranged = @("links.bin", "fips.bin")
 $types = @{ ".bin" = "application/octet-stream"; ".json" = "application/json" }
 $source = (Resolve-Path (Join-Path $PSScriptRoot "..\public\data")).Path
 $staging = Join-Path ([System.IO.Path]::GetTempPath()) "lodes-explorer-upload"

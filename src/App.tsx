@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { CONFIG } from "./config.js";
-import { NO_GROUP, loaded, loadBlockLines, loadBlocks, loadChunk, loadMeta, loadPoints, loadSectors, type Lines, type Meta, type Points, type Sectors } from "./data";
+import { loaded, loadBasemap, loadBlockLines, loadBlocks, loadChunk, loadMeta, loadPoints, loadSectors, type Lines, type Meta, type Points, type Sectors } from "./data";
 import { DevStats } from "./DevStats";
 import { PanZoom } from "./panZoom";
 import { Picker } from "./picker";
 import { PointPopup, residentsText, sectorsOf, workersText } from "./PointPopup";
-import { Renderer, type FrameStats, type Symbology, type View } from "./renderer";
-import { SectorLegend } from "./SectorLegend";
+import { Renderer, type FrameStats, type StateLayer, type View } from "./renderer";
 import { SECTORS } from "./sectors";
 import { COPY } from "./strings.js";
 
@@ -49,6 +48,12 @@ class LineStore {
   }
 }
 
+/** Thrown when another state is picked while one is loading. */
+class Superseded extends Error {}
+
+/** CSS px: about five sectors, and part of the next to show there are more to scroll to. */
+const SECTOR_LIST_HEIGHT = 172;
+
 /** The states with data, in menu order (names in strings.js). */
 const STATES: StateKey[] = CONFIG.states.filter((s: string): s is StateKey => s in COPY.states);
 type StateKey = keyof typeof COPY.states;
@@ -59,49 +64,47 @@ function initialState(): StateKey {
   return STATES.find((s) => s === asked) ?? (CONFIG.state as StateKey);
 }
 
-/**
- * Picks the state and shows its map. Each state's map is its own component instance
- * (keyed by state), so switching starts afresh: renderer, camera, data and selection.
- */
-export function App() {
-  const [state, setState] = useState<StateKey>(initialState);
-  useEffect(() => {
-    const url = new URL(location.href);
-    url.searchParams.set("state", state);
-    history.replaceState(null, "", url);
-  }, [state]);
-  return <StateMap key={state} state={state} onStateChange={setState} />;
-}
-
 /** Fills {state} in a string from strings.js with the state's name. */
 function withState(text: string, state: StateKey) {
   return text.replace("{state}", COPY.states[state]);
 }
 
-function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (state: StateKey) => void }) {
+/** A state's data once it's open on the globe. */
+interface OpenState {
+  meta: Meta;
+  blocks: Uint16Array;
+  layer: StateLayer;
+}
+
+/**
+ * One globe, kept for the life of the page. Picking another state flies there while the
+ * last one fades out and the new one's data loads and fades in.
+ */
+export function App() {
+  const [state, setState] = useState<StateKey>(initialState);
   const mapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const outlineRef = useRef<HTMLCanvasElement>(null);
+  const labelsRef = useRef<HTMLCanvasElement>(null);
   const renderer = useRef<Renderer | null>(null);
+  const panZoomRef = useRef<PanZoom | null>(null);
   const store = useRef<LineStore | null>(null);
   const [stats, setStats] = useState<FrameStats | null>(null);
   const [loadedLines, setLoadedLines] = useState(0);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [error, setError] = useState(false);
   const [view, setView] = useState<View>(CONFIG.view === "points" ? "points" : "lines");
-  /** What the data needs once meta and blocks are in: lines for the lines view, totals for points. */
-  const base = useRef<Promise<{ meta: Meta; blocks: Uint16Array }> | null>(null);
+  /** The chosen state's data, which the views' own data builds on. Replaced when the state changes. */
+  const base = useRef<Promise<OpenState> | null>(null);
   const pointsLoading = useRef(false);
-  const [symbology, setSymbology] = useState<Symbology>("people");
   const [pointData, setPointData] = useState<{ points: Points; sectors: Sectors; picker: Picker } | null>(null);
   /** The clicked block, whose popup lists its jobs by sector. */
   const [selected, setSelected] = useState<number | null>(null);
-  /** Lines view: the clicked block, whose lines are the only ones shown. */
+  /** Lines view: the block whose lines are the only ones shown, from its popup's button. */
   const [focused, setFocused] = useState<number | null>(null);
   const [showLabels, setShowLabels] = useState<boolean>(CONFIG.showLabels);
   /** The latest of these, for the map's own event handlers. */
-  const live = useRef({ view, symbology, selected, focused, pointData });
-  live.current = { view, symbology, selected, focused, pointData };
+  const live = useRef({ state, view, selected, focused, pointData });
+  live.current = { state, view, selected, focused, pointData };
   /** Loads the block totals, sectors and picker once; the points view and picking need them. */
   const ensurePointData = useRef(() => {});
   const tooltip = useRef<HTMLDivElement>(null);
@@ -113,32 +116,27 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
   const [, setVersion] = useState(0);
 
   useEffect(() => {
-    const r = new Renderer(canvasRef.current!, outlineRef.current!);
+    const r = new Renderer(canvasRef.current!, labelsRef.current!);
     renderer.current = r;
     if (import.meta.env.DEV) r.onStats = (s) => setStats({ ...s });
     const element = mapRef.current!;
-    const panZoom = new PanZoom(
-      element,
-      -1,
-      CONFIG.maxZoom,
-      (camera) => {
-        r.moveCamera(camera);
-        // The lines view picks blocks too, so it needs their totals once zoomed in enough.
-        if (camera.zoom >= CONFIG.pickMinZoom) ensurePointData.current();
-        interact.current.update();
-        interact.current.place();
-      },
-      () => (matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : CONFIG.panMomentum),
-    );
+    const panZoom = new PanZoom(element, (camera) => {
+      r.moveCamera(camera);
+      // The lines view picks blocks too, so it needs their totals once zoomed in enough.
+      if (r.zoom >= CONFIG.pickMinZoom && !panZoom.isFlying) ensurePointData.current();
+      interact.current.update();
+      interact.current.place();
+    });
+    panZoomRef.current = panZoom;
     const observer = new ResizeObserver(() => {
       r.resize();
-      panZoom.setLayout(element.clientWidth, element.clientHeight, r.fill);
+      panZoom.setLayout(element.clientWidth, element.clientHeight, r.layer?.home ?? null);
       interact.current.place();
     });
     observer.observe(element);
 
-    // Hovering a block rings it and shows a tooltip. Clicking one opens its popup in the
-    // points view, and in the lines view shows only its lines.
+    // Hovering a block rings it and shows a tooltip. Clicking one opens its popup, whose
+    // button in the lines view shows only its lines.
     const width = () => element.clientWidth;
     const height = () => element.clientHeight;
     let pointer: { x: number; y: number } | null = null;
@@ -148,7 +146,7 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
     };
     const pick = (x: number, y: number) => {
       const { pointData: data } = live.current;
-      if (!data || r.camera.zoom < CONFIG.pickMinZoom) return -1;
+      if (!data || r.zoom < CONFIG.pickMinZoom) return -1;
       return data.picker.at(x, y, width(), height());
     };
     const ring = (el: HTMLDivElement, i: number) => {
@@ -163,9 +161,9 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
       const isMoving = element.classList.contains("panning") || element.classList.contains("drifting");
       if (!pointer || isMoving || document.body.dataset.devEditorMode) return hide();
       const i = pick(pointer.x, pointer.y);
-      // The clicked block is already marked (and in the points view, its popup says what it is).
+      // The clicked block is already marked, and its popup says what it is.
       const { view: v, selected: s, focused: f } = live.current;
-      if (i < 0 || i === (v === "points" ? s : f)) return hide();
+      if (i < 0 || i === s || (v === "lines" && i === f)) return hide();
       const { sectors, points } = live.current.pointData!;
       const { x, y, dot } = ring(hoverRing.current!, i);
       const tip = tooltip.current!;
@@ -179,7 +177,7 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
         value.textContent = workersText(workers);
       } else {
         const top = sectorsOf(sectors, i)[0];
-        label.textContent = top ? COPY.sectors[SECTORS[top.sector]![0]] : "";
+        label.textContent = top ? COPY.sectors[SECTORS[top.sector]!] : "";
         // A block with no jobs (homes only) shows its residents instead.
         value.textContent = top ? workersText(sectors.workers[i]!) : residentsText(residents);
       }
@@ -188,18 +186,27 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
       tip.classList.add("shown");
       hoverRing.current!.classList.add("shown");
     };
-    // The popup sits above the clicked point, or below it near the top of the map. The
-    // lines view has no popup, just the ring on the block whose lines are shown.
+    // The popup sits above the clicked point, or below it near the top of the map. With the
+    // popup closed, the lines view rings the block whose lines are shown.
     const place = () => {
       const { selected, focused: f, pointData: data, view: v } = live.current;
-      const i = v === "points" ? selected : f;
+      const i = selected ?? (v === "lines" ? f : null);
       const box = popup.current!;
       const marker = selectedRing.current!;
       if (i === null || !data) return marker.classList.remove("shown");
       const { x, y, dot } = ring(marker, i);
       marker.classList.add("shown");
-      if (v !== "points") return;
-      const isBelow = y - dot / 2 - box.offsetHeight - 14 < 0;
+      if (selected === null) return;
+      // Above unless it doesn't fit there and there's more room below. On a short map the
+      // sector list scrolls so the popup fits the roomier side.
+      const roomAbove = y - dot / 2 - 14;
+      const roomBelow = height() - y - dot / 2 - 14;
+      const values = box.querySelector<HTMLElement>(".popup-values");
+      if (values) {
+        const rest = box.offsetHeight - values.offsetHeight;
+        values.style.maxHeight = `${Math.max(64, Math.min(SECTOR_LIST_HEIGHT, Math.max(roomAbove, roomBelow) - 8 - rest))}px`;
+      }
+      const isBelow = box.offsetHeight > roomAbove && roomBelow > roomAbove;
       box.classList.toggle("below", isBelow);
       box.style.setProperty("--x", `${Math.min(width() - box.offsetWidth / 2 - 8, Math.max(box.offsetWidth / 2 + 8, x))}px`);
       box.style.setProperty("--y", `${isBelow ? y + dot / 2 : y - dot / 2}px`);
@@ -218,9 +225,9 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
       if (moved > 4) return;
       const { left, top } = element.getBoundingClientRect();
       const i = pick(event.clientX - left, event.clientY - top);
-      // Clicking empty map closes the popup, or in the lines view shows every line again.
-      const choose = live.current.view === "points" ? setSelected : setFocused;
-      choose(i < 0 ? null : i);
+      // Clicking empty map closes the popup, and in the lines view shows every line again.
+      setSelected(i < 0 ? null : i);
+      if (i < 0 && live.current.view === "lines") setFocused(null);
     };
     const onMove = (event: PointerEvent) => {
       if (event.pointerType === "touch") return;
@@ -241,24 +248,6 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
     const popupEvents = ["pointerdown", "pointerup", "pointermove", "wheel"];
     for (const type of popupEvents) popup.current!.addEventListener(type, keepToPopup);
 
-    loaded.bytes = 0; // the readout counts this state's downloads
-    base.current = (async () => {
-      const m = await loadMeta(state);
-      const blocks = await loadBlocks(state);
-      r.setMeta(m);
-      panZoom.setLayout(element.clientWidth, element.clientHeight, r.fill);
-      setMeta(m);
-      store.current = new LineStore(m, blocks, (lines) => {
-        r.setLines(lines);
-        setLoadedLines(lines.length);
-      });
-      return { meta: m, blocks };
-    })();
-    base.current.catch((e) => {
-      console.error(e);
-      setError(true);
-    });
-
     return () => {
       observer.disconnect();
       panZoom.destroy();
@@ -272,33 +261,80 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
     };
   }, []);
 
+  // Open the chosen state: fly to it (or start there, on the first load) and swap the data over.
   useEffect(() => {
     document.title = withState(COPY.pageTitle, state);
+    const url = new URL(location.href);
+    url.searchParams.set("state", state);
+    history.replaceState(null, "", url);
+
+    const r = renderer.current!;
+    const isFirst = !r.layer;
+    let isCurrent = true;
+    r.closeStates();
+    loaded.bytes = 0; // the readout counts this state's downloads
+    store.current = null;
+    pointsLoading.current = false;
+    const opening = (async () => {
+      const blocksLoading = loadBlocks(state);
+      blocksLoading.catch(() => {}); // reported below, where it's awaited
+      const m = await loadMeta(state);
+      if (!isCurrent) throw new Superseded();
+      const layer = r.openState(m);
+      panZoomRef.current!.open(layer.home, isFirst);
+      setMeta(m);
+      const blocks = await blocksLoading;
+      if (!isCurrent) throw new Superseded();
+      store.current = new LineStore(m, blocks, (lines) => {
+        if (!isCurrent) return;
+        r.setLines(layer, lines);
+        setLoadedLines(lines.length);
+      });
+      return { meta: m, blocks, layer };
+    })();
+    base.current = opening;
+    opening.catch(report);
+    // The basemap waits for the first state, so it first shows where the camera starts.
+    if (isFirst) Promise.all([loadBasemap(), opening]).then(([basemap]) => r.setBasemap(basemap)).catch(report);
+    return () => {
+      isCurrent = false;
+    };
   }, [state]);
 
-  /** The count block i's point is sized by: residents + workers, or its jobs by sector (0 if not drawn). */
+  /** Shows the load error, unless another state was picked meanwhile. */
+  function report(e: unknown) {
+    if (e instanceof Superseded) return;
+    console.error(e);
+    setError(true);
+  }
+
+  /** Picks a state, clearing what belonged to the last one. */
+  function changeState(next: StateKey) {
+    if (next === state) return;
+    setState(next);
+    setSelected(null);
+    setFocused(null);
+    setPointData(null);
+    setMeta(null);
+    setLoadedLines(0);
+    setError(false);
+  }
+
+  /** The count block i's point is sized by: residents + workers. */
   function sizedBy(i: number) {
-    const { symbology: s, pointData: data, view: v } = live.current;
+    const { pointData: data } = live.current;
     if (!data) return 0;
-    if (v === "points" && s === "sector") return data.sectors.group[i] === NO_GROUP ? 0 : data.sectors.workers[i]!;
     return data.points.people[i * 2]! + data.points.people[i * 2 + 1]!;
   }
 
-  // Symbology, and leaving the points view, redraw the map and close the popup where needed.
-  useEffect(() => {
-    const r = renderer.current!;
-    r.symbology = symbology;
-    r.requestRender();
-    interact.current.update();
-    interact.current.place();
-  }, [symbology]);
   useEffect(() => {
     const r = renderer.current!;
     r.showLabels = showLabels;
     r.requestRender();
   }, [showLabels]);
+  // Switching views closes the popup.
   useEffect(() => {
-    if (view !== "points") setSelected(null);
+    setSelected(null);
     interact.current.place();
   }, [view]);
 
@@ -307,19 +343,20 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
     const r = renderer.current!;
     interact.current.place();
     interact.current.update();
-    if (focused === null) return r.setFocus(null);
+    if (focused === null) {
+      if (r.layer) r.setFocus(r.layer, null);
+      return;
+    }
     let isCurrent = true;
     base.current
-      ?.then(({ meta: m, blocks }) => loadBlockLines(m.state, m, blocks, focused))
-      .then((lines) => {
-        if (isCurrent) r.setFocus(lines);
+      ?.then(async ({ meta: m, blocks, layer }) => {
+        const lines = await loadBlockLines(m.state, m, blocks, focused);
+        if (isCurrent) r.setFocus(layer, lines);
       })
-      .catch((e) => {
-        console.error(e);
-        setError(true);
-      });
+      .catch(report);
     const clearOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && live.current.view === "lines") setFocused(null);
+      // Escape closes an open popup first.
+      if (event.key === "Escape" && live.current.view === "lines" && live.current.selected === null) setFocused(null);
     };
     document.addEventListener("keydown", clearOnEscape);
     return () => {
@@ -334,7 +371,7 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
     interact.current.update();
     if (selected === null) return;
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && live.current.view === "points") setSelected(null);
+      if (event.key === "Escape") setSelected(null);
     };
     document.addEventListener("keydown", closeOnEscape);
     return () => document.removeEventListener("keydown", closeOnEscape);
@@ -350,36 +387,28 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
         if (view === "lines") await store.current?.ensure(CONFIG.lineBudget);
         else ensurePointData.current();
       })
-      .catch((e) => {
-        console.error(e);
-        setError(true);
-      });
-  }, [view]);
+      .catch(report);
+  }, [view, state]);
 
   ensurePointData.current = () => {
     if (pointsLoading.current) return;
     pointsLoading.current = true;
     const r = renderer.current!;
-    base.current
-      ?.then(async ({ meta: m, blocks }) => {
+    const asked = base.current;
+    asked
+      ?.then(async ({ meta: m, blocks, layer }) => {
         const [points, sectors] = await Promise.all([loadPoints(m.state, blocks), loadSectors(m.state, m)]);
-        r.setPoints(points);
-        r.setSectors(sectors);
-        // The largest point each symbology draws, so picking knows how far to look.
+        if (base.current !== asked) return; // another state was picked meanwhile
+        r.setPoints(layer, points);
+        // The largest point drawn, so picking knows how far to look.
         let mostPeople = 0;
-        let mostJobs = 0;
         for (let i = 0; i < points.length; i++) {
           mostPeople = Math.max(mostPeople, points.people[i * 2]! + points.people[i * 2 + 1]!);
-          if (sectors.group[i] !== NO_GROUP) mostJobs = Math.max(mostJobs, sectors.workers[i]!);
         }
-        const bySector = () => live.current.view === "points" && live.current.symbology === "sector";
-        const picker = new Picker(blocks, r, sizedBy, () => (bySector() ? mostJobs : mostPeople));
+        const picker = new Picker(blocks, m.bounds, r, sizedBy, () => mostPeople);
         setPointData({ points, sectors, picker });
       })
-      .catch((e) => {
-        console.error(e);
-        setError(true);
-      });
+      .catch(report);
   };
 
   // The dev editor (dev server only) edits copy and config, then calls refresh.
@@ -392,10 +421,12 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
       if (isCancelled) return;
       unregister = editor.register("settings", {
         refresh: () => {
-          document.title = withState(COPY.pageTitle, state);
+          document.title = withState(COPY.pageTitle, live.current.state);
           setVersion((v) => v + 1); // the legend and popup read colours and copy as they render
           if (renderer.current?.view === "lines") store.current?.ensure(CONFIG.lineBudget);
-          renderer.current?.resize();
+          const r = renderer.current;
+          r?.resize();
+          if (r) panZoomRef.current?.setLayout(r.size.width, r.size.height, r.layer?.home ?? null);
         },
         fields: {
           "CONFIG.state": false,
@@ -408,7 +439,6 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
           "CONFIG.pointOpacity": { min: 0.001, max: 1, step: 0.001 },
           "CONFIG.pointZoomOpacityPower": { min: 0, max: 1, step: 0.05 },
           "CONFIG.pointExposure": { min: 0.05, max: 10, step: 0.05 },
-          "CONFIG.sectorExposure": { min: 0.05, max: 10, step: 0.05 },
           "CONFIG.pickRadius": { min: 0, max: 30, step: 1, unit: "px" },
           "CONFIG.pickMinZoom": { min: 1, max: 200, step: 1 },
           "CONFIG.lineBudget": { min: 50000, max: 17000000, step: 50000 },
@@ -428,7 +458,8 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
           "CONFIG.lineSoftEdge": { min: 0, max: 2, step: 0.1, unit: "px" },
           "CONFIG.exposure": { min: 0.1, max: 10, step: 0.05 },
           "CONFIG.saturation": { min: 0, max: 2, step: 0.05 },
-          "CONFIG.outlineWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
+          "CONFIG.coastWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
+          "CONFIG.stateLineWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
           "CONFIG.labelMinShare": { min: 0, max: 1, step: 0.01 },
           "CONFIG.labelZoomPower": { min: 0, max: 3, step: 0.1 },
           "CONFIG.labelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
@@ -442,8 +473,12 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
           "CONFIG.employerLabelScale": { min: 0.5, max: 1.5, step: 0.05 },
           "CONFIG.employerLabelOffset": { min: 0, max: 30, step: 1, unit: "px" },
           "CONFIG.employerLabelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
+          "CONFIG.fieldOfView": { min: 5, max: 90, step: 1, unit: "°" },
           "CONFIG.mapFill": { min: 0.5, max: 1, step: 0.01 },
           "CONFIG.maxZoom": { min: 10, max: 2000, step: 10 },
+          "CONFIG.panMargin": { min: 0, max: 0.5, step: 0.05 },
+          "CONFIG.flightMs": { min: 0, max: 6000, step: 100, unit: "ms" },
+          "CONFIG.fadeMs": { min: 0, max: 4000, step: 50, unit: "ms" },
           "CONFIG.panMomentum": { min: 0, max: 500, step: 10, unit: "ms" },
         },
       });
@@ -481,15 +516,21 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
     <main className="app">
       <div ref={mapRef} className="map">
         <canvas ref={canvasRef} className="layer" role="img" aria-label={withState(COPY.mapLabel, state)} />
-        <canvas ref={outlineRef} className="layer" aria-hidden="true" />
+        <canvas ref={labelsRef} className="layer" aria-hidden="true" />
         <div className="hover-marker" ref={hoverRing} aria-hidden="true" />
         <div className="hover-marker selected" ref={selectedRing} aria-hidden="true" />
         <PointPopup
           ref={popup}
-          block={view === "points" ? selected : null}
+          block={selected}
+          meta={meta}
           points={pointData?.points ?? null}
           sectors={pointData?.sectors ?? null}
           onClose={() => setSelected(null)}
+          connections={
+            view === "lines" && selected !== null
+              ? { isShown: focused === selected, toggle: () => setFocused(focused === selected ? null : selected) }
+              : null
+          }
         />
         <div className="tooltip" ref={tooltip} aria-hidden="true">
           <span className="tooltip-label" />
@@ -497,24 +538,35 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
         </div>
       </div>
       <div className="map-controls">
-        <select
-          className="state-select"
-          aria-label={COPY.stateLabel}
-          value={state}
-          onChange={(event) => onStateChange(event.target.value as StateKey)}
-        >
-          {STATES.map((s) => (
-            <option key={s} value={s}>
-              {COPY.states[s]}
-            </option>
-          ))}
-        </select>
-        <div className="view-toggle" role="group" aria-label={COPY.view.label}>
-          {(["lines", "points"] as const).map((v) => (
-            <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)}>
-              {COPY.view[v]}
-            </button>
-          ))}
+        {/* The select lies unseen over its button, so the menu is the browser's own. */}
+        <div className="map-button state-select">
+          <span aria-hidden="true">{COPY.states[state]}</span>
+          <svg viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M0.5 3h11L6 9z" />
+          </svg>
+          <select aria-label={COPY.stateLabel} value={state} onChange={(event) => changeState(event.target.value as StateKey)}>
+            {STATES.map((s) => (
+              <option key={s} value={s}>
+                {COPY.states[s]}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="view-buttons" role="group" aria-label={COPY.view.label}>
+          <button type="button" className="map-button" aria-pressed={view === "points"} onClick={() => setView("points")}>
+            {COPY.view.points}
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="12.5" cy="6" r="5.5" />
+              <circle cx="14" cy="16.5" r="3.5" />
+              <circle cx="3.5" cy="12.5" r="2.5" />
+            </svg>
+          </button>
+          <button type="button" className="map-button" aria-pressed={view === "lines"} onClick={() => setView("lines")}>
+            {COPY.view.lines}
+            <svg viewBox="0 0 20 20" aria-hidden="true" className="stroked">
+              <path d="M18.5 10H2.5M9.5 3l-7 7 7 7" />
+            </svg>
+          </button>
         </div>
         <button type="button" className="map-button" aria-pressed={showLabels} onClick={() => setShowLabels((s) => !s)}>
           {COPY.labelsButton}
@@ -524,18 +576,7 @@ function StateMap({ state, onStateChange }: { state: StateKey; onStateChange: (s
             {COPY.showAllLines}
           </button>
         )}
-        {view === "points" && (
-          <button
-            type="button"
-            className="map-button"
-            aria-pressed={symbology === "sector"}
-            onClick={() => setSymbology((s) => (s === "sector" ? "people" : "sector"))}
-          >
-            {COPY.sectorButton}
-          </button>
-        )}
       </div>
-      {view === "points" && symbology === "sector" && <SectorLegend />}
       {error && <p className="error">{COPY.loadError}</p>}
       {import.meta.env.DEV && <DevStats stats={stats} gpuMs={gpuMs} meta={meta} loadedLines={loadedLines} />}
     </main>
