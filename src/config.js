@@ -2,7 +2,7 @@
 export const CONFIG = {
   // Data
   state: "ca", // the state shown first (a folder under data/), unless the URL names one
-  states: ["ca", "sc", "tx", "wa"], // the states in the menu, each with data from prep
+  states: ["ca", "fl", "sc", "tx", "wa"], // the states in the menu, each with data from prep
   view: "lines", // lines or points; the view the map opens on
   lineBudget: 1000000, // lines drawn: the first this many of the shuffled pairs, a random sample
   motionLineShare: 0.35, // 0–1; share of those drawn while the map moves, for speed
@@ -37,21 +37,7 @@ export const CONFIG = {
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
   pointExposure: 1.35, // brightness before the tone curve, for points
 
-  // Sectors
-  // Points by sector take their predominant sector group's colour (groups in sectors.ts).
-  sectorColors: {
-    office: "#338ced",
-    retail: "#e76624",
-    health: "#00a888",
-    food: "#d28e05",
-    services: "#e24d8b",
-    education: "#0aac23",
-    government: "#9887ef",
-    industry: "#eb6263",
-  },
-  sectorExposure: 1.35, // brightness before the tone curve, for points by sector
-
-  // Hover and popup (points view)
+  // Hover and popup
   pickRadius: 6, // CSS px; how far from a point's edge the pointer can be and still pick it
   pickMinZoom: 20, // zoom (1 = whole state) from which hovering and clicking show a point's details
 
@@ -61,10 +47,12 @@ export const CONFIG = {
   exposure: 0.45, // brightness before the tone curve
   saturation: 1.2, // 0–2; colour after the tone curve (1 leaves it)
 
-  // State boundary
-  showOutline: true,
-  outlineColor: "rgb(255 255 255 / 30%)",
-  outlineWidth: 1, // CSS px
+  // Basemap
+  showBasemap: true,
+  coastColor: "rgb(255 255 255 / 30%)",
+  coastWidth: 1, // CSS px
+  stateLineColor: "rgb(255 255 255 / 30%)",
+  stateLineWidth: 1, // CSS px
 
   // City and town labels
   // Placed most populous first, skipping any that would overlap one already placed.
@@ -73,8 +61,8 @@ export const CONFIG = {
   labelZoomPower: 1.1, // zoomed in, the minimum shrinks as zoom to this power
   labelColor: "rgb(0 0 0 / 60%)", // semibold caps
   labelHalo: "rgb(255 255 255 / 35%)", // needed where the map is dark
-  labelHaloWidth: 3, // CSS px; 0 for none
-  labelTracking: 0.12, // letter spacing, relative to the size
+  labelHaloWidth: 2, // CSS px; 0 for none
+  labelTracking: 0.11, // letter spacing, relative to the size
   labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger type
   labelGap: 6, // CSS px kept clear around each label
   labelWrapChars: 16, // longer labels wrap onto more lines, at spaces
@@ -86,11 +74,15 @@ export const CONFIG = {
   employerLabelOffset: 7, // CSS px between a workplace and its label
   employerLabelColor: "rgb(255 255 255)", // bold italic
   employerLabelHalo: "rgb(0 0 0 / 50%)",
-  employerLabelHaloWidth: 3, // CSS px
+  employerLabelHaloWidth: 2, // CSS px
 
   // View
   background: "#000000",
-  mapFill: 0.94, // share of the map's width or height the state fills at the home view
-  maxZoom: 400,
+  fieldOfView: 40, // degrees, top to bottom; wider brings the camera closer, so the globe curves away more
+  mapFill: 0.94, // share of the map's width or height the state fills at the home view (and the US, zoomed right out)
+  maxZoom: 400, // 1 is the home view
+  panMargin: 0.25, // how far past the US the view can go, as a share of the view
+  flightMs: 2200, // ms to fly from one state to another
+  fadeMs: 900, // ms for a state's lines to fade in or out
   panMomentum: 120, // ms; how long the map glides on after a drag (0 for none)
 };

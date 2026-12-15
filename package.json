@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "prep": "python -P -u scripts/prep_data.py"
+    "prep": "python -P -u scripts/prep_data.py",
+    "prep:basemap": "python -P -u scripts/prep_basemap.py"
   },
   "dependencies": {
     "@fontsource-variable/roboto": "^5.3.1",

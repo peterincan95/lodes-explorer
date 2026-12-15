@@ -1,37 +1,27 @@
-/**
- * The 20 NAICS sectors of the WAC table (CNS01–CNS20, in that order) and the groups the
- * map colours by. Twenty hues can't be told apart on a map, so points take their
- * predominant group's colour; the popup still lists every sector. Names are in
- * strings.js, colours in config.js.
- */
+/** The 20 NAICS sectors of the WAC table (CNS01–CNS20, in that order). Names are in strings.js. */
 
-export const GROUPS = ["office", "retail", "health", "food", "services", "education", "government", "industry"] as const;
-export type Group = (typeof GROUPS)[number];
-
-/** Sector keys in CNS order, each with its group. */
+/** Sector keys in CNS order. */
 export const SECTORS = [
-  ["agriculture", "industry"], // CNS01 NAICS 11
-  ["mining", "industry"], // CNS02 21
-  ["utilities", "industry"], // CNS03 22
-  ["construction", "industry"], // CNS04 23
-  ["manufacturing", "industry"], // CNS05 31–33
-  ["wholesale", "industry"], // CNS06 42
-  ["retail", "retail"], // CNS07 44–45
-  ["transportation", "industry"], // CNS08 48–49
-  ["information", "office"], // CNS09 51
-  ["finance", "office"], // CNS10 52
-  ["realEstate", "office"], // CNS11 53
-  ["professional", "office"], // CNS12 54
-  ["management", "office"], // CNS13 55
-  ["administrative", "office"], // CNS14 56
-  ["education", "education"], // CNS15 61
-  ["health", "health"], // CNS16 62
-  ["arts", "services"], // CNS17 71
-  ["food", "food"], // CNS18 72
-  ["otherServices", "services"], // CNS19 81
-  ["publicAdministration", "government"], // CNS20 92
-] as const satisfies readonly (readonly [string, Group])[];
+  "agriculture", // CNS01 NAICS 11
+  "mining", // CNS02 21
+  "utilities", // CNS03 22
+  "construction", // CNS04 23
+  "manufacturing", // CNS05 31–33
+  "wholesale", // CNS06 42
+  "retail", // CNS07 44–45
+  "transportation", // CNS08 48–49
+  "information", // CNS09 51
+  "finance", // CNS10 52
+  "realEstate", // CNS11 53
+  "professional", // CNS12 54
+  "management", // CNS13 55
+  "administrative", // CNS14 56
+  "education", // CNS15 61
+  "health", // CNS16 62
+  "arts", // CNS17 71
+  "food", // CNS18 72
+  "otherServices", // CNS19 81
+  "publicAdministration", // CNS20 92
+] as const;
 
-export type SectorKey = (typeof SECTORS)[number][0];
-
-export const groupIndex = (group: Group) => GROUPS.indexOf(group);
+export type SectorKey = (typeof SECTORS)[number];

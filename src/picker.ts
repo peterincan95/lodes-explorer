@@ -4,6 +4,7 @@
  * CONFIG.pickRadius of its edge; of those, the one whose centre is nearest wins.
  */
 import { CONFIG } from "./config.js";
+import { focalLength, project, unproject, type Bounds } from "./globe";
 import type { Renderer } from "./renderer";
 
 // The grid splits the 0–65535 coordinates into 512 × 512 cells.
@@ -18,11 +19,12 @@ export class Picker {
   private order: Uint32Array;
 
   /**
-   * `positions` holds each block's quantized x, y; `people(i)` is the count its point is
+   * `positions` holds each block's longitude, latitude, quantized over `bounds`; `people(i)` is the count its point is
    * sized by (0 when it isn't drawn), and `largest` the largest such count.
    */
   constructor(
     private positions: Uint16Array,
+    private bounds: Bounds,
     private renderer: Renderer,
     private people: (i: number) => number,
     private largest: () => number,
@@ -36,31 +38,26 @@ export class Picker {
     for (let i = 0; i < n; i++) this.order[next[cellOf(i)]!++] = i;
   }
 
-  /** CSS px per quantized unit along x and y, for a map `width` × `height` CSS px. */
-  private scale(width: number, height: number) {
-    const { camera, fill, toShare } = this.renderer;
-    return [
-      (fill[0] * camera.zoom * width * toShare[0]) / 65535,
-      (fill[1] * camera.zoom * height * toShare[1]) / 65535,
-    ] as const;
-  }
-
-  /** Where block i sits on the map, in CSS px from its top left. */
+  /** Where block i sits on the map, in CSS px from its top left (far off it, when on the globe's far side). */
   screenOf(i: number, width: number, height: number) {
-    const { camera, toShare } = this.renderer;
-    const [sx, sy] = this.scale(width, height);
-    return {
-      x: width / 2 + (this.positions[i * 2]! - (camera.x * 65535) / toShare[0]) * sx,
-      y: height / 2 - (this.positions[i * 2 + 1]! - (camera.y * 65535) / toShare[1]) * sy,
-    };
+    const { west, south, lonSpan, latSpan } = this.bounds;
+    const lon = west + (this.positions[i * 2]! / 65535) * lonSpan;
+    const lat = south + (this.positions[i * 2 + 1]! / 65535) * latSpan;
+    const [x, y] = project(this.renderer.camera, { width, height }, lon, lat) ?? [-1e6, -1e6];
+    return { x, y };
   }
 
   /** The block point under (px, py) on a map `width` × `height` CSS px, or -1. */
   at(px: number, py: number, width: number, height: number) {
-    const { camera, toShare } = this.renderer;
-    const [sx, sy] = this.scale(width, height);
-    const dataX = (camera.x * 65535) / toShare[0] + (px - width / 2) / sx;
-    const dataY = (camera.y * 65535) / toShare[1] - (py - height / 2) / sy;
+    const { camera } = this.renderer;
+    const { west, south, lonSpan, latSpan } = this.bounds;
+    const [lon, lat] = unproject(camera, { width, height }, px, py);
+    // Where the pointer is in quantized units, and about how many CSS px each covers there.
+    const dataX = ((lon - west) / lonSpan) * 65535;
+    const dataY = ((lat - south) / latSpan) * 65535;
+    const pxPerDegree = (focalLength(height) / camera.altitude) * (Math.PI / 180);
+    const sx = (pxPerDegree * Math.cos((lat * Math.PI) / 180) * lonSpan) / 65535;
+    const sy = (pxPerDegree * latSpan) / 65535;
     const reach = CONFIG.pickRadius + this.renderer.pointDiameter(this.largest()) / 2;
     const cell = (v: number) => Math.min(SIDE - 1, Math.max(0, Math.floor(v) >> SHIFT));
     const x0 = cell(dataX - reach / sx), x1 = cell(dataX + reach / sx);
@@ -74,9 +71,8 @@ export class Picker {
         const c = cy * SIDE + cx;
         for (let k = this.start[c]!; k < this.start[c + 1]!; k++) {
           const i = this.order[k]!;
-          const dx = (this.positions[i * 2]! - dataX) * sx;
-          const dy = (this.positions[i * 2 + 1]! - dataY) * sy;
-          const distance = Math.hypot(dx, dy);
+          const at = this.screenOf(i, width, height);
+          const distance = Math.hypot(at.x - px, at.y - py);
           if (distance >= bestDistance || distance > reach) continue;
           const size = this.renderer.pointDiameter(this.people(i));
           if (size === 0 || distance > size / 2 + CONFIG.pickRadius) continue;
