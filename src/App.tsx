@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { CONFIG } from "./config.js";
-import { loaded, loadBlockLines, loadBlocks, loadChunk, loadMeta, loadPoints, loadSectors, loadStateLines, type Lines, type Meta, type Points, type Sectors } from "./data";
+import { loaded, loadBlockLines, loadBlocks, loadChunk, loadCities, loadMeta, loadPoints, loadSectors, loadStateLines, type Lines, type Meta, type Points, type Sectors } from "./data";
 import { DevStats } from "./DevStats";
 import { PanZoom } from "./panZoom";
 import { Picker } from "./picker";
@@ -307,6 +307,7 @@ export function App() {
     opening.catch(report);
     // The basemap waits for the first state, so it first shows where the camera starts.
     if (isFirst) Promise.all([loadStateLines(), opening]).then(([lines]) => r.setBasemap(lines)).catch(report);
+    if (isFirst) loadCities().then((cities) => r.setCities(cities)).catch(report);
     return () => {
       isCurrent = false;
     };
@@ -474,20 +475,36 @@ export function App() {
           "CONFIG.exposure": { min: 0.1, max: 10, step: 0.05 },
           "CONFIG.saturation": { min: 0, max: 2, step: 0.05 },
           "CONFIG.stateLineWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
-          "CONFIG.labelMinShare": { min: 0, max: 1, step: 0.01 },
-          "CONFIG.labelZoomPower": { min: 0, max: 3, step: 0.1 },
+          "CONFIG.cityLabels.metropolis.maxRank": { min: 0, max: 13, step: 1 },
+          "CONFIG.cityLabels.metropolis.maxView": { min: 10, max: 20000, step: 10, unit: "km" },
+          "CONFIG.cityLabels.metropolis.size": { min: 8, max: 40, step: 0.5, unit: "px" },
+          "CONFIG.cityLabels.metropolis.weight": { min: 100, max: 900, step: 100 },
+          "CONFIG.cityLabels.metropolis.tracking": { min: 0, max: 0.5, step: 0.01 },
+          "CONFIG.cityLabels.largeCity.maxRank": { min: 0, max: 13, step: 1 },
+          "CONFIG.cityLabels.largeCity.maxView": { min: 10, max: 20000, step: 10, unit: "km" },
+          "CONFIG.cityLabels.largeCity.size": { min: 8, max: 40, step: 0.5, unit: "px" },
+          "CONFIG.cityLabels.largeCity.weight": { min: 100, max: 900, step: 100 },
+          "CONFIG.cityLabels.largeCity.tracking": { min: 0, max: 0.5, step: 0.01 },
+          "CONFIG.cityLabels.mediumCity.maxRank": { min: 0, max: 13, step: 1 },
+          "CONFIG.cityLabels.mediumCity.maxView": { min: 10, max: 20000, step: 10, unit: "km" },
+          "CONFIG.cityLabels.mediumCity.size": { min: 8, max: 40, step: 0.5, unit: "px" },
+          "CONFIG.cityLabels.mediumCity.weight": { min: 100, max: 900, step: 100 },
+          "CONFIG.cityLabels.mediumCity.tracking": { min: 0, max: 0.5, step: 0.01 },
+          "CONFIG.cityLabels.smallTown.maxRank": { min: 0, max: 13, step: 1 },
+          "CONFIG.cityLabels.smallTown.maxView": { min: 10, max: 20000, step: 10, unit: "km" },
+          "CONFIG.cityLabels.smallTown.size": { min: 8, max: 40, step: 0.5, unit: "px" },
+          "CONFIG.cityLabels.smallTown.weight": { min: 100, max: 900, step: 100 },
+          "CONFIG.cityLabels.smallTown.tracking": { min: 0, max: 0.5, step: 0.01 },
           "CONFIG.labelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
           "CONFIG.labelShadowBlur": { min: 0, max: 20, step: 0.5, unit: "px" },
           "CONFIG.labelShadowX": { min: -10, max: 10, step: 0.5, unit: "px" },
           "CONFIG.labelShadowY": { min: -10, max: 10, step: 0.5, unit: "px" },
-          "CONFIG.labelSize": { min: 8, max: 24, step: 1, unit: "px" },
-          "CONFIG.labelTracking": { min: 0, max: 0.4, step: 0.01 },
           "CONFIG.labelGap": { min: 0, max: 30, step: 1, unit: "px" },
           "CONFIG.labelWrapChars": { min: 8, max: 40, step: 1 },
           "CONFIG.labelLineHeight": { min: 0.8, max: 1.6, step: 0.05 },
           "CONFIG.employerLabelMinJobs": { min: 0, max: 2000000, step: 10000 },
           "CONFIG.employerLabelZoomPower": { min: 0, max: 3, step: 0.1 },
-          "CONFIG.employerLabelScale": { min: 0.5, max: 1.5, step: 0.05 },
+          "CONFIG.employerLabelSize": { min: 8, max: 24, step: 0.5, unit: "px" },
           "CONFIG.employerLabelOffset": { min: 0, max: 30, step: 1, unit: "px" },
           "CONFIG.employerLabelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
           "CONFIG.employerLabelShadowBlur": { min: 0, max: 20, step: 0.5, unit: "px" },

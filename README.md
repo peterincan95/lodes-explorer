@@ -36,6 +36,16 @@ The map has two views, switched by the toggle at the top left: the lines, or the
 
 Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Where those would cover more of the view than `CONFIG.coverageMax`, it draws fewer, as covering the view is what takes GPU time. Pairs across a border with a neighbouring state are mixed in, both ways (from the aux OD files of the state and its neighbours, listed in `STATES` in `prep_data.py`); pairs with states further away are left out. Same-block pairs have no line, but count towards the points.
 
+### City labels
+
+City labels come from Natural Earth's populated places (`Populated-Places-Beta2` in `Data/World-Base-Map-Shapefiles/`). Build them once with
+
+```powershell
+npm run prep:cities
+```
+
+which writes `public/data/cities.json` (see `scripts/prep_cities.py`), shared by all states. The scale rank sorts them into four classes, each with its own style and the zoom it comes in at (`cityLabels` in `src/config.js`). The `places` in each `meta.json`, from the Census, are no longer used.
+
 ### Employer labels
 
 Italic labels name the likely employer at the biggest workplaces. They are educated guesses, not data: LODES doesn't name employers.

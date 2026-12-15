@@ -25,8 +25,6 @@ export interface Meta {
   sectorEntries: number;
   chunkSize: number;
   chunks: { file: string; count: number }[];
-  /** Cities and towns, most populous first: name, quantized longitude, latitude, 2024 population. */
-  places: [string, number, number, number][];
   /** Likely employers of the biggest workplaces, most jobs first; only where employer_labels.py has run. */
   employers?: Employer[];
 }
@@ -64,12 +62,24 @@ export async function loadStateLines() {
   return new Float32Array(await fetchBuffer("state-lines.bin"));
 }
 
-export async function loadMeta(state: string): Promise<Meta> {
-  const response = await fetch(`${BASE}${state}/meta.json`);
-  if (!response.ok) throw new Error(`meta.json: ${response.status}`);
+/** A city label: name, longitude, latitude, Natural Earth scale rank (0 the most important). */
+export type City = [string, number, number, number];
+
+/** Loads every state's city labels, in the order they claim space (see prep_cities.py). */
+export async function loadCities(): Promise<Record<string, City[]>> {
+  return fetchJson("cities.json");
+}
+
+async function fetchJson(path: string) {
+  const response = await fetch(`${BASE}${path}`);
+  if (!response.ok) throw new Error(`${path}: ${response.status}`);
   const text = await response.text();
   loaded.bytes += text.length;
   return JSON.parse(text);
+}
+
+export async function loadMeta(state: string): Promise<Meta> {
+  return fetchJson(`${state}/meta.json`);
 }
 
 export async function loadBlocks(state: string) {
