@@ -5,14 +5,14 @@
  *
  * Lines add up as light in a half-float framebuffer (order doesn't matter), and a tone
  * pass maps that light back into range, so where thousands of lines meet they bloom
- * towards white rather than clipping flat. The coast and state lines go over that, and the
+ * towards white rather than clipping flat. The state lines go over that, and the
  * labels on a 2D canvas above.
  *
  * Everything is on a globe (see globe.ts). Each state is a layer of its own, so one can fade
  * out while the next fades in.
  */
 import { CONFIG } from "./config.js";
-import { type Basemap, type Lines, type Meta, type Points } from "./data";
+import { type Lines, type Meta, type Points } from "./data";
 import { createPass, type Pass } from "./gl";
 import { altitudeFor, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
 
@@ -166,7 +166,7 @@ void main() {
   color = vec4(v_color * (v_alpha * cover), 0.0);
 }`;
 
-// Coast and state lines: an instanced quad per pair of neighbouring vertices. A vertex with
+// State lines: an instanced quad per pair of neighbouring vertices. A vertex with
 // an impossible latitude ends a line, so pairs with one aren't drawn.
 const BASEMAP_VERTEX = `#version 300 es
 precision highp float;
@@ -318,11 +318,16 @@ export class Renderer {
 
   private gl: WebGL2RenderingContext;
   private labels: CanvasRenderingContext2D;
+  /**
+   * Employer labels, and the city labels' shadows, have a canvas of their own, as
+   * CONFIG.labelBlend mixes the whole city canvas with the map.
+   */
+  private employerLabels: CanvasRenderingContext2D;
   /** The open state's layer last, after any still fading out. */
   private layers: StateLayer[] = [];
   private fadedAt = 0;
   private basemapPass: Pass;
-  private basemap: { vao: WebGLVertexArrayObject; buffer: WebGLBuffer; coast: number; states: number } | null = null;
+  private basemap: { vao: WebGLVertexArrayObject; buffer: WebGLBuffer; count: number } | null = null;
   private linePass: Pass;
   private tonePass: Pass;
   private lineVao: WebGLVertexArrayObject;
@@ -334,11 +339,12 @@ export class Renderer {
   private isMoving = false;
   private settleTimer = 0;
 
-  constructor(private canvas: HTMLCanvasElement, labelCanvas: HTMLCanvasElement) {
+  constructor(private canvas: HTMLCanvasElement, labelCanvas: HTMLCanvasElement, employerLabelCanvas: HTMLCanvasElement) {
     const gl = canvas.getContext("webgl2", { antialias: false, alpha: false, preserveDrawingBuffer: false });
     if (!gl) throw new Error("WebGL2 is not available");
     this.gl = gl;
     this.labels = labelCanvas.getContext("2d")!;
+    this.employerLabels = employerLabelCanvas.getContext("2d")!;
     // The canvas draws labels with whatever font is loaded, so redraw once Roboto is in.
     Promise.all([document.fonts.load(`600 12px ${LABEL_FONT}`), document.fonts.load(`italic 700 12px ${LABEL_FONT}`)])
       .then(() => this.requestRender())
@@ -469,8 +475,8 @@ export class Renderer {
     this.requestRender();
   }
 
-  /** Hands the GPU the coast and state lines. */
-  setBasemap({ vertices, coast, states }: Basemap) {
+  /** Hands the GPU the state lines. */
+  setBasemap(vertices: Float32Array) {
     const gl = this.gl;
     const vao = gl.createVertexArray()!;
     const buffer = gl.createBuffer()!;
@@ -482,7 +488,7 @@ export class Renderer {
       gl.vertexAttribDivisor(k, 1);
     }
     gl.bindVertexArray(null);
-    this.basemap = { vao, buffer, coast, states };
+    this.basemap = { vao, buffer, count: vertices.length / 2 };
     this.requestRender();
   }
 
@@ -546,7 +552,7 @@ export class Renderer {
   resize() {
     const dpr = window.devicePixelRatio || 1;
     const { clientWidth, clientHeight } = this.canvas;
-    for (const c of [this.canvas, this.labels.canvas]) {
+    for (const c of [this.canvas, this.labels.canvas, this.employerLabels.canvas]) {
       c.width = Math.max(1, Math.round(clientWidth * dpr));
       c.height = Math.max(1, Math.round(clientHeight * dpr));
     }
@@ -700,14 +706,15 @@ export class Renderer {
     return count;
   }
 
-  /** Draws the coast and state lines over the map, on the screen. */
+  /** Draws the state lines over the map, on the screen. */
   private drawBasemap() {
     if (!this.basemap || !CONFIG.showBasemap) return;
     const gl = this.gl;
     const { width, height } = this.canvas;
     const dpr = window.devicePixelRatio || 1;
     const { lon, lat } = this.camera;
-    const { vao, buffer, coast, states } = this.basemap;
+    const { vao, buffer, count } = this.basemap;
+    if (count < 2) return;
     const { program, uniforms: u } = this.basemapPass;
     gl.useProgram(program);
     setGlobe(gl, u, this.camera, width, height);
@@ -716,17 +723,11 @@ export class Renderer {
     gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
     gl.bindVertexArray(vao);
     gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-    for (const [first, count, color, lineWidth] of [
-      [0, coast, CONFIG.coastColor, CONFIG.coastWidth],
-      [coast, states, CONFIG.stateLineColor, CONFIG.stateLineWidth],
-    ] as const) {
-      if (count < 2) continue;
-      gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, first * 8);
-      gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, (first + 1) * 8);
-      gl.uniform4f(u.u_color!, ...rgba(color));
-      gl.uniform1f(u.u_halfWidth!, (lineWidth * dpr) / 2 + 0.5);
-      gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
-    }
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
+    gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, 8);
+    gl.uniform4f(u.u_color!, ...rgba(CONFIG.stateLineColor));
+    gl.uniform1f(u.u_halfWidth!, (CONFIG.stateLineWidth * dpr) / 2 + 0.5);
+    gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
     gl.bindVertexArray(null);
     gl.disable(gl.BLEND);
   }
@@ -810,6 +811,8 @@ export class Renderer {
     const ctx = this.labels;
     const { width, height } = ctx.canvas;
     ctx.clearRect(0, 0, width, height);
+    this.employerLabels.clearRect(0, 0, width, height);
+    ctx.canvas.style.mixBlendMode = CONFIG.labelBlend;
     if (!this.showLabels) return;
     const dpr = window.devicePixelRatio || 1;
     for (const layer of this.layers) if (layer.shown > 0) this.drawLabels(ctx, layer, dpr);
@@ -912,8 +915,50 @@ export class Renderer {
 
     const opacity = eased(layer.shown);
     this.paintLabels(ctx, cities, CONFIG.labelColor, CONFIG.labelHalo, CONFIG.labelHaloWidth * dpr, opacity);
-    this.paintLabels(ctx, employers, CONFIG.employerLabelColor, CONFIG.employerLabelHalo, CONFIG.employerLabelHaloWidth * dpr, opacity);
+    this.employerLabels.textBaseline = "middle";
+    const { labelShadow, labelShadowBlur, labelShadowX, labelShadowY } = CONFIG;
+    this.paintShadows(this.employerLabels, cities, labelShadow, labelShadowBlur * dpr, labelShadowX * dpr, labelShadowY * dpr, opacity);
+    this.cutOut(this.employerLabels, cities);
+    const { employerLabelShadow, employerLabelShadowBlur, employerLabelShadowX, employerLabelShadowY } = CONFIG;
+    this.paintShadows(this.employerLabels, employers, employerLabelShadow, employerLabelShadowBlur * dpr, employerLabelShadowX * dpr, employerLabelShadowY * dpr, opacity);
+    this.paintLabels(this.employerLabels, employers, CONFIG.employerLabelColor, CONFIG.employerLabelHalo, CONFIG.employerLabelHaloWidth * dpr, opacity);
     ctx.textAlign = "center";
+  }
+
+  /**
+   * Paints labels' drop shadows, without the labels: the text itself is drawn off
+   * the canvas and only its shadow lands on it, so no line's shadow falls on another line's text.
+   */
+  private paintShadows(ctx: CanvasRenderingContext2D, labels: LabelDraw[], color: string, blur: number, shiftX: number, shiftY: number, opacity: number) {
+    const away = ctx.canvas.width * 2;
+    ctx.save();
+    ctx.globalAlpha = opacity;
+    ctx.fillStyle = "#000";
+    ctx.shadowColor = color;
+    ctx.shadowBlur = blur;
+    ctx.shadowOffsetX = away + shiftX;
+    ctx.shadowOffsetY = shiftY;
+    for (const label of labels) {
+      ctx.font = label.font;
+      ctx.letterSpacing = `${label.tracking}px`;
+      ctx.textAlign = label.align;
+      eachLine(label, (line, x, y) => ctx.fillText(line, x - away, y));
+    }
+    ctx.restore();
+  }
+
+  /** Clears the shape of labels' text, so shadows here don't dim text blended with the map below. */
+  private cutOut(ctx: CanvasRenderingContext2D, labels: LabelDraw[]) {
+    ctx.save();
+    ctx.globalCompositeOperation = "destination-out";
+    ctx.fillStyle = "#000";
+    for (const label of labels) {
+      ctx.font = label.font;
+      ctx.letterSpacing = `${label.tracking}px`;
+      ctx.textAlign = label.align;
+      eachLine(label, (line, x, y) => ctx.fillText(line, x, y));
+    }
+    ctx.restore();
   }
 
   /**
