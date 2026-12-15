@@ -11,9 +11,13 @@ export interface Meta {
   year: number;
   /** What the quantized positions below, and in blocks.bin, run over. */
   bounds: Bounds;
+  /** The state alone, without its neighbours' blocks: what the home view shows. */
+  homeBounds: Bounds;
   /** County names by 5-digit FIPS code. */
   counties: Record<string, string>;
   blockCount: number;
+  /** The state's own blocks come first; the rest are in neighbouring states, and have no point. */
+  ownBlockCount: number;
   lineCount: number;
   jobCount: number;
   maxCount: number;

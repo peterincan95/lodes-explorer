@@ -83,6 +83,11 @@ export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup(
           <div className="popup-head">
             <p className="popup-title">{title}</p>
             <p className="popup-county">{county || "\u00a0"}</p>
+            {connections && (
+              <button type="button" className="popup-action" aria-pressed={connections.isShown} onClick={connections.toggle}>
+                {COPY.popup.showConnections}
+              </button>
+            )}
             <button type="button" className="popup-close" aria-label={COPY.popup.close} title={COPY.popup.close} onClick={onClose}>
               <svg viewBox="0 0 20 20" aria-hidden="true">
                 <circle cx="10" cy="10" r="10" />
@@ -116,11 +121,6 @@ export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup(
                 );
               })}
             </dl>
-          )}
-          {connections && (
-            <button type="button" className="popup-action" aria-pressed={connections.isShown} onClick={connections.toggle}>
-              {COPY.popup.showConnections}
-            </button>
           )}
         </>
       )}

@@ -14,7 +14,7 @@
 import { CONFIG } from "./config.js";
 import { type Basemap, type Lines, type Meta, type Points } from "./data";
 import { createPass, type Pass } from "./gl";
-import { GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, type Camera } from "./globe";
+import { GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Camera } from "./globe";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
 // no vertex attributes or index buffer, so the GPU holds only 9 bytes a line. Vertex work
@@ -27,6 +27,7 @@ uniform usampler2D u_counts; // workers per line
 uniform vec2 u_origin;   // the bounds' corner, radians from the camera's centre
 uniform vec2 u_span;     // the bounds' size, radians
 uniform float u_gain;    // the layer's exposure and fade
+uniform float u_reach;   // tangent of the angle from the camera's centre that lines are cut off at
 uniform float u_halfWidth; // device px, the quad's half width, room for smoothing included
 uniform float u_alpha;
 uniform float u_countPower;
@@ -36,6 +37,11 @@ out float v_side;
 out float v_alpha;
 ${GLOBE_GLSL}
 const vec2 CORNERS[6] = vec2[6](vec2(0, -1), vec2(0, 1), vec2(1, -1), vec2(1, -1), vec2(0, 1), vec2(1, 1));
+vec3 fromPlane(vec2 g) { // the surface under a point on that plane
+  float q = 1.0 + dot(g, g);
+  float r = sqrt(q);
+  return vec3(g / r, dot(g, g) / (q + r));
+}
 void main() {
   int line = gl_VertexID / 6;
   vec2 corner = CORNERS[gl_VertexID - line * 6];
@@ -43,20 +49,45 @@ void main() {
   ivec2 at = ivec2(line % width, line / width);
   vec4 ends = vec4(texelFetch(u_ends, at, 0)) / 65535.0;
   float count = float(texelFetch(u_counts, at, 0).r);
-  // Straight between its ends on screen: within a state that's a pixel or two at most from
-  // the line along the globe.
-  vec3 homeAt = onGlobe(u_origin + ends.xy * u_span);
-  vec3 workAt = onGlobe(u_origin + ends.zw * u_span);
-  vec2 home = homeAt.xy;
-  vec2 work = workAt.xy;
+  // A line can end far outside the view, even over the horizon, so it's cut to the part near
+  // the view. That's done on the plane touching the globe at the view's centre, seen from the
+  // globe's middle, where the shortest way between two places is a straight line.
+  vec3 homeAt = surface(u_origin + ends.xy * u_span);
+  vec3 workAt = surface(u_origin + ends.zw * u_span);
+  vec2 from = homeAt.xy / (1.0 - homeAt.z);
+  vec2 to = workAt.xy / (1.0 - workAt.z);
+  float limit = u_reach * u_reach;
+  bool isSeen = true;
+  float start = 0.0;
+  float end = 1.0;
+  vec3 startAt = homeAt;
+  vec3 endAt = workAt;
+  if (max(dot(from, from), dot(to, to)) > limit) {
+    vec2 run = to - from;
+    float a = max(dot(run, run), 1e-20);
+    float b = dot(from, run);
+    float turn = from.x * run.y - from.y * run.x;
+    float inside = a * limit - turn * turn;
+    float root = sqrt(max(inside, 0.0));
+    start = max(0.0, (-b - root) / a);
+    end = min(1.0, (-b + root) / a);
+    isSeen = inside > 0.0 && start < end;
+    if (start > 0.0) startAt = fromPlane(from + start * run);
+    if (end < 1.0) endAt = fromPlane(from + end * run);
+  }
+  vec2 home = toScreen(startAt);
+  vec2 work = toScreen(endAt);
   vec2 along = work - home;
   float len = length(along);
   vec2 dir = len > 1e-4 ? along / len : vec2(1.0, 0.0);
   vec2 normal = vec2(-dir.y, dir.x);
   vec2 p = mix(home, work, corner.x) + normal * corner.y * u_halfWidth;
-  bool isSeen = min(homeAt.z, workAt.z) > 0.0;
   gl_Position = isSeen ? vec4(p / (0.5 * u_viewport), 0.0, 1.0) : vec4(2.0, 2.0, 2.0, 1.0);
-  v_t = corner.x;
+  // How far along the whole line this end of the part drawn is, for its colour.
+  float whole = max(distance(homeAt, workAt), 1e-12);
+  v_t = corner.x < 0.5
+    ? (start > 0.0 ? min(1.0, distance(homeAt, startAt) / whole) : 0.0)
+    : (end < 1.0 ? min(1.0, distance(homeAt, endAt) / whole) : 1.0);
   v_side = corner.y * u_halfWidth;
   v_alpha = min(u_alphaMax, u_alpha * pow(count, u_countPower)) * u_gain;
 }`;
@@ -284,7 +315,7 @@ export class Renderer {
     this.lightFormat = gl.getExtension("EXT_color_buffer_float") ? gl.RGBA16F : gl.RGBA8;
 
     this.linePass = createPass(gl, LINE_VERTEX, LINE_FRAGMENT, [
-      ...GLOBE_UNIFORMS, "u_origin", "u_span", "u_gain", "u_ends", "u_counts", "u_halfWidth", "u_alpha", "u_countPower", "u_alphaMax",
+      ...GLOBE_UNIFORMS, "u_origin", "u_span", "u_gain", "u_reach", "u_ends", "u_counts", "u_halfWidth", "u_alpha", "u_countPower", "u_alphaMax",
       "u_home", "u_work", "u_homeFadeTo", "u_workFadeFrom", "u_mid", "u_coreHalf", "u_thinness",
     ]);
     this.pointPass = createPass(gl, POINT_VERTEX, POINT_FRAGMENT, [
@@ -329,7 +360,7 @@ export class Renderer {
     this.closeStates();
     const layer: StateLayer = {
       meta,
-      home: fit(meta.bounds, this.size),
+      home: fit(meta.homeBounds, this.size),
       sample: textures(),
       focus: textures(),
       isFocused: false,
@@ -471,7 +502,7 @@ export class Renderer {
       c.width = Math.max(1, Math.round(clientWidth * dpr));
       c.height = Math.max(1, Math.round(clientHeight * dpr));
     }
-    for (const layer of this.layers) layer.home = fit(layer.meta.bounds, this.size);
+    for (const layer of this.layers) layer.home = fit(layer.meta.homeBounds, this.size);
     this.requestRender();
   }
 
@@ -577,6 +608,7 @@ export class Renderer {
     gl.uniform1i(u.u_counts!, 1);
     setGlobe(gl, u, this.camera, width, height);
     setBounds(gl, u, this.camera, layer.meta.bounds);
+    setReach(gl, u, this.camera, width, height);
     gl.uniform1f(u.u_gain!, eased(layer.shown) * (layer.isFocused ? CONFIG.focusExposure : CONFIG.exposure));
     gl.uniform1f(u.u_halfWidth!, drawn / 2 + CONFIG.lineSoftEdge);
     gl.uniform1f(u.u_coreHalf!, drawn / 2);
