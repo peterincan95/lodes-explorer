@@ -540,7 +540,7 @@ export function App() {
       <div className="map-controls">
         {/* The select lies unseen over its button, so the menu is the browser's own. */}
         <div className="map-button state-select">
-          <span aria-hidden="true">{COPY.stateLabel}</span>
+          <span aria-hidden="true">{COPY.states[state]}</span>
           <svg viewBox="0 0 12 12" aria-hidden="true">
             <path d="M0.5 3h11L6 9z" />
           </svg>

@@ -3,6 +3,7 @@ export const COPY = {
   // {state} is the chosen state's name
   pageTitle: "{state} Commutes",
   mapLabel: "Map of {state}'s commutes from home to work, by census block, 2024",
+  // Read out by screen readers; the button itself shows the state's name
   stateLabel: "Select State",
   states: {
     ca: "California",
