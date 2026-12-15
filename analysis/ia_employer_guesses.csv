@@ -1,0 +1,17 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,16764,Iowa City,41.6719,-91.54272,University of Iowa,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.67,0.74,191030023001004
+2,14688,Iowa City,41.66375,-91.5481,University of Iowa Hospitals,,high,,Health care 99%; Information 0%; Other services 0%,0.98,0.12,0.77,191030023002026
+3,8675,West Des Moines,41.5573,-93.80616,Wells Fargo,,high,West Des Moines campus,Finance 99%; Retail 0%; Professional services 0%,0.0,0.99,0.94,190490508161027
+4,8107,Ames,42.0241,-93.65206,Iowa State University,,high,,Education 99%; Food/lodging 1%; Management of companies 0%,0.99,0.84,0.82,191690008002013
+5,6795,Cedar Rapids,42.03208,-91.64175,Collins Aerospace,,high,Cedar Rapids,Manufacturing 92%; Arts/recreation 2%; Professional services 2%,0.0,0.96,0.93,191130002132002
+6,6660,Des Moines,41.5895,-93.62827,Principal Financial Group,,high,,Finance 98%; Real estate 1%; Health care 1%,0.0,0.99,0.95,191530051014008
+7,5819,Des Moines,41.59849,-93.6251,MercyOne Des Moines Medical Center,,high,,Health care 95%; Admin/support 3%; Professional services 1%,0.0,0.95,0.61,191530049001042
+8,5217,Waterloo,42.51239,-92.25747,Tyson Foods,,high,Waterloo plant,Manufacturing 92%; Admin/support 5%; Transport/warehousing 2%,0.0,0.99,0.8,190130027002023
+9,4899,Des Moines,41.58992,-93.63413,Iowa Methodist Medical Center,,high,,Health care 91%; Management of companies 6%; Admin/support 2%,0.0,0.93,0.67,191530051012002
+10,4743,West Des Moines,41.59795,-93.78149,Mixed (many employers),,mixed,,Health care 37%; Finance 29%; Management of companies 19%,0.0,0.92,0.77,191530111131002
+11,4081,Bondurant,41.6771,-93.47003,Amazon (fulfilment centre),,high,Bondurant,Transport/warehousing 98%; Real estate 1%; Admin/support 0%,0.0,0.99,0.41,191530101021145
+12,3221,Sioux City,42.41831,-96.39352,Seaboard Triumph Foods,,high,Sioux City,Manufacturing 92%; Wholesale 3%; Admin/support 2%,0.0,0.96,0.85,191930036004030
+13,3220,"Lake Prairie township (Marion, IA)",41.40802,-92.89092,Vermeer,Pella Corporation,medium,Pella,Manufacturing 99%; Wholesale 1%,0.0,1.0,0.95,191250302012005
+14,3122,Cedar Rapids,41.92385,-91.639,Transamerica,,medium,Cedar Rapids,Finance 88%; Professional services 10%; Health care 2%,0.0,0.97,0.91,191130030031013
+15,3014,Storm Lake,42.64163,-95.18749,Tyson Foods,,high,Storm Lake,Manufacturing 94%; Admin/support 6%; Other services 0%,0.0,1.0,0.86,190219604002074
+16,2982,"Peru township (Dubuque, IA)",42.56677,-90.68963,John Deere (Dubuque Works),,high,,Manufacturing 92%; Transport/warehousing 6%; Admin/support 1%,0.0,0.98,0.91,190610101031012

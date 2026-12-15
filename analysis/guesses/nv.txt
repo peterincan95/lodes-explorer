@@ -1,0 +1,16 @@
+# rank|guess 1|guess 2|confidence|note
+1|Clark County School District||high|
+2|The Venetian||high|
+3|Caesars Palace|The Mirage|medium|both were open in the data year
+4|Bellagio||high|
+5|Tesla (Gigafactory Nevada)|Panasonic|high|
+6|Station Casinos||low|
+7|Wynn Las Vegas||high|
+8|University Medical Center||high|
+9|Planet Hollywood|Paris Las Vegas|medium|
+10|Aria||high|CityCenter
+11|Las Vegas Airport||high|airlines and airport services
+12|Amazon (fulfilment centre)||high|North Las Vegas
+13|MGM Grand||high|
+14|University of Nevada, Reno||high|
+15|Clark County|City of Las Vegas|medium|

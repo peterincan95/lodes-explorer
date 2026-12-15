@@ -1,0 +1,9 @@
+# rank|guess 1|guess 2|confidence|note
+1|Dartmouth Hitchcock Medical Center||high|
+2|Fidelity Investments||high|Merrimack
+3|||mixed|
+4|University of New Hampshire||high|
+5|Dartmouth College||high|
+6|Elliot Hospital||high|
+7|BAE Systems||medium|Nashua
+8|Concord Hospital||high|

@@ -1,0 +1,31 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,36198,Rochester,44.02251,-92.46592,Mayo Clinic,,high,,Health care 92%; Admin/support 7%; Food/lodging 1%,0.0,0.99,0.9,271090001001015
+2,26139,Minneapolis,44.97304,-93.23514,University of Minnesota,,high,,Education 100%; Other services 0%; Professional services 0%,0.99,0.45,0.73,270531049011003
+3,14389,Rochester,44.02037,-92.48017,"Mayo Clinic Hospital, Saint Marys",,high,,Health care 100%; Admin/support 0%; Professional services 0%,0.0,1.0,0.92,271090004003000
+4,13973,"Fort Snelling UT (Hennepin, MN)",44.88446,-93.23895,Minneapolis-St. Paul Airport,,high,airlines and airport services,Transport/warehousing 55%; Admin/support 22%; Food/lodging 15%,0.1,0.93,0.56,270539800001003
+5,11553,Eden Prairie,44.85989,-93.43378,Optum,,high,Eden Prairie campus,Professional services 90%; Retail 3%; Health care 2%,0.0,0.92,0.91,270530260191006
+6,11267,Minneapolis,44.95491,-93.26193,Abbott Northwestern Hospital,,high,,Health care 97%; Professional services 1%; Admin/support 1%,0.0,0.96,0.81,270531258001004 270531258004000
+7,9180,Minnetonka,44.89893,-93.44363,Home care agency,,low,"Minnetonka, low pay",Health care 89%; Management of companies 4%; Finance 2%,0.0,0.93,0.31,270530261043005
+8,9026,Minneapolis,44.96763,-93.23691,M Health Fairview University of Minnesota Medical Center,,high,,Health care 61%; Management of companies 24%; Professional services 13%,0.0,0.99,0.83,270531048023017
+9,8999,Minneapolis,44.9721,-93.26241,Hennepin County Medical Center,,high,,Health care 100%; Admin/support 0%; Other services 0%,0.0,1.0,0.84,270531054003011
+10,8991,Minnetonka,44.89705,-93.40327,UnitedHealth Group,,high,Minnetonka headquarters,Finance 96%; Health care 3%; Manufacturing 0%,0.0,0.95,0.95,270530261041016
+11,8605,St. Paul,44.96269,-93.06515,HealthPartners,,low,,Management of companies 98%; Arts/recreation 1%; Manufacturing 0%,0.0,0.99,0.96,271230331001002
+12,7730,Duluth,46.79336,-92.09568,Essentia Health-St. Mary's Medical Center,,high,,Health care 98%; Professional services 1%; Other services 0%,0.0,1.0,0.74,271370016001015 271370017002015
+13,7415,Marshall,44.45775,-95.78126,Home care agency,Avera Marshall,low,,Health care 100%; Real estate 0%,0.0,1.0,0.42,270833605003011
+14,7365,Bloomington,44.85946,-93.22921,Cleaning or security company,,low,,Admin/support 89%; Finance 7%; Public administration 1%,0.01,0.9,0.18,270530251004032
+15,7177,Maple Grove,45.10735,-93.47123,Boston Scientific,,high,Maple Grove,Manufacturing 60%; Wholesale 33%; Admin/support 6%,0.0,0.97,0.82,270530267182009
+16,6412,St. Cloud,45.5821,-94.17074,St. Cloud Hospital,,high,,Health care 100%; Construction 0%; Finance 0%,0.0,1.0,0.73,271450009011033
+17,6287,Minneapolis,44.97804,-93.27035,Mixed (many employers),,mixed,,Professional services 45%; Finance 25%; Admin/support 16%,0.0,0.87,0.84,270531261024010
+18,6272,Eden Prairie,44.87345,-93.41301,Mixed (many employers),,mixed,,Admin/support 47%; Professional services 30%; Construction 10%,0.0,0.82,0.68,270530260072024
+19,6167,Golden Valley,44.98436,-93.33364,Mortenson,,low,,Management of companies 56%; Construction 25%; Transport/warehousing 10%,0.0,0.93,0.85,270530218001003
+20,6120,Minneapolis,44.9773,-93.2654,Hennepin County,City of Minneapolis,high,,Public administration 68%; Construction 17%; Utilities 5%,0.99,0.42,0.86,270531261021008
+21,6012,Minneapolis,44.97376,-93.27584,Target,,high,Minneapolis headquarters,Management of companies 97%; Food/lodging 2%; Real estate 0%,0.0,0.98,0.94,270531044003013
+22,5744,Golden Valley,44.97401,-93.39531,General Mills,,low,,Professional services 49%; Management of companies 31%; Wholesale 9%,0.0,0.73,0.95,270530219003009
+23,5723,St. Louis Park,44.93004,-93.36186,Methodist Hospital,,high,St. Louis Park,Health care 100%; Real estate 0%; Other services 0%,0.0,0.99,0.83,270530230003025
+24,5719,Minneapolis,44.97708,-93.26189,Wells Fargo,,medium,Downtown East towers,Finance 81%; Construction 15%; Information 3%,0.0,0.98,0.94,270531261021005
+25,5714,St. Paul,44.94294,-93.10808,United Hospital,,high,St. Paul,Health care 100%; Finance 0%; Admin/support 0%,0.0,0.95,0.8,271230359001001
+26,5671,Fridley,45.09913,-93.24417,Mixed (many employers),,mixed,,Management of companies 79%; Transport/warehousing 21%; Retail 0%,0.0,0.99,0.9,270030511021000
+27,5604,Richfield,44.864,-93.30084,Best Buy,,high,Richfield headquarters,Management of companies 77%; Professional services 10%; Admin/support 9%,0.0,0.9,0.93,270530243001017
+28,5387,Arden Hills,45.07229,-93.15323,Boston Scientific,,high,Arden Hills,Manufacturing 75%; Admin/support 12%; Professional services 9%,0.0,0.9,0.86,271230408012000
+29,5138,St. Paul,44.94671,-93.09839,Travelers,,medium,downtown St. Paul,Finance 57%; Management of companies 40%; Wholesale 2%,0.0,0.98,0.98,271230342016006
+30,5071,Minneapolis,44.97438,-93.26787,Mixed (many employers),,mixed,,Information 47%; Professional services 42%; Finance 6%,0.0,0.89,0.95,270531044002001

@@ -1,0 +1,5 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+7364,1,"Anchorage municipality, AK","Anchorage Municipality, AK",61.19373,-149.77432,Education 100%; Food/lodging 0%; Retail 0%,0.99,0.47,0.76,0.54,020200017011003
+4609,1,"Anchorage municipality, AK","Anchorage Municipality, AK",61.18851,-149.81912,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.92,0.97,0.6,020200016021015
+3763,1,"Anchorage municipality, AK","Anchorage Municipality, AK",61.18269,-149.799,Health care 100%; Food/lodging 0%; Admin/support 0%,0.0,0.99,1.0,0.51,020200016024008
+3396,1,"Anchorage municipality, AK","Anchorage Municipality, AK",61.17888,-149.98336,Transport/warehousing 97%; Construction 1%; Food/lodging 1%,0.0,0.88,0.97,0.6,020200023011009

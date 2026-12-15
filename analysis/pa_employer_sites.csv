@@ -1,0 +1,59 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+30075,1,"Philadelphia city, PA","Philadelphia County, PA",39.94962,-75.19629,Health care 90%; Admin/support 5%; Management of companies 4%,0.0,0.99,0.99,0.86,421010369013000
+25227,1,"Philadelphia city, PA","Philadelphia County, PA",39.95331,-75.19354,Education 99%; Admin/support 0%; Food/lodging 0%,0.0,0.99,0.99,0.87,421010369024004
+18563,3,"Pittsburgh city, PA","Allegheny County, PA",40.4412,-80.00128,Finance 84%; Professional services 8%; Food/lodging 2%,0.0,0.92,0.96,0.91,420030201003006 420030201003016 420030201003021
+17720,1,"Pittsburgh city, PA","Allegheny County, PA",40.44462,-79.95261,Education 100%; Food/lodging 0%; Professional services 0%,0.0,0.99,1.0,0.78,420039822001004
+16272,1,"Tredyffrin township (Chester, PA)","Chester County, PA",40.05377,-75.50512,Finance 95%; Professional services 5%; Admin/support 0%,0.0,0.98,0.99,0.98,420293001074006
+16235,1,"College township (Centre, PA)","Centre County, PA",40.81844,-77.84084,Education 99%; Admin/support 1%; Construction 0%,0.98,0.77,0.89,0.84,420270116001034
+14749,1,"Hershey CDP, PA","Dauphin County, PA",40.27399,-76.67618,Health care 85%; Education 7%; Manufacturing 6%,0.07,0.99,1.0,0.82,420430241011044
+13079,2,"Philadelphia city, PA","Philadelphia County, PA",39.9549,-75.16938,Information 91%; Management of companies 6%; Admin/support 1%,0.0,0.94,0.96,0.94,421010004043000 421010004043001
+12136,1,"Pittsburgh city, PA","Allegheny County, PA",40.4413,-79.9949,Finance 50%; Management of companies 40%; Health care 4%,0.0,0.95,0.98,0.82,420030201004012
+11575,1,"Philadelphia city, PA","Philadelphia County, PA",39.89341,-75.22453,Transport/warehousing 90%; Food/lodging 5%; Retail 2%,0.06,0.93,0.97,0.66,421019809012002
+11382,1,"Salisbury township (Lehigh, PA)","Lehigh County, PA",40.56523,-75.52323,Health care 92%; Admin/support 5%; Food/lodging 3%,0.0,0.99,1.0,0.79,420770067033024
+10651,1,"Philadelphia city, PA","Philadelphia County, PA",39.95417,-75.17403,Professional services 69%; Finance 16%; Admin/support 5%,0.0,0.76,0.88,0.94,421010004011016
+10600,1,"Fountain Hill borough, PA","Lehigh County, PA",40.60972,-75.39316,Health care 100%; Food/lodging 0%; Admin/support 0%,0.0,0.98,0.99,0.79,420770068001003
+10530,1,"Philadelphia city, PA","Philadelphia County, PA",39.95209,-75.1678,Finance 50%; Professional services 31%; Health care 4%,0.0,0.75,0.91,0.89,421010004032003
+9871,1,"Pittsburgh city, PA","Allegheny County, PA",40.45701,-80.00336,Health care 96%; Professional services 3%; Finance 0%,0.0,0.96,1.0,0.77,420035651001046
+9589,1,"Philadelphia city, PA","Philadelphia County, PA",39.95275,-75.16929,Admin/support 61%; Professional services 33%; Finance 3%,0.0,0.9,0.95,0.58,421010004041000
+9046,1,"Mahoning township (Montour, PA)","Montour County, PA",40.96979,-76.60007,Health care 79%; Management of companies 12%; Finance 5%,0.0,0.99,0.99,0.72,420930502001055
+8789,1,"Philadelphia city, PA","Philadelphia County, PA",39.95402,-75.16415,Public administration 57%; Construction 43%; Other services 0%,0.98,0.31,0.82,0.86,421010004031001
+8693,1,"Findlay township (Allegheny, PA)","Allegheny County, PA",40.49447,-80.25701,Transport/warehousing 48%; Management of companies 38%; Food/lodging 3%,0.05,0.97,0.97,0.69,420034520001031
+8052,1,"Maxatawny township (Berks, PA)","Berks County, PA",40.53986,-75.73617,Manufacturing 100%; Admin/support 0%; Construction 0%,0.0,1.0,1.0,0.95,420110141021027
+7729,1,"Upper Gwynedd township (Montgomery, PA)","Montgomery County, PA",40.21463,-75.30187,Manufacturing 87%; Professional services 5%; Admin/support 3%,0.0,0.98,0.99,0.96,420912010053000
+7699,1,"Philadelphia city, PA","Philadelphia County, PA",39.94973,-75.15793,Health care 99%; Finance 0%; Food/lodging 0%,0.0,0.99,0.99,0.83,421010006002003
+7628,1,"Pittsburgh city, PA","Allegheny County, PA",40.44277,-79.96089,Health care 96%; Admin/support 3%; Professional services 1%,0.0,0.99,0.99,0.77,420030402002001
+7321,1,"Lancaster city, PA","Lancaster County, PA",40.04714,-76.30421,Health care 99%; Food/lodging 1%; Other services 0%,0.0,0.98,1.0,0.82,420710004002011
+7123,1,"Philadelphia city, PA","Philadelphia County, PA",39.95159,-75.16067,Transport/warehousing 80%; Public administration 10%; Food/lodging 4%,0.88,0.8,0.86,0.91,421010005001008
+7110,1,"Philadelphia city, PA","Philadelphia County, PA",39.95448,-75.15204,Public administration 98%; Health care 2%; Admin/support 0%,0.98,0.03,0.99,0.86,421010002002007
+6646,1,"Philadelphia city, PA","Philadelphia County, PA",39.94802,-75.1583,Education 99%; Health care 1%; Information 0%,0.0,0.98,0.99,0.77,421010009022001
+6523,1,"Pittsburgh city, PA","Allegheny County, PA",40.43829,-79.96234,Public administration 99%; Food/lodging 0%; Health care 0%,0.99,0.25,0.51,0.85,420030409001000
+6452,2,"Pittsburgh city, PA","Allegheny County, PA",40.43977,-79.99544,Finance 83%; Professional services 11%; Management of companies 3%,0.0,0.94,0.98,0.95,420030201004016 420030201004017
+6441,2,"Philadelphia city, PA","Philadelphia County, PA",40.00556,-75.15079,Health care 99%; Finance 0%; Food/lodging 0%,0.0,0.99,1.0,0.87,421010200002002 421010200002003
+6190,1,"Cranberry township (Butler, PA)","Butler County, PA",40.6775,-80.09083,Management of companies 55%; Professional services 10%; Manufacturing 9%,0.0,0.91,0.97,0.79,420199123042013
+6017,1,"Pittsburgh city, PA","Allegheny County, PA",40.44279,-79.94293,Education 89%; Admin/support 6%; Food/lodging 3%,0.0,0.98,0.98,0.82,420031401001015
+6003,1,"Philadelphia city, PA","Philadelphia County, PA",39.95339,-75.16753,Professional services 47%; Information 14%; Health care 11%,0.03,0.65,0.92,0.87,421010004032002
+6000,1,"York city, PA","York County, PA",39.94591,-76.71829,Health care 93%; Management of companies 7%; Professional services 0%,0.0,0.99,1.0,0.76,421330008002056
+5881,1,"West Reading borough, PA","Berks County, PA",40.33041,-75.95018,Health care 99%; Other services 1%; Professional services 0%,0.0,0.99,1.0,0.81,420110112003011
+5807,1,"Philadelphia city, PA","Philadelphia County, PA",39.95184,-75.15096,Public administration 87%; Other services 5%; Professional services 3%,0.87,0.19,0.95,0.95,421010001011001
+5553,1,"Pittsburgh city, PA","Allegheny County, PA",40.46718,-79.95339,Health care 91%; Admin/support 7%; Food/lodging 2%,0.0,0.99,0.99,0.72,420030902002014
+5191,1,"Philadelphia city, PA","Philadelphia County, PA",40.0365,-75.14269,Health care 97%; Professional services 2%; Other services 0%,0.0,0.99,1.0,0.79,421010282003023
+5158,1,"Plains township (Luzerne, PA)","Luzerne County, PA",41.2564,-75.80918,Health care 69%; Professional services 10%; Admin/support 8%,0.0,0.87,0.98,0.72,420792118001007
+5114,1,"Upper Gwynedd township (Montgomery, PA)","Montgomery County, PA",40.21568,-75.28293,Wholesale 82%; Professional services 7%; Construction 3%,0.0,0.86,0.97,0.95,420912010032013
+5098,1,"Media borough, PA","Delaware County, PA",39.91942,-75.39037,Admin/support 98%; Health care 1%; Finance 1%,0.0,0.96,0.97,0.13,420454075022000
+5000,1,"Philadelphia city, PA","Philadelphia County, PA",39.95359,-75.16911,Professional services 38%; Finance 28%; Admin/support 25%,0.0,0.86,0.94,0.86,421010004043004
+4994,1,"Philadelphia city, PA","Philadelphia County, PA",39.98236,-75.15643,Education 97%; Food/lodging 2%; Retail 0%,0.0,0.97,0.98,0.73,421010377001013
+4864,1,"Pittsburgh city, PA","Allegheny County, PA",40.47837,-79.89935,Health care 96%; Education 3%; Professional services 0%,0.95,0.84,0.92,0.96,420039818001003
+4778,1,"Philadelphia city, PA","Philadelphia County, PA",39.95518,-75.16551,Public administration 100%; Admin/support 0%; Other services 0%,1.0,0.83,0.94,0.86,421010003003012
+4691,1,"Horsham CDP, PA","Montgomery County, PA",40.16265,-75.14278,Transport/warehousing 44%; Professional services 23%; Health care 11%,0.0,0.9,0.96,0.65,420912005072002
+4671,1,"Philadelphia city, PA","Philadelphia County, PA",39.9536,-75.17072,Professional services 33%; Admin/support 19%; Finance 17%,0.0,0.61,0.8,0.85,421010004043003
+4657,1,"King of Prussia CDP, PA","Montgomery County, PA",40.08802,-75.39243,Retail 75%; Food/lodging 17%; Admin/support 4%,0.01,0.85,0.89,0.32,420919803002001
+4656,1,"Lower Swatara township (Dauphin, PA)","Dauphin County, PA",40.24312,-76.72964,Transport/warehousing 89%; Manufacturing 6%; Professional services 3%,0.0,0.95,0.98,0.64,420430236011001
+4587,1,"Jenkintown borough, PA","Montgomery County, PA",40.09418,-75.1249,Health care 66%; Admin/support 22%; Retail 5%,0.0,0.74,0.81,0.45,420912021003014
+4483,1,"Harrisburg city, PA","Dauphin County, PA",40.26393,-76.87915,Public administration 98%; Health care 2%; Information 0%,1.0,0.0,0.25,0.94,420430201002012
+4436,1,"Pittsburgh city, PA","Allegheny County, PA",40.45451,-79.9398,Health care 93%; Professional services 4%; Admin/support 2%,0.0,0.99,0.99,0.75,420030709001003
+4362,1,"Penn Wynne CDP, PA","Montgomery County, PA",39.98891,-75.25615,Health care 83%; Admin/support 9%; Professional services 3%,0.0,0.86,0.94,0.77,420912055031022
+4276,1,"King of Prussia CDP, PA","Montgomery County, PA",40.1011,-75.40435,Admin/support 34%; Wholesale 13%; Manufacturing 11%,0.0,0.75,0.96,0.67,420912058105000
+4258,1,"Philadelphia city, PA","Philadelphia County, PA",39.95379,-75.17231,Finance 97%; Admin/support 2%; Retail 1%,0.0,0.98,0.99,0.93,421010004042003
+4248,1,"Philadelphia city, PA","Philadelphia County, PA",39.95967,-75.1428,Public administration 76%; Health care 20%; Information 2%,0.76,0.9,0.15,0.78,421010367003029
+4158,1,"Plymouth Meeting CDP, PA","Montgomery County, PA",40.11877,-75.28444,Admin/support 73%; Professional services 11%; Finance 4%,0.0,0.76,0.85,0.48,420912040091015
+4105,1,"Abington township (Montgomery, PA)","Montgomery County, PA",40.12001,-75.11987,Health care 98%; Food/lodging 1%; Finance 1%,0.0,0.93,0.99,0.77,420912016072025

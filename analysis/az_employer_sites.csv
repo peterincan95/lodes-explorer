@@ -1,0 +1,31 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+16632,1,"Tucson CCD (Pima, AZ)","Pima County, AZ",32.09248,-110.81039,Manufacturing 92%; Professional services 4%; Admin/support 3%,0.0,0.99,0.99,0.97,040190040732076
+15925,1,"Phoenix city, AZ","Maricopa County, AZ",33.4466,-112.07829,Public administration 100%; Health care 0%; Admin/support 0%,1.0,0.09,0.85,0.84,040131141001045
+15690,2,"Phoenix city, AZ","Maricopa County, AZ",33.46454,-112.05696,Health care 96%; Retail 3%; Finance 0%,0.0,0.99,0.99,0.87,040131132042004 040131132042017
+15358,1,"Tempe city, AZ","Maricopa County, AZ",33.43049,-111.9332,Finance 71%; Construction 10%; Admin/support 4%,0.0,0.96,0.96,0.9,040133187001005
+15162,1,"Tempe city, AZ","Maricopa County, AZ",33.41934,-111.93197,Education 96%; Health care 1%; Food/lodging 1%,0.95,0.72,0.87,0.82,040133190011002
+15076,1,"Tucson city, AZ","Pima County, AZ",32.222,-110.97374,Education 57%; Public administration 43%; Management of companies 0%,1.0,0.59,0.71,0.71,040190001002009
+14038,1,"Tucson city, AZ","Pima County, AZ",32.23233,-110.9587,Education 97%; Food/lodging 2%; Retail 0%,0.97,0.49,0.55,0.78,040190005012004
+11402,2,"Phoenix city, AZ","Maricopa County, AZ",33.66806,-112.11182,Finance 97%; Wholesale 1%; Professional services 1%,0.0,0.97,0.98,0.9,040136147002022 040136165002000
+11179,1,"Phoenix city, AZ","Maricopa County, AZ",33.4388,-112.01085,Transport/warehousing 86%; Food/lodging 7%; Health care 4%,0.07,0.97,0.98,0.77,040131138006007
+10566,1,"Mesa city, AZ","Maricopa County, AZ",33.414,-111.83018,Education 99%; Professional services 0%; Public administration 0%,0.99,0.41,0.76,0.6,040134214002003
+10452,1,"Tempe city, AZ","Maricopa County, AZ",33.41218,-111.97738,Education 88%; Other services 7%; Finance 1%,0.87,0.65,0.9,0.5,040133197101010
+10374,1,"Phoenix city, AZ","Maricopa County, AZ",33.50778,-112.03273,Admin/support 58%; Health care 9%; Professional services 8%,0.0,0.89,0.78,0.71,040131085024000
+10068,1,"Scottsdale city, AZ","Maricopa County, AZ",33.58824,-111.79279,Health care 100%; Professional services 0%; Information 0%,0.0,0.99,1.0,0.91,040132168581001
+9191,1,"Chandler city, AZ","Maricopa County, AZ",33.23881,-111.88506,Manufacturing 55%; Construction 38%; Wholesale 4%,0.0,0.84,0.96,0.92,040139805001004
+8562,1,"Phoenix city, AZ","Maricopa County, AZ",33.47934,-112.04054,Health care 96%; Food/lodging 3%; Admin/support 0%,0.0,0.99,0.99,0.76,040131116021001
+8067,1,"Salt River CCD (Maricopa, AZ)","Maricopa County, AZ",33.51719,-111.88977,Admin/support 54%; Wholesale 17%; Information 15%,0.0,0.94,0.96,0.68,040139413001023
+8020,1,"Chandler city, AZ","Maricopa County, AZ",33.30969,-111.93247,Manufacturing 73%; Professional services 10%; Admin/support 6%,0.0,0.86,0.97,0.9,040138105002000
+7305,1,"Phoenix city, AZ","Maricopa County, AZ",33.45291,-112.06875,Utilities 74%; Professional services 8%; Management of companies 7%,0.02,0.95,0.98,0.91,040131131003010
+7144,1,"Tucson city, AZ","Pima County, AZ",32.24024,-110.94567,Health care 100%; Admin/support 0%; Information 0%,0.0,1.0,1.0,0.84,040190015004000
+6938,1,"Tempe city, AZ","Maricopa County, AZ",33.33778,-111.9627,Manufacturing 32%; Management of companies 18%; Finance 16%,0.0,0.82,0.9,0.75,040133199102015
+6739,1,"Phoenix city, AZ","Maricopa County, AZ",33.43411,-112.04059,Finance 96%; Admin/support 3%; Real estate 1%,0.0,0.98,0.99,0.89,040131172003000
+6639,1,"Phoenix city, AZ","Maricopa County, AZ",33.44978,-112.09362,Public administration 81%; Health care 19%; Professional services 1%,0.99,0.81,0.81,0.91,040131143011009
+6435,1,"Scottsdale city, AZ","Maricopa County, AZ",33.62084,-111.91905,Manufacturing 17%; Health care 12%; Construction 11%,0.0,0.34,0.66,0.72,040132168161002
+6388,1,"Phoenix city, AZ","Maricopa County, AZ",33.41514,-112.07093,Public administration 97%; Construction 3%; Finance 0%,0.97,0.05,1.0,0.89,040131154001005
+6355,1,"Chandler city, AZ","Maricopa County, AZ",33.29686,-111.8698,Education 99%; Health care 1%; Information 0%,0.99,0.68,0.83,0.67,040135231034012
+6344,1,"Chandler city, AZ","Maricopa County, AZ",33.35298,-111.87736,Health care 99%; Education 1%; Professional services 0%,0.0,0.99,0.99,0.22,040134222181006
+6297,1,"Tempe city, AZ","Maricopa County, AZ",33.4288,-111.96968,Retail 39%; Finance 14%; Health care 13%,0.0,0.92,0.92,0.82,040133197101002
+6275,1,"Chandler city, AZ","Maricopa County, AZ",33.26507,-111.89111,Finance 100%; Admin/support 0%; Real estate 0%,0.0,0.99,1.0,0.89,040138122002004
+6081,1,"Phoenix city, AZ","Maricopa County, AZ",33.48201,-112.07959,Health care 100%; Professional services 0%; Admin/support 0%,0.0,0.99,1.0,0.87,040131105013010
+5892,1,"Phoenix city, AZ","Maricopa County, AZ",33.51017,-112.03168,Professional services 20%; Finance 18%; Information 16%,0.0,0.78,0.78,0.77,040131077002013

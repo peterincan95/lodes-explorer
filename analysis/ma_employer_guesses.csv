@@ -1,0 +1,37 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,35429,Boston,42.33631,-71.10582,Brigham and Women's Hospital,Boston Children's Hospital,high,Longwood,Health care 94%; Other services 4%; Professional services 2%,0.0,0.98,0.84,250250810015006 250250810015012
+2,28526,Boston,42.36256,-71.06784,Massachusetts General Hospital,,high,,Health care 99%; Food/lodging 0%; Other services 0%,0.0,1.0,0.85,250250203011008
+3,23223,Cambridge,42.37311,-71.11837,Harvard University,,high,,Education 99%; Finance 0%; Food/lodging 0%,0.0,0.99,0.7,250173537004006
+4,19937,Boston,42.35334,-71.11949,Boston University,,high,,Education 99%; Arts/recreation 0%; Admin/support 0%,0.0,0.99,0.58,250250008071004
+5,14068,Cambridge,42.36011,-71.09095,MIT,,high,,Education 94%; Admin/support 5%; Professional services 1%,0.0,0.99,0.75,250173531022003
+6,13225,Boston,42.32995,-71.08377,Boston Public Schools,,high,Roxbury headquarters,Education 100%; Finance 0%; Professional services 0%,0.99,0.37,0.85,250250806013000
+7,12339,Worcester,42.27284,-71.79228,UMass Memorial Medical Center,,high,,Health care 90%; Admin/support 10%; Food/lodging 0%,0.0,1.0,0.75,250277319001013
+8,10701,Cambridge,42.36251,-71.08096,Biogen,,low,Kendall Square,Professional services 83%; Management of companies 9%; Wholesale 6%,0.0,0.89,0.73,250173523003006
+9,10473,Cambridge,42.36299,-71.08665,Mixed (many employers),,mixed,,Professional services 63%; Information 25%; Management of companies 4%,0.0,0.85,0.95,250173531021004
+10,9683,Amherst Town,42.40705,-72.53574,UMass Amherst,,high,,Education 100%; Real estate 0%; Information 0%,0.99,0.64,0.84,250158203003005
+11,9444,Springfield,42.10867,-72.59406,Baystate Medical Center,,high,,Health care 94%; Management of companies 5%; Admin/support 1%,0.0,1.0,0.74,250138011011002
+12,9224,Cambridge,42.36438,-71.09059,Novartis,,low,Cambridge,Professional services 97%; Food/lodging 1%; Finance 1%,0.0,0.9,0.97,250173524001012
+13,8740,Boston,42.32935,-71.06803,Boston Medical Center,,medium,,Health care 98%; Wholesale 1%; Admin/support 0%,0.0,0.98,0.88,250250801001023
+14,8492,Boston,42.36189,-71.01707,Logan Airport,,high,airlines and airport services,Transport/warehousing 81%; Food/lodging 15%; Real estate 2%,0.0,0.94,0.71,250259813001002
+15,8111,Boston,42.34671,-71.08264,Mixed (many employers),,mixed,,Professional services 27%; Finance 25%; Food/lodging 18%,0.0,0.87,0.84,250250106002006
+16,8083,Boston,42.36001,-71.06223,Commonwealth of Massachusetts,,high,Government Center,Public administration 92%; Professional services 4%; Health care 3%,0.92,0.49,0.85,250250303021039 250250303021040
+17,7910,Burlington,42.48987,-71.19431,Lahey Hospital & Medical Center,,high,Burlington,Health care 58%; Management of companies 19%; Professional services 8%,0.0,0.86,0.84,250173324011000
+18,7876,Boston,42.35107,-71.06937,MBTA,,high,Park Plaza,Transport/warehousing 81%; Food/lodging 9%; Professional services 3%,0.8,0.57,0.92,250250703022002
+19,7799,Somerville,42.39254,-71.0789,Mass General Brigham,,high,Assembly Row offices,Management of companies 84%; Finance 7%; Health care 4%,0.0,0.97,0.91,250173501061005
+20,7726,Boston,42.33616,-71.10373,Harvard Medical School,,high,Longwood,Education 99%; Other services 1%; Information 0%,0.0,0.99,0.7,250250810015007
+21,7583,Framingham,42.31177,-71.38553,TJX,,high,Framingham headquarters,Management of companies 77%; Transport/warehousing 15%; Retail 4%,0.0,0.98,0.62,250173837001020
+22,7580,Boston,42.35466,-71.05706,Mixed (many employers),,mixed,,Professional services 47%; Finance 17%; Information 10%,0.02,0.56,0.9,250250701042029
+23,7467,Boston,42.33932,-71.08975,Northeastern University,,high,,Education 99%; Retail 0%; Food/lodging 0%,0.0,0.99,0.84,250250104051006
+24,7388,Waltham,42.40759,-71.27526,Mixed (many employers),,mixed,,Professional services 56%; Management of companies 28%; Wholesale 5%,0.0,0.67,0.97,250173682003000
+25,7198,Boston,42.35985,-71.05711,City of Boston,,low,,Public administration 41%; Finance 19%; Professional services 14%,0.57,0.57,0.86,250250303021037
+26,7105,Boston,42.34631,-71.07942,Mixed (many employers),,mixed,,Retail 56%; Other services 13%; Construction 11%,0.0,0.89,0.79,250250106001001
+27,6850,Boston,42.36678,-71.06283,Mixed (many employers),,mixed,,Information 29%; Arts/recreation 20%; Food/lodging 18%,0.17,0.83,0.72,250250203051004
+28,6509,Worcester,42.2777,-71.76178,UMass Chan Medical School,,high,,Education 95%; Health care 4%; Finance 1%,0.94,0.89,0.84,250277320023020
+29,6263,Boston,42.34975,-71.06322,Tufts Medical Center,,high,,Health care 90%; Public administration 6%; Admin/support 2%,0.06,0.97,0.85,250250702021015
+30,6258,Boston,42.34813,-71.057,State Street,,low,,Finance 63%; Professional services 28%; Admin/support 3%,0.0,0.96,0.96,250250701041022
+31,5937,Boston,42.3594,-71.06074,Mixed (many employers),,mixed,,Professional services 32%; Finance 19%; Public administration 13%,0.2,0.5,0.88,250250303021038
+32,5750,Medford,42.40773,-71.11907,Tufts University,,high,,Education 100%; Admin/support 0%; Information 0%,0.0,0.99,0.58,250173395001016
+33,5727,Boston,42.35372,-71.05694,Mixed (many employers),,mixed,,Admin/support 39%; Professional services 28%; Finance 12%,0.0,0.57,0.79,250250701042041
+34,5723,Boston,42.34999,-71.07607,Liberty Mutual,,low,,Professional services 50%; Finance 46%; Utilities 1%,0.0,0.77,0.95,250250107021011
+35,5630,Boston,42.35521,-71.0554,Fidelity Investments,,low,,Finance 90%; Information 3%; Professional services 3%,0.0,0.94,0.95,250250701042027 250250701042028
+36,5474,Quincy,42.27576,-71.03484,State Street,,high,North Quincy,Finance 92%; Management of companies 3%; Other services 2%,0.0,0.93,0.95,250214172014016

@@ -1,0 +1,16 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,14221,Kansas City,39.05582,-94.61006,University of Kansas Hospital,,high,,Health care 99%; Admin/support 0%; Education 0%,0.32,1.0,0.78,202090452001007
+2,11975,"Riverside township (Sedgwick, KS)",37.6245,-97.28538,Spirit AeroSystems,,high,,Manufacturing 95%; Transport/warehousing 3%; Admin/support 1%,0.0,0.99,0.94,201730066001026
+3,10179,"Waco township (Sedgwick, KS)",37.64326,-97.41551,Textron Aviation,,high,Wichita,Manufacturing 94%; Education 4%; Admin/support 1%,0.0,1.0,0.95,201730092002068
+4,7803,Overland Park,38.91713,-94.65775,T-Mobile,,medium,former Sprint campus,Management of companies 65%; Finance 13%; Information 7%,0.0,0.91,0.91,200910532013027
+5,7481,Wichita,37.68885,-97.34007,Wichita Public Schools,,high,,Education 99%; Other services 0%; Professional services 0%,0.99,0.26,0.64,201730043012040
+6,6408,Topeka,39.0527,-95.69619,Stormont Vail Hospital,,high,,Health care 99%; Food/lodging 1%; Real estate 0%,0.0,1.0,0.77,201770021001011
+7,6185,Topeka,39.0466,-95.67529,State of Kansas,,high,Topeka,Public administration 96%; Professional services 2%; Food/lodging 1%,0.96,0.39,0.67,201770040002032 201770040002033
+8,5892,Olathe,38.87223,-94.76366,Olathe Public Schools,,high,,Education 100%; Construction 0%; Health care 0%,0.99,0.4,0.57,200910535062000
+9,5799,Lawrence,38.99474,-95.22963,University of Kansas,Lawrence Public Schools,medium,,Education 99%; Information 1%; Construction 0%,0.98,0.11,0.72,200450001002040
+10,4750,Olathe,38.88203,-94.82005,Johnson County,,high,Olathe,Public administration 100%,1.0,,0.86,200910535551014
+11,4416,Merriam,38.99593,-94.69152,AdventHealth Shawnee Mission,,high,,Health care 98%; Professional services 2%; Other services 0%,0.01,0.98,0.71,200910520012002
+12,4288,Kansas City,39.14826,-94.60508,General Motors (Fairfax Assembly),,high,,Manufacturing 86%; Transport/warehousing 6%; Professional services 2%,0.0,0.86,0.87,202099800001012
+13,4146,Manhattan,39.19419,-96.57821,Kansas State University,,high,,Education 99%; Professional services 1%,1.0,1.0,0.69,201610011011020
+14,4117,Overland Park,38.99654,-94.68326,Shawnee Mission School District,,high,,Education 99%; Food/lodging 1%; Arts/recreation 0%,0.99,0.31,0.72,200910511004005
+15,4089,Liberal,37.06037,-100.89697,National Beef,,high,Liberal,Manufacturing 90%; Admin/support 5%; Transport/warehousing 4%,0.0,0.99,0.92,201759657001000

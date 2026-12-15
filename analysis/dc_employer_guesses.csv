@@ -1,0 +1,6 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,25296,Washington,38.89462,-77.03047,US Department of Commerce,Ronald Reagan Building agencies,low,Federal Triangle,Public administration 84%; Admin/support 4%; Professional services 4%,0.84,0.57,0.95,110010058022007 110019800001028
+2,15879,Washington,38.92958,-77.01464,MedStar Washington Hospital Center,Children's National Hospital,high,,Health care 98%; Professional services 1%; Admin/support 1%,0.0,0.99,0.85,110010023021000 110010023021003
+3,13345,Washington,38.88687,-77.0112,US House of Representatives,,medium,"Capitol Hill, south side",Public administration 97%; Professional services 2%; Admin/support 1%,0.97,0.52,0.97,110019800001075 110019800001076
+4,12624,Washington,38.89674,-77.02651,FBI,,low,Pennsylvania Avenue,Public administration 90%; Professional services 5%; Health care 1%,0.91,0.7,0.98,110010058025016
+5,11499,Washington,38.88393,-77.02136,US Department of Housing and Urban Development,,low,L'Enfant Plaza area,Public administration 91%; Health care 5%; Food/lodging 2%,0.91,0.78,0.93,110010102024002 110010102026000

@@ -1,0 +1,6 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,10009,Fargo,46.84541,-96.87648,Sanford Medical Center Fargo,,high,,Health care 100%; Admin/support 0%; Construction 0%,0.0,1.0,0.68,380170407001001
+2,3908,Bismarck,46.80748,-100.78231,Sanford Medical Center Bismarck,CHI St. Alexius Health,high,,Health care 99%; Other services 1%; Wholesale 0%,0.0,0.99,0.72,380150101004019
+3,3137,Bismarck,46.81488,-100.79534,Bismarck Public Schools,,high,,Education 100%; Real estate 0%; Information 0%,1.0,0.36,0.55,380150105002004
+4,3136,Fargo,46.89586,-96.80617,North Dakota State University,,high,,Education 99%; Public administration 1%; Other services 0%,1.0,0.25,0.74,380170003004001
+5,3055,Fargo,46.8806,-96.7839,Fargo Public Schools,,high,,Education 98%; Admin/support 2%; Other services 0%,0.97,0.04,0.62,380170007001002

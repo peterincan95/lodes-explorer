@@ -1,0 +1,41 @@
+# rank|guess 1|guess 2|confidence|note
+1|Fairfax County Public Schools||high|
+2|Newport News Shipbuilding||high|
+3|University of Virginia||high|
+4|Virginia Beach City Public Schools||high|
+5|Prince William County Public Schools||high|
+6|Inova Fairfax Hospital||high|
+7|||mixed|
+8|Dulles Airport||high|airlines and airport services
+9|Capital One||high|Tysons headquarters
+10|Sentara Norfolk General Hospital||high|
+11|Capital One||high|West Creek campus
+12|Carilion Roanoke Memorial Hospital||high|
+13|Deloitte||low|Rosslyn
+14|Chesterfield County Public Schools||high|
+15|Virginia Tech||high|
+16|Fairfax County Government||high|
+17|||mixed|
+18|Henrico County Public Schools||high|
+19|||mixed|
+20|||mixed|
+21|Chippenham Hospital||medium|
+22|Chesapeake Public Schools||high|
+23|||mixed|
+24|Loudoun County Public Schools||high|
+25|UVA Health University Hospital||high|
+26|Virginia Commonwealth University||high|
+27|George Mason University||high|
+28|Amazon (fulfilment centre)||high|Chester
+29|||mixed|
+30|Reagan National Airport||high|
+31|Norfolk Public Schools||high|
+32|VCU Medical Center||high|
+33|Richmond Public Schools||high|
+34|Arlington Public Schools||medium|
+35|Navy Federal Credit Union||high|Vienna headquarters
+36|MITRE||high|McLean campus
+37|||mixed|
+38|||mixed|
+39|City of Norfolk||medium|
+40|Leidos||low|

@@ -1,5 +1,5 @@
 import { CONFIG } from "./config.js";
-import { US, angleAt, clamp, fit, flightPath, holdAt, unproject, type Camera } from "./globe";
+import { US, altitudeFor, angleAt, clamp, fit, flightPath, holdAt, unproject, type Bounds, type Camera } from "./globe";
 
 // Zoom change per pixel of wheel movement. Trackpad pinches report far smaller steps.
 const WHEEL_SPEED = 0.002;
@@ -26,12 +26,14 @@ const prefersLessMotion = () => matchMedia("(prefers-reduced-motion: reduce)").m
 /**
  * The globe's camera, moved by the wheel, by dragging and by pinching, and flown from state
  * to state. It stays near the US: zoomed right out shows the lower 48, and the view can only
- * go a little past them.
+ * go a little past them and the open state.
  */
 export class PanZoom {
   camera: Camera = fit(US, { width: 1, height: 1 });
   /** The open state's view, which is zoom 1. */
   private home: Camera | null = null;
+  /** The open state's extent, which may lie past the lower 48. */
+  private homeBounds: Bounds = US;
   private size = { width: 1, height: 1 };
   private pointers = new Map<number, Pointer>();
   /** The frame of a flight or a drift; only one runs at a time. */
@@ -77,9 +79,10 @@ export class PanZoom {
   }
 
   /** Opens a state's view: flies there, or with `isInstant` (or reduced motion) goes straight to it. */
-  open(home: Camera, isInstant = false) {
+  open(home: Camera, bounds: Bounds, isInstant = false) {
     this.stop();
     this.home = home;
+    this.homeBounds = bounds;
     if (isInstant || prefersLessMotion() || !(CONFIG.flightMs > 0)) return this.go(home);
     const path = flightPath(this.camera, home, this.ceiling);
     const began = performance.now();
@@ -103,9 +106,9 @@ export class PanZoom {
     return Math.max(fit(US, this.size).altitude, this.home?.altitude ?? 0);
   }
 
-  /** The lowest it goes: CONFIG.maxZoom on the open state. */
+  /** The lowest it goes: CONFIG.maxZoom on the open state, or the closest view allowed if that's higher. */
   private get floor() {
-    return this.home ? this.home.altitude / CONFIG.maxZoom : 0;
+    return this.home ? Math.min(this.home.altitude, Math.max(this.home.altitude / CONFIG.maxZoom, altitudeFor(CONFIG.closestView))) : 0;
   }
 
   /** Stops every motion under way. */
@@ -177,7 +180,8 @@ export class PanZoom {
   /**
    * Keeps the view near the US: its edges can go past the lower 48 by CONFIG.panMargin of
    * the view. That closes in to nothing zoomed right out, so the whole US is always what
-   * shows there. The open state's own view is always within reach.
+   * shows there. The open state gets the same margins, so one past the lower 48 (Alaska) can
+   * be panned all over, until zooming out leads back to the whole US.
    */
   private limited(camera: Camera): Camera {
     const { width, height } = this.size;
@@ -187,15 +191,20 @@ export class PanZoom {
     const out = camera.altitude / ceiling;
     const homeward = ceiling > home.altitude ? clamp((ceiling - camera.altitude) / (ceiling - home.altitude), 0, 1) : 1;
     const reach = (pixels: number) => (angleAt(camera, height, pixels) * 180) / Math.PI;
-    const limit = (center: number, start: number, span: number, half: number, homeCenter: number) => {
-      const inset = Math.min(half, span / 2) - CONFIG.panMargin * 2 * half * (1 - out * out);
-      const [low, high] = [start + inset, start + span - inset];
-      return clamp(center, low + Math.min(0, homeCenter - low) * homeward, high + Math.max(0, homeCenter - high) * homeward);
+    const limit = (center: number, half: number, [start, span]: [number, number], [homeStart, homeSpan]: [number, number]) => {
+      const range = (from: number, length: number) => {
+        const inset = Math.min(half, length / 2) - CONFIG.panMargin * 2 * half * (1 - out * out);
+        return [from + inset, from + length - inset] as const;
+      };
+      const [low, high] = range(start, span);
+      const [homeLow, homeHigh] = range(homeStart, homeSpan);
+      return clamp(center, low + Math.min(0, homeLow - low) * homeward, high + Math.max(0, homeHigh - high) * homeward);
     };
+    const { homeBounds } = this;
     return {
       altitude: camera.altitude,
-      lon: limit(camera.lon, US.west, US.lonSpan, reach(width / 2) / Math.cos((camera.lat * Math.PI) / 180), home.lon),
-      lat: limit(camera.lat, US.south, US.latSpan, reach(height / 2), home.lat),
+      lon: limit(camera.lon, reach(width / 2) / Math.cos((camera.lat * Math.PI) / 180), [US.west, US.lonSpan], [homeBounds.west, homeBounds.lonSpan]),
+      lat: limit(camera.lat, reach(height / 2), [US.south, US.latSpan], [homeBounds.south, homeBounds.latSpan]),
     };
   }
 

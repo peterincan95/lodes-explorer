@@ -1,0 +1,12 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+11195,1,"Omaha city, NE","Douglas County, NE",41.25572,-95.97975,Health care 59%; Education 37%; Professional services 2%,0.37,0.98,0.99,0.79,310550044001009
+8548,1,"Lincoln city, NE","Lancaster County, NE",40.81244,-96.64002,Education 97%; Food/lodging 1%; Retail 1%,0.97,0.56,0.61,0.63,311090013011002
+8110,1,"Lincoln city, NE","Lancaster County, NE",40.82658,-96.66541,Education 100%; Professional services 0%; Admin/support 0%,0.99,0.58,0.73,0.8,311090009003002
+7485,1,"Omaha city, NE","Douglas County, NE",41.26743,-95.95904,Education 99%; Health care 1%,0.99,0.26,0.67,0.67,310550051002000
+5607,2,"Omaha city, NE","Douglas County, NE",41.25918,-96.04134,Health care 94%; Management of companies 4%; Other services 0%,0.0,0.91,0.99,0.7,310550067011020 310550067012014
+5556,1,"Dakota precinct (Dakota, NE)","Dakota County, NE",42.42262,-96.41809,Manufacturing 95%; Admin/support 4%; Health care 1%,0.0,0.99,1.0,0.78,310430103003046
+5454,1,"Omaha city, NE","Douglas County, NE",41.25709,-95.93979,Public administration 98%; Professional services 2%; Food/lodging 0%,0.99,0.4,0.71,0.83,310550018003019
+5113,1,"Richland VIII precinct (Sarpy, NE)","Sarpy County, NE",41.15799,-96.14174,Transport/warehousing 87%; Management of companies 12%; Retail 0%,0.0,0.99,1.0,0.68,311530106291074
+4089,1,"Omaha city, NE","Douglas County, NE",41.26037,-96.07859,Finance 60%; Professional services 26%; Health care 6%,0.0,0.75,0.91,0.84,310550067031006
+3882,1,"Lincoln city, NE","Lancaster County, NE",40.80846,-96.70777,Public administration 100%; Finance 0%,1.0,1.0,0.0,0.82,311090020023004
+3589,1,"Lincoln city, NE","Lancaster County, NE",40.79777,-96.6501,Health care 96%; Management of companies 4%; Food/lodging 1%,0.0,0.91,0.98,0.67,311090015001001

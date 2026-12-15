@@ -1,0 +1,10 @@
+# rank|guess 1|guess 2|confidence|note
+1|Billings Clinic||high|
+2|Montana State University||high|
+3|St. Vincent Regional Hospital||high|
+4|Logan Health Medical Center||high|Kalispell
+5|University of Montana||high|
+6|Billings Public Schools||high|
+7|Providence St. Patrick Hospital||high|
+8|Bozeman Health Deaconess Regional Medical Center||high|
+9|Benefis Health System||high|

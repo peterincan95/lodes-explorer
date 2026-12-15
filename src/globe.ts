@@ -61,6 +61,11 @@ export function project(camera: Camera, { width, height }: Size, lon: number, la
   return [width / 2 + x * scale, height / 2 - y * scale];
 }
 
+const EARTH_RADIUS_KM = 6371;
+
+/** The altitude at which the view is `km` tall at its middle. */
+export const altitudeFor = (km: number) => km / EARTH_RADIUS_KM / 2 / Math.tan((CONFIG.fieldOfView * RAD) / 2);
+
 /** The angle from the middle of the view of what's seen `pixels` from it, in radians (the horizon's, past it). */
 export function angleAt(camera: Camera, height: number, pixels: number) {
   const tilt = Math.atan(pixels / focalLength(height));

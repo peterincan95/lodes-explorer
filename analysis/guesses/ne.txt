@@ -1,0 +1,12 @@
+# rank|guess 1|guess 2|confidence|note
+1|Nebraska Medicine|University of Nebraska Medical Center|high|
+2|Lincoln Public Schools||high|
+3|University of Nebraska-Lincoln||high|
+4|Omaha Public Schools||high|
+5|Nebraska Methodist Hospital||high|
+6|Tyson Foods||high|Dakota City plant
+7|City of Omaha|Douglas County|medium|
+8|Werner Enterprises|Amazon|medium|
+9|||mixed|
+10|State of Nebraska||high|Lincoln
+11|Bryan Medical Center||high|

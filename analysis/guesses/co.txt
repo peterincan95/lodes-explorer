@@ -1,0 +1,38 @@
+# rank|guess 1|guess 2|confidence|note
+1|Denver Airport|United Airlines|high|airlines and airport services
+2|University of Colorado Anschutz|UCHealth University Hospital|high|
+3|City and County of Denver||high|Civic Center
+4|Jefferson County Public Schools||high|
+5|Denver Public Schools||high|
+6|Saint Joseph Hospital||high|
+7|Colorado State University||high|
+8|Denver Health||high|
+9|University of Colorado Boulder||high|
+10|||mixed|
+11|Cherry Creek School District||high|
+12|University of Denver||high|
+13|Douglas County School District||high|
+14|||mixed|
+15|Children's Hospital Colorado||high|
+16|Lockheed Martin||high|Waterton Canyon
+17|Aurora Public Schools||high|
+18|St. Vrain Valley Schools||high|Longmont
+19|||mixed|
+20|JBS||high|Greeley plant
+21|Adams 12 Five Star Schools||high|
+22|||mixed|
+23|Swedish Medical Center||high|
+24|||mixed|
+25|Amazon (fulfilment centre)||high|Thornton
+26|Colorado School of Mines||high|
+27|||mixed|
+28|Charles Schwab||high|Lone Tree campus
+29|UPS||medium|Commerce City
+30|Academy School District 20||high|
+31|Empower||low|
+32|Porter Adventist Hospital||high|
+33|Park Meadows Mall||high|many shops
+34|||mixed|
+35|Beaver Creek Resort||high|Vail Resorts
+36|||mixed|
+37|||mixed|

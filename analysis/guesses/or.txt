@@ -1,0 +1,26 @@
+# rank|guess 1|guess 2|confidence|note
+1|Oregon Health & Science University||high|
+2|Intel (Ronler Acres)||high|Hillsboro
+3|Nike||high|Beaverton headquarters
+4|Providence (offices)||medium|beside the Portland hospital
+5|State of Oregon||medium|Salem
+6|Oregon State University||high|
+7|Portland Airport||high|airlines and airport services
+8|Providence St. Vincent Medical Center||high|
+9|Kaiser Permanente Sunnyside Medical Center||high|
+10|PeaceHealth||medium|Eugene
+11|Salem Hospital||high|
+12|University of Oregon|Eugene School District 4J|low|
+13|Providence Portland Medical Center||high|
+14|Intel (Jones Farm)||high|Hillsboro
+15|Amazon (fulfilment centre)||high|Troutdale
+16|Staffing company||low|
+17|St. Charles Bend||high|
+18|Daimler Truck||high|Swan Island
+19|Portland State University||high|
+20|Legacy Emanuel Medical Center||high|
+21|||mixed|
+22|Asante Rogue Regional Medical Center||high|
+23|Home care agency||low|low pay
+24|||mixed|
+25|||mixed|

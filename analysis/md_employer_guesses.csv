@@ -1,0 +1,29 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,22482,"District 1 (Anne Arundel, MD)",39.17697,-76.69056,Northrop Grumman,BWI Airport,high,beside the airport,Manufacturing 59%; Transport/warehousing 35%; Food/lodging 2%,0.0,0.97,0.86,240039800001010
+2,18788,Bethesda,39.00174,-77.10462,National Institutes of Health,,high,,Public administration 91%; Professional services 6%; Admin/support 1%,0.91,0.64,0.97,240317050005004
+3,13552,Rockville,39.08319,-77.14993,Montgomery County Government,,high,Rockville,Public administration 98%; Information 1%; Admin/support 0%,0.98,0.53,0.8,240317009011011
+4,13260,Baltimore,39.28858,-76.6247,University of Maryland Medical Center,,high,,Health care 97%; Admin/support 1%; Other services 1%,0.26,0.96,0.8,245100402001023 245100402001028
+5,12454,College Park,38.98017,-76.93734,University of Maryland,,high,,Education 98%; Food/lodging 1%; Professional services 0%,0.97,0.31,0.71,240339800001052
+6,11194,Potomac,38.99979,-77.1585,National Institutes of Health,,low,,Public administration 99%; Professional services 0%; Other services 0%,0.99,0.27,0.99,240317060132006
+7,10849,Fulton,39.1579,-76.89767,Johns Hopkins Applied Physics Laboratory,,high,,Professional services 100%; Food/lodging 0%; Health care 0%,0.0,0.95,0.96,240276051051002
+8,10847,Baltimore,39.29658,-76.61668,Johns Hopkins Health System,Mercy Medical Center,low,,Health care 99%; Arts/recreation 1%; Admin/support 0%,0.01,1.0,0.78,245101102001003
+9,9519,Parole,38.96769,-76.56823,Anne Arundel County,,medium,Riva Road offices,Public administration 90%; Transport/warehousing 3%; Health care 2%,0.91,0.43,0.79,240037024022007
+10,9257,Baltimore,39.29897,-76.59342,Johns Hopkins School of Medicine,,high,East Baltimore,Education 89%; Health care 11%; Admin/support 0%,0.0,0.99,0.86,245100704002021
+11,8965,Rockville,39.09405,-77.15713,Montgomery County Public Schools,,high,,Education 100%; Food/lodging 0%; Professional services 0%,0.99,0.47,0.81,240317009012000
+12,8925,Lake Arbor,38.91303,-76.84379,Prince George's County,,high,Largo,Public administration 93%; Food/lodging 4%; Health care 2%,0.93,0.35,0.9,240338035143006
+13,8097,Woodlawn,39.30939,-76.72739,Social Security Administration,,high,Woodlawn headquarters,Public administration 96%; Admin/support 3%; Professional services 0%,0.96,0.42,0.98,240054011021005
+14,7948,Baltimore,39.29201,-76.62498,"University of Maryland, Baltimore",,high,,Education 98%; Health care 2%; Other services 0%,0.97,0.23,0.84,245100402001013
+15,7762,Baltimore,39.2678,-76.55285,Amazon (fulfilment centre),,high,Broening Highway,Transport/warehousing 95%; Professional services 2%; Management of companies 1%,0.0,0.99,0.4,245102606056040
+16,7672,Edgemere,39.22133,-76.47455,Amazon (Tradepoint Atlantic),FedEx,medium,,Transport/warehousing 97%; Retail 2%; Wholesale 0%,0.0,0.99,0.41,240054927001038
+17,7414,Baltimore,39.28699,-76.61853,University of Maryland Medical System,,medium,,Management of companies 50%; Health care 42%; Professional services 3%,0.0,0.93,0.77,245100401002008
+18,7356,Towson,39.40302,-76.60929,Baltimore County,,high,Towson,Public administration 98%; Admin/support 2%; Professional services 0%,0.98,0.8,0.8,240054907031004
+19,6456,Silver Spring,38.99154,-77.02967,Mixed (many employers),,mixed,,Professional services 82%; Public administration 6%; Admin/support 3%,0.45,0.63,0.94,240317025011006
+20,6250,College Park,38.9863,-76.95372,University of Maryland,,high,student-age pay,Education 96%; Food/lodging 3%; Professional services 1%,0.95,0.85,0.34,240339800001074
+21,6194,Gaithersburg,39.12414,-77.23139,AstraZeneca,,high,Gaithersburg,Manufacturing 94%; Professional services 3%; Admin/support 2%,0.0,0.99,0.98,240317008293019
+22,5926,North Bethesda,39.04732,-77.12664,Mixed (many employers),,mixed,,Professional services 37%; Health care 29%; Education 18%,0.02,0.54,0.83,240317012052019
+23,5843,Towson,39.40362,-76.59914,Mixed (many employers),,mixed,,Public administration 26%; Construction 26%; Retail 26%,0.26,0.88,0.67,240054909002000
+24,5543,Suitland,38.85212,-76.94161,US Census Bureau,,high,Suitland,Public administration 92%; Professional services 4%; Admin/support 2%,0.92,0.52,0.98,240338024052004
+25,5396,Towson,39.39052,-76.62451,Greater Baltimore Medical Center,,high,,Health care 98%; Food/lodging 2%; Education 0%,0.0,0.96,0.7,240054906051001
+26,5300,"District 20, Lanham (Prince George's, MD)",38.93809,-76.88017,WMATA,,high,New Carrollton,Transport/warehousing 100%; Wholesale 0%,0.98,0.64,0.95,240338036022013
+27,5040,Columbia,39.17712,-76.82439,Mixed (many employers),,mixed,,Management of companies 21%; Professional services 21%; Health care 16%,0.0,0.71,0.69,240276067081016
+28,4974,Baltimore,39.3544,-76.66067,Sinai Hospital of Baltimore,,high,,Health care 98%; Admin/support 1%; Professional services 0%,0.0,0.96,0.75,245102717001002

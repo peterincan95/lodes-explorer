@@ -3,8 +3,13 @@ Profiles a state's big employment sites, as evidence for guessing who the employ
 
     python -P -u scripts/employer_sites.py wa [min_jobs]
 
-Takes the WAC blocks with at least min_jobs jobs (default 2000), merges blocks within
-MERGE_METRES of each other that share their top sector into sites (a campus spans
+Keeps the state's biggest sites, one for every EMPLOYERS_PER_SITE employers it has (firms in the
+Census's Statistics of U.S. Businesses), so New York gets far more than Rhode Island. With min_jobs,
+it keeps every site instead, made of blocks with at least that many jobs; the first five states
+(CA, FL, SC, TX, WA) were done that way, at 2000.
+
+Takes the biggest WAC blocks, merges blocks within
+MERGE_METRES of each other that share a dominant sector into sites (a campus spans
 several blocks; a downtown of mixed employers stays apart), and writes
 analysis/<state>_employer_sites.csv with, per site:
 
@@ -34,10 +39,14 @@ import pyarrow.compute as pc
 import pyarrow.csv as pcsv
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from prep_data import DOWNLOADS, LODES, RAW, SECTORS, STATES, download  # noqa: E402
+from prep_data import DOWNLOADS, LODES, RAW, SECTORS, STATES, distance_map, download  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MERGE_METRES = 300
+CAMPUS_SHARE = 0.7  # blocks only merge if their top sector has this share of each one's jobs
+EMPLOYERS_PER_SITE = 4000
+# Firms by state, industry and size. 2021 is the newest year in this form.
+FIRMS = "https://www2.census.gov/programs-surveys/susb/datasets/2021/us_state_naics_detailedsizes_2021.txt"
 
 SECTOR_NAMES = [
     "Agriculture", "Mining", "Utilities", "Construction", "Manufacturing", "Wholesale",
@@ -62,16 +71,34 @@ def find(state, name):
     raise SystemExit(f"{name} not found; run prep_data.py {state} first")
 
 
+def count_employers(fips):
+    """The state's firms with paid employees. Leaves out most of government, and farms."""
+    path = download(FIRMS, DOWNLOADS / "susb" / FIRMS.rsplit("/", 1)[1])
+    with open(path, encoding="latin-1", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["STATE"] == fips and row["NAICS"] == "--" and row["ENTRSIZE"] == "01":
+                return int(row["FIRM"])
+    raise SystemExit(f"no employer count for state {fips}")
+
+
 def main():
     state = sys.argv[1] if len(sys.argv) > 1 else "wa"
-    min_jobs = int(sys.argv[2]) if len(sys.argv) > 2 else 2000
+    min_jobs = int(sys.argv[2]) if len(sys.argv) > 2 else None
+    target = None
+    if min_jobs is None:
+        employers = count_employers(STATES[state]["fips"])
+        target = max(1, round(employers / EMPLOYERS_PER_SITE))
+        print(f"[sites] {employers:,} employers, so the {target} biggest sites", flush=True)
     year = STATES[state]["year"]
-    from pyproj import Transformer
-    to_map = Transformer.from_crs("EPSG:4269", STATES[state]["crs"], always_xy=True)
 
     print(f"[sites] reading {state} WAC", flush=True)
     wac = read(find(state, f"{state}_wac_S000_JT00_{year}.csv"), ["w_geocode", "C000", "CE03"] + SECTORS,
                {"w_geocode": pa.string()})
+    if target:
+        # Low enough to leave plenty of blocks once neighbouring ones merge into sites.
+        min_jobs = 2000
+        while min_jobs > 100 and pc.sum(pc.greater_equal(wac["C000"], min_jobs)).as_py() < 2 * target:
+            min_jobs //= 2
     wac = wac.filter(pc.greater_equal(wac["C000"], min_jobs))
     name = f"{state}_wac_S000_JT02_{year}.csv.gz"
     firms = read(download(f"{LODES}/{state}/wac/{name}", DOWNLOADS / state / name),
@@ -88,7 +115,7 @@ def main():
     at = pc.index_in(wac["w_geocode"], value_set=xwalk["tabblk2020"]).to_numpy().astype(int)
     col = lambda name: xwalk[name].to_numpy(zero_copy_only=False)[at]
     lat, lon = col("blklatdd").astype(float), col("blklondd").astype(float)
-    x, y = to_map.transform(lon, lat)
+    x, y = distance_map(lon, lat).transform(lon, lat)
     jobs = wac["C000"].to_numpy().astype(float)
 
     # Sites: blocks within MERGE_METRES of another block of the same site.
@@ -99,9 +126,11 @@ def main():
             parent[i] = parent[parent[i]]
             i = parent[i]
         return i
-    top_sector = np.argmax(np.stack([wac[c].to_numpy() for c in SECTORS], axis=1), axis=1)
+    by_sector = np.stack([wac[c].to_numpy() for c in SECTORS], axis=1)
+    top_sector = np.argmax(by_sector, axis=1)
+    is_campus = by_sector.max(axis=1) >= CAMPUS_SHARE * jobs
     for i in range(n):
-        near = np.nonzero((np.hypot(x - x[i], y - y[i]) <= MERGE_METRES) & (top_sector == top_sector[i]))[0]
+        near = np.nonzero((np.hypot(x - x[i], y - y[i]) <= MERGE_METRES) & (top_sector == top_sector[i]) & is_campus & is_campus[i])[0]
         for j in near:
             parent[root(j)] = root(i)
     groups = {}
@@ -134,6 +163,7 @@ def main():
             "geocodes": " ".join(wac["w_geocode"].to_numpy(zero_copy_only=False)[members]),
         })
     rows.sort(key=lambda r: -r["jobs"])
+    rows = rows[:target]  # all of them without a target
 
     out = ROOT / "analysis" / f"{state}_employer_sites.csv"
     out.parent.mkdir(exist_ok=True)

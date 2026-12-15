@@ -1,0 +1,7 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,28555,Urban Honolulu,21.30928,-157.85606,Hawaii State Department of Education,,high,"headquarters, downtown Honolulu",Education 82%; Public administration 8%; Health care 8%,0.94,0.88,0.63,150030041023009
+2,12311,Urban Honolulu,21.30505,-157.85534,State of Hawaii,,medium,Capitol district,Education 55%; Public administration 36%; Utilities 5%,0.99,0.4,0.66,150030039001003
+3,11450,Urban Honolulu,21.29838,-157.81808,University of Hawaii at Manoa,,high,,Education 98%; Food/lodging 1%; Information 0%,0.98,0.91,0.56,150030027011009
+4,9486,Urban Honolulu,21.30769,-157.85401,The Queen's Medical Center,,high,,Health care 84%; Management of companies 9%; Food/lodging 4%,0.0,0.95,0.83,150030041023002
+5,7704,Urban Honolulu,21.32218,-157.92152,Honolulu Airport,,high,airlines and airport services,Transport/warehousing 64%; Food/lodging 18%; Admin/support 5%,0.0,0.87,0.59,150039802001001
+6,6203,Urban Honolulu,21.27765,-157.8297,Sheraton Waikiki,The Royal Hawaiian,medium,Waikiki beach,Food/lodging 80%; Retail 11%; Arts/recreation 3%,0.0,0.77,0.64,150030019011011

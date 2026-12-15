@@ -1,0 +1,47 @@
+# rank|guess 1|guess 2|confidence|note
+1|Cleveland Clinic||high|
+2|Ohio State University||high|
+3|Cincinnati Children's Hospital||high|
+4|JPMorgan Chase||high|Polaris campus
+5|University Hospitals Cleveland Medical Center||high|
+6|OhioHealth Riverside Methodist Hospital||high|
+7|Mercy Health||medium|Bond Hill offices
+8|JPMorgan Chase|Huntington Bank|low|Easton
+9|KeyBank||low|
+10|Nationwide||high|downtown headquarters
+11|Akron Children's Hospital||high|
+12|Honda (Marysville Auto Plant)||high|
+13|University of Cincinnati||high|
+14|||mixed|
+15|MetroHealth Medical Center||high|
+16|Amazon (fulfilment centre)||high|Etna
+17|Columbus Airport||high|airlines and airport services
+18|||mixed|
+19|Amazon (fulfilment centre)||high|Euclid
+20|Miami Valley Hospital||high|
+21|||mixed|
+22|Amazon (fulfilment centre)||high|North Randall
+23|UC Medical Center||high|
+24|Cuyahoga County||medium|
+25|Aultman Hospital||high|
+26|Cleveland VA Medical Center||high|
+27|||mixed|
+28|State of Ohio||medium|downtown Columbus
+29|Case Western Reserve University||high|
+30|Stellantis (Toledo Assembly Complex)||high|
+31|Mercy Health St. Vincent Medical Center||high|
+32|ProMedica Toledo Hospital||high|
+33|OhioHealth Grant Medical Center||high|
+34|Miami University||high|
+35|||mixed|
+36|Procter & Gamble||high|Cincinnati headquarters
+37|||mixed|
+38|Mercy Health St. Elizabeth Youngstown Hospital||high|
+39|Franklin County||high|downtown Columbus
+40|Cleveland Metropolitan School District||high|
+41|Cardinal Health||high|Dublin headquarters
+42|||mixed|
+43|GE Aerospace||high|Evendale
+44|Summa Health Akron City Hospital||high|
+45|||mixed|
+46|Amazon (fulfilment centre)||medium|Rossford

@@ -1,0 +1,65 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+59830,1,"Chicago city, IL","Cook County, IL",41.87976,-87.63009,Education 96%; Professional services 2%; Information 1%,0.95,0.42,0.86,0.8,170318391001085
+42473,2,"Chicago city, IL","Cook County, IL",41.88384,-87.63076,Public administration 97%; Information 3%; Health care 0%,1.0,0.68,0.81,0.95,170318391001041 170318391001042
+27074,1,"Chicago city, IL","Cook County, IL",41.98214,-87.89755,Transport/warehousing 86%; Food/lodging 11%; Admin/support 1%,0.0,0.96,0.99,0.69,170319800001001
+26713,4,"Chicago city, IL","Cook County, IL",41.89511,-87.62081,Health care 93%; Other services 2%; Retail 2%,0.0,0.93,0.98,0.82,170310814011000 170310814011003 170310814012008 170310814012010
+26059,1,"Chicago city, IL","Cook County, IL",41.78937,-87.60285,Education 54%; Health care 45%; Professional services 0%,0.0,0.99,1.0,0.9,170318362001010
+16447,2,"Bloomington city, IL","McLean County, IL",40.47777,-88.95468,Finance 96%; Admin/support 3%; Food/lodging 0%,0.0,0.99,1.0,0.91,171130018002031 171130018002034
+16248,1,"Chicago city, IL","Cook County, IL",41.88854,-87.63612,Transport/warehousing 57%; Professional services 13%; Wholesale 9%,0.56,0.82,0.9,0.86,170310818002019
+15661,1,"Chicago city, IL","Cook County, IL",41.87205,-87.64925,Education 100%; Food/lodging 0%; Information 0%,0.98,0.46,0.65,0.85,170318419001043
+14835,1,"Champaign city, IL","Champaign County, IL",40.10473,-88.24008,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.55,0.66,0.78,170190004022007
+14538,3,"Chicago city, IL","Cook County, IL",41.88102,-87.63079,Finance 86%; Admin/support 7%; Professional services 3%,0.0,0.95,0.98,0.95,170318391001070 170318391001078 170318391001086
+14516,1,"Chicago city, IL","Cook County, IL",41.88441,-87.62334,Professional services 69%; Finance 19%; Management of companies 4%,0.0,0.93,0.96,0.94,170313201022001
+14395,1,"Chicago city, IL","Cook County, IL",41.87873,-87.63595,Transport/warehousing 42%; Professional services 41%; Finance 8%,0.01,0.87,0.93,0.85,170318391002008
+12743,1,"Libertyville township (Lake, IL)","Lake County, IL",42.30268,-87.89767,Manufacturing 86%; Wholesale 12%; Health care 1%,0.0,0.98,0.99,0.95,170978637021001
+11893,1,"Chicago city, IL","Cook County, IL",41.88645,-87.61947,Finance 75%; Professional services 17%; Food/lodging 5%,0.0,0.91,0.95,0.93,170313201011003
+11756,1,"Chicago city, IL","Cook County, IL",41.88,-87.63599,Professional services 59%; Finance 23%; Admin/support 6%,0.0,0.84,0.91,0.93,170318391002001
+11557,2,"Chicago city, IL","Cook County, IL",41.8857,-87.62963,Professional services 87%; Finance 5%; Food/lodging 5%,0.0,0.83,0.95,0.94,170318391001016 170318391001018
+11162,1,"Chicago city, IL","Cook County, IL",41.88001,-87.63452,Professional services 38%; Finance 34%; Admin/support 15%,0.0,0.83,0.93,0.91,170318391002000
+11160,1,"Chicago city, IL","Cook County, IL",41.87466,-87.66853,Health care 100%; Construction 0%; Management of companies 0%,0.0,0.98,0.99,0.86,170318381001012
+10974,1,"Maywood village, IL","Cook County, IL",41.86536,-87.83405,Health care 97%; Admin/support 2%; Professional services 0%,0.0,0.99,1.0,0.73,170318176002017
+10709,1,"Evanston city, IL","Cook County, IL",42.05101,-87.67945,Education 100%; Information 0%; Admin/support 0%,0.0,0.99,0.99,0.87,170318087021003
+9244,1,"Urbana city, IL","Champaign County, IL",40.11692,-88.21509,Health care 99%; Professional services 1%,0.0,0.99,0.99,0.73,170190053001039
+9142,1,"Chicago city, IL","Cook County, IL",41.88142,-87.62697,Health care 68%; Public administration 7%; Food/lodging 6%,0.07,0.87,0.95,0.31,170313204001010
+9067,1,"Chicago city, IL","Cook County, IL",41.87886,-87.62732,Health care 96%; Professional services 1%; Other services 1%,0.0,0.93,0.99,0.19,170313204001019
+8952,1,"Hodgkins village, IL","Cook County, IL",41.74735,-87.88179,Transport/warehousing 100%; Construction 0%,0.0,0.99,1.0,0.51,170318202022053
+8642,1,"Proviso township (Cook, IL)","Cook County, IL",41.86318,-87.84066,Health care 100%; Admin/support 0%; Professional services 0%,0.99,0.48,0.71,0.97,170318179002002
+8593,1,"Chicago city, IL","Cook County, IL",41.8863,-87.62314,Professional services 37%; Admin/support 28%; Other services 18%,0.04,0.77,0.92,0.82,170313201021019
+8514,1,"Peoria city, IL","Peoria County, IL",40.70178,-89.59005,Health care 99%; Food/lodging 1%; Real estate 0%,0.0,0.99,1.0,0.79,171430016003007
+8297,1,"Normal town, IL","McLean County, IL",40.51244,-89.05145,Manufacturing 97%; Admin/support 2%; Professional services 1%,0.0,0.98,0.04,0.83,171130052011022
+8042,2,"Springfield city, IL","Sangamon County, IL",39.79904,-89.65443,Public administration 100%; Transport/warehousing 0%; Arts/recreation 0%,1.0,0.58,1.0,0.81,171670013002023 171670013002026
+8000,1,"Chicago city, IL","Cook County, IL",41.88136,-87.63692,Professional services 45%; Finance 27%; Wholesale 12%,0.0,0.81,0.9,0.96,170318391001081
+7984,1,"Chicago city, IL","Cook County, IL",41.89031,-87.62094,Professional services 77%; Information 13%; Transport/warehousing 7%,0.0,0.89,0.96,0.35,170310814031023
+7591,1,"Peoria city, IL","Peoria County, IL",40.69092,-89.58968,Management of companies 96%; Professional services 3%; Transport/warehousing 1%,0.0,0.97,0.99,0.8,171430012002037
+7581,1,"Chicago city, IL","Cook County, IL",41.78669,-87.75212,Transport/warehousing 87%; Food/lodging 7%; Public administration 3%,0.03,0.98,0.97,0.83,170319801001004
+7454,1,"Oak Lawn village, IL","Cook County, IL",41.72207,-87.73237,Health care 100%; Other services 0%; Admin/support 0%,0.0,0.98,0.99,0.72,170318221021010
+7441,1,"Chicago city, IL","Cook County, IL",41.89132,-87.6248,Admin/support 86%; Professional services 5%; Retail 2%,0.0,0.9,0.96,0.47,170310815003000
+7351,1,"Riverwoods village, IL","Lake County, IL",42.15768,-87.8925,Finance 47%; Admin/support 44%; Professional services 5%,0.0,0.96,0.98,0.93,170978645241020
+7307,1,"Chicago city, IL","Cook County, IL",41.88289,-87.63601,Professional services 51%; Finance 27%; Public administration 6%,0.06,0.74,0.9,0.93,170318391001064
+7300,1,"Evanston city, IL","Cook County, IL",42.06666,-87.68595,Health care 93%; Food/lodging 7%; Other services 0%,0.0,0.99,1.0,0.8,170318088002016
+7246,1,"Chicago city, IL","Cook County, IL",41.87762,-87.62563,Finance 75%; Professional services 11%; Other services 3%,0.0,0.82,0.95,0.92,170313204001021
+6809,1,"Mundelein village, IL","Lake County, IL",42.24045,-87.99316,Manufacturing 100%; Food/lodging 0%; Construction 0%,0.0,0.99,0.99,0.94,170978640022027
+6675,1,"Rolling Meadows city, IL","Cook County, IL",42.05971,-88.02312,Health care 57%; Wholesale 11%; Construction 9%,0.0,0.71,0.92,0.38,170318051053017
+6507,1,"Downers Grove village, IL","DuPage County, IL",41.83248,-88.00689,Health care 79%; Management of companies 8%; Wholesale 6%,0.0,0.96,0.97,0.83,170438444012023
+6503,1,"Elgin city, IL","Kane County, IL",42.03676,-88.27699,Education 100%,0.99,0.62,0.82,0.64,170898546002013
+6464,1,"Chicago city, IL","Cook County, IL",41.87971,-87.63303,Finance 44%; Health care 19%; Professional services 15%,0.0,0.72,0.81,0.85,170318391001087
+6453,1,"Chicago city, IL","Cook County, IL",41.8776,-87.62649,Education 94%; Food/lodging 4%; Health care 2%,0.02,0.98,0.99,0.46,170313204001020
+6432,1,"Elk Grove Village village, IL","Cook County, IL",42.00298,-87.93821,Transport/warehousing 96%; Public administration 1%; Other services 1%,0.01,0.95,0.98,0.73,170319800001030
+6417,1,"Naperville city, IL","DuPage County, IL",41.76086,-88.151,Health care 77%; Professional services 23%; Admin/support 1%,0.0,0.96,0.99,0.77,170438465042045
+6335,1,"Winfield village, IL","DuPage County, IL",41.87474,-88.15268,Health care 99%; Professional services 1%; Retail 0%,0.0,0.98,0.99,0.84,170438414033008
+6281,1,"Chicago city, IL","Cook County, IL",41.88883,-87.63031,Admin/support 23%; Finance 19%; Real estate 19%,0.0,0.78,0.93,0.88,170310817002039
+6274,1,"Chicago city, IL","Cook County, IL",41.88226,-87.63458,Finance 42%; Professional services 25%; Admin/support 12%,0.0,0.71,0.94,0.87,170318391001062
+6064,1,"Schaumburg village, IL","Cook County, IL",42.04114,-88.04289,Finance 28%; Admin/support 25%; Retail 17%,0.0,0.71,0.88,0.82,170318046033038
+6056,1,"Elk Grove Village village, IL","Cook County, IL",42.00476,-88.01668,Health care 50%; Food/lodging 46%; Admin/support 4%,0.0,0.96,0.99,0.55,170317702022046
+5774,1,"Park Ridge city, IL","Cook County, IL",42.03849,-87.85062,Health care 97%; Admin/support 2%; Other services 0%,0.0,0.95,0.97,0.72,170318059023001
+5768,1,"Chicago city, IL","Cook County, IL",41.87907,-87.63302,Finance 35%; Admin/support 20%; Other services 12%,0.0,0.9,0.95,0.74,170318391001088
+5731,1,"Skokie village, IL","Cook County, IL",42.06086,-87.75757,Admin/support 87%; Health care 4%; Finance 4%,0.0,0.89,0.18,0.84,170318069001013
+5719,1,"Naperville city, IL","DuPage County, IL",41.80574,-88.12656,Professional services 64%; Finance 18%; Food/lodging 14%,0.0,0.87,0.9,0.86,170438461061025
+5709,1,"Downers Grove village, IL","DuPage County, IL",41.82202,-88.00751,Health care 97%; Arts/recreation 2%; Finance 0%,0.0,0.98,0.99,0.74,170438444022006
+5666,1,"Schaumburg village, IL","Cook County, IL",42.06326,-88.05652,Professional services 58%; Management of companies 26%; Arts/recreation 4%,0.0,0.92,0.97,0.92,170318046031006
+5652,1,"Chicago city, IL","Cook County, IL",41.87361,-87.67326,Health care 96%; Food/lodging 3%; Professional services 0%,0.95,0.72,0.87,0.94,170318382002004
+5521,1,"Chicago city, IL","Cook County, IL",41.8875,-87.6232,Professional services 22%; Food/lodging 19%; Admin/support 15%,0.0,0.73,0.85,0.84,170313201021011
+5471,1,"Chicago city, IL","Cook County, IL",41.88515,-87.62151,Management of companies 39%; Utilities 27%; Professional services 19%,0.0,0.88,0.97,0.94,170313201021027
+5447,1,"Chicago city, IL","Cook County, IL",41.66378,-87.56131,Manufacturing 98%; Admin/support 1%; Transport/warehousing 0%,0.0,1.0,0.99,0.93,170318388002061
+5295,1,"Chicago city, IL","Cook County, IL",41.87751,-87.63128,Professional services 33%; Finance 28%; Admin/support 13%,0.0,0.61,0.9,0.86,170318391001095
+5265,1,"Chicago city, IL","Cook County, IL",41.88253,-87.64046,Professional services 54%; Finance 29%; Food/lodging 4%,0.0,0.61,0.81,0.92,170312801001020

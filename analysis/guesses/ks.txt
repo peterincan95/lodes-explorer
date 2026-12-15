@@ -1,0 +1,16 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Kansas Hospital||high|
+2|Spirit AeroSystems||high|
+3|Textron Aviation||high|Wichita
+4|T-Mobile||medium|former Sprint campus
+5|Wichita Public Schools||high|
+6|Stormont Vail Hospital||high|
+7|State of Kansas||high|Topeka
+8|Olathe Public Schools||high|
+9|University of Kansas|Lawrence Public Schools|medium|
+10|Johnson County||high|Olathe
+11|AdventHealth Shawnee Mission||high|
+12|General Motors (Fairfax Assembly)||high|
+13|Kansas State University||high|
+14|Shawnee Mission School District||high|
+15|National Beef||high|Liberal

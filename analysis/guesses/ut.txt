@@ -1,0 +1,20 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Utah||high|
+2|University of Utah Hospital||high|
+3|Amazon|UPS|low|
+4|IRS||medium|Ogden
+5|Brigham Young University||high|
+6|Intermountain Medical Center||high|
+7|Salt Lake County||high|government centre
+8|||mixed|
+9|||mixed|
+10|||mixed|
+11|The Church of Jesus Christ of Latter-day Saints||low|
+12|||mixed|
+13|||mixed|
+14|Goldman Sachs||low|
+15|St. George Regional Hospital||medium|
+16|||mixed|
+17|Discover||medium|Lake Park
+18|Utah Valley University||high|
+19|||mixed|

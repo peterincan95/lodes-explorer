@@ -1,0 +1,7 @@
+# rank|guess 1|guess 2|confidence|note
+1|Rhode Island Hospital||high|
+2|General Dynamics Electric Boat||high|Quonset Point
+3|Brown University||high|
+4|The Miriam Hospital||high|
+5|Kent Hospital||high|
+6|Providence VA Medical Center|Roger Williams Medical Center|medium|over half public

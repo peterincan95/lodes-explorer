@@ -1,0 +1,51 @@
+# rank|guess 1|guess 2|confidence|note
+1|Atlanta Airport||high|airlines and airport services
+2|Emory University||high|
+3|Delta Air Lines||high|headquarters
+4|||mixed|
+5|Northside Hospital Atlanta||high|
+6|AT&T||low|
+7|The Home Depot||high|Vinings headquarters
+8|Amazon|UPS|low|
+9|||mixed|
+10|University of Georgia||high|
+11|Wellstar MCG Health||high|Augusta University
+12|State Farm||high|Dunwoody campus
+13|Gulfstream||high|Savannah
+14|||mixed|
+15|State of Georgia||medium|
+16|||mixed|
+17|UPS||low|
+18|||mixed|
+19|||mixed|
+20|||mixed|
+21|Georgia Tech||high|
+22|Sam Nunn Atlanta Federal Center||medium|
+23|Emory University Hospital||high|
+24|Gwinnett County||high|
+25|Northeast Georgia Medical Center||high|
+26|DeKalb County||high|
+27|||mixed|
+28|||mixed|
+29|||mixed|
+30|Grady Memorial Hospital||high|
+31|Amazon||low|
+32|Atlanta VA Medical Center||high|
+33|Piedmont Atlanta Hospital||high|
+34|Cox Enterprises||high|Sandy Springs
+35|Northside Hospital Gwinnett||high|
+36|Wellstar Kennestone Hospital||high|
+37|Lockheed Martin||high|Marietta
+38|Film and TV payroll company||low|information jobs on low pay
+39|Children's Healthcare of Atlanta||high|Arthur M. Blank Hospital
+40|Cobb County||high|
+41|||mixed|
+42|||mixed|
+43|||mixed|
+44|Atrium Health Navicent||high|Macon
+45|||mixed|
+46|Kennesaw State University||high|
+47|Staffing company||low|
+48|Clayton County||high|
+49|CDC (Chamblee campus)|IRS|medium|
+50|State of Georgia||high|Capitol Hill

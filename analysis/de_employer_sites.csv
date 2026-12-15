@@ -1,0 +1,7 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+13252,1,"Upper Christiana CCD (New Castle, DE)","New Castle County, DE",39.68845,-75.66882,Health care 92%; Finance 4%; Admin/support 1%,0.0,0.92,0.99,0.87,100030138002011
+11065,1,"New Castle city, DE","New Castle County, DE",39.66115,-75.59213,Transport/warehousing 96%; Other services 2%; Wholesale 2%,0.0,0.94,0.96,0.42,100030162003008
+5731,1,"Brandywine CCD (New Castle, DE)","New Castle County, DE",39.78512,-75.56866,Health care 94%; Admin/support 5%; Manufacturing 1%,0.0,0.99,1.0,0.8,100030117003002
+4998,1,"Upper Christiana CCD (New Castle, DE)","New Castle County, DE",39.68781,-75.64528,Finance 91%; Health care 4%; Food/lodging 3%,0.0,0.94,0.97,0.92,100030138003000
+3801,1,"Wilmington city, DE","New Castle County, DE",39.73875,-75.54964,Finance 99%; Admin/support 1%; Other services 0%,0.0,0.99,1.0,0.96,100030028002041
+3694,1,"Newark CCD (New Castle, DE)","New Castle County, DE",39.71457,-75.75299,Finance 92%; Management of companies 7%; Arts/recreation 1%,0.0,0.99,1.0,0.93,100030136101012

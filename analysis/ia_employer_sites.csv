@@ -1,0 +1,17 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+16764,1,"Iowa City city, IA","Johnson County, IA",41.6719,-91.54272,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.67,0.77,0.74,191030023001004
+14688,1,"Iowa City city, IA","Johnson County, IA",41.66375,-91.5481,Health care 99%; Information 0%; Other services 0%,0.98,0.12,0.4,0.77,191030023002026
+8675,1,"West Des Moines city, IA","Dallas County, IA",41.5573,-93.80616,Finance 99%; Retail 0%; Professional services 0%,0.0,0.99,1.0,0.94,190490508161027
+8107,1,"Ames city, IA","Story County, IA",42.0241,-93.65206,Education 99%; Food/lodging 1%; Management of companies 0%,0.99,0.84,0.88,0.82,191690008002013
+6795,1,"Cedar Rapids city, IA","Linn County, IA",42.03208,-91.64175,Manufacturing 92%; Arts/recreation 2%; Professional services 2%,0.0,0.96,0.99,0.93,191130002132002
+6660,1,"Des Moines city, IA","Polk County, IA",41.5895,-93.62827,Finance 98%; Real estate 1%; Health care 1%,0.0,0.99,1.0,0.95,191530051014008
+5819,1,"Des Moines city, IA","Polk County, IA",41.59849,-93.6251,Health care 95%; Admin/support 3%; Professional services 1%,0.0,0.95,0.97,0.61,191530049001042
+5217,1,"Waterloo city, IA","Black Hawk County, IA",42.51239,-92.25747,Manufacturing 92%; Admin/support 5%; Transport/warehousing 2%,0.0,0.99,1.0,0.8,190130027002023
+4899,1,"Des Moines city, IA","Polk County, IA",41.58992,-93.63413,Health care 91%; Management of companies 6%; Admin/support 2%,0.0,0.93,0.99,0.67,191530051012002
+4743,1,"West Des Moines city, IA","Polk County, IA",41.59795,-93.78149,Health care 37%; Finance 29%; Management of companies 19%,0.0,0.92,0.99,0.77,191530111131002
+4081,1,"Bondurant city, IA","Polk County, IA",41.6771,-93.47003,Transport/warehousing 98%; Real estate 1%; Admin/support 0%,0.0,0.99,1.0,0.41,191530101021145
+3221,1,"Sioux City city, IA","Woodbury County, IA",42.41831,-96.39352,Manufacturing 92%; Wholesale 3%; Admin/support 2%,0.0,0.96,1.0,0.85,191930036004030
+3220,1,"Lake Prairie township (Marion, IA)","Marion County, IA",41.40802,-92.89092,Manufacturing 99%; Wholesale 1%,0.0,1.0,1.0,0.95,191250302012005
+3122,1,"Cedar Rapids city, IA","Linn County, IA",41.92385,-91.639,Finance 88%; Professional services 10%; Health care 2%,0.0,0.97,1.0,0.91,191130030031013
+3014,1,"Storm Lake city, IA","Buena Vista County, IA",42.64163,-95.18749,Manufacturing 94%; Admin/support 6%; Other services 0%,0.0,1.0,1.0,0.86,190219604002074
+2982,1,"Peru township (Dubuque, IA)","Dubuque County, IA",42.56677,-90.68963,Manufacturing 92%; Transport/warehousing 6%; Admin/support 1%,0.0,0.98,1.0,0.91,190610101031012

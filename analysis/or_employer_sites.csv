@@ -1,0 +1,26 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+21767,1,"Portland city, OR","Multnomah County, OR",45.49869,-122.68312,Education 84%; Health care 15%; Professional services 1%,0.97,0.69,0.88,0.88,410510058002011
+14660,1,"Hillsboro city, OR","Washington County, OR",45.54307,-122.91636,Manufacturing 92%; Professional services 3%; Food/lodging 1%,0.0,0.99,0.98,0.97,410670326125002
+12888,1,"Beaverton-Hillsboro CCD (Washington, OR)","Washington County, OR",45.50726,-122.82835,Management of companies 94%; Food/lodging 4%; Admin/support 1%,0.0,0.99,1.0,0.94,410670314022002
+10331,1,"Portland city, OR","Multnomah County, OR",45.53258,-122.61927,Health care 83%; Professional services 17%; Arts/recreation 0%,0.0,0.99,0.99,0.82,410510027022009
+8165,1,"Salem city, OR","Marion County, OR",44.94158,-123.02791,Health care 57%; Public administration 42%; Professional services 1%,0.42,1.0,0.07,0.41,410470002003020
+7550,1,"Corvallis city, OR","Benton County, OR",44.56399,-123.28368,Education 99%; Admin/support 1%; Information 0%,0.98,0.94,0.98,0.86,410030107022009
+6981,1,"Portland city, OR","Multnomah County, OR",45.58619,-122.5859,Transport/warehousing 79%; Food/lodging 8%; Admin/support 7%,0.09,0.93,0.99,0.63,410510073001020
+6697,1,"West Haven-Sylvan CDP, OR","Washington County, OR",45.51092,-122.77173,Health care 82%; Admin/support 9%; Education 3%,0.0,0.92,0.99,0.76,410670301033009
+6497,1,"Northwest Clackamas CCD (Clackamas, OR)","Clackamas County, OR",45.43259,-122.55784,Health care 76%; Admin/support 20%; Management of companies 2%,0.0,0.99,0.99,0.8,410050221071003
+5642,1,"Eugene city, OR","Lane County, OR",44.04744,-123.08154,Health care 79%; Management of companies 21%; Professional services 0%,0.0,1.0,1.0,0.81,410390038022001
+5311,1,"Salem city, OR","Marion County, OR",44.93346,-123.03546,Health care 99%; Admin/support 1%; Other services 0%,0.0,0.98,1.0,0.78,410470002003052
+5152,1,"Eugene city, OR","Lane County, OR",44.04499,-123.11531,Education 99%; Other services 1%; Professional services 0%,0.98,0.41,0.98,0.83,410390045013004
+4869,1,"Portland city, OR","Multnomah County, OR",45.52762,-122.61323,Health care 97%; Professional services 3%; Other services 0%,0.0,1.0,1.0,0.81,410510018013006
+4835,1,"Hillsboro city, OR","Washington County, OR",45.53916,-122.96245,Manufacturing 86%; Wholesale 6%; Construction 3%,0.01,0.94,0.98,0.97,410670326101000
+4727,1,"Troutdale city, OR","Multnomah County, OR",45.55887,-122.39841,Transport/warehousing 94%; Construction 4%; Real estate 1%,0.0,0.95,0.98,0.45,410510102001007
+4528,1,"Wilsonville city, OR","Washington County, OR",45.33694,-122.76482,Admin/support 73%; Professional services 6%; Health care 5%,0.0,0.85,0.94,0.27,410670321101039
+4359,1,"Bend city, OR","Deschutes County, OR",44.07088,-121.27015,Health care 91%; Public administration 4%; Education 3%,0.07,0.94,0.98,0.88,410170017012000
+4074,1,"Portland city, OR","Multnomah County, OR",45.56556,-122.71663,Management of companies 67%; Manufacturing 22%; Admin/support 3%,0.0,0.93,0.98,0.91,410519800001008
+3891,1,"Portland city, OR","Multnomah County, OR",45.51205,-122.6795,Education 74%; Finance 13%; Real estate 3%,0.74,0.69,0.93,0.77,410510057024006
+3708,1,"Portland city, OR","Multnomah County, OR",45.54329,-122.66944,Health care 100%; Information 0%; Other services 0%,0.0,0.96,1.0,0.79,410510022031036
+3328,1,"Hillsboro city, OR","Washington County, OR",45.55697,-122.91516,Transport/warehousing 55%; Construction 12%; Arts/recreation 9%,0.02,0.92,0.97,0.56,410670326122001
+3285,1,"Medford city, OR","Jackson County, OR",42.31894,-122.83046,Health care 98%; Admin/support 1%; Other services 0%,0.0,0.99,0.99,0.72,410290006042018
+3276,1,"Grants Pass city, OR","Josephine County, OR",42.44284,-123.3365,Health care 100%; Retail 0%,0.0,1.0,0.04,0.33,410333606021022
+2872,1,"Portland city, OR","Multnomah County, OR",45.52233,-122.67624,Professional services 54%; Management of companies 13%; Finance 8%,0.0,0.76,0.94,0.87,410510106021015
+2806,1,"Hillsboro city, OR","Washington County, OR",45.54229,-122.93315,Manufacturing 44%; Finance 30%; Admin/support 20%,0.03,0.97,0.99,0.78,410670326082001

@@ -1,0 +1,7 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,13252,"Upper Christiana CCD (New Castle, DE)",39.68845,-75.66882,ChristianaCare (Christiana Hospital),,high,,Health care 92%; Finance 4%; Admin/support 1%,0.0,0.92,0.87,100030138002011
+2,11065,New Castle,39.66115,-75.59213,Amazon (fulfilment centre),,medium,New Castle,Transport/warehousing 96%; Other services 2%; Wholesale 2%,0.0,0.94,0.42,100030162003008
+3,5731,"Brandywine CCD (New Castle, DE)",39.78512,-75.56866,Nemours Children's Hospital,,high,,Health care 94%; Admin/support 5%; Manufacturing 1%,0.0,0.99,0.8,100030117003002
+4,4998,"Upper Christiana CCD (New Castle, DE)",39.68781,-75.64528,JPMorgan Chase,,medium,Christiana,Finance 91%; Health care 4%; Food/lodging 3%,0.0,0.94,0.92,100030138003000
+5,3801,Wilmington,39.73875,-75.54964,Bank of America,JPMorgan Chase,low,downtown Wilmington,Finance 99%; Admin/support 1%; Other services 0%,0.0,0.99,0.96,100030028002041
+6,3694,"Newark CCD (New Castle, DE)",39.71457,-75.75299,Bank of America,JPMorgan Chase,medium,Newark,Finance 92%; Management of companies 7%; Arts/recreation 1%,0.0,0.99,0.93,100030136101012

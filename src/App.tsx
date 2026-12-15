@@ -69,6 +69,16 @@ function withState(text: string, state: StateKey) {
   return text.replace("{state}", COPY.states[state]);
 }
 
+/** The newest year of data, which every state has but CONFIG.olderYears. */
+const YEAR = 2024;
+const olderYear = (state: StateKey) => (CONFIG.olderYears as Record<string, number>)[state];
+
+/** A state's name, with its year if its data is older than the rest. */
+function nameOf(state: StateKey) {
+  const year = olderYear(state);
+  return year ? withState(COPY.olderState, state).replace("{year}", String(year)) : COPY.states[state];
+}
+
 /** A state's data once it's open on the globe. */
 interface OpenState {
   meta: Meta;
@@ -123,7 +133,7 @@ export function App() {
     const panZoom = new PanZoom(element, (camera) => {
       r.moveCamera(camera);
       // The lines view picks blocks too, so it needs their totals once zoomed in enough.
-      if (r.zoom >= CONFIG.pickMinZoom && !panZoom.isFlying) ensurePointData.current();
+      if (r.canPick && !panZoom.isFlying) ensurePointData.current();
       interact.current.update();
       interact.current.place();
     });
@@ -146,7 +156,7 @@ export function App() {
     };
     const pick = (x: number, y: number) => {
       const { pointData: data } = live.current;
-      if (!data || r.zoom < CONFIG.pickMinZoom) return -1;
+      if (!data || !r.canPick) return -1;
       return data.picker.at(x, y, width(), height());
     };
     const ring = (el: HTMLDivElement, i: number) => {
@@ -281,7 +291,7 @@ export function App() {
       const m = await loadMeta(state);
       if (!isCurrent) throw new Superseded();
       const layer = r.openState(m);
-      panZoomRef.current!.open(layer.home, isFirst);
+      panZoomRef.current!.open(layer.home, m.homeBounds, isFirst);
       setMeta(m);
       const blocks = await blocksLoading;
       if (!isCurrent) throw new Superseded();
@@ -435,6 +445,7 @@ export function App() {
           "CONFIG.pointSizeFor": { min: 1, max: 5000, step: 1 },
           "CONFIG.pointSizePower": { min: 0, max: 1, step: 0.05 },
           "CONFIG.pointGrowth": { min: 0, max: 1, step: 0.05 },
+          "CONFIG.pointSmallView": { min: 0, max: 4000, step: 10, unit: "km" },
           "CONFIG.pointSizeMax": { min: 1, max: 100, step: 0.5, unit: "px" },
           "CONFIG.pointOpacity": { min: 0.001, max: 1, step: 0.001 },
           "CONFIG.pointZoomOpacityPower": { min: 0, max: 1, step: 0.05 },
@@ -443,6 +454,9 @@ export function App() {
           "CONFIG.pickMinZoom": { min: 1, max: 200, step: 1 },
           "CONFIG.lineBudget": { min: 50000, max: 17000000, step: 50000 },
           "CONFIG.motionLineShare": { min: 0.05, max: 1, step: 0.05 },
+          "CONFIG.coverageMax": { min: 1000, max: 300000, step: 1000 },
+          "CONFIG.coverageBoostFade": { min: 0, max: 2, step: 0.05 },
+          "CONFIG.coverageMin": { min: 0, max: 100000, step: 1000 },
           "CONFIG.settleMs": { min: 0, max: 1000, step: 10, unit: "ms" },
           "CONFIG.homeFadeTo": { min: 0, max: 1, step: 0.01 },
           "CONFIG.workFadeFrom": { min: 0, max: 1, step: 0.01 },
@@ -475,6 +489,9 @@ export function App() {
           "CONFIG.employerLabelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
           "CONFIG.fieldOfView": { min: 5, max: 90, step: 1, unit: "°" },
           "CONFIG.mapFill": { min: 0.5, max: 1, step: 0.01 },
+          "CONFIG.olderYears": false,
+          "CONFIG.pickMaxView": { min: 0, max: 100, step: 1, unit: "km" },
+          "CONFIG.closestView": { min: 0.1, max: 10, step: 0.1, unit: "km" },
           "CONFIG.maxZoom": { min: 10, max: 2000, step: 10 },
           "CONFIG.panMargin": { min: 0, max: 0.5, step: 0.05 },
           "CONFIG.flightMs": { min: 0, max: 6000, step: 100, unit: "ms" },
@@ -515,7 +532,7 @@ export function App() {
   return (
     <main className="app">
       <div ref={mapRef} className="map">
-        <canvas ref={canvasRef} className="layer" role="img" aria-label={withState(COPY.mapLabel, state)} />
+        <canvas ref={canvasRef} className="layer" role="img" aria-label={withState(COPY.mapLabel, state).replace("{year}", String(olderYear(state) ?? YEAR))} />
         <canvas ref={labelsRef} className="layer" aria-hidden="true" />
         <div className="hover-marker" ref={hoverRing} aria-hidden="true" />
         <div className="hover-marker selected" ref={selectedRing} aria-hidden="true" />
@@ -540,14 +557,14 @@ export function App() {
       <div className="map-controls">
         {/* The select lies unseen over its button, so the menu is the browser's own. */}
         <div className="map-button state-select">
-          <span aria-hidden="true">{COPY.states[state]}</span>
+          <span aria-hidden="true">{nameOf(state)}</span>
           <svg viewBox="0 0 12 12" aria-hidden="true">
             <path d="M0.5 3h11L6 9z" />
           </svg>
           <select aria-label={COPY.stateLabel} value={state} onChange={(event) => changeState(event.target.value as StateKey)}>
             {STATES.map((s) => (
               <option key={s} value={s}>
-                {COPY.states[s]}
+                {nameOf(s)}
               </option>
             ))}
           </select>

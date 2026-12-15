@@ -1,0 +1,29 @@
+# rank|guess 1|guess 2|confidence|note
+1|Indiana University Indianapolis||high|
+2|Parkview Regional Medical Center||high|
+3|Indiana University Bloomington||high|
+4|Purdue University||high|
+5|State of Indiana||high|Government Center
+6|Amazon (fulfilment centre)||high|Whitestown
+7|IU Health||medium|offices near Methodist
+8|Ascension St. Vincent Hospital||high|
+9|Cummins||high|Columbus
+10|Thor Industries|Forest River|low|
+11|University of Notre Dame||high|
+12|Toyota||high|Princeton plant
+13|IU Health University Hospital|Riley Children's|high|
+14|City of Indianapolis||high|City-County Building
+15|Eli Lilly||high|headquarters
+16|Subaru||high|Lafayette plant
+17|Community Hospital East||high|
+18|||mixed|
+19|IU Health Methodist Hospital||high|
+20|Stellantis||high|Kokomo plants
+21|Amazon (fulfilment centre)||medium|Greenwood
+22|Eskenazi Hospital||high|
+23|Community Hospital North||high|
+24|Elevance Health||high|Virginia Avenue campus
+25|General Motors (Fort Wayne Assembly)||high|
+26|Eli Lilly (Lilly Technology Center)||high|
+27|Roche Diagnostics||medium|Hague Road
+28|Amazon||low|

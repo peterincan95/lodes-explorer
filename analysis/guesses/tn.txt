@@ -1,0 +1,27 @@
+# rank|guess 1|guess 2|confidence|note
+1|Vanderbilt University Medical Center||high|
+2|Metro Nashville Public Schools||high|
+3|City of Memphis|Shelby County|high|
+4|Y-12 National Security Complex||high|
+5|FedEx (World Hub)||high|
+6|Memphis-Shelby County Schools||high|
+7|Vanderbilt University||high|
+8|Home care agency||low|very low pay
+9|University of Tennessee||high|
+10|Knox County Schools||high|
+11|Nissan (Smyrna plant)||high|
+12|Erlanger Hospital||high|
+13|State of Tennessee||high|Capitol area
+14|Williamson County Schools||high|
+15|HCA Healthcare||high|Park Plaza headquarters
+16|Nashville Airport||high|airlines and airport services
+17|Eastman Chemical||high|Kingsport
+18|Volkswagen||high|Chattanooga plant
+19|University of Tennessee Medical Center||high|
+20|||mixed|
+21|TriStar Centennial Medical Center||high|
+22|FedEx (World Technology Center)||high|Collierville
+23|General Motors (Spring Hill)||high|
+24|||mixed|
+25|||mixed|
+26|Rutherford County Schools||medium|

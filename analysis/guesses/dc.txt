@@ -1,0 +1,6 @@
+# rank|guess 1|guess 2|confidence|note
+1|US Department of Commerce|Ronald Reagan Building agencies|low|Federal Triangle
+2|MedStar Washington Hospital Center|Children's National Hospital|high|
+3|US House of Representatives||medium|Capitol Hill, south side
+4|FBI||low|Pennsylvania Avenue
+5|US Department of Housing and Urban Development||low|L'Enfant Plaza area

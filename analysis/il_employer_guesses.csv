@@ -1,0 +1,65 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,59830,Chicago,41.87976,-87.63009,Chicago Public Schools,,high,headquarters,Education 96%; Professional services 2%; Information 1%,0.95,0.42,0.8,170318391001085
+2,42473,Chicago,41.88384,-87.63076,City of Chicago,Cook County,high,City Hall and County Building,Public administration 97%; Information 3%; Health care 0%,1.0,0.68,0.95,170318391001041 170318391001042
+3,27074,Chicago,41.98214,-87.89755,O'Hare Airport,,high,airlines and airport services,Transport/warehousing 86%; Food/lodging 11%; Admin/support 1%,0.0,0.96,0.69,170319800001001
+4,26713,Chicago,41.89511,-87.62081,Northwestern Memorial Hospital,,high,,Health care 93%; Other services 2%; Retail 2%,0.0,0.93,0.82,170310814011000 170310814011003 170310814012008 170310814012010
+5,26059,Chicago,41.78937,-87.60285,University of Chicago,,high,,Education 54%; Health care 45%; Professional services 0%,0.0,0.99,0.9,170318362001010
+6,16447,Bloomington,40.47777,-88.95468,State Farm,,high,Bloomington campus,Finance 96%; Admin/support 3%; Food/lodging 0%,0.0,0.99,0.91,171130018002031 171130018002034
+7,16248,Chicago,41.88854,-87.63612,Chicago Transit Authority,,medium,"over half public, by the Merchandise Mart",Transport/warehousing 57%; Professional services 13%; Wholesale 9%,0.56,0.82,0.86,170310818002019
+8,15661,Chicago,41.87205,-87.64925,University of Illinois Chicago,,high,,Education 100%; Food/lodging 0%; Information 0%,0.98,0.46,0.85,170318419001043
+9,14835,Champaign,40.10473,-88.24008,University of Illinois Urbana-Champaign,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.55,0.78,170190004022007
+10,14538,Chicago,41.88102,-87.63079,JPMorgan Chase,Northern Trust,medium,Chase Tower,Finance 86%; Admin/support 7%; Professional services 3%,0.0,0.95,0.95,170318391001070 170318391001078 170318391001086
+11,14516,Chicago,41.88441,-87.62334,Aon,,low,east Loop,Professional services 69%; Finance 19%; Management of companies 4%,0.0,0.93,0.94,170313201022001
+12,14395,Chicago,41.87873,-87.63595,United Airlines,,medium,Willis Tower,Transport/warehousing 42%; Professional services 41%; Finance 8%,0.01,0.87,0.85,170318391002008
+13,12743,"Libertyville township (Lake, IL)",42.30268,-87.89767,Abbott,AbbVie,medium,Abbott Park,Manufacturing 86%; Wholesale 12%; Health care 1%,0.0,0.98,0.95,170978637021001
+14,11893,Chicago,41.88645,-87.61947,Blue Cross Blue Shield of Illinois,,high,Randolph Street headquarters,Finance 75%; Professional services 17%; Food/lodging 5%,0.0,0.91,0.93,170313201011003
+15,11756,Chicago,41.88,-87.63599,Mixed (many employers),,mixed,,Professional services 59%; Finance 23%; Admin/support 6%,0.0,0.84,0.93,170318391002001
+16,11557,Chicago,41.8857,-87.62963,Accenture,,low,Loop,Professional services 87%; Finance 5%; Food/lodging 5%,0.0,0.83,0.94,170318391001016 170318391001018
+17,11162,Chicago,41.88001,-87.63452,Mixed (many employers),,mixed,,Professional services 38%; Finance 34%; Admin/support 15%,0.0,0.83,0.91,170318391002000
+18,11160,Chicago,41.87466,-87.66853,Rush University Medical Center,,high,,Health care 100%; Construction 0%; Management of companies 0%,0.0,0.98,0.86,170318381001012
+19,10974,Maywood village,41.86536,-87.83405,Loyola University Medical Center,,high,,Health care 97%; Admin/support 2%; Professional services 0%,0.0,0.99,0.73,170318176002017
+20,10709,Evanston,42.05101,-87.67945,Northwestern University,,high,,Education 100%; Information 0%; Admin/support 0%,0.0,0.99,0.87,170318087021003
+21,9244,Urbana,40.11692,-88.21509,Carle Foundation Hospital,,high,,Health care 99%; Professional services 1%,0.0,0.99,0.73,170190053001039
+22,9142,Chicago,41.88142,-87.62697,Mixed (many employers),,mixed,,Health care 68%; Public administration 7%; Food/lodging 6%,0.07,0.87,0.31,170313204001010
+23,9067,Chicago,41.87886,-87.62732,Home care agency,,low,Loop,Health care 96%; Professional services 1%; Other services 1%,0.0,0.93,0.19,170313204001019
+24,8952,Hodgkins village,41.74735,-87.88179,UPS (Hodgkins hub),,high,,Transport/warehousing 100%; Construction 0%,0.0,0.99,0.51,170318202022053
+25,8642,"Proviso township (Cook, IL)",41.86318,-87.84066,Hines VA Hospital,,high,,Health care 100%; Admin/support 0%; Professional services 0%,0.99,0.48,0.97,170318179002002
+26,8593,Chicago,41.8863,-87.62314,Mixed (many employers),,mixed,,Professional services 37%; Admin/support 28%; Other services 18%,0.04,0.77,0.82,170313201021019
+27,8514,Peoria,40.70178,-89.59005,OSF Saint Francis Medical Center,,high,,Health care 99%; Food/lodging 1%; Real estate 0%,0.0,0.99,0.79,171430016003007
+28,8297,Normal town,40.51244,-89.05145,Rivian,,high,Normal plant,Manufacturing 97%; Admin/support 2%; Professional services 1%,0.0,0.98,0.83,171130052011022
+29,8042,Springfield,39.79904,-89.65443,State of Illinois,,high,Springfield,Public administration 100%; Transport/warehousing 0%; Arts/recreation 0%,1.0,0.58,0.81,171670013002023 171670013002026
+30,8000,Chicago,41.88136,-87.63692,Mixed (many employers),,mixed,,Professional services 45%; Finance 27%; Wholesale 12%,0.0,0.81,0.96,170318391001081
+31,7984,Chicago,41.89031,-87.62094,Mixed (many employers),,mixed,,Professional services 77%; Information 13%; Transport/warehousing 7%,0.0,0.89,0.35,170310814031023
+32,7591,Peoria,40.69092,-89.58968,Caterpillar,OSF HealthCare,medium,downtown Peoria,Management of companies 96%; Professional services 3%; Transport/warehousing 1%,0.0,0.97,0.8,171430012002037
+33,7581,Chicago,41.78669,-87.75212,Midway Airport,,high,,Transport/warehousing 87%; Food/lodging 7%; Public administration 3%,0.03,0.98,0.83,170319801001004
+34,7454,Oak Lawn village,41.72207,-87.73237,Advocate Christ Medical Center,,high,,Health care 100%; Other services 0%; Admin/support 0%,0.0,0.98,0.72,170318221021010
+35,7441,Chicago,41.89132,-87.6248,Staffing company,,low,,Admin/support 86%; Professional services 5%; Retail 2%,0.0,0.9,0.47,170310815003000
+36,7351,Riverwoods village,42.15768,-87.8925,Discover,,high,Riverwoods,Finance 47%; Admin/support 44%; Professional services 5%,0.0,0.96,0.93,170978645241020
+37,7307,Chicago,41.88289,-87.63601,Mixed (many employers),,mixed,,Professional services 51%; Finance 27%; Public administration 6%,0.06,0.74,0.93,170318391001064
+38,7300,Evanston,42.06666,-87.68595,Endeavor Health Evanston Hospital,,high,,Health care 93%; Food/lodging 7%; Other services 0%,0.0,0.99,0.8,170318088002016
+39,7246,Chicago,41.87762,-87.62563,Mixed (many employers),,mixed,,Finance 75%; Professional services 11%; Other services 3%,0.0,0.82,0.92,170313204001021
+40,6809,Mundelein village,42.24045,-87.99316,Medline,,medium,Mundelein,Manufacturing 100%; Food/lodging 0%; Construction 0%,0.0,0.99,0.94,170978640022027
+41,6675,Rolling Meadows,42.05971,-88.02312,Mixed (many employers),,mixed,,Health care 57%; Wholesale 11%; Construction 9%,0.0,0.71,0.38,170318051053017
+42,6507,Downers Grove village,41.83248,-88.00689,Advocate Health Care,,medium,"offices, Downers Grove",Health care 79%; Management of companies 8%; Wholesale 6%,0.0,0.96,0.83,170438444012023
+43,6503,Elgin,42.03676,-88.27699,School District U-46,,high,Elgin,Education 100%,0.99,0.62,0.64,170898546002013
+44,6464,Chicago,41.87971,-87.63303,Mixed (many employers),,mixed,,Finance 44%; Health care 19%; Professional services 15%,0.0,0.72,0.85,170318391001087
+45,6453,Chicago,41.8776,-87.62649,DePaul University,,high,Loop campus,Education 94%; Food/lodging 4%; Health care 2%,0.02,0.98,0.46,170313204001020
+46,6432,Elk Grove Village village,42.00298,-87.93821,Amazon,UPS,low,,Transport/warehousing 96%; Public administration 1%; Other services 1%,0.01,0.95,0.73,170319800001030
+47,6417,Naperville,41.76086,-88.151,Edward Hospital,,high,Naperville,Health care 77%; Professional services 23%; Admin/support 1%,0.0,0.96,0.77,170438465042045
+48,6335,Winfield village,41.87474,-88.15268,Northwestern Medicine Central DuPage Hospital,,high,,Health care 99%; Professional services 1%; Retail 0%,0.0,0.98,0.84,170438414033008
+49,6281,Chicago,41.88883,-87.63031,Mixed (many employers),,mixed,,Admin/support 23%; Finance 19%; Real estate 19%,0.0,0.78,0.88,170310817002039
+50,6274,Chicago,41.88226,-87.63458,Mixed (many employers),,mixed,,Finance 42%; Professional services 25%; Admin/support 12%,0.0,0.71,0.87,170318391001062
+51,6064,Schaumburg village,42.04114,-88.04289,Mixed (many employers),,mixed,,Finance 28%; Admin/support 25%; Retail 17%,0.0,0.71,0.82,170318046033038
+52,6056,Elk Grove Village village,42.00476,-88.01668,Ascension Alexian Brothers,,high,Elk Grove Village,Health care 50%; Food/lodging 46%; Admin/support 4%,0.0,0.96,0.55,170317702022046
+53,5774,Park Ridge,42.03849,-87.85062,Advocate Lutheran General Hospital,,high,,Health care 97%; Admin/support 2%; Other services 0%,0.0,0.95,0.72,170318059023001
+54,5768,Chicago,41.87907,-87.63302,Mixed (many employers),,mixed,,Finance 35%; Admin/support 20%; Other services 12%,0.0,0.9,0.74,170318391001088
+55,5731,Skokie village,42.06086,-87.75757,Staffing company,,low,Skokie,Admin/support 87%; Health care 4%; Finance 4%,0.0,0.89,0.84,170318069001013
+56,5719,Naperville,41.80574,-88.12656,Mixed (many employers),,mixed,,Professional services 64%; Finance 18%; Food/lodging 14%,0.0,0.87,0.86,170438461061025
+57,5709,Downers Grove village,41.82202,-88.00751,Advocate Good Samaritan Hospital,,high,,Health care 97%; Arts/recreation 2%; Finance 0%,0.0,0.98,0.74,170438444022006
+58,5666,Schaumburg village,42.06326,-88.05652,Paylocity,Zurich North America,low,,Professional services 58%; Management of companies 26%; Arts/recreation 4%,0.0,0.92,0.92,170318046031006
+59,5652,Chicago,41.87361,-87.67326,Stroger Hospital of Cook County,,high,,Health care 96%; Food/lodging 3%; Professional services 0%,0.95,0.72,0.94,170318382002004
+60,5521,Chicago,41.8875,-87.6232,Mixed (many employers),,mixed,,Professional services 22%; Food/lodging 19%; Admin/support 15%,0.0,0.73,0.84,170313201021011
+61,5471,Chicago,41.88515,-87.62151,Mixed (many employers),,mixed,,Management of companies 39%; Utilities 27%; Professional services 19%,0.0,0.88,0.94,170313201021027
+62,5447,Chicago,41.66378,-87.56131,Ford (Chicago Assembly Plant),,high,,Manufacturing 98%; Admin/support 1%; Transport/warehousing 0%,0.0,1.0,0.93,170318388002061
+63,5295,Chicago,41.87751,-87.63128,Mixed (many employers),,mixed,,Professional services 33%; Finance 28%; Admin/support 13%,0.0,0.61,0.86,170318391001095
+64,5265,Chicago,41.88253,-87.64046,Mixed (many employers),,mixed,,Professional services 54%; Finance 29%; Food/lodging 4%,0.0,0.61,0.92,170312801001020

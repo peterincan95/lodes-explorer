@@ -1,0 +1,7 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,11300,Sioux Falls,43.53583,-96.74382,Sanford USD Medical Center,,high,,Health care 99%; Admin/support 0%; Food/lodging 0%,0.0,1.0,0.7,460990106002015
+2,5558,Sioux Falls,43.5344,-96.71381,Avera McKennan Hospital,,high,,Health care 92%; Management of companies 7%; Retail 0%,0.0,0.97,0.79,460990005002048
+3,5174,Rapid City,44.05695,-103.22537,Monument Health Rapid City Hospital,,high,,Health care 85%; Admin/support 9%; Food/lodging 6%,0.0,0.98,0.75,461030109042006
+4,3777,Sioux Falls,43.55993,-96.71606,Smithfield Foods,,high,Sioux Falls plant,Manufacturing 94%; Admin/support 3%; Wholesale 1%,0.0,0.96,0.85,460990003002006
+5,3599,Sioux Falls,43.5167,-96.72309,Sioux Falls School District,,high,,Education 100%,1.0,1.0,0.61,460990019012009
+6,2707,Sioux Falls,43.57198,-96.77995,Amazon (fulfilment centre),,high,Sioux Falls,Transport/warehousing 97%; Professional services 1%; Other services 1%,0.0,0.97,0.27,460990104054011

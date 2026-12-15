@@ -1,0 +1,10 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+17249,1,"Kirtland AFB CDP, NM","Bernalillo County, NM",35.05882,-106.54245,Professional services 95%; Public administration 4%; Admin/support 1%,0.04,0.97,0.98,0.95,350019800003010
+14268,1,"Los Alamos CCD (Los Alamos, NM)","Los Alamos County, NM",35.8755,-106.32743,Professional services 99%; Admin/support 0%; Information 0%,0.0,0.97,0.04,0.96,350280004003016
+9943,1,"Albuquerque city, NM","Bernalillo County, NM",35.08142,-106.63522,Health care 100%; Admin/support 0%; Retail 0%,0.0,0.98,1.0,0.77,350010049001010
+9472,1,"Albuquerque city, NM","Bernalillo County, NM",35.08682,-106.61625,Health care 75%; Education 24%; Admin/support 1%,0.96,0.89,0.96,0.78,350010018002002
+6099,1,"Albuquerque city, NM","Bernalillo County, NM",35.08744,-106.65106,Public administration 75%; Transport/warehousing 10%; Arts/recreation 7%,0.99,0.72,0.83,0.73,350010021001021
+4649,1,"Albuquerque city, NM","Bernalillo County, NM",35.08928,-106.62471,Education 100%; Professional services 0%,0.98,0.58,0.86,0.76,350010018002006
+4390,1,"University Park CDP, NM","Doña Ana County, NM",32.28148,-106.76684,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.66,0.84,0.63,350130010001061
+4196,1,"West Bernalillo CCD (Bernalillo, NM)","Bernalillo County, NM",35.14912,-106.90042,Transport/warehousing 90%; Manufacturing 8%; Retail 2%,0.0,0.92,0.93,0.26,350019406022006
+4150,1,"Rio Rancho city, NM","Sandoval County, NM",35.23523,-106.65382,Manufacturing 81%; Professional services 6%; Construction 5%,0.0,0.9,0.95,0.9,350430107324016

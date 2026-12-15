@@ -1,0 +1,7 @@
+# rank|guess 1|guess 2|confidence|note
+1|Hawaii State Department of Education||high|headquarters, downtown Honolulu
+2|State of Hawaii||medium|Capitol district
+3|University of Hawaii at Manoa||high|
+4|The Queen's Medical Center||high|
+5|Honolulu Airport||high|airlines and airport services
+6|Sheraton Waikiki|The Royal Hawaiian|medium|Waikiki beach

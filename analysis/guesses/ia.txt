@@ -1,0 +1,17 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Iowa||high|
+2|University of Iowa Hospitals||high|
+3|Wells Fargo||high|West Des Moines campus
+4|Iowa State University||high|
+5|Collins Aerospace||high|Cedar Rapids
+6|Principal Financial Group||high|
+7|MercyOne Des Moines Medical Center||high|
+8|Tyson Foods||high|Waterloo plant
+9|Iowa Methodist Medical Center||high|
+10|||mixed|
+11|Amazon (fulfilment centre)||high|Bondurant
+12|Seaboard Triumph Foods||high|Sioux City
+13|Vermeer|Pella Corporation|medium|Pella
+14|Transamerica||medium|Cedar Rapids
+15|Tyson Foods||high|Storm Lake
+16|John Deere (Dubuque Works)||high|

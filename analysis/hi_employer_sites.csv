@@ -1,0 +1,7 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+28555,1,"Urban Honolulu CDP, HI","Honolulu County, HI",21.30928,-157.85606,Education 82%; Public administration 8%; Health care 8%,0.94,0.88,0.98,0.63,150030041023009
+12311,1,"Urban Honolulu CDP, HI","Honolulu County, HI",21.30505,-157.85534,Education 55%; Public administration 36%; Utilities 5%,0.99,0.4,1.0,0.66,150030039001003
+11450,1,"Urban Honolulu CDP, HI","Honolulu County, HI",21.29838,-157.81808,Education 98%; Food/lodging 1%; Information 0%,0.98,0.91,0.93,0.56,150030027011009
+9486,1,"Urban Honolulu CDP, HI","Honolulu County, HI",21.30769,-157.85401,Health care 84%; Management of companies 9%; Food/lodging 4%,0.0,0.95,0.99,0.83,150030041023002
+7704,1,"Urban Honolulu CDP, HI","Honolulu County, HI",21.32218,-157.92152,Transport/warehousing 64%; Food/lodging 18%; Admin/support 5%,0.0,0.87,0.99,0.59,150039802001001
+6203,1,"Urban Honolulu CDP, HI","Honolulu County, HI",21.27765,-157.8297,Food/lodging 80%; Retail 11%; Arts/recreation 3%,0.0,0.77,0.91,0.64,150030019011011

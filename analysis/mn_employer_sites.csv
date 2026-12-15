@@ -1,0 +1,31 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+36198,1,"Rochester city, MN","Olmsted County, MN",44.02251,-92.46592,Health care 92%; Admin/support 7%; Food/lodging 1%,0.0,0.99,1.0,0.9,271090001001015
+26139,1,"Minneapolis city, MN","Hennepin County, MN",44.97304,-93.23514,Education 100%; Other services 0%; Professional services 0%,0.99,0.45,0.81,0.73,270531049011003
+14389,1,"Rochester city, MN","Olmsted County, MN",44.02037,-92.48017,Health care 100%; Admin/support 0%; Professional services 0%,0.0,1.0,1.0,0.92,271090004003000
+13973,1,"Fort Snelling UT (Hennepin, MN)","Hennepin County, MN",44.88446,-93.23895,Transport/warehousing 55%; Admin/support 22%; Food/lodging 15%,0.1,0.93,0.94,0.56,270539800001003
+11553,1,"Eden Prairie city, MN","Hennepin County, MN",44.85989,-93.43378,Professional services 90%; Retail 3%; Health care 2%,0.0,0.92,0.96,0.91,270530260191006
+11267,2,"Minneapolis city, MN","Hennepin County, MN",44.95491,-93.26193,Health care 97%; Professional services 1%; Admin/support 1%,0.0,0.96,1.0,0.81,270531258001004 270531258004000
+9180,1,"Minnetonka city, MN","Hennepin County, MN",44.89893,-93.44363,Health care 89%; Management of companies 4%; Finance 2%,0.0,0.93,0.97,0.31,270530261043005
+9026,1,"Minneapolis city, MN","Hennepin County, MN",44.96763,-93.23691,Health care 61%; Management of companies 24%; Professional services 13%,0.0,0.99,0.99,0.83,270531048023017
+8999,1,"Minneapolis city, MN","Hennepin County, MN",44.9721,-93.26241,Health care 100%; Admin/support 0%; Other services 0%,0.0,1.0,1.0,0.84,270531054003011
+8991,1,"Minnetonka city, MN","Hennepin County, MN",44.89705,-93.40327,Finance 96%; Health care 3%; Manufacturing 0%,0.0,0.95,0.96,0.95,270530261041016
+8605,1,"St. Paul city, MN","Ramsey County, MN",44.96269,-93.06515,Management of companies 98%; Arts/recreation 1%; Manufacturing 0%,0.0,0.99,0.88,0.96,271230331001002
+7730,2,"Duluth city, MN","St. Louis County, MN",46.79336,-92.09568,Health care 98%; Professional services 1%; Other services 0%,0.0,1.0,1.0,0.74,271370016001015 271370017002015
+7415,1,"Marshall city, MN","Lyon County, MN",44.45775,-95.78126,Health care 100%; Real estate 0%,0.0,1.0,1.0,0.42,270833605003011
+7365,1,"Bloomington city, MN","Hennepin County, MN",44.85946,-93.22921,Admin/support 89%; Finance 7%; Public administration 1%,0.01,0.9,0.19,0.18,270530251004032
+7177,1,"Maple Grove city, MN","Hennepin County, MN",45.10735,-93.47123,Manufacturing 60%; Wholesale 33%; Admin/support 6%,0.0,0.97,0.99,0.82,270530267182009
+6412,1,"St. Cloud city, MN","Stearns County, MN",45.5821,-94.17074,Health care 100%; Construction 0%; Finance 0%,0.0,1.0,1.0,0.73,271450009011033
+6287,1,"Minneapolis city, MN","Hennepin County, MN",44.97804,-93.27035,Professional services 45%; Finance 25%; Admin/support 16%,0.0,0.87,0.96,0.84,270531261024010
+6272,1,"Eden Prairie city, MN","Hennepin County, MN",44.87345,-93.41301,Admin/support 47%; Professional services 30%; Construction 10%,0.0,0.82,0.95,0.68,270530260072024
+6167,1,"Golden Valley city, MN","Hennepin County, MN",44.98436,-93.33364,Management of companies 56%; Construction 25%; Transport/warehousing 10%,0.0,0.93,0.99,0.85,270530218001003
+6120,1,"Minneapolis city, MN","Hennepin County, MN",44.9773,-93.2654,Public administration 68%; Construction 17%; Utilities 5%,0.99,0.42,0.65,0.86,270531261021008
+6012,1,"Minneapolis city, MN","Hennepin County, MN",44.97376,-93.27584,Management of companies 97%; Food/lodging 2%; Real estate 0%,0.0,0.98,0.99,0.94,270531044003013
+5744,1,"Golden Valley city, MN","Hennepin County, MN",44.97401,-93.39531,Professional services 49%; Management of companies 31%; Wholesale 9%,0.0,0.73,0.95,0.95,270530219003009
+5723,1,"St. Louis Park city, MN","Hennepin County, MN",44.93004,-93.36186,Health care 100%; Real estate 0%; Other services 0%,0.0,0.99,1.0,0.83,270530230003025
+5719,1,"Minneapolis city, MN","Hennepin County, MN",44.97708,-93.26189,Finance 81%; Construction 15%; Information 3%,0.0,0.98,0.99,0.94,270531261021005
+5714,1,"St. Paul city, MN","Ramsey County, MN",44.94294,-93.10808,Health care 100%; Finance 0%; Admin/support 0%,0.0,0.95,1.0,0.8,271230359001001
+5671,1,"Fridley city, MN","Anoka County, MN",45.09913,-93.24417,Management of companies 79%; Transport/warehousing 21%; Retail 0%,0.0,0.99,1.0,0.9,270030511021000
+5604,1,"Richfield city, MN","Hennepin County, MN",44.864,-93.30084,Management of companies 77%; Professional services 10%; Admin/support 9%,0.0,0.9,0.63,0.93,270530243001017
+5387,1,"Arden Hills city, MN","Ramsey County, MN",45.07229,-93.15323,Manufacturing 75%; Admin/support 12%; Professional services 9%,0.0,0.9,0.97,0.86,271230408012000
+5138,1,"St. Paul city, MN","Ramsey County, MN",44.94671,-93.09839,Finance 57%; Management of companies 40%; Wholesale 2%,0.0,0.98,0.99,0.98,271230342016006
+5071,1,"Minneapolis city, MN","Hennepin County, MN",44.97438,-93.26787,Information 47%; Professional services 42%; Finance 6%,0.0,0.89,0.96,0.95,270531044002001
