@@ -6,34 +6,21 @@ export const COPY = {
   stateLabel: "State",
   states: {
     ca: "California",
+    fl: "Florida",
     sc: "South Carolina",
     tx: "Texas",
     wa: "Washington",
   },
   view: {
     label: "Map view",
-    lines: "Commutes",
-    points: "Homes and jobs",
+    lines: "Connections",
+    points: "Blocks",
   },
-  // The button that colours the points by predominant sector
-  sectorButton: "Sector",
   // Shows and hides the city and town labels
   labelsButton: "Labels",
   // Lines view, after clicking a block: back to the full sample
   showAllLines: "Show all lines",
   loadError: "The map data couldn't load. Check your connection and reload the page.",
-
-  // Sector groups the points are coloured by (see sectors.ts)
-  sectorGroups: {
-    office: "Office and professional",
-    retail: "Retail",
-    health: "Health care",
-    food: "Food and lodging",
-    services: "Arts and other services",
-    education: "Education",
-    government: "Government",
-    industry: "Industry and transport",
-  },
 
   // The 20 NAICS sectors of the WAC table
   sectors: {
@@ -59,7 +46,7 @@ export const COPY = {
     publicAdministration: "Public administration",
   },
 
-  // Hover tooltip and click popup on a point
+  // Hover tooltip and click popup on a block
   popup: {
     workers: "{count} workers",
     oneWorker: "1 worker",
@@ -67,8 +54,7 @@ export const COPY = {
     oneResident: "1 resident",
     noWorkers: "No workers",
     close: "Close",
-  },
-  legend: {
-    title: "Predominant sector",
+    // Lines view: shows only the block's commutes
+    showConnections: "Show connections",
   },
 };

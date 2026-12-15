@@ -9,8 +9,7 @@
  */
 import type { Camera } from "./camera";
 import { CONFIG } from "./config.js";
-import { NO_GROUP, type Employer, type Lines, type Meta, type Points, type Sectors } from "./data";
-import { GROUPS } from "./sectors";
+import { type Employer, type Lines, type Meta, type Points } from "./data";
 import { createPass, type Pass } from "./gl";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
@@ -83,16 +82,11 @@ void main() {
   color = vec4(c * (a * cover * v_alpha * u_thinness), 0.0);
 }`;
 
-// Points: one per block, at its internal point. By people (u_bySector 0), colour blends
-// homeColor and workColor by the block's share of residents and workers, and size follows
-// the two together. By sector, colour is the predominant sector group's and size follows
-// the block's jobs (from the WAC table); blocks with no jobs are left out.
+// Points: one per block, at its internal point. Colour blends homeColor and workColor by
+// the block's share of residents and workers, and size follows the two together.
 const POINT_VERTEX = `#version 300 es
 layout(location = 0) in vec2 a_position; // 0–1 over the quantized extent
 layout(location = 1) in vec2 a_people;   // workers, residents
-layout(location = 2) in vec2 a_sector;   // jobs, predominant group (255 for none)
-uniform bool u_bySector;
-uniform vec3 u_groups[8];
 uniform vec2 u_toShare;
 uniform vec2 u_center;
 uniform vec2 u_scale;
@@ -107,15 +101,13 @@ out vec3 v_color;
 out float v_alpha;
 out float v_size;
 void main() {
-  float total = u_bySector ? a_sector.x : a_people.x + a_people.y;
+  float total = a_people.x + a_people.y;
   float wanted = min(u_sizeMax, u_size * pow(total / u_sizeFor, u_sizePower));
   // Under a pixel across, a point is drawn a pixel wide and fades by the share it would cover.
   v_size = max(wanted, 1.0);
   gl_Position = vec4((a_position * u_toShare - u_center) * u_scale, 0.0, 1.0);
   gl_PointSize = total > 0.0 ? v_size + 1.0 : 0.0;
-  v_color = u_bySector
-    ? u_groups[int(min(a_sector.y, 7.0))]
-    : mix(u_home, u_work, a_people.x / max(total, 1.0));
+  v_color = mix(u_home, u_work, a_people.x / max(total, 1.0));
   v_alpha = u_alpha * pow(wanted / v_size, 2.0);
 }`;
 
@@ -177,9 +169,6 @@ interface LineTextures {
   counts: WebGLTexture;
   count: number;
 }
-/** What the points show: residents and workers, or the predominant sector of the jobs. */
-export type Symbology = "people" | "sector";
-
 export interface FrameStats {
   /** CPU time spent issuing the last frame, in ms. */
   cpuMs: number;
@@ -192,7 +181,6 @@ export class Renderer {
   fill: [number, number] = [1, 1];
   stats: FrameStats = { cpuMs: 0, linesDrawn: 0, pointsDrawn: 0 };
   view: View = "lines";
-  symbology: Symbology = "people";
   /** Scratch canvas the label halos are drawn on before being laid down (paintLabels). */
   private haloLayer: HTMLCanvasElement | null = null;
   /** City and town labels, switched by the Labels button. */
@@ -243,7 +231,6 @@ export class Renderer {
     ]);
     this.pointPass = createPass(gl, POINT_VERTEX, POINT_FRAGMENT, [
       "u_toShare", "u_center", "u_scale", "u_size", "u_sizeFor", "u_sizePower", "u_sizeMax", "u_alpha", "u_home", "u_work",
-      "u_bySector", "u_groups",
     ]);
     this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_exposure", "u_saturation", "u_background"]);
 
@@ -314,24 +301,6 @@ export class Renderer {
     gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 0, 0);
     gl.bindVertexArray(null);
     this.pointCount = points.length;
-    this.requestRender();
-  }
-
-  /** Hands the GPU each block's jobs and predominant sector group, for the sector symbology. */
-  setSectors(sectors: Sectors) {
-    const gl = this.gl;
-    const data = new Float32Array(sectors.workers.length * 2);
-    for (let i = 0; i < sectors.workers.length; i++) {
-      data[i * 2] = sectors.group[i] === NO_GROUP ? 0 : sectors.workers[i]!;
-      data[i * 2 + 1] = sectors.group[i]!;
-    }
-    gl.bindVertexArray(this.pointVao);
-    const buffer = gl.createBuffer()!;
-    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-    gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
-    gl.enableVertexAttribArray(2);
-    gl.vertexAttribPointer(2, 2, gl.FLOAT, false, 0, 0);
-    gl.bindVertexArray(null);
     this.requestRender();
   }
 
@@ -471,7 +440,7 @@ export class Renderer {
     gl.uniform1i(u.u_light!, 0);
     const exposure = this.view === "lines"
       ? this.isFocused ? CONFIG.focusExposure : CONFIG.exposure
-      : this.symbology === "sector" ? CONFIG.sectorExposure : CONFIG.pointExposure;
+      : CONFIG.pointExposure;
     gl.uniform1f(u.u_exposure!, exposure);
     gl.uniform1f(u.u_saturation!, CONFIG.saturation);
     gl.uniform3f(u.u_background!, ...rgba(CONFIG.background).slice(0, 3) as [number, number, number]);
@@ -497,8 +466,6 @@ export class Renderer {
     gl.uniform1f(u.u_sizePower!, CONFIG.pointSizePower);
     gl.uniform1f(u.u_sizeMax!, CONFIG.pointSizeMax * px);
     gl.uniform1f(u.u_alpha!, CONFIG.pointOpacity * this.camera.zoom ** CONFIG.pointZoomOpacityPower);
-    gl.uniform1i(u.u_bySector!, this.symbology === "sector" ? 1 : 0);
-    gl.uniform3fv(u.u_groups!, GROUPS.flatMap((g) => rgba(CONFIG.sectorColors[g]).slice(0, 3)));
     gl.uniform3f(u.u_home!, ...rgba(CONFIG.homeColor).slice(0, 3) as [number, number, number]);
     gl.uniform3f(u.u_work!, ...rgba(CONFIG.workColor).slice(0, 3) as [number, number, number]);
     gl.enable(gl.BLEND);

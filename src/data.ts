@@ -4,7 +4,6 @@
  * are a random sample.
  */
 
-import { GROUPS, SECTORS, groupIndex } from "./sectors";
 
 export interface Meta {
   state: string;
@@ -88,15 +87,11 @@ export interface Sectors {
   jobs: Uint32Array;
   /** 0–19, CNS01–CNS20 (see sectors.ts). */
   sector: Uint8Array;
-  /** Per block: all its jobs, its predominant group (NO_GROUP if none) and top sector. */
+  /** Per block: all its jobs. */
   workers: Float32Array;
-  group: Uint8Array;
-  top: Uint8Array;
 }
 
-export const NO_GROUP = 255;
-
-/** Loads the sparse sector table (see write_sectors in prep) and works out each block's predominant group. */
+/** Loads the sparse sector table (see write_sectors in prep) and totals each block's jobs. */
 export async function loadSectors(state: string, meta: Meta): Promise<Sectors> {
   const buffer = await fetchBuffer(`${state}/sectors.bin`);
   const n = meta.blockCount;
@@ -105,32 +100,12 @@ export async function loadSectors(state: string, meta: Meta): Promise<Sectors> {
   const jobs = new Uint32Array(buffer, (n + 1) * 4, m);
   const sector = new Uint8Array(buffer, (n + 1 + m) * 4, m);
   const workers = new Float32Array(n);
-  const group = new Uint8Array(n).fill(NO_GROUP);
-  const top = new Uint8Array(n).fill(NO_GROUP);
-  const groupOf = SECTORS.map(([, g]) => groupIndex(g));
-  const byGroup = new Float64Array(GROUPS.length);
   for (let i = 0; i < n; i++) {
-    byGroup.fill(0);
     let total = 0;
-    let most = 0;
-    for (let k = offsets[i]!; k < offsets[i + 1]!; k++) {
-      const s = sector[k]!;
-      const count = jobs[k]!;
-      total += count;
-      byGroup[groupOf[s]!]! += count;
-      if (count > most) {
-        most = count;
-        top[i] = s;
-      }
-    }
+    for (let k = offsets[i]!; k < offsets[i + 1]!; k++) total += jobs[k]!;
     workers[i] = total;
-    if (total > 0) {
-      let best = 0;
-      for (let g = 1; g < GROUPS.length; g++) if (byGroup[g]! > byGroup[best]!) best = g;
-      group[i] = best;
-    }
   }
-  return { offsets, jobs, sector, workers, group, top };
+  return { offsets, jobs, sector, workers };
 }
 
 /** A likely employer at a big workplace: name, quantized x, y, jobs there (from employer_labels.py). */

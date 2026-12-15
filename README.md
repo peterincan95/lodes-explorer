@@ -7,6 +7,7 @@ Each state is its own map, picked from a menu (2024, all jobs), in a projection 
 | State | Projection |
 |---|---|
 | California | California Albers (EPSG:3310) |
+| Florida | Florida GDL Albers (EPSG:3086) |
 | South Carolina | South Carolina state plane (EPSG:32133) |
 | Texas | Texas Centric Albers (EPSG:3083) |
 | Washington | Lambert conic over the North and South state plane zones (PROJ string in `prep_data.py`) |
@@ -28,11 +29,11 @@ npm run prep -- ca
 | `sectors.bin` | Each block's jobs by NAICS sector, from the WAC table: offsets, job counts, sector ids |
 | `links.bin` | Every block's lines from the full table, read one block at a time with Range requests, so it's uploaded uncompressed |
 
-The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown.
+The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown. Clicking a block opens a popup of its jobs by sector; in the lines view, its button shows only that block's lines.
 
 Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Out-of-state homes (the aux file) are left out for now. Same-block pairs have no line, but count towards the points.
 
-### Employer labels (all four states)
+### Employer labels (all five states)
 
 Italic labels name the likely employer at the biggest workplaces. They are educated guesses, not data: LODES doesn't name employers.
 
@@ -48,7 +49,7 @@ Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
 
 ```powershell
-.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-14
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-14b
 ```
 
 ## App

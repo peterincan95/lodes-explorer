@@ -1,0 +1,523 @@
+# rank|guess 1|guess 2|confidence (high, medium, low, mixed)|note
+1|Walt Disney World||high|Lake Buena Vista
+2|Miami-Dade County Public Schools||medium|downtown Miami headquarters
+3|Broward County Public Schools||medium|
+4|Miami-Dade County||high|Stephen P. Clark Center
+5|Hillsborough County Public Schools||high|
+6|Orange County Public Schools||high|
+7|Universal Orlando Resort||high|
+8|School District of Palm Beach County||high|
+9|Orlando Health||high|Orlando Regional Medical Center
+10|University of Florida||high|
+11|Pinellas County Schools||high|Largo
+12|AdventHealth Orlando||high|
+13|Polk County Public Schools||high|Bartow
+14|Jackson Memorial Hospital||high|Jackson Health System
+15|Duval County Public Schools||high|
+16|Hillsborough County||medium|downtown Tampa
+17|Lee County School District||high|Fort Myers
+18|Tampa General Hospital||high|
+19|Sarasota Memorial Hospital||high|
+20|American Airlines|Miami International Airport|medium|MIA hub
+21|University of Miami Health System||medium|Civic Center
+22|Brevard Public Schools||low|
+23|UF Health Shands Hospital||high|
+24|Navy Federal Credit Union||high|Pensacola campus
+25|Florida Blue||medium|Deerwood, Jacksonville
+26|Orlando International Airport||medium|airlines and concessions
+27|Moffitt Cancer Center||medium|
+28|Citi||medium|Tampa campus
+29|||mixed|Westshore
+30|Pasco County Schools||high|
+31|Publix||high|Lakeland headquarters; store staff reported there
+32|||mixed|Plantation
+33|||mixed|Miami Airport west
+34|Orange County||medium|downtown Orlando
+35|Mayo Clinic Florida||high|
+36|||low|Westshore professional services
+37|||low|north Jacksonville public administration
+38|University of South Florida||high|
+39|||low|Coconut Grove transport
+40|Palm Beach County||medium|West Palm Beach
+41|||mixed|Brickell
+42|Osceola County School District||medium|
+43|||mixed|downtown Tampa
+44|University of Central Florida||high|
+45|UF Health Jacksonville||high|
+46|Lee Health||high|Fort Myers
+47|||mixed|Southside, Jacksonville
+48|||low|Jacksonville finance
+49|Seminole County Public Schools||medium|Sanford
+50|Volusia County Schools||high|DeLand
+51|Baptist Health South Florida||low|Coral Gables
+52|Baptist Medical Center Jacksonville||high|
+53|Raymond James Financial||medium|St. Petersburg headquarters
+54|St. Johns County School District||high|
+55|||mixed|east Tampa
+56|University of Miami||high|Coral Gables
+57|Florida State University||high|
+58|Collier County Public Schools||high|
+59|Memorial Hospital West||low|Pembroke Pines
+60|Lake County Schools||high|Tavares
+61|Orlando International Airport||low|airport south
+62|Baptist Hospital of Miami||high|Kendall
+63|Lakeland Regional Health||high|
+64|Royal Caribbean Group||medium|PortMiami
+65|Memorial Regional Hospital||high|Hollywood
+66|City of Orlando||medium|
+67|Spirit Airlines||medium|Miramar
+68|St. Lucie Public Schools||high|
+69|St. Joseph's Hospital (BayCare)||high|Tampa
+70|||low|Tampa finance
+71|||low|Celebration admin
+72|Broward County||medium|Fort Lauderdale
+73|||mixed|Maitland
+74|||mixed|Maitland
+75|James A. Haley VA Hospital||high|Tampa
+76|Manatee County School District||high|
+77|||mixed|Miami Airport west
+78|||mixed|Miami north west
+79|||mixed|downtown Orlando
+80|Lockheed Martin Missiles and Fire Control||high|Orlando
+81|||mixed|Doral
+82|Sarasota County Schools||high|
+83|Health First||high|Rockledge
+84|||mixed|Lake Mary
+85|Florida International University||high|
+86|Seminole Hard Rock Hotel & Casino Hollywood||medium|
+87|||mixed|Kendall
+88|||mixed|Tallahassee
+89|Marion County Public Schools||high|
+90|||mixed|Doral
+91|Fort Lauderdale-Hollywood International Airport||medium|
+92|||low|west Jacksonville transport
+93|Staffing agency (unidentified)||low|very low-paid admin, Fort Lauderdale
+94|Clay County School District||high|
+95|Miami Dade College||high|
+96|City of Miami||medium|
+97|||mixed|Lake Mary
+98|AdventHealth Tampa||medium|
+99|||low|east Orlando public health care
+100|Escambia County School District||medium|
+101|Ascension Sacred Heart||medium|Pensacola
+102|||low|north Tampa finance
+103|L3Harris||medium|Melbourne headquarters
+104|||mixed|Jacksonville
+105|||low|south Orlando transport
+106|Home care agency (unidentified)||low|low-paid admin, Sarasota
+107|||mixed|Sunrise
+108|Aventura Mall retailers||mixed|
+109|Cleveland Clinic Florida||high|Weston
+110|NextEra Energy (Florida Power & Light)||high|Juno Beach headquarters
+111|Nicklaus Children's Hospital||high|
+112|||mixed|Altamonte Springs
+113|||low|north Jacksonville transport
+114|||mixed|downtown Miami
+115|||mixed|Jacksonville
+116|||low|Ocala health care
+117|Sawgrass Mills retailers||mixed|
+118|Broward Sheriff's Office||medium|
+119|Mount Sinai Medical Center||high|Miami Beach
+120|||mixed|Lake Mary
+121|NCH Healthcare System||high|Naples
+122|||low|Lakeland transport
+123|||low|Miami Gardens transport
+124|||mixed|Tampa
+125|||mixed|Tampa
+126|||mixed|Heathrow
+127|Seminole Hard Rock Hotel & Casino Tampa||medium|
+128|||low|north Jacksonville transport
+129|||mixed|Fort Lauderdale
+130|Johns Hopkins All Children's Hospital||medium|St. Petersburg
+131|Tallahassee Memorial HealthCare||high|
+132|||mixed|southwest Orlando
+133|Florida Atlantic University||high|Boca Raton
+134|Halifax Health||medium|Daytona Beach
+135|||low|Haines City transport
+136|City of St. Petersburg||medium|
+137|Okaloosa County School District||high|
+138|AdventHealth Daytona Beach||medium|
+139|||low|Jacksonville health care
+140|||low|north Tampa finance
+141|Alachua County Public Schools||high|
+142|||mixed|Tampa
+143|||mixed|downtown Miami
+144|PGT Innovations||medium|Venice
+145|Jabil||medium|St. Petersburg headquarters
+146|Dolphin Mall retailers||mixed|
+147|||low|Jacksonville health care
+148|||low|Jacksonville finance
+149|Tallahassee Community College||medium|
+150|||low|Lehigh Acres professional services
+151|NASA Kennedy Space Center||high|
+152|Bay Pines VA Healthcare System||high|
+153|SeaWorld Orlando||high|
+154|State of Florida||high|Capitol complex
+155|||mixed|Plantation
+156|||low|International Drive food service
+157|||low|Kendall admin
+158|||mixed|Town 'n' Country
+159|||low|downtown Tampa professional services
+160|||mixed|Longwood
+161|||mixed|Jacksonville
+162|Siemens Energy||medium|Orlando
+163|||mixed|Brickell
+164|||mixed|Doral
+165|||mixed|Fort Lauderdale
+166|||mixed|Tampa
+167|Morton Plant Hospital (BayCare)||high|Clearwater
+168|||mixed|Maitland
+169|||low|Palm Beach County public administration
+170|Malcom Randall VA Medical Center||high|Gainesville
+171|||mixed|downtown Jacksonville
+172|||low|Pembroke Pines finance
+173|||mixed|Fort Lauderdale
+174|Pasco County||low|New Port Richey
+175|||low|Jacksonville finance
+176|Town Center at Boca Raton retailers||mixed|
+177|||mixed|Tampa
+178|Nova Southeastern University||high|Davie
+179|||mixed|Ponte Vedra
+180|||mixed|Clearwater
+181|||low|St. Petersburg finance
+182|||mixed|Lake Mary
+183|||low|Sweetwater finance
+184|||low|University, Orlando professional services
+185|HCA Florida North Florida Hospital||low|Gainesville
+186|||mixed|Tampa
+187|||mixed|Jacksonville
+188|City of Fort Lauderdale||medium|
+189|||low|Orlando education
+190|Bay District Schools||medium|Panama City
+191|||mixed|Fort Lauderdale
+192|||low|Tampa transport
+193|Volusia County||medium|DeLand
+194|||low|Jacksonville education, very low pay
+195|||mixed|Boca Raton
+196|St. Johns Town Center retailers||mixed|
+197|||mixed|Miramar
+198|||mixed|Doral
+199|||mixed|Sarasota
+200|||mixed|Miami Airport west
+201|||mixed|southwest Orlando
+202|City of Tampa||medium|
+203|||mixed|Florida Mall
+204|||mixed|Miami north west
+205|||low|east Tampa transport
+206|||mixed|west Jacksonville
+207|Boca Raton Regional Hospital||medium|
+208|||mixed|south Orlando
+209|||low|Jacksonville construction
+210|||mixed|Fort Lauderdale
+211|||low|Lakeland admin, low pay
+212|||mixed|Daytona Beach
+213|||mixed|Orlando
+214|||mixed|Tampa
+215|||low|east Tampa finance
+216|Full Sail University||medium|Winter Park
+217|||mixed|Jacksonville
+218|||mixed|downtown Orlando
+219|||mixed|Medley
+220|||mixed|Jacksonville
+221|||low|Sunrise admin
+222|L3Harris||medium|Palm Bay
+223|City of Gainesville||low|
+224|||low|Gadsden County agriculture
+225|||mixed|Boynton Beach
+226|||mixed|University, Orlando
+227|||mixed|Coral Gables
+228|||mixed|south Orlando
+229|||low|Sweetwater information
+230|||mixed|Jacksonville
+231|||low|Doral real estate
+232|HCA Florida Brandon Hospital||low|
+233|||mixed|St. Petersburg
+234|||mixed|Boca Raton
+235|||low|Orlando public administration
+236|||mixed|Maitland
+237|||low|Riviera Beach public health care
+238|||low|Homestead agriculture
+239|||low|University, Orlando professional services
+240|Orlando Vineland Premium Outlets retailers||mixed|
+241|Cleveland Clinic Martin Health||medium|Stuart
+242|||mixed|Deerfield Beach
+243|||mixed|south Orlando
+244|||low|Jacksonville transport
+245|||low|Jacksonville health care
+246|Mease Countryside Hospital (BayCare)||medium|Safety Harbor
+247|||low|St. Petersburg finance
+248|||mixed|east Tampa
+249|Miami VA Healthcare System||high|Bruce W. Carter VA
+250|||mixed|University, Orlando
+251|||mixed|Miami
+252|Sarasota County||medium|
+253|Hillsborough Community College|Hillsborough County|low|
+254|||mixed|St. Petersburg
+255|Leon County Schools||medium|Tallahassee
+256|Broward College||medium|downtown Fort Lauderdale
+257|||low|Ruskin transport
+258|||low|University professional services, unidentified
+259|||mixed|Sunrise
+260|||mixed|Pensacola
+261|||low|Southwest Orange admin/support, unidentified
+262|||mixed|Deerfield Beach
+263|||mixed|Miami
+264|Fidelity National Information Services (FIS)||low|Jacksonville
+265|||mixed|East Lake-Orient Park
+266|HCA Florida Largo Hospital||medium|
+267|United Launch Alliance|Blue Origin|low|Cape Canaveral rocket manufacturing
+268|||mixed|Tampa
+269|||mixed|Weston
+270|||mixed|Boca Raton
+271|||mixed|Orlando
+272|||mixed|Fort Lauderdale
+273|Busch Gardens Tampa Bay||high|
+274|||mixed|Jacksonville
+275|Broward Health Medical Center||high|
+276|||mixed|Palm River-Clair Mel
+277|||low|Lakeland finance
+278|||mixed|West Palm Beach
+279|Pratt & Whitney||medium|West Palm Beach
+280|||mixed|Fort Lauderdale
+281|Martin County School District||high|
+282|||mixed|Jacksonville
+283|HCA Florida Oak Hill Hospital||medium|
+284|Santa Rosa County School District||high|Milton
+285|Home care agency (unidentified)||low|very low-paid admin, Orlando
+286|Bethesda Hospital East||medium|Boynton Beach
+287|Baptist Hospital Pensacola||medium|
+288|University of Miami Hospital||low|
+289|AdventHealth Altamonte Springs||medium|
+290|Baptist Health (Jacksonville)||low|
+291|||low|Palm River-Clair Mel information, unidentified
+292|||mixed|Tampa
+293|Brevard County||low|
+294|St. Mary's Medical Center|Good Samaritan Medical Center|low|West Palm Beach
+295|||mixed|Jacksonville
+296|||mixed|Southwest Orange
+297|Flagler Schools||high|Bunnell
+298|||mixed|Plantation
+299|||mixed|Wildwood
+300|||mixed|Tampa
+301|Gulf Coast Medical Center (Lee Health)||medium|
+302|Embry-Riddle Aeronautical University||high|Daytona Beach
+303|Cleveland Clinic Indian River Hospital||medium|Vero Beach
+304|Florida Department of Revenue|State of Florida|low|Tallahassee
+305|||mixed|Southwest Orange
+306|Collier County||medium|Naples government center
+307|||low|Lake Buena Vista food/lodging, unidentified
+308|||mixed|University
+309|||low|Largo wholesale, unidentified
+310|||low|Lakeland manufacturing, unidentified
+311|||mixed|Lake Mary
+312|||mixed|Tampa
+313|||low|Naples wholesale, unidentified
+314|||mixed|Altamonte Springs
+315|||mixed|Miami
+316|Hernando County School District||high|Brooksville
+317|||mixed|Boca Raton
+318|Jupiter Medical Center||high|
+319|||mixed|Tampa
+320|||low|Tampa education, unidentified
+321|||mixed|Tampa
+322|||mixed|Tampa
+323|||low|Pinellas manufacturing
+324|||mixed|West Palm Beach
+325|||mixed|Sanford
+326|Charlotte County Public Schools||high|
+327|JFK Medical Center||medium|Atlantis
+328|||mixed|Town 'n' Country
+329|||mixed|Doral
+330|||mixed|Tampa
+331|||mixed|Hollywood
+332|||mixed|Boca Raton
+333|Pinellas County||medium|Clearwater
+334|AdventHealth Wesley Chapel||medium|
+335|||mixed|Fruitville
+336|Kendall Hospital|Baptist Health|low|
+337|||mixed|Maitland
+338|The Breakers||high|Palm Beach
+339|||mixed|Sunrise
+340|Manatee County||medium|Bradenton
+341|||mixed|Miami Lakes
+342|Florida Department of Health|State of Florida|low|Tallahassee
+343|Florida Gulf Coast University||high|
+344|||low|Orlando professional services, unidentified
+345|Pinellas County||low|Largo
+346|AdventHealth Kissimmee||low|
+347|HCA Florida Lawnwood Hospital||medium|Fort Pierce
+348|||mixed|Pembroke Pines
+349|||low|Hollywood other services, unidentified
+350|||mixed|Orlando
+351|||mixed|Palm Beach
+352|||low|Orlando transport/warehousing, unidentified
+353|||mixed|Pompano Beach
+354|||low|Riviera Beach wholesale, unidentified
+355|||mixed|Doctor Phillips
+356|Bayfront Health St. Petersburg||medium|
+357|||mixed|San Carlos Park
+358|||mixed|Boca Raton
+359|South Miami Hospital (Baptist Health)||high|
+360|Seminole Tribe of Florida||medium|Hollywood
+361|||mixed|Tampa
+362|||low|Fort Myers construction, unidentified
+363|||mixed|Southwest Orange
+364|||low|Southwest Orange food/lodging, unidentified
+365|||mixed|Tampa
+366|||low|Miami admin/support, unidentified
+367|||low|Orlando retail, unidentified
+368|AdventHealth Waterman||medium|Tavares
+369|||low|Southwest Orange food/lodging, unidentified
+370|||mixed|Winter Park
+371|||low|West Palm Beach admin/support, unidentified
+372|||mixed|Pinellas Park
+373|||mixed|Lake Buena Vista
+374|City of Cape Coral||medium|
+375|||low|Hialeah transport/warehousing, unidentified
+376|||low|North Lauderdale admin/support, unidentified
+377|||low|Port Charlotte admin/support, unidentified
+378|||mixed|Miami
+379|||low|Sanford construction, unidentified
+380|Florida Institute of Technology||medium|Melbourne
+381|||mixed|Boynton Beach
+382|||mixed|Viera West
+383|Lee Health||low|south Fort Myers
+384|Citrus County School District||high|Inverness
+385|||mixed|Brandon
+386|||low|Miami Beach food/lodging, unidentified
+387|||mixed|Winter Garden
+388|||mixed|Fort Lauderdale
+389|||mixed|Jacksonville
+390|Polk County||medium|Bartow
+391|||mixed|The Acreage
+392|||low|Orlando admin/support, unidentified
+393|||low|Orlando admin/support, unidentified
+394|NCH North Naples Hospital||medium|
+395|||mixed|Villas
+396|Kaseya Center (Miami Heat)||low|
+397|||mixed|Doral
+398|||low|St. Petersburg manufacturing, unidentified
+399|||low|St. Petersburg admin/support, unidentified
+400|||low|Tampa admin/support, unidentified
+401|||mixed|Orlando
+402|||low|Tallahassee health care, unidentified
+403|||low|St. Petersburg health care, unidentified
+404|||mixed|Coral Gables
+405|Nassau County School District||high|Fernandina Beach
+406|||mixed|Jacksonville
+407|||mixed|Bal Harbour
+408|Broward County||low|Fort Lauderdale
+409|||mixed|West Palm Beach
+410|||mixed|Miami
+411|||mixed|Jacksonville
+412|Legoland Florida||high|Winter Haven
+413|||mixed|Clearwater
+414|||low|Orlando professional services, unidentified
+415|||mixed|Boca Raton
+416|Busch Gardens Tampa Bay|Adventure Island|low|
+417|Palm Beach County||low|Boca Raton
+418|||mixed|Lehigh Acres
+419|||mixed|Davie
+420|||mixed|Doral
+421|||mixed|Plantation
+422|Johns Hopkins All Children's Hospital||low|St. Petersburg
+423|||mixed|Fort Lauderdale
+424|||low|Pace retail, unidentified
+425|||low|Indiantown admin/support, unidentified
+426|Orlando Health Health Central Hospital||medium|Ocoee
+427|||low|Orlando transport/warehousing, unidentified
+428|||mixed|Jacksonville
+429|City of Miami Beach||high|
+430|||low|The Hammocks health care, unidentified
+431|Lake County||medium|Tavares
+432|AdventHealth Celebration||high|
+433|||mixed|Miramar
+434|The Villages||low|
+435|||low|Maitland finance, unidentified
+436|||low|Stuart health care, unidentified
+437|AdventHealth East Orlando||medium|
+438|||mixed|Jacksonville
+439|||mixed|Fort Lauderdale
+440|||mixed|Tampa
+441|Hard Rock Stadium||medium|Miami Gardens
+442|||mixed|Cocoa
+443|||mixed|Country Club
+444|||low|Delray Beach health care, unidentified
+445|||mixed|West Palm Beach
+446|||low|Plantation retail, unidentified
+447|City of Lakeland||medium|
+448|||mixed|Orlando
+449|City of Pembroke Pines||medium|
+450|||low|Alachua transport/warehousing, unidentified
+451|||mixed|Coconut Creek
+452|||mixed|Sarasota
+453|Spectrum (Charter Communications)||low|Temple Terrace
+454|||mixed|Pinellas Park
+455|Highlands County School District||medium|Sebring
+456|||low|Lake Worth education, unidentified
+457|||mixed|Fort Pierce
+458|State of Florida||medium|Southwood, Tallahassee
+459|||mixed|Davie
+460|||mixed|Altamonte Springs
+461|AdventHealth Palm Coast||medium|
+462|||mixed|Deerfield Beach
+463|||low|Orlando retail, unidentified
+464|||mixed|Deerfield Beach
+465|||mixed|East Lake-Orient Park
+466|HCA Florida Bayonet Point Hospital||medium|Hudson
+467|||mixed|Clearwater
+468|||low|Ferry Pass health care, unidentified
+469|||mixed|Miramar
+470|Marion County||medium|Ocala
+471|||mixed|Dania Beach
+472|||mixed|Sarasota
+473|||mixed|Brandon
+474|||mixed|Boca Raton
+475|State of Florida||low|Southwood, Tallahassee
+476|||low|Dania Beach admin/support, unidentified
+477|||low|Miami Beach food/lodging, unidentified
+478|Arthrex||medium|Ave Maria
+479|||mixed|Doral
+480|||mixed|Southwest Orange
+481|||mixed|St. Petersburg
+482|||mixed|Port Orange
+483|||mixed|Orlando
+484|||mixed|Town 'n' Country
+485|Indian River County School District||high|Vero Beach
+486|||low|Kissimmee food/lodging, unidentified
+487|HCA Florida Blake Hospital||medium|Bradenton
+488|||low|Doral information, unidentified
+489|||mixed|Doral
+490|||low|Jacksonville professional services
+491|||low|Port Salerno-Hobe Sound health care, unidentified
+492|||low|Southwest Orange food/lodging, unidentified
+493|||low|Boca Raton food/lodging, unidentified
+494|||mixed|Orlando
+495|||mixed|Royal Palm Beach-West Jupiter
+496|Flagler Hospital||medium|St. Augustine
+497|||low|Wilton Manors construction, unidentified
+498|Orlando Health South Lake Hospital||medium|Clermont
+499|Walt Disney World||medium|Bay Lake
+500|||mixed|Tampa
+501|||mixed|Jacksonville
+502|||low|Orlando transport/warehousing, unidentified
+503|||low|Ocala public administration, unidentified
+504|||mixed|Three Lakes
+505|City of Sunrise||medium|
+506|||low|Winter Garden retail, unidentified
+507|Barry University||medium|Miami Shores
+508|Polk County||low|Bartow
+509|||mixed|Jacksonville
+510|||low|Orlando retail, unidentified
+511|||mixed|Jacksonville
+512|||mixed|North Westside
+513|||mixed|Orlando
+514|||mixed|Orlando
+515|||low|Crystal Lake transport/warehousing, unidentified
+516|||mixed|Southwest Orange
+517|||mixed|Deerfield Beach
+518|Edward Waters University|Duval County Public Schools|low|
+519|||mixed|Coconut Creek
+520|||low|Medulla finance, unidentified
+521|||mixed|Orlando
+522|Winter Haven Hospital (BayCare)||medium|

@@ -2,7 +2,7 @@
 export const CONFIG = {
   // Data
   state: "ca", // the state shown first (a folder under data/), unless the URL names one
-  states: ["ca", "sc", "tx", "wa"], // the states in the menu, each with data from prep
+  states: ["ca", "fl", "sc", "tx", "wa"], // the states in the menu, each with data from prep
   view: "lines", // lines or points; the view the map opens on
   lineBudget: 1000000, // lines drawn: the first this many of the shuffled pairs, a random sample
   motionLineShare: 0.35, // 0–1; share of those drawn while the map moves, for speed
@@ -37,21 +37,7 @@ export const CONFIG = {
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
   pointExposure: 1.35, // brightness before the tone curve, for points
 
-  // Sectors
-  // Points by sector take their predominant sector group's colour (groups in sectors.ts).
-  sectorColors: {
-    office: "#338ced",
-    retail: "#e76624",
-    health: "#00a888",
-    food: "#d28e05",
-    services: "#e24d8b",
-    education: "#0aac23",
-    government: "#9887ef",
-    industry: "#eb6263",
-  },
-  sectorExposure: 1.35, // brightness before the tone curve, for points by sector
-
-  // Hover and popup (points view)
+  // Hover and popup
   pickRadius: 6, // CSS px; how far from a point's edge the pointer can be and still pick it
   pickMinZoom: 20, // zoom (1 = whole state) from which hovering and clicking show a point's details
 

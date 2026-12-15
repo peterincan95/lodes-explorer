@@ -296,10 +296,34 @@ body,
 }
 
 .popup-values dt {
-  display: flex;
-  gap: 8px;
-  align-items: baseline;
   color: inherit;
+}
+
+.popup-action {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1px solid #4a4a4a;
+  border-radius: 6px;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  background: none;
+  cursor: pointer;
+}
+
+.popup-action:hover {
+  background: var(--menu);
+}
+
+.popup-action[aria-pressed="true"] {
+  color: #111;
+  background: var(--text);
+  border-color: var(--text);
+}
+
+.popup-action:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
 }
 
 .popup-values dd {
@@ -308,49 +332,6 @@ body,
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   text-align: right;
-}
-
-.swatch {
-  display: inline-block;
-  flex: none;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-
-/* Bottom right of the map, by sector: the groups' colours */
-
-.sector-legend {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  padding: 10px 14px 12px;
-  color: var(--text-soft);
-  font-size: 13px;
-  background: rgb(24 24 24 / 85%);
-  border: 1px solid rgb(255 255 255 / 12%);
-  border-radius: 8px;
-}
-
-.sector-legend h2 {
-  margin: 0 0 6px;
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.sector-legend ul {
-  display: grid;
-  gap: 4px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.sector-legend li {
-  display: flex;
-  gap: 8px;
-  align-items: center;
 }
 
 .error {

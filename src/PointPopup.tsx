@@ -1,5 +1,4 @@
 import { forwardRef } from "react";
-import { CONFIG } from "./config.js";
 import type { Points, Sectors } from "./data";
 import { SECTORS } from "./sectors";
 import { COPY } from "./strings.js";
@@ -31,17 +30,20 @@ interface Props {
   points: Points | null;
   sectors: Sectors | null;
   onClose: () => void;
+  /** Lines view: whether the block's commutes are the ones shown, and the button that toggles them. */
+  connections: { isShown: boolean; toggle: () => void } | null;
 }
 
 /**
- * The clicked block's jobs by sector, as in LA Parcels' parcel popup. Always rendered
+ * The clicked block's jobs by sector, as in LA Parcels' parcel popup, and in the lines view
+ * a button that shows only its commutes. Always rendered
  * (hidden when closed) so the map can position it by ref as the view moves.
  */
-export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup({ block, points, sectors, onClose }, ref) {
+export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup({ block, points, sectors, onClose, connections }, ref) {
   const isOpen = block !== null && points !== null && sectors !== null;
   const list = isOpen ? sectorsOf(sectors, block) : [];
   const top = list[0];
-  const title = top ? COPY.sectors[SECTORS[top.sector]![0]] : COPY.popup.noWorkers;
+  const title = top ? COPY.sectors[SECTORS[top.sector]!] : COPY.popup.noWorkers;
   const workers = isOpen ? sectors.workers[block]! : 0;
   const residents = isOpen ? points.people[block * 2 + 1]! : 0;
 
@@ -64,18 +66,20 @@ export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup(
           {list.length > 0 && (
             <dl className="popup-values">
               {list.map(({ sector, jobs }) => {
-                const [key, group] = SECTORS[sector]!;
+                const key = SECTORS[sector]!;
                 return (
                   <div key={key}>
-                    <dt>
-                      <span className="swatch" style={{ background: CONFIG.sectorColors[group] }} aria-hidden="true" />
-                      {COPY.sectors[key]}
-                    </dt>
+                    <dt>{COPY.sectors[key]}</dt>
                     <dd>{format(jobs)}</dd>
                   </div>
                 );
               })}
             </dl>
+          )}
+          {connections && (
+            <button type="button" className="popup-action" aria-pressed={connections.isShown} onClick={connections.toggle}>
+              {COPY.popup.showConnections}
+            </button>
           )}
         </>
       )}

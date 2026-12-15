@@ -56,6 +56,7 @@ POPULATIONS = "https://www2.census.gov/programs-surveys/popest/datasets/2020-202
 # Each state's projection, chosen to suit its shape.
 STATES = {
     "ca": {"fips": "06", "crs": "EPSG:3310", "year": 2024},  # California Albers
+    "fl": {"fips": "12", "crs": "EPSG:3086", "year": 2024},  # Florida GDL Albers
     "sc": {"fips": "45", "crs": "EPSG:32133", "year": 2024},  # South Carolina state plane (one zone)
     "tx": {"fips": "48", "crs": "EPSG:3083", "year": 2024},  # Texas Centric Albers
     # Washington's state plane has two zones, so a Lambert conic over both, its standard
