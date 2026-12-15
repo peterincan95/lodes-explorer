@@ -64,28 +64,38 @@ export const CONFIG = {
   stateLineColor: "rgb(255 255 255 / 30%)",
   stateLineWidth: 1, // CSS px
 
-  // City and town labels
-  // Placed most populous first, skipping any that would overlap one already placed.
+  // City labels
+  // Natural Earth places in four classes by its scale rank, 0 (New York) to 13 (the smallest).
+  // Placed by rank, skipping any that would overlap one already placed.
   showLabels: true, // whether the Labels button starts on
-  labelMinShare: 0.25, // at the home view, places under this share of the state's largest get no label
-  labelZoomPower: 1.1, // zoomed in, the minimum shrinks as zoom to this power
-  labelColor: "rgb(229 229 229 / 80%)", // semibold caps
-  labelBlend: "color-dodge", // how they mix with the map: color-dodge, plus-lighter, screen, overlay or normal
+  cityLabels: {
+    metropolis: {
+      maxRank: 2, // the last scale rank in this class; the next class starts after it
+      maxView: 20000, // km; shown while the view is this tall or less
+      size: 21, // CSS px
+      weight: 700, // 100–900
+      tracking: 0.25, // letter spacing, relative to the size
+      isCaps: true,
+    },
+    largeCity: { maxRank: 4, maxView: 3500, size: 17, weight: 700, tracking: 0.14, isCaps: false },
+    mediumCity: { maxRank: 8, maxView: 800, size: 14.5, weight: 400, tracking: 0.12, isCaps: false },
+    smallTown: { maxRank: 13, maxView: 120, size: 12, weight: 400, tracking: 0, isCaps: false },
+  },
+  labelColor: "rgb(229 229 229 / 80%)",
+  labelBlend: "normal", // how they mix with the map: color-dodge, plus-lighter, screen, overlay or normal
   labelHalo: "rgb(255 255 255 / 35%)",
   labelHaloWidth: 0, // CSS px; 0 for none
-  labelShadow: "rgb(0 0 0 / 90%)",
-  labelShadowBlur: 4, // CSS px
-  labelShadowX: 0, // CSS px right
-  labelShadowY: 1.5, // CSS px down
-  labelTracking: 0.11, // letter spacing, relative to the size
-  labelSize: 12, // CSS px, for a town; cities of 250k and 1M get bigger type
+  labelShadow: "rgb(0 0 0 / 75%)",
+  labelShadowBlur: 3, // CSS px
+  labelShadowX: 1, // CSS px right
+  labelShadowY: 1, // CSS px down
   labelGap: 6, // CSS px kept clear around each label
   labelWrapChars: 16, // longer labels wrap onto more lines, at spaces
   labelLineHeight: 1.1, // line spacing of wrapped labels, relative to their size
   // Likely employers at the biggest workplaces (where a state has guesses), in italics
   employerLabelMinJobs: 500000, // at the home view, workplaces with fewer jobs get no label
   employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
-  employerLabelScale: 0.95, // size, relative to a town's label
+  employerLabelSize: 11.5, // CSS px
   employerLabelOffset: 7, // CSS px between a workplace and its label
   employerLabelColor: "rgb(255 255 255)", // bold italic
   employerLabelHalo: "rgb(0 0 0 / 50%)",

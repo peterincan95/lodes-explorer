@@ -12,7 +12,7 @@
  * out while the next fades in.
  */
 import { CONFIG } from "./config.js";
-import { type Lines, type Meta, type Points } from "./data";
+import { type City, type Lines, type Meta, type Points } from "./data";
 import { createPass, type Pass } from "./gl";
 import { altitudeFor, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
 
@@ -318,6 +318,8 @@ export class Renderer {
 
   private gl: WebGL2RenderingContext;
   private labels: CanvasRenderingContext2D;
+  /** Each state's city labels, in the order they claim space. */
+  private cities: Record<string, City[]> = {};
   /**
    * Employer labels, and the city labels' shadows, have a canvas of their own, as
    * CONFIG.labelBlend mixes the whole city canvas with the map.
@@ -346,7 +348,7 @@ export class Renderer {
     this.labels = labelCanvas.getContext("2d")!;
     this.employerLabels = employerLabelCanvas.getContext("2d")!;
     // The canvas draws labels with whatever font is loaded, so redraw once Roboto is in.
-    Promise.all([document.fonts.load(`600 12px ${LABEL_FONT}`), document.fonts.load(`italic 700 12px ${LABEL_FONT}`)])
+    Promise.all([document.fonts.load(`700 12px ${LABEL_FONT}`), document.fonts.load(`italic 700 12px ${LABEL_FONT}`)])
       .then(() => this.requestRender())
       .catch(() => {});
     // Half floats need this to be rendered to; without it light clips at 1.
@@ -472,6 +474,11 @@ export class Renderer {
     if (layer.isClosed || !this.layers.includes(layer)) return;
     if (lines) this.upload(layer.focus, lines);
     layer.isFocused = lines !== null;
+    this.requestRender();
+  }
+
+  setCities(cities: Record<string, City[]>) {
+    this.cities = cities;
     this.requestRender();
   }
 
@@ -819,18 +826,19 @@ export class Renderer {
   }
 
   /**
-   * Labels the cities and towns, most populous first, leaving out any that would overlap
-   * a label already placed or that fall under the population shown at this zoom.
+   * Labels the cities by scale rank, in the style of their class (CONFIG.cityLabels), leaving
+   * out classes not shown at this zoom and any label that would overlap one already placed.
+   * Then the likely employers, where there's room.
    */
   private drawLabels(ctx: CanvasRenderingContext2D, layer: StateLayer, dpr: number) {
     const { width, height } = ctx.canvas;
-    const { places, employers: workplaces = [], bounds } = layer.meta;
+    const { state, employers: workplaces = [], bounds } = layer.meta;
     const zoom = this.zoomOf(layer);
     const toScreen = (qx: number, qy: number) =>
       project(this.camera, ctx.canvas, bounds.west + (qx / 65535) * bounds.lonSpan, bounds.south + (qy / 65535) * bounds.latSpan)
         ?? [-1e6, -1e6]; // on the far side, so off the map
-    const largest = places[0]?.[3] ?? 0;
-    const minPopulation = (largest * CONFIG.labelMinShare) / zoom ** CONFIG.labelZoomPower;
+    const { metropolis, largeCity, mediumCity, smallTown } = CONFIG.cityLabels;
+    const classes = [metropolis, largeCity, mediumCity, smallTown];
     const gap = CONFIG.labelGap * dpr;
     const placed: number[] = []; // left, top, right, bottom of each placed label
     // Labels are placed first, then painted by paintLabels, a style at a time.
@@ -838,19 +846,18 @@ export class Renderer {
     const employers: LabelDraw[] = [];
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    // Cities: semibold caps, tracked out.
     let font = "";
-    for (const [name, qx, qy, population] of places) {
-      if (population < minPopulation) break;
-      const [px, py] = toScreen(qx, qy);
+    for (const [name, lon, lat, rank] of this.cities[state] ?? []) {
+      const style = classes.find((c) => rank <= c.maxRank);
+      if (!style || this.camera.altitude > altitudeFor(style.maxView)) continue;
+      const [px, py] = project(this.camera, ctx.canvas, lon, lat) ?? [-1e6, -1e6];
       if (px < -200 || px > width + 200 || py < -50 || py > height + 50) continue;
-      const tier = population >= 1_000_000 ? 2 : population >= 250_000 ? 1 : 0;
-      const size = CONFIG.labelSize * [1, 1.15, 1.35][tier]! * dpr;
-      const wanted = `600 ${size}px ${LABEL_FONT}`;
+      const size = style.size * dpr;
+      const wanted = `${style.weight} ${size}px ${LABEL_FONT}`;
       if (wanted !== font) ctx.font = font = wanted;
-      const tracking = CONFIG.labelTracking * size;
+      const tracking = style.tracking * size;
       ctx.letterSpacing = `${tracking}px`;
-      const lines = wrapLabel(name.toUpperCase());
+      const lines = wrapLabel(style.isCaps ? name.toUpperCase() : name);
       const lineHeight = size * CONFIG.labelLineHeight;
       const half = linesWidth(ctx, lines) / 2 + gap;
       const halfHeight = (size + (lines.length - 1) * lineHeight) / 2 + gap;
@@ -871,7 +878,7 @@ export class Renderer {
     // the workplaces being labelled are kept clear first, then each label takes the first
     // free side of right, left, below and above.
     const minJobs = CONFIG.employerLabelMinJobs / zoom ** CONFIG.employerLabelZoomPower;
-    const size = CONFIG.labelSize * CONFIG.employerLabelScale * dpr;
+    const size = CONFIG.employerLabelSize * dpr;
     const offset = CONFIG.employerLabelOffset * dpr;
     const employerFont = `italic 700 ${size}px ${LABEL_FONT}`;
     ctx.font = employerFont;
