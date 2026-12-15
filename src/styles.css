@@ -271,7 +271,7 @@ body,
   font-weight: inherit;
 }
 
-/* With no sectors or button after them, the totals end the popup. */
+/* With no sectors after them, the totals end the popup. */
 .popup-totals:last-child {
   margin-bottom: 0;
   padding-bottom: 0;
@@ -355,10 +355,6 @@ body,
   font: inherit;
   background: #5a5a5c;
   cursor: pointer;
-}
-
-.popup-totals + .popup-action {
-  margin-top: 0;
 }
 
 .popup-action:hover {

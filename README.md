@@ -34,7 +34,7 @@ which writes `public/data/basemap.bin` (see `scripts/prep_basemap.py`). It's det
 
 The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown. Clicking a block opens a popup of its jobs by sector; in the lines view, its button shows only that block's lines.
 
-Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Out-of-state homes (the aux file) are left out for now. Same-block pairs have no line, but count towards the points.
+Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Pairs across a border with a neighbouring state are mixed in, both ways (from the aux OD files of the state and its neighbours, listed in `STATES` in `prep_data.py`); pairs with states further away are left out. Same-block pairs have no line, but count towards the points.
 
 ### Employer labels (all five states)
 
@@ -52,7 +52,7 @@ Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
 
 ```powershell
-.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-15
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-15b
 ```
 
 ## App
