@@ -6,7 +6,7 @@
 # (ca/meta.json) under a folder named by -Version and are cached for a year, so after
 # changing the data, upload to a new folder and point VITE_DATA_URL in
 # .github/workflows/deploy-pages.yml at it. -State uploads those folders only (or
-# basemap.bin), separated by commas; copies of the script can run at once on different ones.
+# state-lines.bin), separated by commas; copies of the script can run at once on different ones.
 #
 # Only the line chunks that CONFIG.lineBudget (src/config.js) opens go up: the first one per
 # state at 1,000,000 lines. Raise -LineChunks along with the budget.

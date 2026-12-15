@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { CONFIG } from "./config.js";
-import { loaded, loadBasemap, loadBlockLines, loadBlocks, loadChunk, loadMeta, loadPoints, loadSectors, type Lines, type Meta, type Points, type Sectors } from "./data";
+import { loaded, loadBlockLines, loadBlocks, loadChunk, loadMeta, loadPoints, loadSectors, loadStateLines, type Lines, type Meta, type Points, type Sectors } from "./data";
 import { DevStats } from "./DevStats";
 import { PanZoom } from "./panZoom";
 import { Picker } from "./picker";
@@ -94,7 +94,8 @@ export function App() {
   const [state, setState] = useState<StateKey>(initialState);
   const mapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const labelsRef = useRef<HTMLCanvasElement>(null);
+  const cityLabelsRef = useRef<HTMLCanvasElement>(null);
+  const employerLabelsRef = useRef<HTMLCanvasElement>(null);
   const renderer = useRef<Renderer | null>(null);
   const panZoomRef = useRef<PanZoom | null>(null);
   const store = useRef<LineStore | null>(null);
@@ -126,7 +127,7 @@ export function App() {
   const [, setVersion] = useState(0);
 
   useEffect(() => {
-    const r = new Renderer(canvasRef.current!, labelsRef.current!);
+    const r = new Renderer(canvasRef.current!, cityLabelsRef.current!, employerLabelsRef.current!);
     renderer.current = r;
     if (import.meta.env.DEV) r.onStats = (s) => setStats({ ...s });
     const element = mapRef.current!;
@@ -305,7 +306,7 @@ export function App() {
     base.current = opening;
     opening.catch(report);
     // The basemap waits for the first state, so it first shows where the camera starts.
-    if (isFirst) Promise.all([loadBasemap(), opening]).then(([basemap]) => r.setBasemap(basemap)).catch(report);
+    if (isFirst) Promise.all([loadStateLines(), opening]).then(([lines]) => r.setBasemap(lines)).catch(report);
     return () => {
       isCurrent = false;
     };
@@ -472,11 +473,13 @@ export function App() {
           "CONFIG.lineSoftEdge": { min: 0, max: 2, step: 0.1, unit: "px" },
           "CONFIG.exposure": { min: 0.1, max: 10, step: 0.05 },
           "CONFIG.saturation": { min: 0, max: 2, step: 0.05 },
-          "CONFIG.coastWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
           "CONFIG.stateLineWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
           "CONFIG.labelMinShare": { min: 0, max: 1, step: 0.01 },
           "CONFIG.labelZoomPower": { min: 0, max: 3, step: 0.1 },
           "CONFIG.labelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
+          "CONFIG.labelShadowBlur": { min: 0, max: 20, step: 0.5, unit: "px" },
+          "CONFIG.labelShadowX": { min: -10, max: 10, step: 0.5, unit: "px" },
+          "CONFIG.labelShadowY": { min: -10, max: 10, step: 0.5, unit: "px" },
           "CONFIG.labelSize": { min: 8, max: 24, step: 1, unit: "px" },
           "CONFIG.labelTracking": { min: 0, max: 0.4, step: 0.01 },
           "CONFIG.labelGap": { min: 0, max: 30, step: 1, unit: "px" },
@@ -487,6 +490,9 @@ export function App() {
           "CONFIG.employerLabelScale": { min: 0.5, max: 1.5, step: 0.05 },
           "CONFIG.employerLabelOffset": { min: 0, max: 30, step: 1, unit: "px" },
           "CONFIG.employerLabelHaloWidth": { min: 0, max: 8, step: 0.5, unit: "px" },
+          "CONFIG.employerLabelShadowBlur": { min: 0, max: 20, step: 0.5, unit: "px" },
+          "CONFIG.employerLabelShadowX": { min: -10, max: 10, step: 0.5, unit: "px" },
+          "CONFIG.employerLabelShadowY": { min: -10, max: 10, step: 0.5, unit: "px" },
           "CONFIG.fieldOfView": { min: 5, max: 90, step: 1, unit: "°" },
           "CONFIG.mapFill": { min: 0.5, max: 1, step: 0.01 },
           "CONFIG.olderYears": false,
@@ -533,7 +539,8 @@ export function App() {
     <main className="app">
       <div ref={mapRef} className="map">
         <canvas ref={canvasRef} className="layer" role="img" aria-label={withState(COPY.mapLabel, state).replace("{year}", String(olderYear(state) ?? YEAR))} />
-        <canvas ref={labelsRef} className="layer" aria-hidden="true" />
+        <canvas ref={cityLabelsRef} className="layer" aria-hidden="true" />
+        <canvas ref={employerLabelsRef} className="layer" aria-hidden="true" />
         <div className="hover-marker" ref={hoverRing} aria-hidden="true" />
         <div className="hover-marker selected" ref={selectedRing} aria-hidden="true" />
         <PointPopup

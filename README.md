@@ -24,13 +24,13 @@ npm run prep -- ca
 | `sectors.bin` | Each block's jobs by NAICS sector, from the WAC table: offsets, job counts, sector ids |
 | `links.bin` | Every block's lines from the full table, read one block at a time with Range requests, so it's uploaded uncompressed |
 
-The basemap is shared by all states: coastlines worldwide and US state lines, from the shapefiles in `Data/World-Base-Map-Shapefiles/`. Build it once with
+The basemap is shared by all states: the US states' outlines, from the shapefiles in `Data/World-Base-Map-Shapefiles/`. Build it once with
 
 ```powershell
 npm run prep:basemap
 ```
 
-which writes `public/data/basemap.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m around the states and coarse elsewhere.
+which writes `public/data/state-lines.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m, and draws each shared border once.
 
 The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown. Clicking a block opens a popup of its jobs by sector; in the lines view, its button shows only that block's lines.
 
