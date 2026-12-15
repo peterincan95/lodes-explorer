@@ -1,0 +1,22 @@
+# rank|guess 1|guess 2|confidence|note
+1|Ochsner Medical Center||high|
+2|Our Lady of the Lake Regional Medical Center||high|
+3|Performance Contractors|Turner Industries|low|industrial construction
+4|Louisiana State University||high|
+5|St. Tammany Parish Public Schools||high|
+6|Jefferson Parish Schools||high|
+7|Tulane University||high|
+8|Industrial construction company||low|
+9|East Baton Rouge Parish Schools||high|
+10|Industrial construction company||low|
+11|Caddo Parish Public Schools||high|
+12|Calcasieu Parish Schools||high|
+13|State of Louisiana||medium|downtown Baton Rouge
+14|Caesars Superdome||low|
+15|Lafayette Parish Schools||high|
+16|Willis-Knighton Medical Center||high|
+17|Ascension Parish Schools||high|
+18|Ochsner LSU Health Shreveport||high|
+19|||mixed|
+20|L'Auberge Casino Resort|Golden Nugget Lake Charles|medium|
+21|University Medical Center New Orleans||high|

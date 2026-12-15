@@ -1,0 +1,41 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+40842,1,"Springfield CDP, VA","Fairfax County, VA",38.80191,-77.17547,Education 97%; Health care 1%; Professional services 1%,0.96,0.42,0.84,0.71,510594525011000
+22272,1,"Newport News city, VA","Newport News city, VA",36.99936,-76.4466,Manufacturing 100%; Professional services 0%; Information 0%,0.0,0.99,1.0,0.94,517000311002000
+17503,1,"University of Virginia CDP, VA","Albemarle County, VA",38.03409,-78.5048,Education 100%; Other services 0%; Professional services 0%,0.99,0.54,0.75,0.76,510030109041006
+14634,1,"Virginia Beach city, VA","Virginia Beach city, VA",36.75171,-76.0598,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.59,0.75,0.59,518100454332024
+14094,1,"Independent Hill CDP, VA","Prince William County, VA",38.63821,-77.43809,Education 100%; Admin/support 0%; Other services 0%,0.99,0.5,0.73,0.67,511539013063004
+13146,1,"Woodburn CDP, VA","Fairfax County, VA",38.85665,-77.22778,Health care 89%; Admin/support 9%; Food/lodging 2%,0.0,0.98,0.97,0.8,510594402021008
+13006,1,"Tysons CDP, VA","Fairfax County, VA",38.92149,-77.23135,Professional services 43%; Admin/support 20%; Construction 19%,0.0,0.86,0.92,0.87,510594802052010
+11416,1,"Dulles district (Loudoun, VA)","Loudoun County, VA",38.95556,-77.4674,Transport/warehousing 74%; Food/lodging 20%; Admin/support 2%,0.14,0.93,0.95,0.64,511079801001010
+11265,1,"Tysons CDP, VA","Fairfax County, VA",38.92729,-77.21181,Management of companies 59%; Finance 36%; Food/lodging 4%,0.0,0.98,0.98,0.94,510594712041005
+9880,1,"Norfolk city, VA","Norfolk city, VA",36.86315,-76.30314,Health care 98%; Admin/support 1%; Other services 1%,0.0,0.98,0.99,0.72,517100040023023
+9494,1,"District 5 (Goochland, VA)","Goochland County, VA",37.62998,-77.67237,Finance 97%; Food/lodging 2%; Admin/support 0%,0.0,0.98,0.98,0.94,510754001011006
+9443,1,"Roanoke city, VA","Roanoke city, VA",37.26252,-79.94491,Health care 100%; Admin/support 0%; Professional services 0%,0.01,0.99,0.99,0.63,517700012001032
+9362,1,"Arlington CDP, VA","Arlington County, VA",38.8976,-77.07045,Professional services 91%; Retail 4%; Management of companies 1%,0.0,0.93,0.95,0.98,510131016033000
+9263,1,"Dale district (Chesterfield, VA)","Chesterfield County, VA",37.37661,-77.50388,Education 100%; Admin/support 0%,0.99,0.69,0.74,0.68,510411008172025
+8854,1,"Blacksburg town, VA","Montgomery County, VA",37.23061,-80.43604,Education 98%; Professional services 1%; Food/lodging 0%,0.98,0.46,0.65,0.72,511210201001009
+8460,1,"Fair Oaks CDP, VA","Fairfax County, VA",38.85473,-77.35698,Public administration 82%; Admin/support 8%; Information 7%,0.93,0.85,0.91,0.79,510594917032009
+8442,1,"Arlington CDP, VA","Arlington County, VA",38.88007,-77.1153,Professional services 95%; Other services 2%; Construction 1%,0.0,0.87,0.96,0.96,510131014011010
+8434,1,"Varina district (Henrico, VA)","Henrico County, VA",37.54454,-77.38449,Education 98%; Public administration 1%; Wholesale 0%,0.99,0.59,0.87,0.62,510872011041018
+8189,1,"McNair CDP, VA","Fairfax County, VA",38.95767,-77.42031,Admin/support 71%; Professional services 17%; Wholesale 5%,0.02,0.88,0.93,0.95,510594825062003
+8106,1,"Reston CDP, VA","Fairfax County, VA",38.95907,-77.35703,Professional services 62%; Food/lodging 11%; Admin/support 6%,0.0,0.78,0.88,0.82,510594822034007
+7932,1,"Richmond city, VA","Richmond city, VA",37.5087,-77.52504,Health care 52%; Admin/support 30%; Public administration 14%,0.15,0.91,0.91,0.62,517600710042000
+7659,1,"Chesapeake city, VA","Chesapeake city, VA",36.71489,-76.25017,Education 83%; Public administration 13%; Construction 2%,0.99,0.68,0.74,0.65,515500210051023
+7640,1,"Tysons CDP, VA","Fairfax County, VA",38.92421,-77.22985,Professional services 57%; Information 10%; Finance 9%,0.0,0.67,0.88,0.9,510594802052005
+7532,1,"Broadlands CDP, VA","Loudoun County, VA",39.0355,-77.52155,Education 83%; Public administration 14%; Food/lodging 3%,0.96,0.87,0.93,0.68,511076110231000
+7446,1,"Charlottesville city, VA","Charlottesville city, VA",38.03146,-78.49938,Health care 93%; Admin/support 6%; Professional services 0%,0.7,0.98,0.96,0.77,515400006003003
+7420,1,"Richmond city, VA","Richmond city, VA",37.54782,-77.44878,Education 100%; Admin/support 0%; Real estate 0%,0.99,0.59,0.75,0.71,517600403002010
+7366,1,"George Mason CDP, VA","Fairfax County, VA",38.83091,-77.30704,Education 82%; Food/lodging 11%; Arts/recreation 4%,0.81,0.94,0.95,0.56,510594405031011
+7119,1,"Bermuda district (Chesterfield, VA)","Chesterfield County, VA",37.351,-77.3305,Transport/warehousing 99%; Manufacturing 1%; Retail 0%,0.01,0.99,0.99,0.36,510411004031015
+6575,1,"Tysons CDP, VA","Fairfax County, VA",38.92443,-77.22354,Professional services 61%; Finance 11%; Food/lodging 9%,0.0,0.77,0.82,0.89,510594802052008
+6456,1,"Arlington CDP, VA","Arlington County, VA",38.85371,-77.0437,Transport/warehousing 88%; Food/lodging 7%; Public administration 4%,0.1,0.95,0.95,0.67,510139802001008
+6358,1,"Norfolk city, VA","Norfolk city, VA",36.84685,-76.2836,Education 99%; Food/lodging 1%; Admin/support 0%,0.99,0.39,0.44,0.63,517100048001031
+6304,2,"Richmond city, VA","Richmond city, VA",37.5402,-77.43033,Health care 88%; Management of companies 8%; Admin/support 4%,0.0,0.99,0.99,0.78,517600302002044 517600302002052
+5914,1,"Richmond city, VA","Richmond city, VA",37.54097,-77.43298,Education 88%; Public administration 10%; Professional services 1%,0.98,0.82,0.86,0.75,517600302002047
+5850,1,"Arlington CDP, VA","Arlington County, VA",38.88747,-77.10967,Education 100%; Admin/support 0%; Arts/recreation 0%,0.98,0.57,0.74,0.72,510131014022000
+5800,1,"Vienna town, VA","Fairfax County, VA",38.90678,-77.24674,Management of companies 96%; Admin/support 2%; Finance 1%,0.0,0.99,0.99,0.93,510594608001011
+5616,1,"Tysons CDP, VA","Fairfax County, VA",38.92133,-77.2054,Professional services 91%; Management of companies 7%; Real estate 0%,0.0,0.96,0.98,0.96,510594712042004
+5598,1,"Chantilly CDP, VA","Fairfax County, VA",38.89827,-77.45473,Information 94%; Admin/support 2%; Other services 1%,0.0,0.93,0.97,0.95,510594901042044
+5557,1,"Reston CDP, VA","Fairfax County, VA",38.95068,-77.36545,Professional services 50%; Admin/support 27%; Construction 6%,0.0,0.73,0.91,0.83,510594812023001
+5532,1,"Norfolk city, VA","Norfolk city, VA",36.84557,-76.28355,Public administration 61%; Health care 15%; Utilities 9%,0.98,0.72,0.78,0.78,517100049002000
+5451,1,"Reston CDP, VA","Fairfax County, VA",38.95667,-77.35837,Professional services 66%; Wholesale 32%; Food/lodging 1%,0.0,0.95,0.98,0.97,510594822032001

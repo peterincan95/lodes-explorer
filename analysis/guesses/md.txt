@@ -1,0 +1,29 @@
+# rank|guess 1|guess 2|confidence|note
+1|Northrop Grumman|BWI Airport|high|beside the airport
+2|National Institutes of Health||high|
+3|Montgomery County Government||high|Rockville
+4|University of Maryland Medical Center||high|
+5|University of Maryland||high|
+6|National Institutes of Health||low|
+7|Johns Hopkins Applied Physics Laboratory||high|
+8|Johns Hopkins Health System|Mercy Medical Center|low|
+9|Anne Arundel County||medium|Riva Road offices
+10|Johns Hopkins School of Medicine||high|East Baltimore
+11|Montgomery County Public Schools||high|
+12|Prince George's County||high|Largo
+13|Social Security Administration||high|Woodlawn headquarters
+14|University of Maryland, Baltimore||high|
+15|Amazon (fulfilment centre)||high|Broening Highway
+16|Amazon (Tradepoint Atlantic)|FedEx|medium|
+17|University of Maryland Medical System||medium|
+18|Baltimore County||high|Towson
+19|||mixed|
+20|University of Maryland||high|student-age pay
+21|AstraZeneca||high|Gaithersburg
+22|||mixed|
+23|||mixed|
+24|US Census Bureau||high|Suitland
+25|Greater Baltimore Medical Center||high|
+26|WMATA||high|New Carrollton
+27|||mixed|
+28|Sinai Hospital of Baltimore||high|

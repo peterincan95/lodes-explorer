@@ -2,9 +2,9 @@
 
 Commute lines from the Census LODES8 origin-destination data: one line per home block → work block pair, blue at home, fading in the middle, orange at the workplace. Lines add up as light (WebGL2, half-float buffer, tone-mapped), so busy job centres glow.
 
-The map is a globe, seen from straight above with north up (`src/globe.ts`). One state's commutes show at a time (2024, all jobs): picking another from the menu flies there while the last one fades out. Lines lie flat on the surface. Zoomed right out shows the lower 48, and panning stays near them.
+The map is a globe, seen from straight above with north up (`src/globe.ts`). One state's commutes show at a time (all jobs, 2024, or the newest year a state has: 2016 for Alaska, 2021 for Michigan): picking another from the menu flies there while the last one fades out. Lines lie flat on the surface. Zoomed right out shows the lower 48, and panning stays near them and the open state.
 
-States so far: California, Florida, South Carolina, Texas and Washington.
+All 50 states and DC are included.
 
 ## Data
 
@@ -30,19 +30,19 @@ The basemap is shared by all states: coastlines worldwide and US state lines, fr
 npm run prep:basemap
 ```
 
-which writes `public/data/basemap.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m around the lower 48 and coarse elsewhere.
+which writes `public/data/basemap.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m around the states and coarse elsewhere.
 
 The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown. Clicking a block opens a popup of its jobs by sector; in the lines view, its button shows only that block's lines.
 
-Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Pairs across a border with a neighbouring state are mixed in, both ways (from the aux OD files of the state and its neighbours, listed in `STATES` in `prep_data.py`); pairs with states further away are left out. Same-block pairs have no line, but count towards the points.
+Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Where those would cover more of the view than `CONFIG.coverageMax`, it draws fewer, as covering the view is what takes GPU time. Pairs across a border with a neighbouring state are mixed in, both ways (from the aux OD files of the state and its neighbours, listed in `STATES` in `prep_data.py`); pairs with states further away are left out. Same-block pairs have no line, but count towards the points.
 
-### Employer labels (all five states)
+### Employer labels
 
 Italic labels name the likely employer at the biggest workplaces. They are educated guesses, not data: LODES doesn't name employers.
 
-1. `python -P -u scripts/employer_sites.py <state>` groups blocks with 2,000+ jobs into sites (blocks within 300 m sharing a top sector) and profiles each from the WAC tables: sector mix, public share, share at 500+ employee firms, pay. It writes `analysis/<state>_employer_sites.csv`.
+1. `python -P -u scripts/employer_sites.py <state>` groups the biggest workplace blocks into sites (blocks within 300 m where the same sector has at least 70% of the jobs), keeps one for every 4,000 employers in the state, and profiles each from the WAC tables: sector mix, public share, share at 500+ employee firms, pay. It writes `analysis/<state>_employer_sites.csv`. The first five states used every site of 2,000+ jobs instead (add `2000` to the command), so they're denser.
 2. The guesses go in `analysis/guesses/<state>.txt`, one line per site in rank order: `rank|guess 1|guess 2|confidence|note`, with confidence high, medium, low or mixed (no single employer). They were made from each site's profile and location only.
-3. `python -P scripts/employer_guesses.py <state>` joins them to the profiles: `analysis/<state>_employer_guesses.csv`, and a readable list in `<state>_employer_guesses.md`. (Washington's guesses predate this step and live only in its CSV.)
+3. `python -P scripts/employer_guesses.py <state>` joins them to the profiles: `analysis/<state>_employer_guesses.csv`, and a readable list in `<state>_employer_guesses.md`. (Washington's guesses predate this step and live only in its CSV.) The 46 places added later have 1,103 sites: 793 high or medium, so labelled, and 310 low or mixed.
 4. `python -P scripts/employer_labels.py <state>` adds the high and medium confidence guesses to `meta.json` as `employers`. Run it again after `prep_data.py`, which rewrites `meta.json`.
 
 The labels are drawn after the city labels, which keep their place where they overlap, and come in by jobs as you zoom (`employerLabelMinJobs`, `employerLabelZoomPower`). Each label sits beside its workplace, on the first free side of right, left, below and above. Military bases aren't in LODES, so none appear. Some sites are payroll, staffing or home care offices that report workers who work elsewhere; those are kept low confidence and unlabelled, except the two Burbank film payroll companies.
@@ -52,8 +52,10 @@ Python needs `numpy`, `pyarrow`, `pyproj`, `pyshp` and `shapely`.
 The live site loads the data from Cloudflare R2 (bucket `lodes-explorer-data`, at `lodes-explorer-data.peteratwoodmaps.com`). After rebuilding it, upload to a new version folder and point `VITE_DATA_URL` in `.github/workflows/deploy-pages.yml` there:
 
 ```powershell
-.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-15b
+.\scripts\upload_data.ps1 -Bucket lodes-explorer-data -Version 2026-12-15c
 ```
+
+It uploads only the line chunks the app opens, the first per state. `-State ny,nj` uploads just those folders, so several copies can run at once.
 
 ## App
 

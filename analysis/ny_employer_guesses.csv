@@ -1,0 +1,115 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,76124,New York,40.6916,-73.98762,MTA New York City Transit,,high,downtown Brooklyn headquarters,Transport/warehousing 99%; Health care 0%; Public administration 0%,0.7,0.96,0.77,360470011001005 360470037001012
+2,44281,New York,40.74893,-73.99066,Film and TV payroll company,,low,"information jobs on low pay, by Penn Station",Information 75%; Health care 9%; Admin/support 8%,0.01,0.95,0.33,360610101001006
+3,43872,Manhasset,40.77572,-73.70117,Northwell Health (North Shore University Hospital),,high,Manhasset,Health care 98%; Professional services 2%; Other services 0%,0.0,1.0,0.87,360593018002016
+4,36060,New York,40.80882,-73.96161,Columbia University,,high,Morningside Heights,Education 99%; Food/lodging 0%; Other services 0%,0.0,1.0,0.68,360610203001002 360610203002000 360610205001008
+5,31521,New York,40.75876,-73.97875,NBCUniversal,,high,Rockefeller Center,Information 68%; Professional services 21%; Finance 6%,0.0,0.97,0.54,360610104001006
+6,31000,New York,40.71385,-74.0034,City of New York,,high,City Hall and the Municipal Building,Public administration 96%; Management of companies 1%; Retail 1%,0.96,0.64,0.72,360610029011002 360610029013002 360610031002000 360610031002001 360610031002003 360610031002008
+7,30897,New York,40.74204,-73.97367,NYU Langone Health,,high,First Avenue campus,Education 50%; Health care 40%; Management of companies 9%,0.01,1.0,0.91,360610062001000
+8,26120,Rochester,43.12283,-77.62511,University of Rochester,,high,with Strong Memorial Hospital,Education 53%; Health care 47%; Admin/support 0%,0.0,1.0,0.71,360550038065001
+9,24496,New York,40.71441,-74.01427,Goldman Sachs,,high,200 West Street,Finance 81%; Food/lodging 6%; Professional services 4%,0.0,0.91,0.94,360610021004001 360610317031002 360610317033007
+10,24296,New York,40.7552,-73.97525,JPMorgan Chase,,high,Park and Madison Avenue headquarters,Finance 86%; Admin/support 4%; Professional services 3%,0.0,0.91,0.96,360610092002001 360610092002002 360610094002002
+11,24255,New York,40.70643,-73.92123,Home care agency,,low,"low-paid health jobs, Bushwick",Health care 100%; Food/lodging 0%; Professional services 0%,0.01,1.0,0.12,360470447001005
+12,24237,New York,40.7564,-73.98086,Mixed (many employers),,mixed,,Admin/support 52%; Finance 18%; Professional services 9%,0.01,0.85,0.67,360610096001000
+13,23719,New York,40.78981,-73.95332,Mount Sinai Hospital,,high,,Health care 75%; Education 24%; Other services 0%,0.0,0.99,0.91,360610168002002
+14,22203,New York,40.62043,-74.18024,Amazon (JFK8 fulfilment centre),,high,Staten Island,Transport/warehousing 99%; Construction 0%; Professional services 0%,0.0,0.95,0.54,360850291021019
+15,21984,New York,40.76458,-73.95311,NewYork-Presbyterian/Weill Cornell,,high,,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.98,0.92,360610116001002 360610124008001
+16,19775,New York,40.71167,-74.01244,Mixed (many employers),,mixed,,Professional services 38%; Information 17%; Public administration 16%,0.16,0.72,0.87,360610013005000
+17,19448,New York,40.65424,-73.7897,JFK Airport,,high,airlines and airport services,Transport/warehousing 85%; Food/lodging 8%; Admin/support 3%,0.0,0.93,0.62,360810716001015
+18,17462,New York,40.58138,-73.95985,Home care agency,,low,Brighton Beach,Health care 99%; Professional services 0%; Retail 0%,0.0,0.98,0.22,360470366001010 360470610031004 360470610042000
+19,16931,New York,40.74944,-73.98593,Mixed (many employers),,mixed,,Management of companies 32%; Health care 27%; Transport/warehousing 13%,0.04,0.87,0.51,360610076001000
+20,16516,New York,40.75932,-73.97349,Citigroup,Blackstone,low,Park Avenue,Finance 80%; Professional services 4%; Admin/support 3%,0.0,0.82,0.94,360610100001002 360610102001004 360610102002002
+21,16200,New York,40.74199,-74.00469,Google,,high,Chelsea,Information 78%; Food/lodging 7%; Professional services 4%,0.0,0.89,0.91,360610083002000 360610083003002 360610099012012
+22,16149,Syracuse,43.0419,-76.14224,SUNY Upstate Medical University,,high,,Education 65%; Health care 33%; Food/lodging 1%,0.78,0.92,0.82,360670043011001
+23,15957,New York,40.75765,-73.97995,Mixed (many employers),,mixed,,Finance 46%; Admin/support 15%; Wholesale 14%,0.0,0.69,0.83,360610096002001
+24,15941,New York,40.64715,-74.02074,NYU Langone Hospital Brooklyn,,high,Sunset Park,Health care 96%; Professional services 1%; Manufacturing 1%,0.0,0.95,0.49,360470018031007 360470022001001 360470022001002
+25,15855,New York,40.72088,-74.01096,Citigroup,,high,388 Greenwich Street,Finance 94%; Real estate 4%; Food/lodging 1%,0.0,1.0,0.95,360610039002004
+26,15682,New York,40.88087,-73.87988,Montefiore Medical Center,,high,,Health care 94%; Information 5%; Admin/support 1%,0.09,0.99,0.92,360050421001000
+27,14995,New York,40.7298,-73.99798,New York University,,high,Washington Square,Education 99%; Food/lodging 0%; Other services 0%,0.0,1.0,0.58,360610065001008
+28,14516,New York,40.7545,-73.98226,Mixed (many employers),,mixed,,Finance 30%; Professional services 26%; Education 9%,0.04,0.8,0.9,360610096001003
+29,14392,New York,40.69405,-73.98568,Mixed (many employers),,mixed,,Public administration 38%; Finance 30%; Education 22%,0.38,0.92,0.79,360470011001000
+30,14344,New York,40.72962,-73.85903,Home care agency,,low,Rego Park,Health care 96%; Real estate 1%; Education 1%,0.0,0.97,0.27,360810717012003 360810717012004
+31,14127,Albany,42.65139,-73.75891,State of New York,,high,Empire State Plaza,Public administration 99%; Arts/recreation 0%; Finance 0%,0.99,0.69,0.83,360010011001068
+32,14040,New York,40.75103,-73.9385,JetBlue,,medium,Long Island City headquarters,Transport/warehousing 89%; Management of companies 6%; Professional services 2%,0.0,0.98,0.69,360810033011005
+33,13693,New York,40.75426,-74.00114,Mixed (many employers),,mixed,,Finance 38%; Information 18%; Retail 12%,0.0,0.82,0.92,360610099032008
+34,13619,New York,40.77139,-73.86907,LaGuardia Airport,,high,airlines and airport services,Transport/warehousing 88%; Public administration 4%; Food/lodging 3%,0.04,0.97,0.63,360810331001000
+35,13601,New York,40.75151,-73.71066,Long Island Jewish Medical Center,,high,,Health care 98%; Other services 1%; Finance 0%,0.0,0.99,0.85,360811551042000
+36,13485,New York,40.75145,-73.9771,Mixed (many employers),,mixed,,Health care 50%; Admin/support 15%; Finance 8%,0.0,0.85,0.81,360610080005000
+37,13347,Albany,42.64952,-73.75307,State of New York,,medium,downtown Albany,Public administration 82%; Health care 4%; Admin/support 3%,0.85,0.44,0.78,360010011001058 360010011001065 360010011001093
+38,13316,Garden City village,40.73794,-73.63989,Nassau County,,high,"county offices, Mineola",Public administration 81%; Education 16%; Management of companies 1%,0.97,0.65,0.81,360594064004002
+39,13119,New York,40.84068,-73.94153,Columbia University Irving Medical Center,NewYork-Presbyterian,high,Washington Heights,Health care 98%; Other services 1%; Construction 0%,0.0,0.99,0.9,360610251001002
+40,13017,New York,40.81675,-73.92138,Lincoln Medical Center,,medium,"Mott Haven, partly public",Health care 88%; Public administration 3%; Professional services 2%,0.32,0.83,0.48,360050065001000 360050065001002 360050065004004 360050065004005
+41,12591,New York,40.75281,-73.98033,Mixed (many employers),,mixed,,Professional services 59%; Information 15%; Admin/support 11%,0.0,0.89,0.85,360610082002001
+42,12565,Syracuse,43.0169,-76.12303,Syracuse University,,medium,south campus,Education 100%; Admin/support 0%; Professional services 0%,0.0,1.0,0.39,360670056021003
+43,12504,New York,40.75024,-73.99366,Mixed (many employers),,mixed,,Professional services 35%; Arts/recreation 33%; Finance 9%,0.01,0.9,0.77,360610101001003
+44,12464,New York,40.62454,-73.99829,Home care agency,,low,Borough Park,Health care 99%; Admin/support 0%; Wholesale 0%,0.0,0.92,0.17,360470190001000 360470194001003
+45,12422,Albany,42.65361,-73.77728,Albany Medical Center,,high,,Health care 61%; Education 22%; Management of companies 16%,0.07,0.99,0.74,360010021003002
+46,11774,New York,40.62507,-73.78387,JFK Airport,,low,"south side, airline and cargo jobs",Transport/warehousing 77%; Public administration 8%; Admin/support 5%,0.08,0.88,0.59,360810716001001
+47,11687,New York,40.75192,-73.9918,Mixed (many employers),,mixed,,Information 40%; Admin/support 14%; Professional services 12%,0.0,0.57,0.53,360610109001005
+48,11599,New York,40.70566,-74.01187,Mixed (many employers),,mixed,,Professional services 43%; Public administration 33%; Health care 12%,0.33,0.74,0.72,360610009001002
+49,11591,New York,40.75319,-73.99089,Mixed (many employers),,mixed,,Professional services 39%; Health care 14%; Finance 13%,0.01,0.74,0.79,360610109001003
+50,11428,Mineola village,40.7408,-73.64267,NYU Langone Hospital Long Island,,high,Mineola,Health care 100%; Real estate 0%; Wholesale 0%,0.0,1.0,0.88,360593036005001
+51,11384,East Ithaca,42.42447,-76.45868,Cornell University,,high,,Education 99%; Professional services 0%; Admin/support 0%,0.0,1.0,0.61,361090013021014
+52,11327,New York,40.74739,-73.98698,Home care agency,,low,,Health care 62%; Professional services 13%; Admin/support 5%,0.0,0.8,0.42,360610076001004
+53,11206,Hauppauge,40.82434,-73.20749,Suffolk County,,high,Hauppauge county centre,Public administration 98%; Health care 1%; Professional services 0%,0.98,0.14,0.83,361031458033008
+54,11175,New York,40.70288,-74.00983,Mixed (many employers),,mixed,,Finance 30%; Public administration 25%; Professional services 18%,0.35,0.83,0.92,360610009001014
+55,10966,New York,40.76445,-73.95697,Memorial Sloan Kettering Cancer Center,,high,,Health care 97%; Admin/support 2%; Professional services 1%,0.0,1.0,0.95,360610116001005
+56,10536,New York,40.75451,-73.97639,Mixed (many employers),,mixed,,Professional services 34%; Finance 30%; Real estate 12%,0.0,0.83,0.9,360610092002004
+57,10467,Albany,42.67901,-73.8098,State of New York,,high,Harriman campus,Public administration 96%; Food/lodging 4%; Management of companies 0%,0.96,0.97,0.81,360010004034004
+58,10082,New York,40.70776,-74.00923,Mixed (many employers),,mixed,,Retail 33%; Finance 19%; Professional services 14%,0.0,0.86,0.71,360610007003000
+59,10070,New York,40.76143,-73.98116,Mixed (many employers),,mixed,,Finance 50%; Professional services 38%; Food/lodging 8%,0.0,0.9,0.95,360610131002002
+60,10035,New York,40.7098,-73.96319,Staffing or security company,,low,Williamsburg,Admin/support 93%; Health care 3%; Food/lodging 2%,0.02,0.89,0.25,360470549001000
+61,10025,New York,40.75695,-73.98613,Mixed (many employers),,mixed,,Information 39%; Arts/recreation 31%; Professional services 18%,0.0,0.78,0.78,360610119001002
+62,9918,New York,40.76331,-73.97979,Mixed (many employers),,mixed,,Professional services 50%; Finance 41%; Health care 3%,0.0,0.8,0.94,360610137003001
+63,9892,New York,40.70177,-73.94186,Woodhull Hospital,,medium,partly public,Health care 96%; Public administration 2%; Retail 1%,0.29,0.98,0.38,360470285011000 360470491002002
+64,9860,New York,40.76018,-73.98208,Barclays,,medium,Seventh Avenue tower,Finance 69%; Professional services 13%; Real estate 9%,0.0,0.86,0.97,360610125001000
+65,9831,New York,40.76244,-73.97967,Mixed (many employers),,mixed,,Wholesale 62%; Food/lodging 21%; Professional services 10%,0.0,0.9,0.37,360610131002000
+66,9644,New York,40.75213,-73.97872,Mixed (many employers),,mixed,,Professional services 50%; Transport/warehousing 11%; Admin/support 9%,0.0,0.73,0.84,360610082002000
+67,9509,New York,40.77007,-73.82951,Home care agency,,low,Flushing,Health care 100%; Other services 0%; Real estate 0%,0.0,1.0,0.05,360810889022001
+68,9381,New York,40.63149,-73.99759,Home care agency,,low,,Health care 100%; Admin/support 0%; Education 0%,0.0,0.97,0.17,360470216001001
+69,9349,University at Buffalo,42.99192,-78.79294,University at Buffalo,,high,Amherst campus,Education 100%; Other services 0%; Public administration 0%,0.99,0.72,0.76,360290091101033
+70,9249,New York,40.75909,-73.97365,Mixed (many employers),,mixed,,Professional services 47%; Finance 45%; Admin/support 3%,0.0,0.87,0.94,360610102001003
+71,9167,New York,40.72122,-73.84852,Home care agency,,low,Forest Hills,Health care 89%; Management of companies 4%; Retail 3%,0.0,0.93,0.26,360810711002000
+72,9060,New York,40.75295,-73.98645,Mixed (many employers),,mixed,,Health care 64%; Management of companies 13%; Admin/support 8%,0.0,0.9,0.45,360610113001011
+73,9011,New York,40.75979,-73.97921,Mixed (many employers),,mixed,,Finance 18%; Professional services 18%; Information 13%,0.02,0.79,0.83,360610104001005
+74,8510,New York,40.6441,-73.9791,Home care agency,,low,,Health care 99%; Retail 0%; Professional services 0%,0.0,0.98,0.1,360470496001004
+75,8381,New York,40.74981,-73.98501,Mixed (many employers),,mixed,,Health care 28%; Admin/support 22%; Food/lodging 12%,0.0,0.68,0.62,360610084002004
+76,8381,New York,40.75955,-73.98253,Mixed (many employers),,mixed,,Finance 44%; Professional services 21%; Information 18%,0.0,0.83,0.91,360610125001001
+77,8368,New York,40.75562,-73.99282,Mixed (many employers),,mixed,,Admin/support 37%; Information 27%; Transport/warehousing 7%,0.01,0.78,0.5,360610115001003
+78,8350,New York,40.70513,-74.00571,Home care agency,,low,financial district,Health care 61%; Professional services 15%; Finance 5%,0.0,0.72,0.56,360610007007003
+79,8272,New York,40.76016,-73.97813,Mixed (many employers),,mixed,,Finance 54%; Information 12%; Real estate 10%,0.0,0.83,0.89,360610104001004
+80,8209,New York,40.70586,-74.01268,Mixed (many employers),,mixed,,Admin/support 37%; Education 22%; Other services 10%,0.13,0.8,0.55,360610009001003
+81,8166,New York,40.75893,-73.98299,Fox Corporation,News Corp,medium,Sixth Avenue,Information 64%; Professional services 12%; Finance 9%,0.0,0.88,0.86,360610125001002
+82,8158,New York,40.74876,-73.98637,Mixed (many employers),,mixed,,Information 32%; Professional services 24%; Wholesale 12%,0.0,0.76,0.91,360610076001001
+83,8007,New York,40.75566,-73.98908,Mixed (many employers),,mixed,,Professional services 41%; Admin/support 21%; Arts/recreation 9%,0.03,0.8,0.83,360610113001003
+84,7997,New York,40.76158,-73.96761,Bloomberg,,medium,Lexington Avenue,Professional services 96%; Retail 1%; Finance 1%,0.0,0.98,0.98,360610112031000
+85,7939,Rochester,43.19231,-77.58657,Rochester General Hospital,,high,,Health care 96%; Admin/support 4%; Food/lodging 0%,0.01,0.99,0.66,360550081001008
+86,7866,Uniondale,40.74136,-73.60836,Roosevelt Field Mall,,medium,many shops,Retail 54%; Admin/support 16%; Health care 9%,0.0,0.86,0.46,360594073012015
+87,7855,New York,40.75257,-73.98366,Mixed (many employers),,mixed,,Finance 32%; Professional services 18%; Admin/support 15%,0.01,0.66,0.78,360610084002000
+88,7767,New York,40.75361,-73.98612,Mixed (many employers),,mixed,,Admin/support 39%; Health care 15%; Professional services 13%,0.01,0.75,0.61,360610113001010
+89,7676,New York,40.58643,-74.08021,Staten Island University Hospital,,high,,Health care 99%; Public administration 1%; Admin/support 0%,0.14,0.98,0.83,360850070023003
+90,7620,New York,40.76217,-73.98486,Mixed (many employers),,mixed,,Finance 46%; Professional services 33%; Information 7%,0.0,0.81,0.85,360610131001003
+91,7606,New York,40.74353,-73.93143,Security or cleaning company,,low,Long Island City,Admin/support 97%; Health care 2%; Food/lodging 1%,0.01,0.98,0.46,360810179021028
+92,7596,Rochester Institute of Technology,43.08475,-77.67278,Rochester Institute of Technology,,high,,Education 100%; Admin/support 0%; Food/lodging 0%,0.0,1.0,0.37,360550131032008
+93,7588,New York,40.73872,-73.97406,Bellevue Hospital,,high,,Health care 86%; Public administration 9%; Admin/support 3%,0.94,0.84,0.89,360610062001002
+94,7574,New York,40.62803,-73.9466,Home care agency,,low,,Health care 95%; Finance 2%; Real estate 1%,0.0,0.93,0.12,360470742002000
+95,7553,New York,40.75277,-73.99785,Amazon,Meta,low,Manhattan West,Information 66%; Professional services 22%; Utilities 3%,0.0,0.95,0.95,360610103001008
+96,7470,New York,40.76081,-73.98162,Mixed (many employers),,mixed,,Finance 30%; Professional services 28%; Health care 14%,0.0,0.77,0.89,360610131002003
+97,7464,New York,40.7538,-73.99043,Mixed (many employers),,mixed,,Wholesale 26%; Professional services 17%; Other services 12%,0.0,0.54,0.75,360610109001002
+98,7349,New York,40.70976,-74.01085,Mixed (many employers),,mixed,,Finance 50%; Professional services 15%; Information 8%,0.01,0.9,0.92,360610013005004
+99,7290,New York,40.71241,-73.78687,Home care agency,,low,Jamaica,Health care 98%; Professional services 0%; Retail 0%,0.0,0.99,0.16,360810466002002
+100,7263,New York,40.70719,-74.00774,Federal Reserve Bank of New York,,low,,Finance 86%; Professional services 6%; Health care 3%,0.25,0.9,0.95,360610007004003 360610015022007 360610015024000
+101,7257,New York,40.74052,-74.00381,Google,,low,"Chelsea, beside its main office",Professional services 98%; Food/lodging 1%; Real estate 1%,0.0,0.97,0.97,360610083002002
+102,7155,New York,40.72468,-73.99683,Mixed (many employers),,mixed,,Information 45%; Professional services 19%; Other services 11%,0.0,0.79,0.58,360610043003001
+103,7112,New York,40.75578,-73.98133,Mixed (many employers),,mixed,,Food/lodging 30%; Admin/support 25%; Finance 11%,0.0,0.63,0.77,360610096001001
+104,7100,New York,40.7483,-74.00838,Mixed (many employers),,mixed,,Management of companies 18%; Retail 15%; Information 14%,0.02,0.85,0.86,360610099012002
+105,7095,New York,40.74695,-73.99171,Mixed (many employers),,mixed,,Admin/support 38%; Health care 19%; Professional services 11%,0.02,0.57,0.54,360610095001001
+106,7090,New York,40.75133,-73.98456,Mixed (many employers),,mixed,,Admin/support 19%; Professional services 19%; Real estate 11%,0.0,0.44,0.73,360610084002002
+107,6926,New York,40.75778,-73.97249,Blackstone,KPMG,low,345 Park Avenue,Finance 46%; Professional services 45%; Real estate 3%,0.0,0.91,0.95,360610100001004
+108,6915,Albany,42.69278,-73.82927,University at Albany,,high,,Education 61%; Professional services 23%; Public administration 14%,0.75,0.88,0.8,360010004041012
+109,6866,New York,40.70648,-74.01335,Mixed (many employers),,mixed,,Food/lodging 31%; Professional services 26%; Admin/support 9%,0.01,0.65,0.65,360610013003004
+110,6850,New York,40.70559,-74.01585,Mixed (many employers),,mixed,,Finance 79%; Health care 6%; Education 5%,0.01,0.91,0.92,360610013002002
+111,6778,New York,40.75063,-73.97308,Mixed (many employers),,mixed,,Admin/support 42%; Professional services 14%; Real estate 12%,0.1,0.66,0.78,360610088001001
+112,6760,Rochester,43.1535,-77.61559,Rochester City School District,,high,,Education 100%; Finance 0%,0.99,0.44,0.8,360550094041033
+113,6743,New York,40.76399,-73.97532,Mixed (many employers),,mixed,,Professional services 26%; Finance 25%; Management of companies 16%,0.0,0.68,0.89,360610112011002
+114,6641,New York,40.74903,-73.93874,City of New York,,low,Long Island City,Public administration 55%; Management of companies 22%; Finance 11%,0.55,0.79,0.79,360810019021006

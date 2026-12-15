@@ -1,0 +1,115 @@
+# rank|guess 1|guess 2|confidence|note
+1|MTA New York City Transit||high|downtown Brooklyn headquarters
+2|Film and TV payroll company||low|information jobs on low pay, by Penn Station
+3|Northwell Health (North Shore University Hospital)||high|Manhasset
+4|Columbia University||high|Morningside Heights
+5|NBCUniversal||high|Rockefeller Center
+6|City of New York||high|City Hall and the Municipal Building
+7|NYU Langone Health||high|First Avenue campus
+8|University of Rochester||high|with Strong Memorial Hospital
+9|Goldman Sachs||high|200 West Street
+10|JPMorgan Chase||high|Park and Madison Avenue headquarters
+11|Home care agency||low|low-paid health jobs, Bushwick
+12|||mixed|
+13|Mount Sinai Hospital||high|
+14|Amazon (JFK8 fulfilment centre)||high|Staten Island
+15|NewYork-Presbyterian/Weill Cornell||high|
+16|||mixed|
+17|JFK Airport||high|airlines and airport services
+18|Home care agency||low|Brighton Beach
+19|||mixed|
+20|Citigroup|Blackstone|low|Park Avenue
+21|Google||high|Chelsea
+22|SUNY Upstate Medical University||high|
+23|||mixed|
+24|NYU Langone Hospital Brooklyn||high|Sunset Park
+25|Citigroup||high|388 Greenwich Street
+26|Montefiore Medical Center||high|
+27|New York University||high|Washington Square
+28|||mixed|
+29|||mixed|
+30|Home care agency||low|Rego Park
+31|State of New York||high|Empire State Plaza
+32|JetBlue||medium|Long Island City headquarters
+33|||mixed|
+34|LaGuardia Airport||high|airlines and airport services
+35|Long Island Jewish Medical Center||high|
+36|||mixed|
+37|State of New York||medium|downtown Albany
+38|Nassau County||high|county offices, Mineola
+39|Columbia University Irving Medical Center|NewYork-Presbyterian|high|Washington Heights
+40|Lincoln Medical Center||medium|Mott Haven, partly public
+41|||mixed|
+42|Syracuse University||medium|south campus
+43|||mixed|
+44|Home care agency||low|Borough Park
+45|Albany Medical Center||high|
+46|JFK Airport||low|south side, airline and cargo jobs
+47|||mixed|
+48|||mixed|
+49|||mixed|
+50|NYU Langone Hospital Long Island||high|Mineola
+51|Cornell University||high|
+52|Home care agency||low|
+53|Suffolk County||high|Hauppauge county centre
+54|||mixed|
+55|Memorial Sloan Kettering Cancer Center||high|
+56|||mixed|
+57|State of New York||high|Harriman campus
+58|||mixed|
+59|||mixed|
+60|Staffing or security company||low|Williamsburg
+61|||mixed|
+62|||mixed|
+63|Woodhull Hospital||medium|partly public
+64|Barclays||medium|Seventh Avenue tower
+65|||mixed|
+66|||mixed|
+67|Home care agency||low|Flushing
+68|Home care agency||low|
+69|University at Buffalo||high|Amherst campus
+70|||mixed|
+71|Home care agency||low|Forest Hills
+72|||mixed|
+73|||mixed|
+74|Home care agency||low|
+75|||mixed|
+76|||mixed|
+77|||mixed|
+78|Home care agency||low|financial district
+79|||mixed|
+80|||mixed|
+81|Fox Corporation|News Corp|medium|Sixth Avenue
+82|||mixed|
+83|||mixed|
+84|Bloomberg||medium|Lexington Avenue
+85|Rochester General Hospital||high|
+86|Roosevelt Field Mall||medium|many shops
+87|||mixed|
+88|||mixed|
+89|Staten Island University Hospital||high|
+90|||mixed|
+91|Security or cleaning company||low|Long Island City
+92|Rochester Institute of Technology||high|
+93|Bellevue Hospital||high|
+94|Home care agency||low|
+95|Amazon|Meta|low|Manhattan West
+96|||mixed|
+97|||mixed|
+98|||mixed|
+99|Home care agency||low|Jamaica
+100|Federal Reserve Bank of New York||low|
+101|Google||low|Chelsea, beside its main office
+102|||mixed|
+103|||mixed|
+104|||mixed|
+105|||mixed|
+106|||mixed|
+107|Blackstone|KPMG|low|345 Park Avenue
+108|University at Albany||high|
+109|||mixed|
+110|||mixed|
+111|||mixed|
+112|Rochester City School District||high|
+113|||mixed|
+114|City of New York||low|Long Island City

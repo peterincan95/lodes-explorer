@@ -1,0 +1,9 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+9294,1,"Lebanon city, NH","Grafton County, NH",43.67628,-72.27326,Health care 96%; Finance 2%; Management of companies 1%,0.0,0.99,0.99,0.87,330099617014005
+6548,1,"Merrimack town (Hillsborough, NH)","Hillsborough County, NH",42.81506,-71.50828,Finance 64%; Professional services 33%; Food/lodging 1%,0.0,0.95,0.97,0.96,330110143011014
+4880,1,"Portsmouth city, NH","Rockingham County, NH",43.06494,-70.78772,Professional services 34%; Health care 33%; Finance 15%,0.0,0.87,0.95,0.86,330151074001001
+4658,1,"Durham CDP, NH","Strafford County, NH",43.13577,-70.94482,Education 99%; Information 0%; Professional services 0%,0.97,0.77,0.92,0.75,330170802031006
+4141,1,"Hanover CDP, NH","Grafton County, NH",43.70062,-72.28829,Education 97%; Food/lodging 1%; Finance 1%,0.0,0.98,0.99,0.87,330099616042003
+3976,1,"Manchester city, NH","Hillsborough County, NH",42.98366,-71.43665,Health care 99%; Food/lodging 1%; Other services 1%,0.0,0.87,0.83,0.75,330110017001009
+3963,1,"Nashua city, NH","Hillsborough County, NH",42.70379,-71.44664,Manufacturing 48%; Retail 26%; Admin/support 8%,0.01,0.85,0.97,0.72,330110111022012
+3944,1,"Concord city, NH","Merrimack County, NH",43.20743,-71.5697,Health care 97%; Professional services 3%; Admin/support 0%,0.0,0.91,0.99,0.77,330130325001006

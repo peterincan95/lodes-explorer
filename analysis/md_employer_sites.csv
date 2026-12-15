@@ -1,0 +1,29 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+22482,1,"District 1 (Anne Arundel, MD)","Anne Arundel County, MD",39.17697,-76.69056,Manufacturing 59%; Transport/warehousing 35%; Food/lodging 2%,0.0,0.97,0.99,0.86,240039800001010
+18788,1,"Bethesda CDP, MD","Montgomery County, MD",39.00174,-77.10462,Public administration 91%; Professional services 6%; Admin/support 1%,0.91,0.64,0.98,0.97,240317050005004
+13552,1,"Rockville city, MD","Montgomery County, MD",39.08319,-77.14993,Public administration 98%; Information 1%; Admin/support 0%,0.98,0.53,0.81,0.8,240317009011011
+13260,2,"Baltimore city, MD","Baltimore city, MD",39.28858,-76.6247,Health care 97%; Admin/support 1%; Other services 1%,0.26,0.96,0.99,0.8,245100402001023 245100402001028
+12454,1,"College Park city, MD","Prince George's County, MD",38.98017,-76.93734,Education 98%; Food/lodging 1%; Professional services 0%,0.97,0.31,0.85,0.71,240339800001052
+11194,1,"Potomac CDP, MD","Montgomery County, MD",38.99979,-77.1585,Public administration 99%; Professional services 0%; Other services 0%,0.99,0.27,0.63,0.99,240317060132006
+10849,1,"Fulton CDP, MD","Howard County, MD",39.1579,-76.89767,Professional services 100%; Food/lodging 0%; Health care 0%,0.0,0.95,0.98,0.96,240276051051002
+10847,1,"Baltimore city, MD","Baltimore city, MD",39.29658,-76.61668,Health care 99%; Arts/recreation 1%; Admin/support 0%,0.01,1.0,1.0,0.78,245101102001003
+9519,1,"Parole CDP, MD","Anne Arundel County, MD",38.96769,-76.56823,Public administration 90%; Transport/warehousing 3%; Health care 2%,0.91,0.43,0.93,0.79,240037024022007
+9257,1,"Baltimore city, MD","Baltimore city, MD",39.29897,-76.59342,Education 89%; Health care 11%; Admin/support 0%,0.0,0.99,1.0,0.86,245100704002021
+8965,1,"Rockville city, MD","Montgomery County, MD",39.09405,-77.15713,Education 100%; Food/lodging 0%; Professional services 0%,0.99,0.47,0.69,0.81,240317009012000
+8925,1,"Lake Arbor CDP, MD","Prince George's County, MD",38.91303,-76.84379,Public administration 93%; Food/lodging 4%; Health care 2%,0.93,0.35,0.78,0.9,240338035143006
+8097,1,"Woodlawn CDP, MD","Baltimore County, MD",39.30939,-76.72739,Public administration 96%; Admin/support 3%; Professional services 0%,0.96,0.42,0.99,0.98,240054011021005
+7948,1,"Baltimore city, MD","Baltimore city, MD",39.29201,-76.62498,Education 98%; Health care 2%; Other services 0%,0.97,0.23,0.9,0.84,245100402001013
+7762,1,"Baltimore city, MD","Baltimore city, MD",39.2678,-76.55285,Transport/warehousing 95%; Professional services 2%; Management of companies 1%,0.0,0.99,1.0,0.4,245102606056040
+7672,1,"Edgemere CDP, MD","Baltimore County, MD",39.22133,-76.47455,Transport/warehousing 97%; Retail 2%; Wholesale 0%,0.0,0.99,1.0,0.41,240054927001038
+7414,1,"Baltimore city, MD","Baltimore city, MD",39.28699,-76.61853,Management of companies 50%; Health care 42%; Professional services 3%,0.0,0.93,0.99,0.77,245100401002008
+7356,1,"Towson CDP, MD","Baltimore County, MD",39.40302,-76.60929,Public administration 98%; Admin/support 2%; Professional services 0%,0.98,0.8,0.95,0.8,240054907031004
+6456,1,"Silver Spring CDP, MD","Montgomery County, MD",38.99154,-77.02967,Professional services 82%; Public administration 6%; Admin/support 3%,0.45,0.63,0.9,0.94,240317025011006
+6250,1,"College Park city, MD","Prince George's County, MD",38.9863,-76.95372,Education 96%; Food/lodging 3%; Professional services 1%,0.95,0.85,0.95,0.34,240339800001074
+6194,1,"Gaithersburg city, MD","Montgomery County, MD",39.12414,-77.23139,Manufacturing 94%; Professional services 3%; Admin/support 2%,0.0,0.99,0.99,0.98,240317008293019
+5926,1,"North Bethesda CDP, MD","Montgomery County, MD",39.04732,-77.12664,Professional services 37%; Health care 29%; Education 18%,0.02,0.54,0.76,0.83,240317012052019
+5843,1,"Towson CDP, MD","Baltimore County, MD",39.40362,-76.59914,Public administration 26%; Construction 26%; Retail 26%,0.26,0.88,0.94,0.67,240054909002000
+5543,1,"Suitland CDP, MD","Prince George's County, MD",38.85212,-76.94161,Public administration 92%; Professional services 4%; Admin/support 2%,0.92,0.52,0.71,0.98,240338024052004
+5396,1,"Towson CDP, MD","Baltimore County, MD",39.39052,-76.62451,Health care 98%; Food/lodging 2%; Education 0%,0.0,0.96,1.0,0.7,240054906051001
+5300,1,"District 20, Lanham (Prince George's, MD)","Prince George's County, MD",38.93809,-76.88017,Transport/warehousing 100%; Wholesale 0%,0.98,0.64,0.79,0.95,240338036022013
+5040,1,"Columbia CDP, MD","Howard County, MD",39.17712,-76.82439,Management of companies 21%; Professional services 21%; Health care 16%,0.0,0.71,0.93,0.69,240276067081016
+4974,1,"Baltimore city, MD","Baltimore city, MD",39.3544,-76.66067,Health care 98%; Admin/support 1%; Professional services 0%,0.0,0.96,0.98,0.75,245102717001002

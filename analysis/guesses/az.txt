@@ -1,0 +1,31 @@
+# rank|guess 1|guess 2|confidence|note
+1|Raytheon||high|beside Tucson airport
+2|City of Phoenix||high|City Hall area
+3|Banner University Medical Center Phoenix||high|
+4|State Farm||high|Tempe lakefront campus
+5|Arizona State University||high|
+6|Pima County|City of Tucson|low|
+7|University of Arizona||high|
+8|American Express||medium|north Phoenix campus
+9|Phoenix Sky Harbor Airport||high|airlines and airport services
+10|Mesa Public Schools||high|
+11|Maricopa Community Colleges||high|district offices, Tempe
+12|||mixed|
+13|Mayo Clinic||high|Scottsdale
+14|Intel (Ocotillo campus)||high|Chandler
+15|Phoenix Children's Hospital||high|
+16|||mixed|
+17|Intel (Chandler campus)|Microchip Technology|medium|
+18|Arizona Public Service||high|downtown Phoenix
+19|Banner University Medical Center Tucson||high|
+20|||mixed|
+21|Wells Fargo||low|
+22|State of Arizona||high|Capitol Mall
+23|||mixed|
+24|City of Phoenix||low|
+25|Chandler Unified School District||high|
+26|Home care agency||low|very low pay
+27|||mixed|
+28|Wells Fargo||high|Chandler campus
+29|St. Joseph's Hospital and Medical Center||high|
+30|||mixed|

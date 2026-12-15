@@ -1,0 +1,12 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Mississippi Medical Center||high|
+2|Ingalls Shipbuilding||high|Pascagoula
+3|St. Dominic Hospital|Jackson VA Medical Center|medium|
+4|Mississippi State University||high|
+5|Beau Rivage||high|Biloxi
+6|DeSoto County Schools||high|
+7|Nissan (Canton plant)||high|
+8|Howard Industries||high|Laurel
+9|University of Mississippi||high|
+10|||mixed|
+11|Memorial Hospital at Gulfport||high|

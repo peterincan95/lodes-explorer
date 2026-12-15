@@ -1,0 +1,19 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+16567,1,"Groton city, CT","Southeastern Connecticut Planning Region, CT",41.3451,-72.08045,Manufacturing 98%; Professional services 1%; Food/lodging 0%,0.0,1.0,1.0,0.97,090117025003000
+11390,1,"New Haven city, CT","South Central Connecticut Planning Region, CT",41.31379,-72.94888,Education 100%; Admin/support 0%; Information 0%,0.0,1.0,1.0,0.88,090091409003010
+10472,1,"New Haven city, CT","South Central Connecticut Planning Region, CT",41.30321,-72.93304,Education 99%; Professional services 1%; Health care 0%,0.0,0.99,1.0,0.88,090091403002005
+10297,1,"North Haven CDP, CT","South Central Connecticut Planning Region, CT",41.41021,-72.84471,Transport/warehousing 95%; Retail 2%; Food/lodging 1%,0.0,0.98,1.0,0.45,090091672022002
+9352,1,"New Haven city, CT","South Central Connecticut Planning Region, CT",41.3044,-72.93569,Health care 99%; Admin/support 1%; Food/lodging 0%,0.0,0.99,1.0,0.8,090091403002004
+8633,1,"East Hartford CDP, CT","Capitol Planning Region, CT",41.74463,-72.63229,Manufacturing 95%; Other services 1%; Professional services 1%,0.0,0.99,1.0,0.98,090035106003013
+8525,1,"Hartford city, CT","Capitol Planning Region, CT",41.76526,-72.67273,Finance 89%; Professional services 6%; Admin/support 3%,0.0,0.95,0.99,0.95,090035021001035
+7816,1,"Hartford city, CT","Capitol Planning Region, CT",41.75413,-72.67942,Health care 90%; Management of companies 8%; Professional services 1%,0.0,0.97,0.99,0.74,090035003002002
+7092,1,"Storrs CDP, CT","Capitol Planning Region, CT",41.81333,-72.24622,Education 100%; Professional services 0%; Information 0%,0.99,0.75,0.9,0.58,090138812001006
+6827,1,"Hartford city, CT","Capitol Planning Region, CT",41.76683,-72.67641,Professional services 46%; Finance 43%; Admin/support 9%,0.0,0.95,0.99,0.91,090035021002028
+6489,1,"Oronoque CDP, CT","Greater Bridgeport Planning Region, CT",41.25104,-73.09845,Manufacturing 99%; Food/lodging 1%; Wholesale 0%,0.0,1.0,1.0,0.98,090010813002011
+6379,1,"Farmington town (Capitol, CT)","Capitol Planning Region, CT",41.73031,-72.79417,Education 46%; Health care 38%; Professional services 6%,0.76,0.68,0.98,0.88,090034601001003
+6316,1,"Windsor town (Capitol, CT)","Capitol Planning Region, CT",41.87424,-72.70638,Transport/warehousing 91%; Manufacturing 2%; Professional services 2%,0.0,0.97,0.99,0.48,090034735011039
+6025,1,"Montville town (Southeastern Connecticut, CT)","Southeastern Connecticut Planning Region, CT",41.48732,-72.09478,Food/lodging 85%; Public administration 11%; Retail 1%,0.82,0.27,0.83,0.53,090118705011013
+5404,1,"Stratford town (Greater Bridgeport, CT)","Greater Bridgeport Planning Region, CT",41.17043,-73.15736,Transport/warehousing 75%; Manufacturing 11%; Wholesale 11%,0.0,0.76,0.96,0.41,090010805002001
+5375,1,"Hartford city, CT","Capitol Planning Region, CT",41.77484,-72.69782,Health care 96%; Admin/support 1%; Other services 1%,0.0,0.98,1.0,0.65,090035246001006
+5292,1,"Shelton city, CT","Naugatuck Valley Planning Region, CT",41.27388,-73.12865,Finance 17%; Health care 14%; Manufacturing 13%,0.0,0.53,0.87,0.77,090011103022007
+5241,1,"New Haven city, CT","South Central Connecticut Planning Region, CT",41.29346,-72.92818,Public administration 81%; Health care 12%; Retail 2%,0.84,0.23,0.95,0.9,090091402001026

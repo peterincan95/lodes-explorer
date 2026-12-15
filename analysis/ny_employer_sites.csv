@@ -1,0 +1,115 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+76124,2,"New York city, NY","Kings County, NY",40.6916,-73.98762,Transport/warehousing 99%; Health care 0%; Public administration 0%,0.7,0.96,0.99,0.77,360470011001005 360470037001012
+44281,1,"New York city, NY","New York County, NY",40.74893,-73.99066,Information 75%; Health care 9%; Admin/support 8%,0.01,0.95,0.98,0.33,360610101001006
+43872,1,"Manhasset CDP, NY","Nassau County, NY",40.77572,-73.70117,Health care 98%; Professional services 2%; Other services 0%,0.0,1.0,1.0,0.87,360593018002016
+36060,3,"New York city, NY","New York County, NY",40.80882,-73.96161,Education 99%; Food/lodging 0%; Other services 0%,0.0,1.0,1.0,0.68,360610203001002 360610203002000 360610205001008
+31521,1,"New York city, NY","New York County, NY",40.75876,-73.97875,Information 68%; Professional services 21%; Finance 6%,0.0,0.97,0.98,0.54,360610104001006
+31000,6,"New York city, NY","New York County, NY",40.71385,-74.0034,Public administration 96%; Management of companies 1%; Retail 1%,0.96,0.64,0.76,0.72,360610029011002 360610029013002 360610031002000 360610031002001 360610031002003 360610031002008
+30897,1,"New York city, NY","New York County, NY",40.74204,-73.97367,Education 50%; Health care 40%; Management of companies 9%,0.01,1.0,1.0,0.91,360610062001000
+26120,1,"Rochester city, NY","Monroe County, NY",43.12283,-77.62511,Education 53%; Health care 47%; Admin/support 0%,0.0,1.0,1.0,0.71,360550038065001
+24496,3,"New York city, NY","New York County, NY",40.71441,-74.01427,Finance 81%; Food/lodging 6%; Professional services 4%,0.0,0.91,0.97,0.94,360610021004001 360610317031002 360610317033007
+24296,3,"New York city, NY","New York County, NY",40.7552,-73.97525,Finance 86%; Admin/support 4%; Professional services 3%,0.0,0.91,0.99,0.96,360610092002001 360610092002002 360610094002002
+24255,1,"New York city, NY","Kings County, NY",40.70643,-73.92123,Health care 100%; Food/lodging 0%; Professional services 0%,0.01,1.0,0.0,0.12,360470447001005
+24237,1,"New York city, NY","New York County, NY",40.7564,-73.98086,Admin/support 52%; Finance 18%; Professional services 9%,0.01,0.85,0.93,0.67,360610096001000
+23719,1,"New York city, NY","New York County, NY",40.78981,-73.95332,Health care 75%; Education 24%; Other services 0%,0.0,0.99,1.0,0.91,360610168002002
+22203,1,"New York city, NY","Richmond County, NY",40.62043,-74.18024,Transport/warehousing 99%; Construction 0%; Professional services 0%,0.0,0.95,0.95,0.54,360850291021019
+21984,2,"New York city, NY","New York County, NY",40.76458,-73.95311,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.98,1.0,0.92,360610116001002 360610124008001
+19775,1,"New York city, NY","New York County, NY",40.71167,-74.01244,Professional services 38%; Information 17%; Public administration 16%,0.16,0.72,0.75,0.87,360610013005000
+19448,1,"New York city, NY","Queens County, NY",40.65424,-73.7897,Transport/warehousing 85%; Food/lodging 8%; Admin/support 3%,0.0,0.93,0.98,0.62,360810716001015
+17462,3,"New York city, NY","Kings County, NY",40.58138,-73.95985,Health care 99%; Professional services 0%; Retail 0%,0.0,0.98,1.0,0.22,360470366001010 360470610031004 360470610042000
+16931,1,"New York city, NY","New York County, NY",40.74944,-73.98593,Management of companies 32%; Health care 27%; Transport/warehousing 13%,0.04,0.87,0.95,0.51,360610076001000
+16516,3,"New York city, NY","New York County, NY",40.75932,-73.97349,Finance 80%; Professional services 4%; Admin/support 3%,0.0,0.82,0.9,0.94,360610100001002 360610102001004 360610102002002
+16200,3,"New York city, NY","New York County, NY",40.74199,-74.00469,Information 78%; Food/lodging 7%; Professional services 4%,0.0,0.89,0.95,0.91,360610083002000 360610083003002 360610099012012
+16149,1,"Syracuse city, NY","Onondaga County, NY",43.0419,-76.14224,Education 65%; Health care 33%; Food/lodging 1%,0.78,0.92,0.99,0.82,360670043011001
+15957,1,"New York city, NY","New York County, NY",40.75765,-73.97995,Finance 46%; Admin/support 15%; Wholesale 14%,0.0,0.69,0.8,0.83,360610096002001
+15941,3,"New York city, NY","Kings County, NY",40.64715,-74.02074,Health care 96%; Professional services 1%; Manufacturing 1%,0.0,0.95,0.97,0.49,360470018031007 360470022001001 360470022001002
+15855,1,"New York city, NY","New York County, NY",40.72088,-74.01096,Finance 94%; Real estate 4%; Food/lodging 1%,0.0,1.0,1.0,0.95,360610039002004
+15682,1,"New York city, NY","Bronx County, NY",40.88087,-73.87988,Health care 94%; Information 5%; Admin/support 1%,0.09,0.99,0.99,0.92,360050421001000
+14995,1,"New York city, NY","New York County, NY",40.7298,-73.99798,Education 99%; Food/lodging 0%; Other services 0%,0.0,1.0,1.0,0.58,360610065001008
+14516,1,"New York city, NY","New York County, NY",40.7545,-73.98226,Finance 30%; Professional services 26%; Education 9%,0.04,0.8,0.95,0.9,360610096001003
+14392,1,"New York city, NY","Kings County, NY",40.69405,-73.98568,Public administration 38%; Finance 30%; Education 22%,0.38,0.92,0.94,0.79,360470011001000
+14344,2,"New York city, NY","Queens County, NY",40.72962,-73.85903,Health care 96%; Real estate 1%; Education 1%,0.0,0.97,0.07,0.27,360810717012003 360810717012004
+14127,1,"Albany city, NY","Albany County, NY",42.65139,-73.75891,Public administration 99%; Arts/recreation 0%; Finance 0%,0.99,0.69,0.97,0.83,360010011001068
+14040,1,"New York city, NY","Queens County, NY",40.75103,-73.9385,Transport/warehousing 89%; Management of companies 6%; Professional services 2%,0.0,0.98,0.99,0.69,360810033011005
+13693,1,"New York city, NY","New York County, NY",40.75426,-74.00114,Finance 38%; Information 18%; Retail 12%,0.0,0.82,0.85,0.92,360610099032008
+13619,1,"New York city, NY","Queens County, NY",40.77139,-73.86907,Transport/warehousing 88%; Public administration 4%; Food/lodging 3%,0.04,0.97,0.99,0.63,360810331001000
+13601,1,"New York city, NY","Queens County, NY",40.75151,-73.71066,Health care 98%; Other services 1%; Finance 0%,0.0,0.99,1.0,0.85,360811551042000
+13485,1,"New York city, NY","New York County, NY",40.75145,-73.9771,Health care 50%; Admin/support 15%; Finance 8%,0.0,0.85,0.97,0.81,360610080005000
+13347,3,"Albany city, NY","Albany County, NY",42.64952,-73.75307,Public administration 82%; Health care 4%; Admin/support 3%,0.85,0.44,0.56,0.78,360010011001058 360010011001065 360010011001093
+13316,1,"Garden City village, NY","Nassau County, NY",40.73794,-73.63989,Public administration 81%; Education 16%; Management of companies 1%,0.97,0.65,0.87,0.81,360594064004002
+13119,1,"New York city, NY","New York County, NY",40.84068,-73.94153,Health care 98%; Other services 1%; Construction 0%,0.0,0.99,1.0,0.9,360610251001002
+13017,4,"New York city, NY","Bronx County, NY",40.81675,-73.92138,Health care 88%; Public administration 3%; Professional services 2%,0.32,0.83,0.66,0.48,360050065001000 360050065001002 360050065004004 360050065004005
+12591,1,"New York city, NY","New York County, NY",40.75281,-73.98033,Professional services 59%; Information 15%; Admin/support 11%,0.0,0.89,0.92,0.85,360610082002001
+12565,1,"Syracuse city, NY","Onondaga County, NY",43.0169,-76.12303,Education 100%; Admin/support 0%; Professional services 0%,0.0,1.0,1.0,0.39,360670056021003
+12504,1,"New York city, NY","New York County, NY",40.75024,-73.99366,Professional services 35%; Arts/recreation 33%; Finance 9%,0.01,0.9,0.86,0.77,360610101001003
+12464,2,"New York city, NY","Kings County, NY",40.62454,-73.99829,Health care 99%; Admin/support 0%; Wholesale 0%,0.0,0.92,0.41,0.17,360470190001000 360470194001003
+12422,1,"Albany city, NY","Albany County, NY",42.65361,-73.77728,Health care 61%; Education 22%; Management of companies 16%,0.07,0.99,1.0,0.74,360010021003002
+11774,1,"New York city, NY","Queens County, NY",40.62507,-73.78387,Transport/warehousing 77%; Public administration 8%; Admin/support 5%,0.08,0.88,0.97,0.59,360810716001001
+11687,1,"New York city, NY","New York County, NY",40.75192,-73.9918,Information 40%; Admin/support 14%; Professional services 12%,0.0,0.57,0.84,0.53,360610109001005
+11599,1,"New York city, NY","New York County, NY",40.70566,-74.01187,Professional services 43%; Public administration 33%; Health care 12%,0.33,0.74,0.89,0.72,360610009001002
+11591,1,"New York city, NY","New York County, NY",40.75319,-73.99089,Professional services 39%; Health care 14%; Finance 13%,0.01,0.74,0.93,0.79,360610109001003
+11428,1,"Mineola village, NY","Nassau County, NY",40.7408,-73.64267,Health care 100%; Real estate 0%; Wholesale 0%,0.0,1.0,1.0,0.88,360593036005001
+11384,1,"East Ithaca CDP, NY","Tompkins County, NY",42.42447,-76.45868,Education 99%; Professional services 0%; Admin/support 0%,0.0,1.0,1.0,0.61,361090013021014
+11327,1,"New York city, NY","New York County, NY",40.74739,-73.98698,Health care 62%; Professional services 13%; Admin/support 5%,0.0,0.8,0.92,0.42,360610076001004
+11206,1,"Hauppauge CDP, NY","Suffolk County, NY",40.82434,-73.20749,Public administration 98%; Health care 1%; Professional services 0%,0.98,0.14,0.65,0.83,361031458033008
+11175,1,"New York city, NY","New York County, NY",40.70288,-74.00983,Finance 30%; Public administration 25%; Professional services 18%,0.35,0.83,0.96,0.92,360610009001014
+10966,1,"New York city, NY","New York County, NY",40.76445,-73.95697,Health care 97%; Admin/support 2%; Professional services 1%,0.0,1.0,1.0,0.95,360610116001005
+10536,1,"New York city, NY","New York County, NY",40.75451,-73.97639,Professional services 34%; Finance 30%; Real estate 12%,0.0,0.83,0.93,0.9,360610092002004
+10467,1,"Albany city, NY","Albany County, NY",42.67901,-73.8098,Public administration 96%; Food/lodging 4%; Management of companies 0%,0.96,0.97,1.0,0.81,360010004034004
+10082,1,"New York city, NY","New York County, NY",40.70776,-74.00923,Retail 33%; Finance 19%; Professional services 14%,0.0,0.86,0.8,0.71,360610007003000
+10070,1,"New York city, NY","New York County, NY",40.76143,-73.98116,Finance 50%; Professional services 38%; Food/lodging 8%,0.0,0.9,0.96,0.95,360610131002002
+10035,1,"New York city, NY","Kings County, NY",40.7098,-73.96319,Admin/support 93%; Health care 3%; Food/lodging 2%,0.02,0.89,0.94,0.25,360470549001000
+10025,1,"New York city, NY","New York County, NY",40.75695,-73.98613,Information 39%; Arts/recreation 31%; Professional services 18%,0.0,0.78,0.91,0.78,360610119001002
+9918,1,"New York city, NY","New York County, NY",40.76331,-73.97979,Professional services 50%; Finance 41%; Health care 3%,0.0,0.8,0.95,0.94,360610137003001
+9892,2,"New York city, NY","Kings County, NY",40.70177,-73.94186,Health care 96%; Public administration 2%; Retail 1%,0.29,0.98,0.02,0.38,360470285011000 360470491002002
+9860,1,"New York city, NY","New York County, NY",40.76018,-73.98208,Finance 69%; Professional services 13%; Real estate 9%,0.0,0.86,0.96,0.97,360610125001000
+9831,1,"New York city, NY","New York County, NY",40.76244,-73.97967,Wholesale 62%; Food/lodging 21%; Professional services 10%,0.0,0.9,0.96,0.37,360610131002000
+9644,1,"New York city, NY","New York County, NY",40.75213,-73.97872,Professional services 50%; Transport/warehousing 11%; Admin/support 9%,0.0,0.73,0.83,0.84,360610082002000
+9509,1,"New York city, NY","Queens County, NY",40.77007,-73.82951,Health care 100%; Other services 0%; Real estate 0%,0.0,1.0,1.0,0.05,360810889022001
+9381,1,"New York city, NY","Kings County, NY",40.63149,-73.99759,Health care 100%; Admin/support 0%; Education 0%,0.0,0.97,0.98,0.17,360470216001001
+9349,1,"University at Buffalo CDP, NY","Erie County, NY",42.99192,-78.79294,Education 100%; Other services 0%; Public administration 0%,0.99,0.72,0.93,0.76,360290091101033
+9249,1,"New York city, NY","New York County, NY",40.75909,-73.97365,Professional services 47%; Finance 45%; Admin/support 3%,0.0,0.87,0.96,0.94,360610102001003
+9167,1,"New York city, NY","Queens County, NY",40.72122,-73.84852,Health care 89%; Management of companies 4%; Retail 3%,0.0,0.93,0.96,0.26,360810711002000
+9060,1,"New York city, NY","New York County, NY",40.75295,-73.98645,Health care 64%; Management of companies 13%; Admin/support 8%,0.0,0.9,0.84,0.45,360610113001011
+9011,1,"New York city, NY","New York County, NY",40.75979,-73.97921,Finance 18%; Professional services 18%; Information 13%,0.02,0.79,0.84,0.83,360610104001005
+8510,1,"New York city, NY","Kings County, NY",40.6441,-73.9791,Health care 99%; Retail 0%; Professional services 0%,0.0,0.98,0.51,0.1,360470496001004
+8381,1,"New York city, NY","New York County, NY",40.74981,-73.98501,Health care 28%; Admin/support 22%; Food/lodging 12%,0.0,0.68,0.61,0.62,360610084002004
+8381,1,"New York city, NY","New York County, NY",40.75955,-73.98253,Finance 44%; Professional services 21%; Information 18%,0.0,0.83,0.96,0.91,360610125001001
+8368,1,"New York city, NY","New York County, NY",40.75562,-73.99282,Admin/support 37%; Information 27%; Transport/warehousing 7%,0.01,0.78,0.66,0.5,360610115001003
+8350,1,"New York city, NY","New York County, NY",40.70513,-74.00571,Health care 61%; Professional services 15%; Finance 5%,0.0,0.72,0.91,0.56,360610007007003
+8272,1,"New York city, NY","New York County, NY",40.76016,-73.97813,Finance 54%; Information 12%; Real estate 10%,0.0,0.83,0.92,0.89,360610104001004
+8209,1,"New York city, NY","New York County, NY",40.70586,-74.01268,Admin/support 37%; Education 22%; Other services 10%,0.13,0.8,0.83,0.55,360610009001003
+8166,1,"New York city, NY","New York County, NY",40.75893,-73.98299,Information 64%; Professional services 12%; Finance 9%,0.0,0.88,0.93,0.86,360610125001002
+8158,1,"New York city, NY","New York County, NY",40.74876,-73.98637,Information 32%; Professional services 24%; Wholesale 12%,0.0,0.76,0.84,0.91,360610076001001
+8007,1,"New York city, NY","New York County, NY",40.75566,-73.98908,Professional services 41%; Admin/support 21%; Arts/recreation 9%,0.03,0.8,0.62,0.83,360610113001003
+7997,1,"New York city, NY","New York County, NY",40.76158,-73.96761,Professional services 96%; Retail 1%; Finance 1%,0.0,0.98,0.99,0.98,360610112031000
+7939,1,"Rochester city, NY","Monroe County, NY",43.19231,-77.58657,Health care 96%; Admin/support 4%; Food/lodging 0%,0.01,0.99,1.0,0.66,360550081001008
+7866,1,"Uniondale CDP, NY","Nassau County, NY",40.74136,-73.60836,Retail 54%; Admin/support 16%; Health care 9%,0.0,0.86,0.9,0.46,360594073012015
+7855,1,"New York city, NY","New York County, NY",40.75257,-73.98366,Finance 32%; Professional services 18%; Admin/support 15%,0.01,0.66,0.83,0.78,360610084002000
+7767,1,"New York city, NY","New York County, NY",40.75361,-73.98612,Admin/support 39%; Health care 15%; Professional services 13%,0.01,0.75,0.93,0.61,360610113001010
+7676,1,"New York city, NY","Richmond County, NY",40.58643,-74.08021,Health care 99%; Public administration 1%; Admin/support 0%,0.14,0.98,0.99,0.83,360850070023003
+7620,1,"New York city, NY","New York County, NY",40.76217,-73.98486,Finance 46%; Professional services 33%; Information 7%,0.0,0.81,0.97,0.85,360610131001003
+7606,1,"New York city, NY","Queens County, NY",40.74353,-73.93143,Admin/support 97%; Health care 2%; Food/lodging 1%,0.01,0.98,0.98,0.46,360810179021028
+7596,1,"Rochester Institute of Technology CDP, NY","Monroe County, NY",43.08475,-77.67278,Education 100%; Admin/support 0%; Food/lodging 0%,0.0,1.0,1.0,0.37,360550131032008
+7588,1,"New York city, NY","New York County, NY",40.73872,-73.97406,Health care 86%; Public administration 9%; Admin/support 3%,0.94,0.84,0.55,0.89,360610062001002
+7574,1,"New York city, NY","Kings County, NY",40.62803,-73.9466,Health care 95%; Finance 2%; Real estate 1%,0.0,0.93,0.97,0.12,360470742002000
+7553,1,"New York city, NY","New York County, NY",40.75277,-73.99785,Information 66%; Professional services 22%; Utilities 3%,0.0,0.95,0.94,0.95,360610103001008
+7470,1,"New York city, NY","New York County, NY",40.76081,-73.98162,Finance 30%; Professional services 28%; Health care 14%,0.0,0.77,0.92,0.89,360610131002003
+7464,1,"New York city, NY","New York County, NY",40.7538,-73.99043,Wholesale 26%; Professional services 17%; Other services 12%,0.0,0.54,0.82,0.75,360610109001002
+7349,1,"New York city, NY","New York County, NY",40.70976,-74.01085,Finance 50%; Professional services 15%; Information 8%,0.01,0.9,0.9,0.92,360610013005004
+7290,1,"New York city, NY","Queens County, NY",40.71241,-73.78687,Health care 98%; Professional services 0%; Retail 0%,0.0,0.99,0.02,0.16,360810466002002
+7263,3,"New York city, NY","New York County, NY",40.70719,-74.00774,Finance 86%; Professional services 6%; Health care 3%,0.25,0.9,0.97,0.95,360610007004003 360610015022007 360610015024000
+7257,1,"New York city, NY","New York County, NY",40.74052,-74.00381,Professional services 98%; Food/lodging 1%; Real estate 1%,0.0,0.97,0.98,0.97,360610083002002
+7155,1,"New York city, NY","New York County, NY",40.72468,-73.99683,Information 45%; Professional services 19%; Other services 11%,0.0,0.79,0.85,0.58,360610043003001
+7112,1,"New York city, NY","New York County, NY",40.75578,-73.98133,Food/lodging 30%; Admin/support 25%; Finance 11%,0.0,0.63,0.9,0.77,360610096001001
+7100,1,"New York city, NY","New York County, NY",40.7483,-74.00838,Management of companies 18%; Retail 15%; Information 14%,0.02,0.85,0.93,0.86,360610099012002
+7095,1,"New York city, NY","New York County, NY",40.74695,-73.99171,Admin/support 38%; Health care 19%; Professional services 11%,0.02,0.57,0.82,0.54,360610095001001
+7090,1,"New York city, NY","New York County, NY",40.75133,-73.98456,Admin/support 19%; Professional services 19%; Real estate 11%,0.0,0.44,0.85,0.73,360610084002002
+6926,1,"New York city, NY","New York County, NY",40.75778,-73.97249,Finance 46%; Professional services 45%; Real estate 3%,0.0,0.91,0.97,0.95,360610100001004
+6915,1,"Albany city, NY","Albany County, NY",42.69278,-73.82927,Education 61%; Professional services 23%; Public administration 14%,0.75,0.88,0.96,0.8,360010004041012
+6866,1,"New York city, NY","New York County, NY",40.70648,-74.01335,Food/lodging 31%; Professional services 26%; Admin/support 9%,0.01,0.65,0.89,0.65,360610013003004
+6850,1,"New York city, NY","New York County, NY",40.70559,-74.01585,Finance 79%; Health care 6%; Education 5%,0.01,0.91,0.96,0.92,360610013002002
+6778,1,"New York city, NY","New York County, NY",40.75063,-73.97308,Admin/support 42%; Professional services 14%; Real estate 12%,0.1,0.66,0.94,0.78,360610088001001
+6760,1,"Rochester city, NY","Monroe County, NY",43.1535,-77.61559,Education 100%; Finance 0%,0.99,0.44,0.47,0.8,360550094041033
+6743,1,"New York city, NY","New York County, NY",40.76399,-73.97532,Professional services 26%; Finance 25%; Management of companies 16%,0.0,0.68,0.9,0.89,360610112011002
+6641,1,"New York city, NY","Queens County, NY",40.74903,-73.93874,Public administration 55%; Management of companies 22%; Finance 11%,0.55,0.79,0.83,0.79,360810019021006

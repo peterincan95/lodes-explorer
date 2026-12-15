@@ -1,0 +1,65 @@
+# rank|guess 1|guess 2|confidence|note
+1|Chicago Public Schools||high|headquarters
+2|City of Chicago|Cook County|high|City Hall and County Building
+3|O'Hare Airport||high|airlines and airport services
+4|Northwestern Memorial Hospital||high|
+5|University of Chicago||high|
+6|State Farm||high|Bloomington campus
+7|Chicago Transit Authority||medium|over half public, by the Merchandise Mart
+8|University of Illinois Chicago||high|
+9|University of Illinois Urbana-Champaign||high|
+10|JPMorgan Chase|Northern Trust|medium|Chase Tower
+11|Aon||low|east Loop
+12|United Airlines||medium|Willis Tower
+13|Abbott|AbbVie|medium|Abbott Park
+14|Blue Cross Blue Shield of Illinois||high|Randolph Street headquarters
+15|||mixed|
+16|Accenture||low|Loop
+17|||mixed|
+18|Rush University Medical Center||high|
+19|Loyola University Medical Center||high|
+20|Northwestern University||high|
+21|Carle Foundation Hospital||high|
+22|||mixed|
+23|Home care agency||low|Loop
+24|UPS (Hodgkins hub)||high|
+25|Hines VA Hospital||high|
+26|||mixed|
+27|OSF Saint Francis Medical Center||high|
+28|Rivian||high|Normal plant
+29|State of Illinois||high|Springfield
+30|||mixed|
+31|||mixed|
+32|Caterpillar|OSF HealthCare|medium|downtown Peoria
+33|Midway Airport||high|
+34|Advocate Christ Medical Center||high|
+35|Staffing company||low|
+36|Discover||high|Riverwoods
+37|||mixed|
+38|Endeavor Health Evanston Hospital||high|
+39|||mixed|
+40|Medline||medium|Mundelein
+41|||mixed|
+42|Advocate Health Care||medium|offices, Downers Grove
+43|School District U-46||high|Elgin
+44|||mixed|
+45|DePaul University||high|Loop campus
+46|Amazon|UPS|low|
+47|Edward Hospital||high|Naperville
+48|Northwestern Medicine Central DuPage Hospital||high|
+49|||mixed|
+50|||mixed|
+51|||mixed|
+52|Ascension Alexian Brothers||high|Elk Grove Village
+53|Advocate Lutheran General Hospital||high|
+54|||mixed|
+55|Staffing company||low|Skokie
+56|||mixed|
+57|Advocate Good Samaritan Hospital||high|
+58|Paylocity|Zurich North America|low|
+59|Stroger Hospital of Cook County||high|
+60|||mixed|
+61|||mixed|
+62|Ford (Chicago Assembly Plant)||high|
+63|||mixed|
+64|||mixed|

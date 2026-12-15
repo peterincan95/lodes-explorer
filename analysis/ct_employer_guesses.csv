@@ -1,0 +1,19 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,16567,Groton,41.3451,-72.08045,General Dynamics Electric Boat,,high,Groton,Manufacturing 98%; Professional services 1%; Food/lodging 0%,0.0,1.0,0.97,090117025003000
+2,11390,New Haven,41.31379,-72.94888,Yale University,,high,,Education 100%; Admin/support 0%; Information 0%,0.0,1.0,0.88,090091409003010
+3,10472,New Haven,41.30321,-72.93304,Yale School of Medicine,,high,,Education 99%; Professional services 1%; Health care 0%,0.0,0.99,0.88,090091403002005
+4,10297,North Haven,41.41021,-72.84471,Amazon (fulfilment centre),,high,North Haven,Transport/warehousing 95%; Retail 2%; Food/lodging 1%,0.0,0.98,0.45,090091672022002
+5,9352,New Haven,41.3044,-72.93569,Yale New Haven Hospital,,high,,Health care 99%; Admin/support 1%; Food/lodging 0%,0.0,0.99,0.8,090091403002004
+6,8633,East Hartford,41.74463,-72.63229,Pratt & Whitney,,high,East Hartford,Manufacturing 95%; Other services 1%; Professional services 1%,0.0,0.99,0.98,090035106003013
+7,8525,Hartford,41.76526,-72.67273,Travelers,,high,Tower Square,Finance 89%; Professional services 6%; Admin/support 3%,0.0,0.95,0.95,090035021001035
+8,7816,Hartford,41.75413,-72.67942,Hartford Hospital,,high,,Health care 90%; Management of companies 8%; Professional services 1%,0.0,0.97,0.74,090035003002002
+9,7092,Storrs,41.81333,-72.24622,University of Connecticut,,high,,Education 100%; Professional services 0%; Information 0%,0.99,0.75,0.58,090138812001006
+10,6827,Hartford,41.76683,-72.67641,Mixed (many employers),,mixed,,Professional services 46%; Finance 43%; Admin/support 9%,0.0,0.95,0.91,090035021002028
+11,6489,Oronoque,41.25104,-73.09845,Sikorsky,,high,Stratford,Manufacturing 99%; Food/lodging 1%; Wholesale 0%,0.0,1.0,0.98,090010813002011
+12,6379,"Farmington town (Capitol, CT)",41.73031,-72.79417,UConn Health,,high,Farmington,Education 46%; Health care 38%; Professional services 6%,0.76,0.68,0.88,090034601001003
+13,6316,"Windsor town (Capitol, CT)",41.87424,-72.70638,Amazon (fulfilment centre),,high,Windsor,Transport/warehousing 91%; Manufacturing 2%; Professional services 2%,0.0,0.97,0.48,090034735011039
+14,6025,"Montville town (Southeastern Connecticut, CT)",41.48732,-72.09478,Mohegan Sun,,high,"tribal, so public",Food/lodging 85%; Public administration 11%; Retail 1%,0.82,0.27,0.53,090118705011013
+15,5404,"Stratford town (Greater Bridgeport, CT)",41.17043,-73.15736,Mixed (many employers),,mixed,,Transport/warehousing 75%; Manufacturing 11%; Wholesale 11%,0.0,0.76,0.41,090010805002001
+16,5375,Hartford,41.77484,-72.69782,Saint Francis Hospital,,high,,Health care 96%; Admin/support 1%; Other services 1%,0.0,0.98,0.65,090035246001006
+17,5292,Shelton,41.27388,-73.12865,Mixed (many employers),,mixed,,Finance 17%; Health care 14%; Manufacturing 13%,0.0,0.53,0.77,090011103022007
+18,5241,New Haven,41.29346,-72.92818,City of New Haven,,low,,Public administration 81%; Health care 12%; Retail 2%,0.84,0.23,0.9,090091402001026

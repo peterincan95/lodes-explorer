@@ -1,0 +1,10 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,17249,Kirtland AFB,35.05882,-106.54245,Sandia National Laboratories,,high,,Professional services 95%; Public administration 4%; Admin/support 1%,0.04,0.97,0.95,350019800003010
+2,14268,"Los Alamos CCD (Los Alamos, NM)",35.8755,-106.32743,Los Alamos National Laboratory,,high,,Professional services 99%; Admin/support 0%; Information 0%,0.0,0.97,0.96,350280004003016
+3,9943,Albuquerque,35.08142,-106.63522,Presbyterian Hospital,,high,,Health care 100%; Admin/support 0%; Retail 0%,0.0,0.98,0.77,350010049001010
+4,9472,Albuquerque,35.08682,-106.61625,University of New Mexico Hospital,,high,,Health care 75%; Education 24%; Admin/support 1%,0.96,0.89,0.78,350010018002002
+5,6099,Albuquerque,35.08744,-106.65106,City of Albuquerque,,high,,Public administration 75%; Transport/warehousing 10%; Arts/recreation 7%,0.99,0.72,0.73,350010021001021
+6,4649,Albuquerque,35.08928,-106.62471,University of New Mexico,,high,,Education 100%; Professional services 0%,0.98,0.58,0.76,350010018002006
+7,4390,University Park,32.28148,-106.76684,New Mexico State University,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.66,0.63,350130010001061
+8,4196,"West Bernalillo CCD (Bernalillo, NM)",35.14912,-106.90042,Amazon (fulfilment centre),,high,west of Albuquerque,Transport/warehousing 90%; Manufacturing 8%; Retail 2%,0.0,0.92,0.26,350019406022006
+9,4150,Rio Rancho,35.23523,-106.65382,Intel,,high,Rio Rancho,Manufacturing 81%; Professional services 6%; Construction 5%,0.0,0.9,0.9,350430107324016

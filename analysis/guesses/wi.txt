@@ -1,0 +1,28 @@
+# rank|guess 1|guess 2|confidence|note
+1|University of Wisconsin-Madison||high|
+2|UW Health University Hospital||high|
+3|Epic Systems||high|Verona
+4|Froedtert Hospital||high|
+5|Aurora St. Luke's Medical Center||high|
+6|Medical College of Wisconsin||high|
+7|Northwestern Mutual||high|
+8|State of Wisconsin||medium|state office buildings
+9|Milwaukee County||high|courthouse
+10|Gundersen Lutheran Medical Center||high|
+11|HSHS St. Vincent Hospital|Bellin Hospital|medium|
+12|Kohler||high|
+13|Staffing company||low|
+14|Aurora West Allis Medical Center||high|
+15|Dane County|City of Madison|medium|
+16|Milwaukee VA Medical Center||high|
+17|||mixed|
+18|Aspirus Wausau Hospital||high|
+19|U.S. Bank|Baird|medium|lakefront tower
+20|UnityPoint Health-Meriter||high|
+21|Rockwell Automation||low|
+22|Kohl's||high|Menomonee Falls headquarters
+23|Amazon (fulfilment centre)||high|Kenosha
+24|||mixed|
+25|American Family Insurance||high|Madison headquarters
+26|Mercury Marine||high|Fond du Lac
+27|Kwik Trip||high|La Crosse headquarters

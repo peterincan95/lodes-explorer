@@ -1,0 +1,6 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+3415,1,"Laramie city, WY","Albany County, WY",41.31048,-105.57586,Education 98%; Construction 0%; Professional services 0%,0.98,0.63,0.66,0.67,560019635002021
+2986,1,"Casper city, WY","Natrona County, WY",42.86053,-106.34109,Education 94%; Construction 3%; Wholesale 1%,0.94,0.36,0.95,0.6,560250012001055
+2542,1,"Cheyenne city, WY","Laramie County, WY",41.14041,-104.81585,Health care 96%; Construction 2%; Admin/support 1%,0.81,0.74,0.88,0.77,560210007021000
+2494,1,"Cheyenne city, WY","Laramie County, WY",41.1448,-104.81913,Education 100%; Professional services 0%; Other services 0%,0.99,0.87,0.81,0.6,560210010004000
+1876,1,"Teton Village CDP, WY","Teton County, WY",43.58796,-110.82986,Food/lodging 79%; Real estate 7%; Retail 3%,0.02,0.54,0.68,0.38,560399676021007

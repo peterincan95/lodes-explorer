@@ -1,0 +1,45 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,29249,Warren,42.51501,-83.03993,General Motors (Warren Tech Center),,high,,Professional services 75%; Management of companies 25%; Admin/support 0%,0.0,0.98,0.93,260999823001008
+2,28851,Ann Arbor,42.29781,-83.72116,University of Michigan,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.64,0.72,261614022015000
+3,22101,Lansing,42.72939,-84.56084,State home care programme,,low,"very low pay, public",Health care 96%; Public administration 3%; Professional services 0%,0.99,0.74,0.04,260650067002006
+4,19939,Detroit,42.33275,-83.0467,Rocket Mortgage,,high,downtown Detroit,Finance 85%; Admin/support 12%; Professional services 1%,0.0,0.94,0.83,261635172002056
+5,18313,Grand Rapids,42.96809,-85.66571,Corewell Health Butterworth Hospital,,high,,Health care 100%; Wholesale 0%; Professional services 0%,0.0,1.0,0.66,260810020001020
+6,15660,Kentwood,42.88972,-85.55973,Staffing company,,low,Kentwood,Admin/support 97%; Manufacturing 1%; Wholesale 1%,0.0,0.95,0.11,260810126081040
+7,14404,Ann Arbor,42.2836,-83.73058,Michigan Medicine,,high,,Health care 100%; Professional services 0%; Food/lodging 0%,0.98,0.66,0.72,261619801021004
+8,14001,Auburn Hills,42.65487,-83.22961,Stellantis,,high,Auburn Hills headquarters,Professional services 69%; Management of companies 30%; Education 0%,0.0,0.98,0.84,261259815001021
+9,13778,Detroit,42.36766,-83.08559,Henry Ford Hospital,,high,,Health care 100%; Finance 0%; Professional services 0%,0.0,0.99,0.73,261635326002015
+10,13195,Royal Oak,42.51441,-83.19211,Corewell Health William Beaumont University Hospital,,high,,Health care 98%; Food/lodging 1%; Retail 0%,0.0,0.97,0.58,261251835003001
+11,12696,East Lansing,42.71643,-84.48503,Michigan State University,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.98,0.64,0.76,260659800001075
+12,10957,Pontiac,42.62299,-83.25879,United Wholesale Mortgage,,high,Pontiac,Finance 94%; Manufacturing 3%; Professional services 1%,0.0,0.96,0.58,261251423003000
+13,9093,Warren,42.45537,-83.04087,Stellantis (Warren Truck Assembly),,high,,Manufacturing 100%; Transport/warehousing 0%; Wholesale 0%,0.0,0.99,0.79,260999822001003
+14,8687,Southfield,42.48299,-83.24996,Mixed (many employers),,mixed,,Admin/support 51%; Professional services 16%; Finance 9%,0.0,0.78,0.64,261251616001008
+15,8433,Southfield,42.4778,-83.24516,Mixed (many employers),,mixed,,Professional services 65%; Finance 10%; Other services 6%,0.0,0.7,0.84,261251616002002
+16,8311,Dearborn,42.30791,-83.17454,Ford (Rouge Complex),,high,,Manufacturing 98%; Admin/support 1%; Construction 0%,0.0,0.98,0.84,261639857001001
+17,8177,Dearborn,42.33162,-83.2041,Henry Ford Health,,low,,Health care 93%; Professional services 7%; Information 0%,0.0,0.99,0.58,261639839031008
+18,8137,Detroit,42.36928,-83.07825,Detroit Public Schools,,high,Fisher Building,Education 74%; Health care 12%; Professional services 8%,0.73,0.53,0.7,261635339003011
+19,8077,Lansing,42.73415,-84.53542,University of Michigan Health-Sparrow,,high,,Health care 100%; Admin/support 0%; Food/lodging 0%,0.0,0.99,0.72,260650065003001
+20,7801,Grand Rapids,42.98754,-85.5963,Fifth Third Bank,,low,,Finance 98%; Education 2%; Admin/support 0%,0.0,0.97,0.67,260810118033018
+21,7801,Detroit,42.3299,-83.04315,City of Detroit,Wayne County,high,municipal centre,Public administration 99%; Other services 0%; Real estate 0%,0.99,0.94,0.79,261635172002065
+22,7641,Romulus,42.21246,-83.34345,Detroit Airport,,high,airlines and airport services,Transport/warehousing 94%; Food/lodging 5%; Real estate 1%,0.0,0.99,0.65,261639854001013
+23,7251,Detroit,42.35326,-83.05377,Detroit Medical Center,,high,,Health care 93%; Professional services 3%; Education 2%,0.0,0.88,0.7,261635175001010 261635175001016
+24,7227,Farmington Hills,42.49692,-83.39189,Mixed (many employers),,mixed,,Professional services 47%; Admin/support 18%; Information 11%,0.0,0.81,0.7,261251670003000
+25,6754,Bingham Farms village,42.51176,-83.28229,Mixed (many employers),,mixed,,Health care 30%; Professional services 26%; Admin/support 12%,0.0,0.55,0.54,261251590001014
+26,6684,"Plymouth charter township (Wayne, MI)",42.36026,-83.44251,Mixed (many employers),,mixed,,Professional services 26%; Admin/support 21%; Information 13%,0.0,0.81,0.68,261635628003017
+27,6678,Flint,42.9781,-83.72001,General Motors (Flint Assembly),,high,,Manufacturing 90%; Transport/warehousing 4%; Professional services 3%,0.0,0.96,0.84,260499800001000
+28,6561,Zeeland,42.82247,-86.01809,Gentex,,medium,Zeeland,Manufacturing 99%; Wholesale 1%; Real estate 0%,0.0,0.93,0.73,261390229004001
+29,6303,Grand Rapids,42.95769,-85.6629,Trinity Health Grand Rapids Hospital,,high,,Health care 98%; Manufacturing 2%; Admin/support 0%,0.0,0.99,0.56,260810021003004
+30,5877,Grand Rapids,42.96883,-85.67114,Mixed (many employers),,mixed,,Public administration 54%; Admin/support 24%; Professional services 13%,0.54,0.69,0.78,260810020001026
+31,5826,Ann Arbor,42.28183,-83.7345,Mixed (many employers),,mixed,,Health care 100%; Finance 0%,0.0,1.0,0.57,261619801021011
+32,5793,Detroit,42.37427,-82.97147,Stellantis (Detroit Assembly Complex),,high,,Manufacturing 99%; Other services 1%; Transport/warehousing 1%,0.0,0.98,0.77,261639852001004
+33,5697,Kalamazoo,42.28949,-85.61857,Western Michigan University,,high,,Education 99%; Admin/support 0%; Professional services 0%,0.99,0.67,0.36,260770015041008
+34,5432,Detroit,42.36241,-83.06918,Wayne State University,,high,,Education 99%; Manufacturing 1%; Admin/support 0%,0.98,0.44,0.65,261635202002001
+35,5293,Southfield,42.48683,-83.30624,Mixed (many employers),,mixed,,Admin/support 39%; Real estate 17%; Professional services 13%,0.0,0.85,0.66,261251603003000
+36,5239,"Ann Arbor charter township (Washtenaw, MI)",42.31743,-83.6819,Mixed (many employers),,mixed,,Health care 49%; Management of companies 24%; Real estate 17%,0.0,0.92,0.79,261614060002001
+37,5234,Traverse City,44.76046,-85.64206,Munson Medical Center,,high,,Health care 98%; Retail 1%; Other services 0%,0.0,0.99,0.6,260555514001002
+38,5152,"Milford charter township (Oakland, MI)",42.58232,-83.67425,General Motors (Milford Proving Ground),,high,,Professional services 100%; Wholesale 0%; Management of companies 0%,0.0,0.97,0.92,261251326003000
+39,4902,East Lansing,42.73934,-84.48456,Mixed (many employers),,mixed,,Professional services 34%; Transport/warehousing 22%; Admin/support 11%,0.0,0.85,0.54,260650041003004
+40,4746,Jackson,42.25095,-84.39215,Henry Ford Jackson Hospital,,high,,Health care 99%; Admin/support 1%,0.0,0.99,0.69,260750004005020
+41,4717,Wayne,42.27811,-83.39793,Ford (Michigan Assembly Plant),,high,Wayne,Manufacturing 100%; Construction 0%; Wholesale 0%,0.0,0.99,0.86,261635667003037
+42,4697,Auburn Hills,42.66709,-83.23903,Mixed (many employers),,mixed,,Manufacturing 83%; Professional services 12%; Wholesale 5%,0.0,0.76,0.59,261259815001008
+43,4680,Farmington Hills,42.49257,-83.42902,Bosch,,medium,Farmington Hills,Manufacturing 69%; Professional services 7%; Information 6%,0.0,0.85,0.9,261251687004001
+44,4664,Troy,42.61922,-83.09842,Corewell Health Beaumont Troy Hospital,,high,,Health care 100%; Arts/recreation 0%; Admin/support 0%,0.0,0.99,0.58,261251960004000

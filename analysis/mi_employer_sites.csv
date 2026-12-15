@@ -1,0 +1,45 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+29249,1,"Warren city, MI","Macomb County, MI",42.51501,-83.03993,Professional services 75%; Management of companies 25%; Admin/support 0%,0.0,0.98,0.98,0.93,260999823001008
+28851,1,"Ann Arbor city, MI","Washtenaw County, MI",42.29781,-83.72116,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.64,0.71,0.72,261614022015000
+22101,1,"Lansing city, MI","Ingham County, MI",42.72939,-84.56084,Health care 96%; Public administration 3%; Professional services 0%,0.99,0.74,0.78,0.04,260650067002006
+19939,1,"Detroit city, MI","Wayne County, MI",42.33275,-83.0467,Finance 85%; Admin/support 12%; Professional services 1%,0.0,0.94,0.94,0.83,261635172002056
+18313,1,"Grand Rapids city, MI","Kent County, MI",42.96809,-85.66571,Health care 100%; Wholesale 0%; Professional services 0%,0.0,1.0,1.0,0.66,260810020001020
+15660,1,"Kentwood city, MI","Kent County, MI",42.88972,-85.55973,Admin/support 97%; Manufacturing 1%; Wholesale 1%,0.0,0.95,0.98,0.11,260810126081040
+14404,1,"Ann Arbor city, MI","Washtenaw County, MI",42.2836,-83.73058,Health care 100%; Professional services 0%; Food/lodging 0%,0.98,0.66,0.77,0.72,261619801021004
+14001,1,"Auburn Hills city, MI","Oakland County, MI",42.65487,-83.22961,Professional services 69%; Management of companies 30%; Education 0%,0.0,0.98,0.99,0.84,261259815001021
+13778,1,"Detroit city, MI","Wayne County, MI",42.36766,-83.08559,Health care 100%; Finance 0%; Professional services 0%,0.0,0.99,0.99,0.73,261635326002015
+13195,1,"Royal Oak city, MI","Oakland County, MI",42.51441,-83.19211,Health care 98%; Food/lodging 1%; Retail 0%,0.0,0.97,0.03,0.58,261251835003001
+12696,1,"East Lansing city, MI","Ingham County, MI",42.71643,-84.48503,Education 100%; Admin/support 0%; Professional services 0%,0.98,0.64,0.8,0.76,260659800001075
+10957,1,"Pontiac city, MI","Oakland County, MI",42.62299,-83.25879,Finance 94%; Manufacturing 3%; Professional services 1%,0.0,0.96,0.99,0.58,261251423003000
+9093,1,"Warren city, MI","Macomb County, MI",42.45537,-83.04087,Manufacturing 100%; Transport/warehousing 0%; Wholesale 0%,0.0,0.99,1.0,0.79,260999822001003
+8687,1,"Southfield city, MI","Oakland County, MI",42.48299,-83.24996,Admin/support 51%; Professional services 16%; Finance 9%,0.0,0.78,0.96,0.64,261251616001008
+8433,1,"Southfield city, MI","Oakland County, MI",42.4778,-83.24516,Professional services 65%; Finance 10%; Other services 6%,0.0,0.7,0.91,0.84,261251616002002
+8311,1,"Dearborn city, MI","Wayne County, MI",42.30791,-83.17454,Manufacturing 98%; Admin/support 1%; Construction 0%,0.0,0.98,0.99,0.84,261639857001001
+8177,1,"Dearborn city, MI","Wayne County, MI",42.33162,-83.2041,Health care 93%; Professional services 7%; Information 0%,0.0,0.99,0.08,0.58,261639839031008
+8137,1,"Detroit city, MI","Wayne County, MI",42.36928,-83.07825,Education 74%; Health care 12%; Professional services 8%,0.73,0.53,0.92,0.7,261635339003011
+8077,1,"Lansing city, MI","Ingham County, MI",42.73415,-84.53542,Health care 100%; Admin/support 0%; Food/lodging 0%,0.0,0.99,1.0,0.72,260650065003001
+7801,1,"Grand Rapids city, MI","Kent County, MI",42.98754,-85.5963,Finance 98%; Education 2%; Admin/support 0%,0.0,0.97,1.0,0.67,260810118033018
+7801,1,"Detroit city, MI","Wayne County, MI",42.3299,-83.04315,Public administration 99%; Other services 0%; Real estate 0%,0.99,0.94,0.94,0.79,261635172002065
+7641,1,"Romulus city, MI","Wayne County, MI",42.21246,-83.34345,Transport/warehousing 94%; Food/lodging 5%; Real estate 1%,0.0,0.99,1.0,0.65,261639854001013
+7251,2,"Detroit city, MI","Wayne County, MI",42.35326,-83.05377,Health care 93%; Professional services 3%; Education 2%,0.0,0.88,0.97,0.7,261635175001010 261635175001016
+7227,1,"Farmington Hills city, MI","Oakland County, MI",42.49692,-83.39189,Professional services 47%; Admin/support 18%; Information 11%,0.0,0.81,0.94,0.7,261251670003000
+6754,1,"Bingham Farms village, MI","Oakland County, MI",42.51176,-83.28229,Health care 30%; Professional services 26%; Admin/support 12%,0.0,0.55,0.65,0.54,261251590001014
+6684,1,"Plymouth charter township (Wayne, MI)","Wayne County, MI",42.36026,-83.44251,Professional services 26%; Admin/support 21%; Information 13%,0.0,0.81,0.91,0.68,261635628003017
+6678,1,"Flint city, MI","Genesee County, MI",42.9781,-83.72001,Manufacturing 90%; Transport/warehousing 4%; Professional services 3%,0.0,0.96,0.96,0.84,260499800001000
+6561,1,"Zeeland city, MI","Ottawa County, MI",42.82247,-86.01809,Manufacturing 99%; Wholesale 1%; Real estate 0%,0.0,0.93,0.99,0.73,261390229004001
+6303,1,"Grand Rapids city, MI","Kent County, MI",42.95769,-85.6629,Health care 98%; Manufacturing 2%; Admin/support 0%,0.0,0.99,1.0,0.56,260810021003004
+5877,1,"Grand Rapids city, MI","Kent County, MI",42.96883,-85.67114,Public administration 54%; Admin/support 24%; Professional services 13%,0.54,0.69,0.45,0.78,260810020001026
+5826,1,"Ann Arbor city, MI","Washtenaw County, MI",42.28183,-83.7345,Health care 100%; Finance 0%,0.0,1.0,1.0,0.57,261619801021011
+5793,1,"Detroit city, MI","Wayne County, MI",42.37427,-82.97147,Manufacturing 99%; Other services 1%; Transport/warehousing 1%,0.0,0.98,0.99,0.77,261639852001004
+5697,1,"Kalamazoo city, MI","Kalamazoo County, MI",42.28949,-85.61857,Education 99%; Admin/support 0%; Professional services 0%,0.99,0.67,0.78,0.36,260770015041008
+5432,1,"Detroit city, MI","Wayne County, MI",42.36241,-83.06918,Education 99%; Manufacturing 1%; Admin/support 0%,0.98,0.44,0.53,0.65,261635202002001
+5293,1,"Southfield city, MI","Oakland County, MI",42.48683,-83.30624,Admin/support 39%; Real estate 17%; Professional services 13%,0.0,0.85,0.96,0.66,261251603003000
+5239,1,"Ann Arbor charter township (Washtenaw, MI)","Washtenaw County, MI",42.31743,-83.6819,Health care 49%; Management of companies 24%; Real estate 17%,0.0,0.92,0.98,0.79,261614060002001
+5234,1,"Traverse City city, MI","Grand Traverse County, MI",44.76046,-85.64206,Health care 98%; Retail 1%; Other services 0%,0.0,0.99,1.0,0.6,260555514001002
+5152,1,"Milford charter township (Oakland, MI)","Oakland County, MI",42.58232,-83.67425,Professional services 100%; Wholesale 0%; Management of companies 0%,0.0,0.97,0.99,0.92,261251326003000
+4902,1,"East Lansing city, MI","Ingham County, MI",42.73934,-84.48456,Professional services 34%; Transport/warehousing 22%; Admin/support 11%,0.0,0.85,0.91,0.54,260650041003004
+4746,1,"Jackson city, MI","Jackson County, MI",42.25095,-84.39215,Health care 99%; Admin/support 1%,0.0,0.99,0.99,0.69,260750004005020
+4717,1,"Wayne city, MI","Wayne County, MI",42.27811,-83.39793,Manufacturing 100%; Construction 0%; Wholesale 0%,0.0,0.99,1.0,0.86,261635667003037
+4697,1,"Auburn Hills city, MI","Oakland County, MI",42.66709,-83.23903,Manufacturing 83%; Professional services 12%; Wholesale 5%,0.0,0.76,0.89,0.59,261259815001008
+4680,1,"Farmington Hills city, MI","Oakland County, MI",42.49257,-83.42902,Manufacturing 69%; Professional services 7%; Information 6%,0.0,0.85,0.95,0.9,261251687004001
+4664,1,"Troy city, MI","Oakland County, MI",42.61922,-83.09842,Health care 100%; Arts/recreation 0%; Admin/support 0%,0.0,0.99,0.02,0.58,261251960004000

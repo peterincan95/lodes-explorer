@@ -1,0 +1,5 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,7364,Anchorage municipality,61.19373,-149.77432,Anchorage School District,,high,,Education 100%; Food/lodging 0%; Retail 0%,0.99,0.47,0.54,020200017011003
+2,4609,Anchorage municipality,61.18851,-149.81912,Providence Alaska Medical Center,,high,,Health care 99%; Other services 0%; Admin/support 0%,0.0,0.92,0.6,020200016021015
+3,3763,Anchorage municipality,61.18269,-149.799,Alaska Native Medical Center,,high,,Health care 100%; Food/lodging 0%; Admin/support 0%,0.0,0.99,0.51,020200016024008
+4,3396,Anchorage municipality,61.17888,-149.98336,Anchorage International Airport,,high,airlines and airport services,Transport/warehousing 97%; Construction 1%; Food/lodging 1%,0.0,0.88,0.6,020200023011009

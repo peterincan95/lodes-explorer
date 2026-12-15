@@ -1,0 +1,7 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+11300,1,"Sioux Falls city, SD","Minnehaha County, SD",43.53583,-96.74382,Health care 99%; Admin/support 0%; Food/lodging 0%,0.0,1.0,1.0,0.7,460990106002015
+5558,1,"Sioux Falls city, SD","Minnehaha County, SD",43.5344,-96.71381,Health care 92%; Management of companies 7%; Retail 0%,0.0,0.97,1.0,0.79,460990005002048
+5174,1,"Rapid City city, SD","Pennington County, SD",44.05695,-103.22537,Health care 85%; Admin/support 9%; Food/lodging 6%,0.0,0.98,0.98,0.75,461030109042006
+3777,1,"Sioux Falls city, SD","Minnehaha County, SD",43.55993,-96.71606,Manufacturing 94%; Admin/support 3%; Wholesale 1%,0.0,0.96,1.0,0.85,460990003002006
+3599,1,"Sioux Falls city, SD","Minnehaha County, SD",43.5167,-96.72309,Education 100%,1.0,1.0,1.0,0.61,460990019012009
+2707,1,"Sioux Falls city, SD","Minnehaha County, SD",43.57198,-96.77995,Transport/warehousing 97%; Professional services 1%; Other services 1%,0.0,0.97,0.99,0.27,460990104054011

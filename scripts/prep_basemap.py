@@ -9,8 +9,8 @@ vertex (degrees), the coast first. A vertex with latitude BREAK ends each line.
 
 The state lines are the state boundaries plus the borders with Canada and Mexico, which the
 layer of state boundaries leaves out. Neither layer says which country a line is in, so lines
-are kept by where they run. The coast is detailed around the lower 48 and coarse elsewhere,
-as the map can't zoom in there.
+are kept by where they run. The coast is detailed around the states and coarse elsewhere, as
+the map can't zoom in there.
 """
 
 from pathlib import Path
@@ -25,8 +25,10 @@ SOURCE = ROOT / "Data" / "World-Base-Map-Shapefiles" / "World-Base-Map-Shapefile
 OUT = ROOT / "public" / "data" / "basemap.bin"
 
 BREAK = 999.0
-LOWER_48 = box(-126, 23, -65, 50.5)
-FINE = 0.001  # degrees the lines are simplified to around the lower 48 (about 100 m)
+# The lower 48, Hawaii, and Alaska, whose westernmost islands are past 180 degrees.
+NEAR = shapely.union_all([box(-126, 23, -65, 50.5), box(-161, 18.5, -154, 22.7),
+                          box(-180, 51, -141, 72), box(-141, 54.4, -129.5, 60.5), box(172, 51, 180, 54)])
+FINE = 0.001  # degrees the lines are simplified to around the states (about 100 m)
 COARSE = 0.05  # and elsewhere
 LONGEST = 0.1  # degrees; longer segments are split, as a border along a parallel curves on the globe
 
@@ -54,8 +56,8 @@ def vertices(lines):
 def main():
     print("[basemap] 1/3 coast", flush=True)
     coast = geometries(read("Coast"))
-    near = shapely.segmentize(shapely.simplify(shapely.intersection(coast, LOWER_48), FINE), LONGEST)
-    far = shapely.simplify(shapely.difference(coast, LOWER_48), COARSE)
+    near = shapely.segmentize(shapely.simplify(shapely.intersection(coast, NEAR), FINE), LONGEST)
+    far = shapely.simplify(shapely.difference(coast, NEAR), COARSE)
     both = shapely.get_parts(np.concatenate([near, far]))
     coast_xy = vertices(both[~shapely.is_empty(both)])
 

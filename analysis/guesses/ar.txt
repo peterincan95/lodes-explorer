@@ -1,0 +1,14 @@
+# rank|guess 1|guess 2|confidence|note
+1|Walmart||high|Bentonville headquarters
+2|University of Arkansas for Medical Sciences||high|
+3|University of Arkansas||medium|
+4|Baptist Health Medical Center||high|
+5|Staffing company||low|
+6|J.B. Hunt||high|Lowell headquarters
+7|Arkansas Children's Hospital||high|
+8|Springdale Public Schools||high|
+9|Amazon (fulfilment centre)||high|Little Rock
+10|City of Little Rock|Pulaski County|low|
+11|Walmart||medium|
+12|Tyson Foods||high|Springdale headquarters
+13|St. Bernards Medical Center||high|

@@ -1,0 +1,12 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,12113,Jackson,32.33058,-90.17497,University of Mississippi Medical Center,,high,,Health care 56%; Education 38%; Admin/support 5%,0.84,0.91,0.75,280490013002026
+2,10034,Pascagoula,30.36394,-88.57123,Ingalls Shipbuilding,,high,Pascagoula,Manufacturing 98%; Professional services 1%; Retail 1%,0.0,0.99,0.87,280590429001115
+3,7490,Jackson,32.33239,-90.16901,St. Dominic Hospital,Jackson VA Medical Center,medium,,Health care 84%; Public administration 15%; Food/lodging 1%,0.47,0.96,0.71,280490013002018
+4,6535,"District 5 (Oktibbeha, MS)",33.43727,-88.7837,Mississippi State University,,high,,Education 94%; Food/lodging 5%; Professional services 1%,0.94,0.89,0.65,281059506011007
+5,5198,Biloxi,30.39287,-88.87827,Beau Rivage,,high,Biloxi,Food/lodging 93%; Arts/recreation 4%; Admin/support 3%,0.0,0.88,0.34,280470036003003
+6,4979,Hernando,34.82083,-89.98737,DeSoto County Schools,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.54,0.65,280330711243018
+7,4640,"District 4 (Madison, MS)",32.57197,-90.06653,Nissan (Canton plant),,high,,Manufacturing 85%; Admin/support 6%; Transport/warehousing 6%,0.0,0.94,0.92,280890304012016
+8,4511,"District 5 (Jones, MS)",31.65493,-89.17639,Howard Industries,,high,Laurel,Manufacturing 100%; Construction 0%,0.0,1.0,0.58,280679506022048
+9,4250,Oxford,34.39135,-89.5681,University of Mississippi,,high,,Education 98%; Real estate 1%; Admin/support 1%,0.98,0.51,0.75,280719504043011
+10,4154,Ridgeland,32.44438,-90.14738,Mixed (many employers),,mixed,,Finance 31%; Management of companies 22%; Professional services 20%,0.0,0.74,0.7,280890302051012
+11,3887,Gulfport,30.36763,-89.11558,Memorial Hospital at Gulfport,,high,,Health care 100%; Construction 0%; Finance 0%,0.92,0.74,0.84,280470026001015

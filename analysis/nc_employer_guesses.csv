@@ -1,0 +1,49 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,38122,Durham,36.00604,-78.93787,Duke University Hospital,,high,,Health care 69%; Education 30%; Admin/support 1%,0.0,1.0,0.86,370630015011001
+2,21857,Winston-Salem,36.08987,-80.26872,Atrium Health Wake Forest Baptist,,high,,Health care 90%; Education 9%; Admin/support 0%,0.0,1.0,0.75,370670022002019
+3,18829,Charlotte,35.22378,-80.84778,Wells Fargo,,medium,"Uptown, South Tryon Street",Finance 89%; Food/lodging 3%; Professional services 1%,0.01,0.97,0.91,371190001012003 371190001012018 371190001022004
+4,18120,Garner town,35.71701,-78.66364,State of North Carolina,,medium,south Raleigh,Public administration 93%; Retail 5%; Food/lodging 1%,0.93,0.82,0.81,371830530091016
+5,16415,Charlotte,35.22042,-80.83825,Mecklenburg County,City of Charlotte,medium,"government centre, Uptown",Public administration 100%; Education 0%; Health care 0%,1.0,0.18,0.85,371199803001000
+6,16145,Chapel Hill town,35.91317,-79.05182,UNC Chapel Hill,,high,,Education 99%; Food/lodging 1%; Other services 0%,0.99,0.1,0.83,371350116011001
+7,16022,Charlotte,35.2183,-80.94596,Charlotte Airport,,high,airlines and airport services,Transport/warehousing 89%; Food/lodging 3%; Admin/support 3%,0.0,0.97,0.57,371199801001010
+8,15457,Charlotte,35.31342,-80.77197,Wells Fargo,,high,University City campus,Finance 96%; Management of companies 3%; Food/lodging 1%,0.0,0.99,0.92,371190055361000
+9,14505,Charlotte,35.19972,-80.83889,Atrium Health Carolinas Medical Center,,high,,Health care 95%; Food/lodging 3%; Other services 1%,0.93,0.8,0.75,371190035001013
+10,13981,Raleigh,35.87525,-78.64284,Mixed (many employers),,mixed,,Professional services 24%; Admin/support 22%; Construction 20%,0.0,0.62,0.71,371830540061004
+11,13153,Salisbury,35.68304,-80.51285,Food Lion,,high,Salisbury headquarters,Retail 77%; Transport/warehousing 10%; Management of companies 10%,0.0,0.99,0.14,371590512021000
+12,12578,Greenville,35.60776,-77.40422,ECU Health Medical Center,,high,,Health care 84%; Admin/support 12%; Utilities 3%,0.98,0.88,0.8,371470006052009
+13,12134,Chapel Hill town,35.89809,-79.01592,UNC Health,,medium,"offices, Chapel Hill",Health care 97%; Professional services 2%; Finance 1%,0.96,0.55,0.8,371350122013000
+14,11413,Raleigh,35.78408,-78.58531,WakeMed Raleigh Campus,,high,,Health care 95%; Public administration 4%; Professional services 0%,0.04,0.99,0.8,371830520012000
+15,11386,Raleigh,35.81809,-78.70252,UNC Health Rex,,high,,Health care 98%; Other services 1%; Real estate 0%,0.0,0.96,0.68,371830525041002
+16,11228,Charlotte,35.21219,-80.82405,Novant Health Presbyterian Medical Center,,high,,Health care 93%; Food/lodging 6%; Admin/support 1%,0.0,1.0,0.76,371190025001016
+17,10738,"Triangle township (Durham, NC)",35.88447,-78.86095,Fidelity Investments,,high,Research Triangle Park,Finance 62%; Professional services 35%; Admin/support 3%,0.0,0.99,0.96,370639801001065
+18,10445,Durham,35.99933,-78.93522,Duke University,,high,,Education 97%; Food/lodging 2%; Admin/support 0%,0.0,0.98,0.85,370630015011003
+19,10379,Raleigh,35.78672,-78.66565,NC State University,,high,,Education 100%; Information 0%; Construction 0%,1.0,0.79,0.78,371830511021001
+20,9909,Greensboro,36.07123,-79.79206,City of Greensboro,Guilford County,medium,,Public administration 97%; Admin/support 1%; Food/lodging 1%,0.97,0.48,0.66,370810108003026 370810108003030
+21,9656,Greensboro,36.09143,-79.78678,Moses H. Cone Memorial Hospital,,high,,Health care 98%; Other services 1%; Food/lodging 1%,0.0,0.97,0.6,370810103002028
+22,8570,Charlotte,35.06199,-80.84629,Mixed (many employers),,mixed,,Finance 51%; Professional services 16%; Management of companies 10%,0.0,0.92,0.92,371190058401003
+23,8466,Charlotte,35.22712,-80.84196,Bank of America,,medium,Uptown headquarters,Management of companies 53%; Professional services 31%; Finance 7%,0.0,0.93,0.91,371190001041019
+24,8086,Wilmington,34.20536,-77.92207,Novant Health New Hanover Regional Medical Center,,high,,Health care 98%; Education 1%; Professional services 1%,0.0,0.97,0.69,371290106002005
+25,8072,Raleigh,35.82134,-78.65795,Mixed (many employers),,mixed,,Admin/support 49%; Professional services 17%; Wholesale 8%,0.0,0.81,0.66,371830517003018
+26,7080,Fayetteville,35.03242,-78.93613,Cape Fear Valley Medical Center,,high,,Health care 97%; Admin/support 2%; Food/lodging 0%,0.94,0.81,0.6,370510018001022
+27,6823,Raleigh,35.77893,-78.63965,Mixed (many employers),,mixed,,Admin/support 58%; Professional services 22%; Health care 6%,0.0,0.81,0.7,371830501003046
+28,6782,Charlotte,35.14922,-80.83977,Mixed (many employers),,mixed,,Finance 34%; Admin/support 16%; Professional services 14%,0.01,0.66,0.74,371190030221000
+29,6601,Durham,35.99723,-78.89767,Durham Public Schools,,high,,Education 100%; Health care 0%; Public administration 0%,1.0,0.18,0.58,370630022002039
+30,6596,Gastonia,35.27248,-81.14044,CaroMont Regional Medical Center,,high,,Health care 89%; Admin/support 5%; Public administration 5%,0.05,0.95,0.59,370710321003003
+31,6582,Raleigh,35.77904,-78.6426,City of Raleigh,State of North Carolina,medium,,Public administration 100%; Information 0%; Professional services 0%,1.0,0.5,0.68,371830501003044
+32,6463,Asheville,35.57818,-82.55007,Mission Hospital,,high,,Health care 98%; Admin/support 1%; Food/lodging 0%,0.0,0.96,0.64,370210008003006
+33,6204,Durham,35.95532,-78.95886,Blue Cross NC,,medium,Durham,Finance 83%; Health care 7%; Retail 3%,0.0,0.88,0.89,370630020311001
+34,6079,Charlotte,35.17565,-80.92613,Mixed (many employers),,mixed,,Finance 49%; Health care 23%; Transport/warehousing 6%,0.23,0.81,0.83,371190038052012
+35,6049,Garner town,35.71387,-78.58679,Amazon (fulfilment centre),,high,Garner,Transport/warehousing 93%; Other services 5%; Education 1%,0.01,1.0,0.29,371830528152010
+36,5866,Morrisville town,35.86299,-78.82949,Mixed (many employers),,mixed,,Professional services 27%; Public administration 19%; Information 17%,0.19,0.86,0.93,371830536091025
+37,5857,Winston-Salem,36.07593,-80.29763,Novant Health Forsyth Medical Center,,high,,Health care 86%; Food/lodging 13%; Admin/support 0%,0.0,0.99,0.67,370670021001004
+38,5725,Morrisville town,35.84578,-78.82678,Mixed (many employers),,mixed,,Construction 18%; Admin/support 17%; Professional services 16%,0.0,0.59,0.66,371830536091053
+39,5593,Winston-Salem,36.05969,-80.29813,Novant Health,,low,,Health care 92%; Finance 5%; Food/lodging 2%,0.0,0.84,0.81,370670038041021
+40,5556,Durham,35.99519,-78.89935,City of Durham,Durham County,medium,,Public administration 98%; Food/lodging 1%; Construction 1%,0.98,0.21,0.84,370630022002043 370630022002053
+41,5543,Greenville,35.61448,-77.3705,East Carolina University,,high,,Education 98%; Professional services 1%; Finance 1%,0.98,0.41,0.73,371470001013010
+42,5413,Raleigh,35.77404,-78.63959,Mixed (many employers),,mixed,,Professional services 40%; Admin/support 19%; Finance 12%,0.03,0.82,0.8,371830501002023
+43,5406,Winston-Salem,36.09603,-80.24212,City of Winston-Salem,Forsyth County,medium,,Public administration 98%; Professional services 1%; Manufacturing 0%,0.98,0.11,0.79,370670001002044 370670001002051
+44,5363,"Hollow township (Bladen, NC)",34.74655,-78.80521,Smithfield Foods,,high,Tar Heel plant,Manufacturing 89%; Admin/support 5%; Transport/warehousing 4%,0.0,0.99,0.73,370179503023066
+45,5304,"Cedar Fork township (Wake, NC)",35.85496,-78.87739,Lenovo,,medium,Morrisville,Management of companies 77%; Wholesale 23%; Professional services 0%,0.0,0.99,0.98,371830536191004
+46,5257,Durham,35.90653,-78.83779,IBM,,low,,Manufacturing 80%; Health care 18%; Professional services 2%,0.0,1.0,0.88,370630020382018
+47,5177,Charlotte,35.21636,-80.84798,Staffing company,,low,,Admin/support 86%; Construction 5%; Professional services 4%,0.0,0.92,0.4,371190004011003
+48,5156,"Triangle township (Durham, NC)",35.9368,-78.85712,Mixed (many employers),,mixed,,Management of companies 89%; Manufacturing 7%; Admin/support 3%,0.0,1.0,0.96,370639801001001

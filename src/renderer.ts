@@ -14,7 +14,7 @@
 import { CONFIG } from "./config.js";
 import { type Basemap, type Lines, type Meta, type Points } from "./data";
 import { createPass, type Pass } from "./gl";
-import { GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Camera } from "./globe";
+import { altitudeFor, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
 // no vertex attributes or index buffer, so the GPU holds only 9 bytes a line. Vertex work
@@ -250,6 +250,33 @@ interface LineTextures {
   count: number;
 }
 
+const LENGTH_SAMPLE = 1500;
+
+/** The mean length of the parts of lines within the view, as a share of the view's height. */
+function meanLength({ ends, length }: Lines, bounds: Bounds, camera: Camera, size: Size) {
+  const at = (k: number) =>
+    project(camera, size, bounds.west + (ends[k]! / 65535) * bounds.lonSpan, bounds.south + (ends[k + 1]! / 65535) * bounds.latSpan);
+  let total = 0;
+  for (let i = 0; i < length; i++) {
+    const [from, to] = [at(i * 4), at(i * 4 + 2)];
+    if (!from || !to) continue;
+    // The share of the line between each pair of the view's edges.
+    let [start, end] = [0, 1];
+    for (const [axis, side] of [[0, size.width], [1, size.height]] as const) {
+      const run = to[axis] - from[axis];
+      if (run === 0) {
+        if (from[axis] < 0 || from[axis] > side) end = 0;
+        continue;
+      }
+      const [a, b] = [-from[axis] / run, (side - from[axis]) / run];
+      start = Math.max(start, Math.min(a, b));
+      end = Math.min(end, Math.max(a, b));
+    }
+    if (end > start) total += (end - start) * Math.hypot(to[0] - from[0], to[1] - from[1]);
+  }
+  return length && size.height > 0 ? total / length / size.height : 0;
+}
+
 /** One state on the map: its lines, points and labels, and how far it has faded in. */
 export interface StateLayer {
   meta: Meta;
@@ -259,6 +286,11 @@ export interface StateLayer {
   sample: LineTextures;
   focus: LineTextures;
   isFocused: boolean;
+  /** The first few lines, for working out how much of a view they cover. */
+  few: Lines | null;
+  /** Their mean length on the current view and the home view, as a share of its height, each kept until that view changes. */
+  viewLength: { camera: Camera | null; mean: number };
+  homeLength: { camera: Camera | null; mean: number };
   pointVao: WebGLVertexArrayObject;
   pointBuffers: WebGLBuffer[];
   pointCount: number;
@@ -343,8 +375,18 @@ export class Renderer {
     return this.layer ? this.zoomOf(this.layer) : 1;
   }
 
+  /** Whether the view is close enough in to tell blocks apart, for hovering and clicking them. */
+  get canPick() {
+    return this.zoom >= CONFIG.pickMinZoom || this.camera.altitude <= altitudeFor(CONFIG.pickMaxView);
+  }
+
   private zoomOf(layer: StateLayer) {
     return layer.home.altitude / this.camera.altitude;
+  }
+
+  /** The zoom points are sized for. A small state's home view is already close in, so it starts past 1. */
+  private pointZoomOf(layer: StateLayer) {
+    return this.zoomOf(layer) * Math.max(1, altitudeFor(CONFIG.pointSmallView) / layer.home.altitude);
   }
 
   /** Starts every state on the map fading out. */
@@ -364,6 +406,9 @@ export class Renderer {
       sample: textures(),
       focus: textures(),
       isFocused: false,
+      few: null,
+      viewLength: { camera: null, mean: 0 },
+      homeLength: { camera: null, mean: 0 },
       pointVao: gl.createVertexArray()!,
       pointBuffers: [],
       pointCount: 0,
@@ -409,6 +454,9 @@ export class Renderer {
   setLines(layer: StateLayer, lines: Lines) {
     if (!this.layers.includes(layer)) return;
     this.upload(layer.sample, lines);
+    const length = Math.min(lines.length, LENGTH_SAMPLE);
+    layer.few = { ends: lines.ends.slice(0, length * 4), counts: lines.counts.slice(0, length), length };
+    layer.viewLength.camera = layer.homeLength.camera = null;
     this.requestRender();
   }
 
@@ -489,7 +537,7 @@ export class Renderer {
     const dpr = window.devicePixelRatio || 1;
     const css = Math.min(
       CONFIG.pointSizeMax,
-      CONFIG.pointSize * this.zoom ** CONFIG.pointGrowth * (people / CONFIG.pointSizeFor) ** CONFIG.pointSizePower,
+      CONFIG.pointSize * (this.layer ? this.pointZoomOf(this.layer) : 1) ** CONFIG.pointGrowth * (people / CONFIG.pointSizeFor) ** CONFIG.pointSizePower,
     );
     return Math.max(css, 1 / dpr);
   }
@@ -584,18 +632,43 @@ export class Renderer {
     this.onStats?.(this.stats);
   }
 
+  /**
+   * How many of a state's sample to draw, and how much to brighten them by. What lines cost
+   * the GPU follows how much of the view they cover, as does how bright they are at the home
+   * view: few lines, or short ones, leave Alaska nearly black, and long ones overfill a
+   * small, busy place like DC. So the home view is brightened to CONFIG.coverageMin or
+   * thinned out to coverageMax. Other views draw as many lines as coverageMax allows there,
+   * brightened or dimmed to keep the home view's density.
+   */
+  private sampleFor(layer: StateLayer) {
+    const all = Math.min(layer.sample.count, CONFIG.lineBudget);
+    if (!layer.few) return { full: all, light: 1 };
+    const { few, meta, home, viewLength, homeLength } = layer;
+    const most = (mean: number) => Math.max(1, Math.round(Math.min(all, CONFIG.coverageMax / Math.max(mean, 1e-9))));
+    for (const [length, camera] of [[viewLength, this.camera], [homeLength, home]] as const) {
+      if (length.camera === camera) continue;
+      length.mean = meanLength(few, meta.bounds, camera, this.size);
+      length.camera = camera;
+    }
+    const atHome = most(homeLength.mean);
+    const full = most(viewLength.mean);
+    const needed = CONFIG.coverageMin / Math.max(atHome * homeLength.mean, 1e-9);
+    const boost = Math.max(1, needed / Math.max(1, this.zoomOf(layer)) ** CONFIG.coverageBoostFade);
+    return { full, light: (boost * atHome) / full };
+  }
+
   /** Draws a state's lines into the light buffer (bound, `width` × `height`). Returns how many. */
   private drawLines(layer: StateLayer, width: number, height: number) {
     const gl = this.gl;
     const lines = layer.isFocused ? layer.focus : layer.sample;
-    const full = layer.isFocused ? lines.count : Math.min(lines.count, CONFIG.lineBudget);
+    const { full, light } = layer.isFocused ? { full: lines.count, light: 1 } : this.sampleFor(layer);
     // The lines are in random order, so any first share of them is a random sample;
     // it's brightened by the same share so the picture keeps its density.
     // A block's lines are few, so they're all drawn, and at their own opacity.
     const share = this.isMoving && !layer.isFocused ? Math.min(1, Math.max(0.01, CONFIG.motionLineShare)) : 1;
     const count = Math.round(full * share);
     if (count === 0) return 0;
-    const opacity = layer.isFocused ? CONFIG.focusLineOpacity : CONFIG.lineOpacity / (count / full);
+    const opacity = layer.isFocused ? CONFIG.focusLineOpacity : (CONFIG.lineOpacity * light) / (count / full);
     const wanted = CONFIG.lineWidth * (window.devicePixelRatio || 1) * (width / this.canvas.width);
     const drawn = Math.max(wanted, 1);
     const { program, uniforms: u } = this.linePass;
@@ -663,7 +736,7 @@ export class Renderer {
     if (layer.pointCount === 0) return 0;
     const gl = this.gl;
     const px = (window.devicePixelRatio || 1) * (width / this.canvas.width); // light px per CSS px
-    const zoom = this.zoomOf(layer);
+    const zoom = this.pointZoomOf(layer);
     const { program, uniforms: u } = this.pointPass;
     gl.useProgram(program);
     setGlobe(gl, u, this.camera, width, height);

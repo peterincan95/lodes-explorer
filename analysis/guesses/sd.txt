@@ -1,0 +1,7 @@
+# rank|guess 1|guess 2|confidence|note
+1|Sanford USD Medical Center||high|
+2|Avera McKennan Hospital||high|
+3|Monument Health Rapid City Hospital||high|
+4|Smithfield Foods||high|Sioux Falls plant
+5|Sioux Falls School District||high|
+6|Amazon (fulfilment centre)||high|Sioux Falls

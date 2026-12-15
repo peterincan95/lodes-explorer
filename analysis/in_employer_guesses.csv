@@ -1,0 +1,29 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,17270,Indianapolis city (balance),39.7795,-86.18743,Indiana University Indianapolis,,high,,Education 77%; Health care 23%; Admin/support 0%,0.98,0.57,0.76,180973910011004
+2,15376,Fort Wayne,41.18066,-85.10151,Parkview Regional Medical Center,,high,,Health care 100%; Other services 0%; Real estate 0%,0.0,0.99,0.73,180030103041030
+3,13902,Bloomington,39.16803,-86.52903,Indiana University Bloomington,,high,,Education 100%; Professional services 0%; Admin/support 0%,0.99,0.65,0.69,181050001003001
+4,13643,West Lafayette,40.45388,-86.9269,Purdue University,,high,,Education 97%; Public administration 3%; Admin/support 0%,0.99,0.7,0.82,181570051012019
+5,12779,Indianapolis city (balance),39.76814,-86.16396,State of Indiana,,high,Government Center,Public administration 92%; Professional services 5%; Wholesale 3%,0.95,0.85,0.84,180973910022037 180973910022038
+6,12323,Whitestown town,39.9786,-86.37949,Amazon (fulfilment centre),,high,Whitestown,Transport/warehousing 95%; Retail 5%; Admin/support 0%,0.0,0.99,0.5,180118106013073
+7,10056,Indianapolis city (balance),39.78079,-86.15847,IU Health,,medium,offices near Methodist,Health care 87%; Admin/support 12%; Information 1%,0.0,0.99,0.74,180973910021022
+8,9830,Indianapolis city (balance),39.90953,-86.19613,Ascension St. Vincent Hospital,,high,,Health care 84%; Admin/support 6%; Food/lodging 4%,0.0,0.96,0.73,180973201082000
+9,9786,Columbus,39.20506,-85.9233,Cummins,,high,Columbus,Manufacturing 98%; Wholesale 1%; Real estate 0%,0.0,1.0,0.97,180050101004007
+10,9292,Elkhart,41.69072,-86.03946,Thor Industries,Forest River,low,,Manufacturing 89%; Management of companies 11%; Construction 0%,0.0,1.0,0.86,180390015013025
+11,8369,Notre Dame,41.70196,-86.23407,University of Notre Dame,,high,,Education 100%; Admin/support 0%; Professional services 0%,0.0,1.0,0.69,181410112032010
+12,8351,"Patoka township (Gibson, IN)",38.29608,-87.55726,Toyota,,high,Princeton plant,Manufacturing 89%; Admin/support 5%; Transport/warehousing 2%,0.0,0.97,0.93,180510504021116
+13,7654,Indianapolis city (balance),39.77678,-86.17877,IU Health University Hospital,Riley Children's,high,,Health care 97%; Other services 1%; Admin/support 1%,0.0,0.99,0.68,180973910011014 180973910011016
+14,7592,Indianapolis city (balance),39.7677,-86.15354,City of Indianapolis,,high,City-County Building,Public administration 98%; Real estate 1%; Other services 0%,1.0,0.16,0.86,180973542013019
+15,6785,Indianapolis city (balance),39.75609,-86.15255,Eli Lilly,,high,headquarters,Manufacturing 90%; Admin/support 6%; Food/lodging 2%,0.0,0.99,0.96,180973562001036
+16,6699,Lafayette,40.38148,-86.79995,Subaru,,high,Lafayette plant,Manufacturing 98%; Construction 1%; Professional services 1%,0.0,0.99,0.96,181570109021008
+17,6302,Indianapolis city (balance),39.78699,-86.07545,Community Hospital East,,high,,Health care 99%; Retail 0%; Other services 0%,0.03,0.94,0.81,180973609001000
+18,6221,Indianapolis city (balance),39.91957,-86.11207,Mixed (many employers),,mixed,,Professional services 23%; Retail 22%; Finance 14%,0.0,0.62,0.62,180973202052002
+19,6052,Indianapolis city (balance),39.78989,-86.16354,IU Health Methodist Hospital,,high,,Health care 98%; Other services 1%; Food/lodging 0%,0.0,0.99,0.68,180973533003012
+20,5921,Kokomo,40.45759,-86.11772,Stellantis,,high,Kokomo plants,Manufacturing 98%; Admin/support 1%; Construction 1%,0.0,1.0,0.95,180670012003044
+21,5661,Greenwood,39.6005,-86.05966,Amazon (fulfilment centre),,medium,Greenwood,Transport/warehousing 99%; Manufacturing 1%; Other services 0%,0.0,0.97,0.45,180816101012029
+22,5637,Indianapolis city (balance),39.77861,-86.18383,Eskenazi Hospital,,high,,Health care 99%; Other services 1%; Professional services 0%,0.98,0.89,0.87,180973910011011
+23,5473,Indianapolis city (balance),39.88563,-86.0443,Community Hospital North,,high,,Health care 99%; Professional services 1%; Real estate 0%,0.0,0.98,0.82,180973301051021
+24,5331,Indianapolis city (balance),39.76496,-86.1499,Elevance Health,,high,Virginia Avenue campus,Finance 99%; Real estate 1%; Admin/support 0%,0.0,0.99,0.85,180973562002010
+25,5319,"Lafayette township (Allen, IN)",40.96982,-85.31744,General Motors (Fort Wayne Assembly),,high,,Manufacturing 89%; Transport/warehousing 5%; Admin/support 3%,0.0,0.98,0.93,180030117011025
+26,5169,Indianapolis city (balance),39.74182,-86.18275,Eli Lilly (Lilly Technology Center),,high,,Manufacturing 99%; Retail 0%; Food/lodging 0%,0.0,1.0,0.99,180973581002015
+27,5159,Indianapolis city (balance),39.91945,-86.0239,Roche Diagnostics,,medium,Hague Road,Manufacturing 48%; Retail 13%; Construction 9%,0.0,0.74,0.76,180973301093000
+28,5063,Plainfield town,39.70178,-86.34133,Amazon,,low,,Transport/warehousing 68%; Wholesale 29%; Manufacturing 1%,0.0,0.96,0.58,180632106071027

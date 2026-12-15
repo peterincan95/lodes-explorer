@@ -1,0 +1,47 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+44223,1,"Cleveland city, OH","Cuyahoga County, OH",41.5021,-81.62085,Health care 97%; Food/lodging 2%; Other services 1%,0.0,0.99,1.0,0.78,390351972001010
+39690,1,"Columbus city, OH","Franklin County, OH",40.00477,-83.01484,Education 100%; Professional services 0%; Information 0%,0.99,0.57,0.8,0.85,390490011212004
+19168,1,"Cincinnati city, OH","Hamilton County, OH",39.1406,-84.50159,Health care 97%; Admin/support 3%; Food/lodging 0%,0.0,0.99,1.0,0.77,390610032001000
+17554,1,"Columbus city, OH","Delaware County, OH",40.14512,-82.98282,Management of companies 77%; Retail 9%; Finance 6%,0.0,0.97,0.98,0.84,390410124003039
+14410,1,"Cleveland city, OH","Cuyahoga County, OH",41.50534,-81.60543,Health care 91%; Management of companies 8%; Food/lodging 1%,0.0,0.99,1.0,0.74,390351968001015
+12362,1,"Columbus city, OH","Franklin County, OH",40.03168,-83.03542,Health care 98%; Professional services 2%; Food/lodging 0%,0.0,0.94,0.99,0.8,390490078122014
+11600,1,"Cincinnati city, OH","Hamilton County, OH",39.1688,-84.46672,Health care 98%; Professional services 2%; Real estate 0%,0.0,0.99,1.0,0.68,390610063004004
+10470,1,"Columbus city, OH","Franklin County, OH",40.03987,-82.918,Finance 77%; Management of companies 18%; Wholesale 2%,0.0,0.99,1.0,0.87,390490101001010
+9372,1,"Cleveland city, OH","Cuyahoga County, OH",41.49265,-81.6795,Finance 100%,0.0,0.99,1.0,0.92,390359801001004
+9245,1,"Columbus city, OH","Franklin County, OH",39.96858,-83.00079,Finance 91%; Food/lodging 4%; Admin/support 2%,0.0,0.95,0.97,0.92,390490030004015
+7948,1,"Akron city, OH","Summit County, OH",41.07925,-81.52534,Health care 100%; Other services 0%; Admin/support 0%,0.0,1.0,1.0,0.68,391535083011035
+7868,1,"Allen township (Union, OH)","Union County, OH",40.27909,-83.50793,Manufacturing 91%; Transport/warehousing 5%; Wholesale 2%,0.0,0.98,1.0,0.95,391590503013013
+7731,1,"Cincinnati city, OH","Hamilton County, OH",39.13102,-84.52014,Education 100%; Admin/support 0%; Professional services 0%,0.99,0.62,0.72,0.6,390610030003004
+7728,1,"Columbus city, OH","Franklin County, OH",40.04727,-82.89998,Retail 35%; Transport/warehousing 25%; Management of companies 23%,0.0,0.98,0.99,0.73,390490074941000
+7627,1,"Cleveland city, OH","Cuyahoga County, OH",41.46178,-81.69701,Health care 100%; Admin/support 0%; Retail 0%,0.99,0.66,0.74,0.8,390351048003000
+7622,1,"Etna township (Licking, OH)","Licking County, OH",39.95695,-82.7092,Transport/warehousing 99%; Admin/support 1%; Wholesale 0%,0.0,0.99,1.0,0.38,390897574014001
+7621,1,"Columbus city, OH","Franklin County, OH",40.00811,-82.90496,Transport/warehousing 84%; Health care 14%; Wholesale 1%,0.09,0.94,0.99,0.92,390499800001016
+7444,1,"Columbus city, OH","Franklin County, OH",40.0433,-82.90281,Finance 53%; Manufacturing 31%; Admin/support 7%,0.0,0.92,0.96,0.88,390490101001030
+7240,1,"Euclid city, OH","Cuyahoga County, OH",41.59678,-81.50525,Transport/warehousing 98%; Admin/support 1%; Food/lodging 0%,0.0,0.99,0.99,0.33,390351523031013
+7204,1,"Dayton city, OH","Montgomery County, OH",39.74585,-84.18604,Health care 91%; Food/lodging 5%; Admin/support 3%,0.0,0.94,0.99,0.67,391130034041074
+7158,1,"Dublin city, OH","Franklin County, OH",40.09329,-83.13459,Finance 56%; Professional services 14%; Health care 5%,0.0,0.73,0.89,0.8,390490062381051
+6638,1,"North Randall village, OH","Cuyahoga County, OH",41.43114,-81.53542,Transport/warehousing 96%; Admin/support 2%; Real estate 0%,0.0,0.99,0.99,0.31,390351970002003
+6533,1,"Cincinnati city, OH","Hamilton County, OH",39.13809,-84.50316,Health care 95%; Food/lodging 4%; Admin/support 0%,0.0,0.98,1.0,0.78,390610032001005
+6437,1,"Cleveland city, OH","Cuyahoga County, OH",41.49959,-81.68508,Public administration 63%; Health care 26%; Information 4%,0.96,0.67,0.82,0.83,390351077012026
+6213,1,"Canton city, OH","Stark County, OH",40.7961,-81.4036,Health care 85%; Finance 7%; Management of companies 6%,0.0,0.96,0.97,0.63,391517013001020
+5755,1,"Cleveland city, OH","Cuyahoga County, OH",41.51338,-81.61375,Health care 99%; Professional services 1%; Admin/support 0%,0.98,0.37,0.84,0.97,390351968003011
+5747,1,"Cincinnati city, OH","Hamilton County, OH",39.11406,-84.49774,Finance 50%; Management of companies 28%; Health care 19%,0.0,0.98,0.99,0.79,390610019002009
+5738,1,"Columbus city, OH","Franklin County, OH",39.96278,-82.99893,Public administration 91%; Professional services 3%; Finance 2%,0.91,0.46,0.73,0.95,390490030004088
+5716,1,"Cleveland city, OH","Cuyahoga County, OH",41.50289,-81.60732,Education 96%; Management of companies 3%; Food/lodging 0%,0.0,0.99,1.0,0.8,390351968001013
+5666,1,"Toledo city, OH","Lucas County, OH",41.69095,-83.51959,Manufacturing 96%; Admin/support 4%; Food/lodging 0%,0.0,1.0,1.0,0.89,390950011001013
+5529,1,"Toledo city, OH","Lucas County, OH",41.66833,-83.54304,Health care 94%; Admin/support 3%; Food/lodging 2%,0.0,0.96,0.99,0.68,390950105004000
+5452,1,"Toledo city, OH","Lucas County, OH",41.67302,-83.59537,Health care 98%; Management of companies 1%; Food/lodging 1%,0.0,0.97,1.0,0.69,390950013032004
+5310,1,"Columbus city, OH","Franklin County, OH",39.96082,-82.99141,Health care 100%; Admin/support 0%; Retail 0%,0.0,0.99,1.0,0.8,390490040011021
+5284,1,"Oxford city, OH","Butler County, OH",39.50887,-84.73401,Education 98%; Food/lodging 2%; Professional services 0%,0.97,0.18,0.23,0.49,390170101041002
+5216,1,"Blue Ash city, OH","Hamilton County, OH",39.23991,-84.38128,Health care 23%; Admin/support 18%; Manufacturing 15%,0.0,0.68,0.9,0.71,390610235221001
+5194,1,"Cincinnati city, OH","Hamilton County, OH",39.10384,-84.50501,Manufacturing 58%; Management of companies 21%; Wholesale 17%,0.0,0.99,1.0,0.95,390610007001028
+5070,1,"Cleveland city, OH","Cuyahoga County, OH",41.5014,-81.689,Professional services 57%; Finance 38%; Admin/support 1%,0.01,0.87,0.96,0.92,390351077011012
+5069,1,"Youngstown city, OH","Mahoning County, OH",41.09909,-80.6459,Health care 97%; Professional services 2%; Management of companies 1%,0.0,0.98,1.0,0.6,390998137004046
+5013,1,"Columbus city, OH","Franklin County, OH",39.95396,-82.99978,Public administration 60%; Health care 36%; Admin/support 3%,0.98,0.51,0.52,0.91,390490040022057
+4867,1,"Cleveland city, OH","Cuyahoga County, OH",41.50414,-81.68849,Education 65%; Professional services 19%; Finance 12%,0.01,0.18,0.98,0.53,390351077011000
+4855,1,"Dublin city, OH","Franklin County, OH",40.1091,-83.11903,Professional services 43%; Wholesale 41%; Management of companies 16%,0.0,0.95,0.98,0.94,390490105021015
+4777,1,"Independence city, OH","Cuyahoga County, OH",41.40178,-81.6459,Admin/support 29%; Management of companies 16%; Food/lodging 15%,0.01,0.8,0.92,0.53,390351561011069
+4708,1,"Evendale village, OH","Hamilton County, OH",39.24277,-84.44891,Manufacturing 97%; Admin/support 1%; Professional services 0%,0.0,0.99,1.0,0.96,390610231001047
+4696,1,"Akron city, OH","Summit County, OH",41.08092,-81.50053,Health care 95%; Management of companies 2%; Other services 1%,0.0,0.98,0.99,0.62,391535089004008
+4658,1,"Cleveland city, OH","Cuyahoga County, OH",41.51071,-81.68267,Utilities 27%; Professional services 27%; Health care 14%,0.43,0.82,0.96,0.82,390351078021000
+4580,1,"Rossford city, OH","Wood County, OH",41.5412,-83.58132,Transport/warehousing 76%; Retail 8%; Finance 8%,0.0,0.94,0.96,0.23,391730207011082

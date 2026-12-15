@@ -1,0 +1,19 @@
+# rank|guess 1|guess 2|confidence|note
+1|General Dynamics Electric Boat||high|Groton
+2|Yale University||high|
+3|Yale School of Medicine||high|
+4|Amazon (fulfilment centre)||high|North Haven
+5|Yale New Haven Hospital||high|
+6|Pratt & Whitney||high|East Hartford
+7|Travelers||high|Tower Square
+8|Hartford Hospital||high|
+9|University of Connecticut||high|
+10|||mixed|
+11|Sikorsky||high|Stratford
+12|UConn Health||high|Farmington
+13|Amazon (fulfilment centre)||high|Windsor
+14|Mohegan Sun||high|tribal, so public
+15|||mixed|
+16|Saint Francis Hospital||high|
+17|||mixed|
+18|City of New Haven||low|

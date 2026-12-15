@@ -1,0 +1,27 @@
+jobs,blocks,city,county,lat,lon,sectors,public,firm500,firmOld,highPay,geocodes
+34897,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.15018,-86.80252,Health care 94%; Finance 4%; Professional services 1%,0.0,0.99,0.99,0.85,470370165001018
+25888,1,"Berry Hill city, TN","Davidson County, TN",36.12154,-86.76787,Education 51%; Public administration 47%; Admin/support 1%,0.98,0.71,0.82,0.78,470370172001016
+18464,2,"Memphis city, TN","Shelby County, TN",35.14927,-90.05158,Public administration 97%; Health care 2%; Information 1%,0.99,0.61,0.46,0.82,471570042001012 471570042001013
+16800,1,"Oak Ridge city, TN","Anderson County, TN",35.98714,-84.25475,Manufacturing 53%; Professional services 45%; Admin/support 1%,0.0,0.96,0.98,0.97,470019801001005
+13275,1,"Memphis city, TN","Shelby County, TN",35.06708,-89.98509,Transport/warehousing 100%; Wholesale 0%; Finance 0%,0.0,0.98,0.99,0.66,471579801001015
+12188,1,"Memphis city, TN","Shelby County, TN",35.13274,-89.9764,Education 100%; Professional services 0%; Food/lodging 0%,0.99,0.57,0.68,0.62,471570031002023
+11664,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.14472,-86.80522,Education 99%; Admin/support 0%; Professional services 0%,0.0,0.99,0.99,0.56,470370165002022
+11172,1,"Memphis city, TN","Shelby County, TN",35.13625,-90.02135,Health care 100%; Other services 0%; Retail 0%,0.0,0.99,0.99,0.04,471570037001000
+11102,1,"Knoxville city, TN","Knox County, TN",35.95657,-83.92888,Education 99%; Food/lodging 0%; Professional services 0%,0.98,0.52,0.66,0.7,470930009011009
+11054,1,"Knoxville city, TN","Knox County, TN",35.96156,-83.91546,Education 95%; Professional services 2%; Finance 1%,0.94,0.36,0.9,0.67,470930001001047
+11034,1,"Smyrna town, TN","Rutherford County, TN",35.96365,-86.49894,Manufacturing 98%; Construction 1%; Admin/support 1%,0.0,0.98,0.99,0.96,471490423011017
+9750,1,"Chattanooga city, TN","Hamilton County, TN",35.04861,-85.28957,Health care 82%; Admin/support 12%; Food/lodging 5%,0.0,0.93,0.24,0.66,470650004002000
+9607,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.16386,-86.78456,Public administration 99%; Professional services 0%; Food/lodging 0%,0.99,0.51,0.88,0.9,470370195031021
+9465,1,"Franklin city, TN","Williamson County, TN",35.91586,-86.88385,Education 80%; Public administration 20%; Health care 0%,0.98,0.49,0.74,0.61,471870508013025
+8566,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.14964,-86.81281,Professional services 75%; Admin/support 13%; Health care 11%,0.0,0.91,0.95,0.92,470370166003001
+8132,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.12866,-86.68149,Transport/warehousing 55%; Food/lodging 10%; Health care 5%,0.04,0.8,0.85,0.64,470379801001002
+7935,1,"Kingsport city, TN","Sullivan County, TN",36.5314,-82.54247,Manufacturing 97%; Professional services 2%; Other services 0%,0.0,0.99,1.0,0.96,471630402001068
+7549,1,"Chattanooga city, TN","Hamilton County, TN",35.08501,-85.13861,Manufacturing 92%; Construction 2%; Transport/warehousing 2%,0.0,0.9,0.93,0.93,470659802001000
+7544,1,"Knoxville city, TN","Knox County, TN",35.93775,-83.94728,Health care 98%; Professional services 1%; Food/lodging 1%,0.0,0.91,0.98,0.69,470930035021013
+7442,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.19515,-86.79506,Admin/support 19%; Finance 17%; Public administration 13%,0.13,0.79,0.9,0.74,470370137021003
+6730,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.15319,-86.81064,Health care 99%; Information 0%; Professional services 0%,0.0,0.9,0.94,0.67,470370144001081
+6599,1,"Collierville town, TN","Shelby County, TN",35.03643,-89.72152,Transport/warehousing 96%; Admin/support 3%; Information 0%,0.0,0.99,1.0,0.84,471570215452034
+6425,1,"District 11 (Maury, TN)","Maury County, TN",35.73471,-86.96146,Manufacturing 70%; Transport/warehousing 22%; Admin/support 2%,0.0,0.98,0.96,0.88,471190102014019
+6367,1,"Brentwood city, TN","Williamson County, TN",36.03544,-86.79511,Professional services 86%; Finance 11%; Information 2%,0.0,0.89,0.95,0.88,471870503042053
+6325,1,"Nashville-Davidson metropolitan government (balance), TN","Davidson County, TN",36.08771,-86.74168,Finance 52%; Other services 12%; Health care 8%,0.01,0.8,0.93,0.84,470370189012000
+6315,1,"Murfreesboro city, TN","Rutherford County, TN",35.81652,-86.40666,Education 91%; Information 2%; Professional services 2%,0.89,0.38,0.78,0.73,471490418003044

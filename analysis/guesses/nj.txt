@@ -1,0 +1,50 @@
+# rank|guess 1|guess 2|confidence|note
+1|State of New Jersey||high|Trenton
+2|JPMorgan Chase||medium|Jersey City waterfront
+3|Morristown Medical Center||high|
+4|Newark Airport||high|airlines and airport services
+5|||mixed|
+6|Hackensack University Medical Center||high|
+7|Princeton University||high|
+8|Rutgers University||high|
+9|JPMorgan Chase|DTCC|low|
+10|Robert Wood Johnson University Hospital||high|
+11|Merck (Rahway)||high|
+12|Verizon||high|Basking Ridge campus
+13|Newark Public Schools||medium|
+14|Amazon (fulfilment centre)||high|Robbinsville
+15|||mixed|
+16|Cooper University Hospital||high|
+17|||mixed|
+18|Hard Rock Atlantic City|Resorts Casino|low|Boardwalk
+19|Bank of America||high|Hopewell campus
+20|St. Joseph's University Medical Center||high|
+21|||mixed|
+22|Burlington Stores||medium|headquarters town
+23|||mixed|
+24|Goldman Sachs||low|
+25|||mixed|
+26|Barclays||high|Whippany campus
+27|City of Newark||medium|
+28|Sanofi||low|
+29|Novartis||high|East Hanover
+30|Prudential||low|
+31|Jersey City Public Schools||medium|
+32|Jersey Shore University Medical Center||high|
+33|||mixed|
+34|Englewood Hospital||high|
+35|Cooperman Barnabas Medical Center||high|
+36|Overlook Medical Center||high|
+37|||mixed|
+38|Prudential||high|Broad Street headquarters
+39|Newark Airport|Port Newark|low|
+40|||mixed|
+41|||mixed|
+42|||mixed|
+43|||mixed|
+44|||mixed|
+45|The Valley Hospital||high|Paramus
+46|||mixed|
+47|Newark Beth Israel Medical Center||high|
+48|Paterson Public Schools||high|
+49|Elizabeth Public Schools||high|

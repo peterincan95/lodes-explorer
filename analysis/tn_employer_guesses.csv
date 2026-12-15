@@ -1,0 +1,27 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,34897,Nashville-Davidson metropolitan government (balance),36.15018,-86.80252,Vanderbilt University Medical Center,,high,,Health care 94%; Finance 4%; Professional services 1%,0.0,0.99,0.85,470370165001018
+2,25888,Berry Hill,36.12154,-86.76787,Metro Nashville Public Schools,,high,,Education 51%; Public administration 47%; Admin/support 1%,0.98,0.71,0.78,470370172001016
+3,18464,Memphis,35.14927,-90.05158,City of Memphis,Shelby County,high,,Public administration 97%; Health care 2%; Information 1%,0.99,0.61,0.82,471570042001012 471570042001013
+4,16800,Oak Ridge,35.98714,-84.25475,Y-12 National Security Complex,,high,,Manufacturing 53%; Professional services 45%; Admin/support 1%,0.0,0.96,0.97,470019801001005
+5,13275,Memphis,35.06708,-89.98509,FedEx (World Hub),,high,,Transport/warehousing 100%; Wholesale 0%; Finance 0%,0.0,0.98,0.66,471579801001015
+6,12188,Memphis,35.13274,-89.9764,Memphis-Shelby County Schools,,high,,Education 100%; Professional services 0%; Food/lodging 0%,0.99,0.57,0.62,471570031002023
+7,11664,Nashville-Davidson metropolitan government (balance),36.14472,-86.80522,Vanderbilt University,,high,,Education 99%; Admin/support 0%; Professional services 0%,0.0,0.99,0.56,470370165002022
+8,11172,Memphis,35.13625,-90.02135,Home care agency,,low,very low pay,Health care 100%; Other services 0%; Retail 0%,0.0,0.99,0.04,471570037001000
+9,11102,Knoxville,35.95657,-83.92888,University of Tennessee,,high,,Education 99%; Food/lodging 0%; Professional services 0%,0.98,0.52,0.7,470930009011009
+10,11054,Knoxville,35.96156,-83.91546,Knox County Schools,,high,,Education 95%; Professional services 2%; Finance 1%,0.94,0.36,0.67,470930001001047
+11,11034,Smyrna town,35.96365,-86.49894,Nissan (Smyrna plant),,high,,Manufacturing 98%; Construction 1%; Admin/support 1%,0.0,0.98,0.96,471490423011017
+12,9750,Chattanooga,35.04861,-85.28957,Erlanger Hospital,,high,,Health care 82%; Admin/support 12%; Food/lodging 5%,0.0,0.93,0.66,470650004002000
+13,9607,Nashville-Davidson metropolitan government (balance),36.16386,-86.78456,State of Tennessee,,high,Capitol area,Public administration 99%; Professional services 0%; Food/lodging 0%,0.99,0.51,0.9,470370195031021
+14,9465,Franklin,35.91586,-86.88385,Williamson County Schools,,high,,Education 80%; Public administration 20%; Health care 0%,0.98,0.49,0.61,471870508013025
+15,8566,Nashville-Davidson metropolitan government (balance),36.14964,-86.81281,HCA Healthcare,,high,Park Plaza headquarters,Professional services 75%; Admin/support 13%; Health care 11%,0.0,0.91,0.92,470370166003001
+16,8132,Nashville-Davidson metropolitan government (balance),36.12866,-86.68149,Nashville Airport,,high,airlines and airport services,Transport/warehousing 55%; Food/lodging 10%; Health care 5%,0.04,0.8,0.64,470379801001002
+17,7935,Kingsport,36.5314,-82.54247,Eastman Chemical,,high,Kingsport,Manufacturing 97%; Professional services 2%; Other services 0%,0.0,0.99,0.96,471630402001068
+18,7549,Chattanooga,35.08501,-85.13861,Volkswagen,,high,Chattanooga plant,Manufacturing 92%; Construction 2%; Transport/warehousing 2%,0.0,0.9,0.93,470659802001000
+19,7544,Knoxville,35.93775,-83.94728,University of Tennessee Medical Center,,high,,Health care 98%; Professional services 1%; Food/lodging 1%,0.0,0.91,0.69,470930035021013
+20,7442,Nashville-Davidson metropolitan government (balance),36.19515,-86.79506,Mixed (many employers),,mixed,,Admin/support 19%; Finance 17%; Public administration 13%,0.13,0.79,0.74,470370137021003
+21,6730,Nashville-Davidson metropolitan government (balance),36.15319,-86.81064,TriStar Centennial Medical Center,,high,,Health care 99%; Information 0%; Professional services 0%,0.0,0.9,0.67,470370144001081
+22,6599,Collierville town,35.03643,-89.72152,FedEx (World Technology Center),,high,Collierville,Transport/warehousing 96%; Admin/support 3%; Information 0%,0.0,0.99,0.84,471570215452034
+23,6425,"District 11 (Maury, TN)",35.73471,-86.96146,General Motors (Spring Hill),,high,,Manufacturing 70%; Transport/warehousing 22%; Admin/support 2%,0.0,0.98,0.88,471190102014019
+24,6367,Brentwood,36.03544,-86.79511,Mixed (many employers),,mixed,,Professional services 86%; Finance 11%; Information 2%,0.0,0.89,0.88,471870503042053
+25,6325,Nashville-Davidson metropolitan government (balance),36.08771,-86.74168,Mixed (many employers),,mixed,,Finance 52%; Other services 12%; Health care 8%,0.01,0.8,0.84,470370189012000
+26,6315,Murfreesboro,35.81652,-86.40666,Rutherford County Schools,,medium,,Education 91%; Information 2%; Professional services 2%,0.89,0.38,0.73,471490418003044

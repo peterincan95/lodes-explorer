@@ -1,0 +1,20 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,10774,Tuscaloosa,33.20771,-87.54655,University of Alabama,,high,with the adjacent hospital,Education 62%; Health care 37%; Admin/support 0%,0.97,0.57,0.71,011250112002034
+2,10514,Huntsville,34.72107,-86.58063,Huntsville Hospital,,high,,Health care 99%; Construction 1%; Admin/support 0%,0.97,0.56,0.72,010890031003027
+3,9721,Birmingham,33.49677,-86.81085,University of Alabama at Birmingham,,high,,Education 99%; Health care 0%; Professional services 0%,0.98,0.82,0.73,010730045011009
+4,9119,Birmingham,33.50835,-86.80989,UAB Hospital,,high,,Health care 98%; Food/lodging 1%; Arts/recreation 1%,0.96,0.68,0.64,010730045023015
+5,7765,"Coaling-Vance CCD (Tuscaloosa, AL)",33.18089,-87.25721,Mercedes-Benz,,high,Vance plant,Manufacturing 90%; Admin/support 4%; Professional services 3%,0.0,0.99,0.91,011250107031100
+6,6353,"Lincoln CCD (Talladega, AL)",33.6168,-86.14418,Honda,,high,Lincoln plant,Manufacturing 87%; Admin/support 8%; Wholesale 1%,0.0,0.99,0.89,011210102011038
+7,6130,Huntsville,34.72182,-86.67549,Mixed (many employers),,mixed,,Professional services 59%; Retail 12%; Food/lodging 11%,0.01,0.85,0.7,010890014032029
+8,6123,Bessemer,33.38394,-86.99362,Amazon (fulfilment centre),,high,Bessemer,Transport/warehousing 93%; Retail 3%; Food/lodging 2%,0.02,0.98,0.29,010730141042020
+9,5887,Auburn,32.60621,-85.48547,Auburn University,,high,,Education 97%; Admin/support 2%; Health care 1%,0.97,0.95,0.74,010810407002004
+10,5784,Birmingham,33.50344,-86.80658,Children's of Alabama,,high,,Health care 98%; Admin/support 1%; Professional services 0%,0.0,0.98,0.73,010730045023038
+11,5577,Homewood,33.46852,-86.78129,Staffing company,,low,,Admin/support 88%; Professional services 4%; Health care 3%,0.0,0.93,0.14,010730107041014
+12,5562,Huntsville,34.72836,-86.6581,Northrop Grumman,Boeing,low,,Manufacturing 88%; Professional services 11%; Admin/support 1%,0.0,0.89,0.91,010890014043020
+13,5255,Birmingham,33.43441,-86.72396,Grandview Medical Center,,medium,,Health care 70%; Utilities 9%; Professional services 8%,0.01,0.86,0.64,010730129102009
+14,5248,Birmingham,33.51835,-86.80923,Regions Bank,,medium,downtown Birmingham,Finance 77%; Professional services 20%; Arts/recreation 1%,0.0,0.94,0.87,010730027025027
+15,5104,Huntsville,34.63876,-86.77272,Polaris,,low,,Manufacturing 67%; Admin/support 10%; Construction 6%,0.0,0.95,0.86,010890112031019
+16,4928,Hoover,33.35505,-86.79016,Regions Bank,,medium,Riverchase,Finance 75%; Real estate 5%; Professional services 4%,0.02,0.93,0.91,011170303141000
+17,4917,Montgomery,32.29351,-86.33594,Hyundai,,medium,Montgomery plant,Manufacturing 73%; Transport/warehousing 13%; Admin/support 7%,0.0,0.96,0.84,011010059041004
+18,4892,Birmingham,33.49546,-86.82675,Princeton Baptist Medical Center,,medium,,Health care 99%; Retail 1%; Admin/support 0%,0.0,1.0,0.75,010730042001053
+19,4701,Hoover,33.36451,-86.78493,Blue Cross and Blue Shield of Alabama,,medium,Riverchase,Finance 74%; Wholesale 11%; Professional services 5%,0.0,0.88,0.84,011170303142002

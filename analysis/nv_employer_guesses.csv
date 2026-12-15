@@ -1,0 +1,16 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,44044,Las Vegas,36.14636,-115.21029,Clark County School District,,high,,Education 97%; Admin/support 2%; Health care 1%,0.95,0.86,0.72,320030010033015
+2,26328,Paradise,36.11979,-115.16884,The Venetian,,high,,Food/lodging 86%; Retail 4%; Real estate 3%,0.0,0.74,0.57,320030067001000
+3,17201,Paradise,36.12006,-115.17547,Caesars Palace,The Mirage,medium,both were open in the data year,Food/lodging 77%; Retail 10%; Management of companies 6%,0.16,0.87,0.7,320030067001001
+4,16827,Paradise,36.11428,-115.17525,Bellagio,,high,,Food/lodging 93%; Arts/recreation 3%; Retail 2%,0.0,0.92,0.71,320030067001011
+5,13530,"Clark CCD (Storey, NV)",39.54473,-119.42636,Tesla (Gigafactory Nevada),Panasonic,high,,Manufacturing 94%; Transport/warehousing 3%; Construction 2%,0.0,0.97,0.92,320299702001039
+6,12723,Sunrise Manor,36.22786,-115.06839,Station Casinos,,low,,Food/lodging 61%; Management of companies 34%; Arts/recreation 3%,0.0,0.91,0.65,320030047122001
+7,12576,Paradise,36.12436,-115.16546,Wynn Las Vegas,,high,,Food/lodging 91%; Retail 5%; Arts/recreation 2%,0.0,0.95,0.72,320030023021015
+8,12265,Las Vegas,36.16084,-115.16954,University Medical Center,,high,,Health care 98%; Admin/support 1%; Real estate 1%,0.78,0.76,0.86,320030002033007 320030002033015 320030002033018
+9,12019,Paradise,36.11128,-115.16844,Planet Hollywood,Paris Las Vegas,medium,,Food/lodging 78%; Admin/support 9%; Retail 7%,0.0,0.77,0.59,320030067001018
+10,11956,Paradise,36.10676,-115.17667,Aria,,high,CityCenter,Food/lodging 90%; Retail 6%; Admin/support 1%,0.0,0.91,0.71,320030067001016
+11,10809,Paradise,36.08457,-115.14973,Las Vegas Airport,,high,airlines and airport services,Transport/warehousing 61%; Food/lodging 21%; Management of companies 5%,0.03,0.82,0.55,320030068004000
+12,10069,North Las Vegas,36.28139,-115.02795,Amazon (fulfilment centre),,high,North Las Vegas,Transport/warehousing 97%; Manufacturing 1%; Other services 1%,0.0,0.98,0.37,320030036491023
+13,9565,Paradise,36.10278,-115.16744,MGM Grand,,high,,Food/lodging 88%; Arts/recreation 9%; Admin/support 1%,0.0,0.94,0.64,320030067001021
+14,9342,Reno,39.5385,-119.8091,"University of Nevada, Reno",,high,,Education 100%; Professional services 0%; Management of companies 0%,0.99,0.65,0.74,320310015031011
+15,8106,Las Vegas,36.16292,-115.15381,Clark County,City of Las Vegas,medium,,Public administration 99%; Admin/support 0%; Professional services 0%,0.99,0.86,0.81,320030003012034

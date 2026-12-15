@@ -1,0 +1,10 @@
+rank,jobs,city,lat,lon,guess1,guess2,confidence,note,sectors,public,firm500,highPay,geocodes
+1,7824,Portland,43.65003,-70.27628,Maine Medical Center,,high,,Health care 98%; Admin/support 1%; Professional services 0%,0.0,0.99,0.8,230050013002007
+2,5980,Bath,43.9094,-69.81704,Bath Iron Works,,high,,Manufacturing 97%; Professional services 2%; Construction 0%,0.0,1.0,0.95,230239706002005
+3,3915,Bangor,44.80733,-68.75502,Eastern Maine Medical Center,,high,,Health care 99%; Retail 0%; Admin/support 0%,0.0,0.97,0.8,230190002001001
+4,3458,Portland,43.65752,-70.32038,Unum,,high,Portland campus,Finance 73%; Professional services 16%; Management of companies 6%,0.0,0.95,0.92,230050020022016
+5,2997,Westbrook,43.6596,-70.36297,IDEXX,,high,Westbrook,Wholesale 62%; Manufacturing 34%; Construction 3%,0.0,0.97,0.96,230050029012005
+6,2786,Augusta,44.3548,-69.80497,State of Maine,,medium,Augusta,Public administration 54%; Health care 18%; Construction 8%,0.64,0.68,0.78,230110102001010
+7,2547,Augusta,44.35831,-69.78145,MaineGeneral Medical Center,,medium,,Health care 100%; Admin/support 0%; Public administration 0%,0.0,0.97,0.61,230110102001001
+8,2434,Orono,44.89709,-68.67231,University of Maine,,high,,Education 93%; Food/lodging 7%,0.92,0.95,0.73,230190063002016
+9,2356,Bangor,44.83471,-68.75676,Mixed (many employers),,mixed,,Retail 41%; Health care 33%; Food/lodging 17%,0.0,0.63,0.34,230190311001000

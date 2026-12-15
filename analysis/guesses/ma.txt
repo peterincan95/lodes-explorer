@@ -1,0 +1,37 @@
+# rank|guess 1|guess 2|confidence|note
+1|Brigham and Women's Hospital|Boston Children's Hospital|high|Longwood
+2|Massachusetts General Hospital||high|
+3|Harvard University||high|
+4|Boston University||high|
+5|MIT||high|
+6|Boston Public Schools||high|Roxbury headquarters
+7|UMass Memorial Medical Center||high|
+8|Biogen||low|Kendall Square
+9|||mixed|
+10|UMass Amherst||high|
+11|Baystate Medical Center||high|
+12|Novartis||low|Cambridge
+13|Boston Medical Center||medium|
+14|Logan Airport||high|airlines and airport services
+15|||mixed|
+16|Commonwealth of Massachusetts||high|Government Center
+17|Lahey Hospital & Medical Center||high|Burlington
+18|MBTA||high|Park Plaza
+19|Mass General Brigham||high|Assembly Row offices
+20|Harvard Medical School||high|Longwood
+21|TJX||high|Framingham headquarters
+22|||mixed|
+23|Northeastern University||high|
+24|||mixed|
+25|City of Boston||low|
+26|||mixed|
+27|||mixed|
+28|UMass Chan Medical School||high|
+29|Tufts Medical Center||high|
+30|State Street||low|
+31|||mixed|
+32|Tufts University||high|
+33|||mixed|
+34|Liberty Mutual||low|
+35|Fidelity Investments||low|
+36|State Street||high|North Quincy

@@ -1,0 +1,31 @@
+# rank|guess 1|guess 2|confidence|note
+1|Mayo Clinic||high|
+2|University of Minnesota||high|
+3|Mayo Clinic Hospital, Saint Marys||high|
+4|Minneapolis-St. Paul Airport||high|airlines and airport services
+5|Optum||high|Eden Prairie campus
+6|Abbott Northwestern Hospital||high|
+7|Home care agency||low|Minnetonka, low pay
+8|M Health Fairview University of Minnesota Medical Center||high|
+9|Hennepin County Medical Center||high|
+10|UnitedHealth Group||high|Minnetonka headquarters
+11|HealthPartners||low|
+12|Essentia Health-St. Mary's Medical Center||high|
+13|Home care agency|Avera Marshall|low|
+14|Cleaning or security company||low|
+15|Boston Scientific||high|Maple Grove
+16|St. Cloud Hospital||high|
+17|||mixed|
+18|||mixed|
+19|Mortenson||low|
+20|Hennepin County|City of Minneapolis|high|
+21|Target||high|Minneapolis headquarters
+22|General Mills||low|
+23|Methodist Hospital||high|St. Louis Park
+24|Wells Fargo||medium|Downtown East towers
+25|United Hospital||high|St. Paul
+26|||mixed|
+27|Best Buy||high|Richfield headquarters
+28|Boston Scientific||high|Arden Hills
+29|Travelers||medium|downtown St. Paul
+30|||mixed|
