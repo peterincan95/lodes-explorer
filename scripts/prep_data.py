@@ -3,8 +3,8 @@ Builds the app's data for one state from LODES8 origin-destination files.
 
     python -P -u scripts/prep_data.py ca
 
-Reads the state's main OD file (all jobs, JT00) from Data/, downloading it if it's missing,
-along with the state's block crosswalk (block internal points).
+Reads the state's OD files (all jobs, JT00) from Data/, downloading what's missing, along
+with its neighbours' aux OD files and all their block crosswalks (block internal points).
 Writes public/data/<state>/:
 
   meta.json      bounds, counts, chunk list, cities and towns, county names
@@ -22,8 +22,13 @@ Writes public/data/<state>/:
 Lines are shuffled once, with a fixed seed, before chunking, so any prefix of the
 chunks is a uniform random sample. The app culls by drawing the first N lines.
 
-Left out for now: pairs whose home is out of state (the aux file). Pairs whose home and
-work are the same block have no line, but count towards the block's point totals.
+Pairs across a border with a neighbouring state are in with the rest, both ways: people who
+work in the state and live next door (the state's aux OD file), and the reverse (the
+neighbours' aux files). Pairs with any other state are left out, as many are far too long to
+be commutes. The neighbours' blocks come last, with totals of 0, so they have no point.
+
+Pairs whose home and work are the same block have no line, but count towards the block's
+point totals.
 """
 
 import csv
@@ -53,15 +58,16 @@ LODES = "https://lehd.ces.census.gov/data/lodes/LODES8"
 PLACES = "https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_{fips}_place.zip"
 POPULATIONS = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{fips_number}.csv"
 
-# Each state's projection, only for measuring distances in metres (the map is a globe).
+# Each state's projection (only for measuring distances in metres, as the map is a globe) and
+# the states it shares a border with.
 STATES = {
-    "ca": {"fips": "06", "crs": "EPSG:3310", "year": 2024},  # California Albers
-    "fl": {"fips": "12", "crs": "EPSG:3086", "year": 2024},  # Florida GDL Albers
-    "sc": {"fips": "45", "crs": "EPSG:32133", "year": 2024},  # South Carolina state plane (one zone)
-    "tx": {"fips": "48", "crs": "EPSG:3083", "year": 2024},  # Texas Centric Albers
+    "ca": {"fips": "06", "crs": "EPSG:3310", "year": 2024, "neighbors": ["az", "nv", "or"]},  # California Albers
+    "fl": {"fips": "12", "crs": "EPSG:3086", "year": 2024, "neighbors": ["al", "ga"]},  # Florida GDL Albers
+    "sc": {"fips": "45", "crs": "EPSG:32133", "year": 2024, "neighbors": ["ga", "nc"]},  # South Carolina state plane (one zone)
+    "tx": {"fips": "48", "crs": "EPSG:3083", "year": 2024, "neighbors": ["ar", "la", "nm", "ok"]},  # Texas Centric Albers
     # Washington's state plane has two zones, so a Lambert conic over both, its standard
     # parallels those of the North and South zones' outer edges.
-    "wa": {"fips": "53", "year": 2024,
+    "wa": {"fips": "53", "year": 2024, "neighbors": ["id", "or"],
            "crs": "+proj=lcc +lat_1=45.83333 +lat_2=48.73333 +lat_0=45.33333 +lon_0=-120.5 +datum=NAD83 +units=m +no_defs"},
 }
 
@@ -105,9 +111,9 @@ def find_wac(state, year):
     return download(f"{LODES}/{state}/wac/{name}.gz", DOWNLOADS / state / f"{name}.gz")
 
 
-def find_od(state, year):
-    """The main OD file: as the user left it in Data/ (a CSV, or a folder holding one), or downloaded."""
-    name = f"{state}_od_main_JT00_{year}.csv"
+def find_od(state, year, part="main"):
+    """An OD file, main or aux: as the user left it in Data/ (a CSV, or a folder holding one), or downloaded."""
+    name = f"{state}_od_{part}_JT00_{year}.csv"
     for candidate in (RAW / name / name, RAW / name, RAW / f"{name}.gz"):
         if candidate.is_file():
             return candidate
@@ -120,6 +126,33 @@ def read_csv(path, columns, types):
         with gzip.open(path, "rb") as f:
             return pcsv.read_csv(f, convert_options=options)
     return pcsv.read_csv(path, convert_options=options)
+
+
+def read_od(path):
+    return read_csv(path, ["w_geocode", "h_geocode", "S000"],
+                    {"w_geocode": pa.string(), "h_geocode": pa.string(), "S000": pa.int32()})
+
+
+def read_crosswalk(state):
+    path = download(f"{LODES}/{state}/{state}_xwalk.csv.gz", DOWNLOADS / state / f"{state}_xwalk.csv.gz")
+    return read_csv(path, ["tabblk2020", "blklatdd", "blklondd", "stplc", "st", "cty", "ctyname"],
+                    {"tabblk2020": pa.string(), "blklatdd": pa.float64(), "blklondd": pa.float64(), "stplc": pa.string(),
+                     "st": pa.string(), "cty": pa.string(), "ctyname": pa.string()})
+
+
+def read_border_pairs(state, info, neighbor_fips):
+    """The pairs between the state and its neighbours: from its own aux file, and from each of theirs."""
+    in_state = lambda column, fips: pc.is_in(pc.utf8_slice_codeunits(column, 0, 2), value_set=pa.array(fips))
+    inbound = read_od(find_od(state, info["year"], "aux"))
+    inbound = inbound.filter(in_state(inbound["h_geocode"], neighbor_fips))
+    stage(f"  {inbound.num_rows:,} pairs live next door and work here")
+    parts = [inbound]
+    for neighbor in info["neighbors"]:
+        outbound = read_od(find_od(neighbor, info["year"], "aux"))
+        outbound = outbound.filter(in_state(outbound["h_geocode"], [info["fips"]]))
+        stage(f"  {outbound.num_rows:,} pairs live here and work in {neighbor}")
+        parts.append(outbound)
+    return pa.concat_tables(parts)
 
 
 def write_sectors(wac, blocks, path):
@@ -235,20 +268,27 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     stage("1/7 reading OD pairs")
-    od_path = find_od(state, year)
-    od = read_csv(od_path, ["w_geocode", "h_geocode", "S000"],
-                  {"w_geocode": pa.string(), "h_geocode": pa.string(), "S000": pa.int32()})
+    od = read_od(find_od(state, year))
     stage(f"  {od.num_rows:,} pairs, {pc.sum(od['S000']).as_py():,} jobs")
+    neighbor_walks = [read_crosswalk(n) for n in info["neighbors"]]
+    border = read_border_pairs(state, info, [w["st"][0].as_py() for w in neighbor_walks])
+    od = pa.concat_tables([od, border])
+    stage(f"  {border.num_rows:,} pairs across the border, {100 * border.num_rows / od.num_rows:.1f}% of all")
 
     stage("2/7 indexing blocks and totalling them")
     blocks = pc.unique(pa.chunked_array(od["w_geocode"].chunks + od["h_geocode"].chunks))
-    # Workplaces in the WAC table but in no in-state pair (all their workers live out of state)
-    # are added after the OD blocks, so the line indexes don't change.
+    is_here = pc.starts_with(blocks, info["fips"])
+    neighbors = blocks.filter(pc.invert(is_here))
+    blocks = blocks.filter(is_here)
+    # Workplaces in the WAC table but in no pair here (all their workers live further away)
+    # come after the state's other blocks, and the neighbours' blocks last.
     wac = read_csv(find_wac(state, year), ["w_geocode"] + SECTORS,
                    {"w_geocode": pa.string(), **{c: pa.int32() for c in SECTORS}})
     extra = pc.filter(wac["w_geocode"], pc.invert(pc.is_in(wac["w_geocode"], value_set=blocks)))
     blocks = pa.concat_arrays([blocks, extra.combine_chunks()])
-    stage(f"  {len(extra):,} WAC workplaces with no in-state pair added")
+    here = len(blocks)
+    blocks = pa.concat_arrays([blocks, neighbors])
+    stage(f"  {len(extra):,} WAC workplaces with no pair added, {len(neighbors):,} blocks next door")
     if len(blocks) >= 1 << INDEX_BITS:
         raise SystemExit(f"{len(blocks):,} blocks won't fit in {INDEX_BITS}-bit indexes")
     home = pc.index_in(od["h_geocode"], value_set=blocks).to_numpy().astype(np.uint32)
@@ -257,6 +297,8 @@ def main():
     stage(f"  {len(blocks):,} blocks")
     workers = np.bincount(work, weights=count, minlength=len(blocks)).astype("<u4")
     residents = np.bincount(home, weights=count, minlength=len(blocks)).astype("<u4")
+    # What's known of the neighbours' blocks is only their part in this state, so they get no totals.
+    workers[here:] = residents[here:] = 0
     np.concatenate([workers, residents]).tofile(out / "points.bin")
     stage(f"  most workers in a block {workers.max():,}, most residents {residents.max():,}")
     sector_entries = write_sectors(wac, blocks, out / "sectors.bin")
@@ -266,10 +308,8 @@ def main():
     stage(f"  {len(home):,} lines after dropping same-block pairs")
 
     stage("3/7 placing blocks")
-    xwalk_path = download(f"{LODES}/{state}/{state}_xwalk.csv.gz", DOWNLOADS / state / f"{state}_xwalk.csv.gz")
-    xwalk = read_csv(xwalk_path, ["tabblk2020", "blklatdd", "blklondd", "stplc", "cty", "ctyname"],
-                     {"tabblk2020": pa.string(), "blklatdd": pa.float64(), "blklondd": pa.float64(), "stplc": pa.string(),
-                      "cty": pa.string(), "ctyname": pa.string()})
+    own_walk = read_crosswalk(state)
+    xwalk = pa.concat_tables([own_walk, *neighbor_walks])
     at = pc.index_in(blocks, value_set=xwalk["tabblk2020"])
     if at.null_count:
         raise SystemExit(f"{at.null_count:,} blocks are missing from the crosswalk")
@@ -280,7 +320,7 @@ def main():
     np.array(blocks.to_pylist(), dtype="<f8").tofile(out / "fips.bin")
     # County names without their ", CA".
     counties = {code: name.rsplit(",", 1)[0] for code, name in
-                sorted(set(zip(xwalk["cty"].to_pylist(), xwalk["ctyname"].to_pylist())))}
+                sorted(set(zip(own_walk["cty"].to_pylist(), own_walk["ctyname"].to_pylist())))}
     to_map = Transformer.from_crs("EPSG:4269", info["crs"], always_xy=True)
     x, y = to_map.transform(lon, lat)
 
@@ -290,9 +330,13 @@ def main():
     # The states' places can lie just past the blocks' bounds (some are out at sea).
     quantize = lambda v, lo, span: np.clip(np.round((np.asarray(v) - lo) / span * 65535), 0, 65535).astype("<u2")
     np.stack([quantize(lon, west, lon_span), quantize(lat, south, lat_span)], axis=1).tofile(out / "blocks.bin")
-    block_place = xwalk["stplc"].to_numpy(zero_copy_only=False)[at]
+    # The state alone, which is what the home view shows.
+    home_bounds = {"west": float(lon[:here].min()), "south": float(lat[:here].min()),
+                   "lonSpan": float(np.ptp(lon[:here])), "latSpan": float(np.ptp(lat[:here]))}
+    block_place = xwalk["stplc"].to_numpy(zero_copy_only=False)[at[:here]]
     places = []
-    for name, px, py, pop in place_points(read_places(state, info["fips"]), block_place, x, y, workers + residents, to_map):
+    for name, px, py, pop in place_points(read_places(state, info["fips"]), block_place, x[:here], y[:here],
+                                            (workers + residents)[:here], to_map):
         plon, plat = to_map.transform(px, py, direction="INVERSE")
         places.append([name, int(quantize(plon, west, lon_span)), int(quantize(plat, south, lat_span)), pop])
     stage(f"  {len(places):,} cities and towns, largest {places[0][0]} ({places[0][3]:,})")
@@ -322,7 +366,12 @@ def main():
         "year": year,
         # Degrees. Quantized 0–65535 values map to west + q / 65535 * lonSpan, and south + q / 65535 * latSpan.
         "bounds": {"west": west, "south": south, "lonSpan": lon_span, "latSpan": lat_span},
+        # The state without its neighbours' blocks, in degrees.
+        "homeBounds": home_bounds,
         "blockCount": len(blocks),
+        # Blocks from here on are the neighbours'.
+        "ownBlockCount": here,
+        "borderPairs": border.num_rows,
         "lineCount": total,
         "jobCount": int(count.sum()),
         "maxCount": int(count.max()),

@@ -159,9 +159,18 @@ export function setBounds(gl: WebGL2RenderingContext, u: Uniforms, camera: Camer
   gl.uniform2f(u.u_span!, bounds.lonSpan * RAD, bounds.latSpan * RAD);
 }
 
+/** Sets u_reach: how far from the camera's centre lines are drawn, a little past the view's corners. */
+export function setReach(gl: WebGL2RenderingContext, u: Uniforms, camera: Camera, width: number, height: number) {
+  const corner = angleAt(camera, height, Math.hypot(width, height) / 2);
+  const horizon = Math.acos(1 / (1 + camera.altitude));
+  gl.uniform1f(u.u_reach!, Math.tan(Math.min(corner * 1.3, horizon * 0.98)));
+}
+
 /**
- * onGlobe: the pixel position (from the view's middle, y up) of a place `d` radians of
- * longitude and latitude from the camera's centre; z is negative on the far side.
+ * surface: where a place `d` radians of longitude and latitude from the camera's centre is:
+ * x, y in radii from the view's centre line, and how far back the globe curves there.
+ * toScreen: its pixel position, from the view's middle, y up.
+ * onGlobe: both, with z negative on the far side.
  * The sines are series, as GPUs' own can be too coarse for the tiny angles zoomed in.
  */
 export const GLOBE_GLSL = `
@@ -173,7 +182,7 @@ float sine(float x) { // for -pi/2 to pi/2
   float s = x * x;
   return x * (1.0 - s / 6.0 * (1.0 - s / 20.0 * (1.0 - s / 42.0 * (1.0 - s / 72.0))));
 }
-vec3 onGlobe(vec2 d) {
+vec3 surface(vec2 d) {
   vec2 s = vec2(sine(d.x * 0.5), sine(d.y * 0.5));
   vec2 c = sqrt(max(vec2(0.0), 1.0 - s * s));
   float sinY = 2.0 * s.y * c.y;
@@ -181,6 +190,13 @@ vec3 onGlobe(vec2 d) {
   float bulge = 2.0 * cosLat * s.x * s.x;
   float back = 2.0 * s.y * s.y + u_sinCosLat.y * bulge;
   vec2 p = vec2(cosLat * 2.0 * s.x * c.x, sinY + u_sinCosLat.x * bulge);
-  return vec3(p * u_focal / (u_altitude + back), u_altitude - back * (1.0 + u_altitude));
+  return vec3(p, back);
+}
+vec2 toScreen(vec3 s) {
+  return s.xy * u_focal / (u_altitude + s.z);
+}
+vec3 onGlobe(vec2 d) {
+  vec3 s = surface(d);
+  return vec3(toScreen(s), u_altitude - s.z * (1.0 + u_altitude));
 }
 `;

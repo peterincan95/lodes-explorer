@@ -28,6 +28,7 @@ BREAK = 999.0
 LOWER_48 = box(-126, 23, -65, 50.5)
 FINE = 0.001  # degrees the lines are simplified to around the lower 48 (about 100 m)
 COARSE = 0.05  # and elsewhere
+LONGEST = 0.1  # degrees; longer segments are split, as a border along a parallel curves on the globe
 
 
 def read(name):
@@ -53,7 +54,7 @@ def vertices(lines):
 def main():
     print("[basemap] 1/3 coast", flush=True)
     coast = geometries(read("Coast"))
-    near = shapely.simplify(shapely.intersection(coast, LOWER_48), FINE)
+    near = shapely.segmentize(shapely.simplify(shapely.intersection(coast, LOWER_48), FINE), LONGEST)
     far = shapely.simplify(shapely.difference(coast, LOWER_48), COARSE)
     both = shapely.get_parts(np.concatenate([near, far]))
     coast_xy = vertices(both[~shapely.is_empty(both)])
@@ -68,7 +69,7 @@ def main():
     # Lines of neighbouring countries only touch the edge; the Delaware Bay line is partly at sea.
     share = shapely.length(shapely.intersection(lines, inside)) / np.maximum(shapely.length(lines), 1e-9)
     lines = lines[share > 0.2]
-    state_xy = vertices(shapely.simplify(lines, FINE))
+    state_xy = vertices(shapely.segmentize(shapely.simplify(lines, FINE), LONGEST))
 
     print("[basemap] 3/3 writing", flush=True)
     with open(OUT, "wb") as f:
