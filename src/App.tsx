@@ -115,7 +115,8 @@ export function App() {
   const [selected, setSelected] = useState<number | null>(null);
   /** Lines view: the block whose lines are the only ones shown, from its popup's button. */
   const [focused, setFocused] = useState<number | null>(null);
-  const [showLabels, setShowLabels] = useState<boolean>(CONFIG.showLabels);
+  const [showPlaceLabels, setShowPlaceLabels] = useState<boolean>(CONFIG.showPlaceLabels);
+  const [showEmployerLabels, setShowEmployerLabels] = useState<boolean>(CONFIG.showEmployerLabels);
   /** The latest of these, for the map's own event handlers. */
   const live = useRef({ state, view, selected, focused, pointData });
   live.current = { state, view, selected, focused, pointData };
@@ -380,9 +381,10 @@ export function App() {
 
   useEffect(() => {
     const r = renderer.current!;
-    r.showLabels = showLabels;
+    r.showPlaceLabels = showPlaceLabels;
+    r.showEmployerLabels = showEmployerLabels;
     r.requestRender();
-  }, [showLabels]);
+  }, [showPlaceLabels, showEmployerLabels]);
   useEffect(() => {
     interact.current.place();
   }, [view]);
@@ -685,7 +687,12 @@ export function App() {
       <div className="corner">
         <div className="corner-buttons">
           <InfoWindow />
-          <SettingsMenu showLabels={showLabels} onShowLabels={setShowLabels} />
+          <SettingsMenu
+            switches={[
+              { label: COPY.settings.placeLabels, isOn: showPlaceLabels, onChange: setShowPlaceLabels },
+              { label: COPY.settings.employerLabels, isOn: showEmployerLabels, onChange: setShowEmployerLabels },
+            ]}
+          />
         </div>
         <footer className="credits">
           <p>{COPY.credits.author}</p>

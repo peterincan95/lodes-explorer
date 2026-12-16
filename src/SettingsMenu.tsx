@@ -3,11 +3,10 @@ import { useEffect, useRef, useState } from "react";
 import { COPY } from "./strings.js";
 
 interface Props {
-  showLabels: boolean;
-  onShowLabels: (isShown: boolean) => void;
+  switches: { label: string; isOn: boolean; onChange: (isOn: boolean) => void }[];
 }
 
-export function SettingsMenu({ showLabels, onShowLabels }: Props) {
+export function SettingsMenu({ switches }: Props) {
   const [isOpen, setIsOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -37,10 +36,12 @@ export function SettingsMenu({ showLabels, onShowLabels }: Props) {
     <div className="settings" ref={root}>
       {isOpen && (
         <div className="settings-menu" id="settings-menu" role="group" aria-label={COPY.settings.button}>
-          <label className="settings-row">
-            {COPY.settings.labels}
-            <input type="checkbox" role="switch" checked={showLabels} onChange={(event) => onShowLabels(event.target.checked)} />
-          </label>
+          {switches.map(({ label, isOn, onChange }) => (
+            <label key={label} className="settings-row">
+              {label}
+              <input type="checkbox" role="switch" checked={isOn} onChange={(event) => onChange(event.target.checked)} />
+            </label>
+          ))}
         </div>
       )}
       <button

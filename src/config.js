@@ -102,7 +102,7 @@ export const CONFIG = {
   // City labels
   // Natural Earth places in four classes by its scale rank, 0 (New York) to 13 (the smallest).
   // Placed by rank, skipping any that would overlap one already placed.
-  showLabels: true, // whether the Labels setting starts on
+  showPlaceLabels: true, // whether their setting starts on
   cityLabels: {
     metropolis: {
       maxRank: 2, // the last scale rank in this class; the next class starts after it
@@ -128,6 +128,7 @@ export const CONFIG = {
   labelWrapChars: 16, // longer labels wrap onto more lines, at spaces
   labelLineHeight: 1.1, // line spacing of wrapped labels, relative to their size
   // Likely employers at the biggest workplaces (where a state has guesses), in italics
+  showEmployerLabels: true, // whether their setting starts on
   employerLabelMinJobs: 200000, // at the home view, workplaces with fewer jobs get no label
   employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
   employerLabelSize: 14,   // CSS px
