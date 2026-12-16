@@ -348,8 +348,9 @@ export class Renderer {
   view: View = "lines";
   /** Scratch canvas the label halos are drawn on before being laid down (paintLabels). */
   private haloLayer: HTMLCanvasElement | null = null;
-  /** City and town labels, switched in the settings menu. */
-  showLabels = CONFIG.showLabels;
+  /** The labels of cities and towns, and of employers, each switched in the settings menu. */
+  showPlaceLabels = CONFIG.showPlaceLabels;
+  showEmployerLabels = CONFIG.showEmployerLabels;
   onStats?: (stats: FrameStats) => void;
   /** Called each time the screen is redrawn. */
   onPresent?: () => void;
@@ -1069,7 +1070,7 @@ export class Renderer {
     ctx.clearRect(0, 0, width, height);
     this.employerLabels.clearRect(0, 0, width, height);
     ctx.canvas.style.mixBlendMode = CONFIG.labelBlend;
-    if (!this.showLabels) return;
+    if (!this.showPlaceLabels && !this.showEmployerLabels) return;
     const dpr = window.devicePixelRatio || 1;
     for (const layer of this.layers) if (layer.shown > 0) this.drawLabels(ctx, layer, dpr);
   }
@@ -1096,7 +1097,7 @@ export class Renderer {
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     let font = "";
-    for (const [name, lon, lat, rank] of this.cities[state] ?? []) {
+    for (const [name, lon, lat, rank] of (this.showPlaceLabels && this.cities[state]) || []) {
       const style = classes.find((c) => rank <= c.maxRank);
       if (!style || this.camera.altitude > altitudeFor(style.maxView)) continue;
       const [px, py] = project(this.camera, ctx.canvas, lon, lat) ?? [-1e6, -1e6];
@@ -1133,7 +1134,7 @@ export class Renderer {
     ctx.font = employerFont;
     const dot = 3 * dpr; // half the clear square kept around each workplace
     const shown: [string, number, number, number][] = []; // name, x, y, its square in placed
-    for (const [name, qx, qy, jobs] of workplaces) {
+    for (const [name, qx, qy, jobs] of this.showEmployerLabels ? workplaces : []) {
       if (jobs < minJobs) break;
       const [px, py] = toScreen(qx, qy);
       if (px < -300 || px > width + 300 || py < -50 || py > height + 50) continue;
