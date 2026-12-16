@@ -68,8 +68,8 @@ def records(url):
     return list(shapefile.Reader(str(path), encoding="utf-8", encodingErrors="replace").iterShapeRecords())
 
 
-def water(county):
-    """A county's water as one shape (its sea, big rivers and lakes), and the sea's own polygons."""
+def water_file(county):
+    """A county's TIGER water polygons, downloaded the first time."""
     path = DOWNLOADS / "areawater" / f"{county}.zip"
     # The server refuses a few of the 2025 files, so those counties come from 2024's.
     for attempt, year in enumerate([2025, 2025, 2024, 2024]):
@@ -87,12 +87,23 @@ def water(county):
                 say(f"    {county} comes from {year}")
     if not path.exists():
         raise OSError(f"no water for county {county}")
+    return path
+
+
+def waters_of(county):
+    """A county's sea polygons (the Great Lakes among them), and those of its big rivers and lakes."""
     sea, inland = [], []
-    for r in shapefile.Reader(str(path), encoding="utf-8", encodingErrors="replace").iterShapeRecords():
+    for r in shapefile.Reader(str(water_file(county)), encoding="utf-8", encodingErrors="replace").iterShapeRecords():
         if r.record["MTFCC"] in SEA or (r.record["FULLNAME"] in LAKES and r.record["AWATER"] >= BIG_WATER):
             sea.append(shape(r.shape.__geo_interface__))
         elif r.record["AWATER"] >= BIG_WATER:
             inland.append(shape(r.shape.__geo_interface__))
+    return sea, inland
+
+
+def water(county):
+    """A county's water as one shape (its sea, big rivers and lakes), and the sea's own polygons."""
+    sea, inland = waters_of(county)
     # Merged, as some lie over others: the Salish Sea covers Puget Sound.
     return shapely.union_all(np.array([shapely.make_valid(g) for g in sea + inland], dtype=object)), sea
 

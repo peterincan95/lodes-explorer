@@ -234,7 +234,7 @@ body,
   position: absolute;
   left: 16px;
   bottom: 14px;
-  max-width: calc(100% - 226px); /* clear of the legend */
+  max-width: calc(100% - 268px); /* clear of the legend */
   pointer-events: none;
 }
 
@@ -294,11 +294,11 @@ body,
   z-index: 1; /* under the popup */
   right: 16px;
   bottom: 16px;
-  width: 182px;
-  padding: 12px 14px 10px;
+  width: 224px;
+  padding: 15px 17px 13px;
   border: var(--panel-outline);
   border-radius: 14px 4px 4px 4px;
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.2;
   background: rgb(34 32 36 / 97%); /* nearly solid, so no blocks behind pass for its examples */
   box-shadow: var(--panel-shadow);
@@ -306,24 +306,24 @@ body,
 }
 
 .legend-ramp {
-  height: 10px;
+  height: 13px;
   border-radius: 2px;
 }
 
 .legend-line {
-  height: 4px;
-  margin: 3px 0;
+  height: 5px;
+  margin: 4px 0;
 }
 
 .legend-ends {
   display: flex;
   justify-content: space-between;
-  margin-top: 5px;
+  margin-top: 6px;
 }
 
 .legend h2 {
-  margin: 10px 0 2px;
-  font-size: 13px;
+  margin: 13px 0 3px;
+  font-size: inherit;
   font-weight: 600;
 }
 
@@ -340,7 +340,7 @@ body,
 .legend-dot {
   display: grid;
   place-items: center;
-  height: 38px;
+  height: 40px;
 }
 
 .legend-dot span {
@@ -364,6 +364,7 @@ body,
   box-shadow: 0 6px 20px rgb(0 0 0 / 55%);
   backdrop-filter: blur(8px);
   overflow: hidden;
+  pointer-events: auto; /* it sits in .corner, which lets them through */
 }
 
 .info-window::backdrop {
@@ -470,6 +471,16 @@ body,
 }
 
 @media (max-width: 480px) {
+  .corner {
+    max-width: calc(100% - 226px);
+  }
+
+  .legend {
+    width: 182px;
+    padding: 12px 14px 10px;
+    font-size: 14px;
+  }
+
   .map-controls {
     top: 12px;
     left: 12px;

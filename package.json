@@ -10,6 +10,7 @@
     "prep": "python -P -u scripts/prep_data.py",
     "prep:basemap": "python -P -u scripts/prep_basemap.py",
     "prep:borders": "python -P -u scripts/prep_borders.py",
+    "prep:water": "python -P -u scripts/prep_water.py",
     "prep:relief": "python -P -u scripts/prep_relief.py",
     "prep:highways": "python -P -u scripts/prep_highways.py",
     "prep:cities": "python -P -u scripts/prep_cities.py"
