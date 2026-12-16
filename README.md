@@ -59,7 +59,7 @@ The second writes `highways.bin`: Natural Earth's expressways and other highways
 
 ### Legend
 
-The legend at the bottom right follows the view: the line colours in Connections, and the block colours and three example sizes in Blocks (`src/Legend.tsx`). Those are worked out as the shaders draw them (`Renderer.pointColor` and `pointDiameter`), so they follow the zoom and the settings. Change the point or tone shaders and those two need the same change.
+The legend at the bottom right follows the view: the line colours in Connections, and the block colours and three example sizes in Blocks (`src/Legend.tsx`). The colours are fixed (`legendHome`, `legendMiddle` and `legendWork` in `src/config.js`), while the sizes are worked out as the shader draws them (`Renderer.pointDiameter`), so they follow the zoom.
 
 ### City labels
 

@@ -228,18 +228,28 @@ body,
   opacity: 1;
 }
 
-/* Settings: a round button at the bottom right, its menu above it */
+/* Bottom left: the info and settings buttons, over the credits. Drags pass between them to the map. */
+
+.corner {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  max-width: calc(100% - 226px); /* clear of the legend */
+  pointer-events: none;
+}
+
+.corner-buttons {
+  position: relative;
+  z-index: 3; /* over the popup, unlike the credits */
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Settings: a round button, its menu above it */
 
 .settings {
-  position: absolute;
-  z-index: 3;
-  right: 16px;
-  bottom: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  align-items: flex-end;
-  pointer-events: none;
+  position: relative;
 }
 
 .settings > *,
@@ -277,27 +287,22 @@ body,
   fill: currentColor;
 }
 
-/* Legend, above the buttons at the bottom right. Drags pass through to the map. */
+/* Legend, at the bottom right. Drags pass through to the map. */
 
 .legend {
   position: absolute;
-  z-index: 1; /* under the popup and the settings menu */
+  z-index: 1; /* under the popup */
   right: 16px;
-  bottom: 74px;
+  bottom: 16px;
   width: 182px;
   padding: 12px 14px 10px;
   border: var(--panel-outline);
-  border-radius: 4px 4px 14px 14px;
+  border-radius: 14px 4px 4px 4px;
   font-size: 13px;
   line-height: 1.2;
   background: rgb(34 32 36 / 97%); /* nearly solid, so no blocks behind pass for its examples */
   box-shadow: var(--panel-shadow);
   pointer-events: none;
-}
-
-/* The settings menu opens over it. */
-.app:has(.settings-menu) .legend {
-  visibility: hidden;
 }
 
 .legend-ramp {
@@ -343,14 +348,7 @@ body,
   background: var(--text-soft);
 }
 
-/* About the data: its button, beside the settings', and its window */
-
-.info-button {
-  position: absolute;
-  z-index: 3;
-  right: 72px;
-  bottom: 16px;
-}
+/* The window about the data */
 
 .info-window {
   width: min(480px, calc(100vw - 32px));
@@ -365,9 +363,7 @@ body,
   background: rgb(34 32 36 / 94%);
   box-shadow: 0 6px 20px rgb(0 0 0 / 55%);
   backdrop-filter: blur(8px);
-  overflow: hidden auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--panel-line) transparent;
+  overflow: hidden;
 }
 
 .info-window::backdrop {
@@ -376,12 +372,24 @@ body,
 
 .info-content {
   position: relative;
-  padding: 18px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 36px); /* the window's, less its outline */
+  padding: 18px 0 20px;
+}
+
+/* Only the text scrolls, so its scroll bar ends above the window's rounded corner. */
+.info-scroll {
+  min-height: 0;
+  padding: 0 24px;
   outline: none;
+  overflow: hidden auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--panel-line) transparent;
 }
 
 .info-content h1 {
-  margin: 0 32px 8px 0;
+  margin: 0 56px 8px 24px;
   font-size: 22px;
 }
 
@@ -406,6 +414,9 @@ body,
 }
 
 .settings-menu {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
   min-width: 170px;
   padding: 4px 16px;
   border-radius: 4px 4px 14px 14px;
@@ -718,17 +729,12 @@ body,
   margin: 0;
 }
 
-/* Who made the map, and whose data it is. Drags pass through to the map. */
+/* Who made the map, and whose data it is */
 .credits {
-  position: absolute;
-  left: 16px;
-  bottom: 14px;
-  max-width: calc(100% - 148px); /* clear of the buttons at the bottom right */
   color: rgb(255 255 255 / 80%);
   font-size: 12px;
   line-height: 1.4;
   text-shadow: 0 0 3px rgb(0 0 0 / 90%), 1px 1px 2px rgb(0 0 0 / 90%);
-  pointer-events: none;
 }
 
 .credits p {
@@ -739,7 +745,7 @@ body,
 .dev-stats {
   position: absolute;
   left: 8px;
-  bottom: 72px; /* above the credits, even on two lines */
+  bottom: 128px; /* above the buttons and credits */
   display: grid;
   grid-template-columns: auto auto;
   gap: 2px 10px;

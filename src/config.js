@@ -48,6 +48,10 @@ export const CONFIG = {
   pointOpacity: 0.2, // 0–1; every point, at the home view
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
   pointExposure: 1.35, // brightness before the tone curve, for points
+  // The legend's bar for blocks, from all residents to all workers. Fixed, though blocks brighten zoomed in
+  legendHome: "#72a4e4",
+  legendMiddle: "#bd93a5",
+  legendWork: "#e88417",
 
   // Hover and popup
   pickRadius: 6, // CSS px; how far from a point's edge the pointer can be and still pick it
