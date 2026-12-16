@@ -68,8 +68,9 @@ export const COPY = {
   // The round button at the bottom left, and its menu
   settings: {
     button: "Settings",
-    // Shows and hides the city and employer labels
-    labels: "Labels",
+    // Each shows and hides its labels
+    placeLabels: "Place labels",
+    employerLabels: "Major employer labels",
   },
   // The window that opens when the app loads, and the round button that reopens it
   info: {

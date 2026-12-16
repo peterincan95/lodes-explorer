@@ -431,6 +431,7 @@ body,
   align-items: center;
   justify-content: space-between;
   min-height: 40px;
+  white-space: nowrap;
   cursor: pointer;
 }
 
