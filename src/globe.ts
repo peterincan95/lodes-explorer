@@ -205,3 +205,18 @@ vec3 onGlobe(vec2 d) {
   return vec3(toScreen(s), u_altitude - s.z * (1.0 + u_altitude));
 }
 `;
+
+/** fromCenter: a place in degrees as radians from the camera's centre, for onGlobe. */
+export const CENTER_GLSL = `
+uniform vec4 u_center; // the camera's centre in degrees: as floats, then what those leave off
+vec2 fromCenter(vec2 place) {
+  vec2 d = (place - u_center.xy) - u_center.zw;
+  d.x -= 360.0 * floor((d.x + 180.0) / 360.0);
+  return radians(d);
+}
+`;
+
+/** Sets CENTER_GLSL's u_center. */
+export function setCenter(gl: WebGL2RenderingContext, u: Uniforms, { lon, lat }: Camera) {
+  gl.uniform4f(u.u_center!, Math.fround(lon), Math.fround(lat), lon - Math.fround(lon), lat - Math.fround(lat));
+}

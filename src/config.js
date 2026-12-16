@@ -29,7 +29,7 @@ export const CONFIG = {
 
   lineWidth: 0.6, // CSS px; under a device pixel, lines get fainter instead of thinner
   lineSoftEdge: 0, // device px of smoothing past each side of a line; 0 is fastest
-  lineOpacity: 0.03, // 0–1; a line carrying one worker
+  lineOpacity: 0.04, // 0–1; a line carrying one worker
   countOpacityPower: 0.75, // opacity grows as the worker count to this power (0 ignores the count)
   lineOpacityMax: 1, // 0–1; no line is more opaque than this
   zoomOpacityPower: 0.35, // zoomed in, lines grow more opaque as zoom to this power, as fewer overlap
@@ -61,6 +61,8 @@ export const CONFIG = {
   // Glow
   // Lines add up as light, then a tone curve brings bright hubs back in range.
   lightResolution: 0.75, // 0.25–1; share of screen resolution the light is gathered at (lower is faster and softer)
+  lightPixelsMax: 1.6, // million; large screens gather the lines' light at no more than this, for speed
+  motionLightPixelsMax: 0.8, // million; and at no more than this while the map moves
   exposure: 0.45, // brightness before the tone curve
   saturation: 1.2, // 0–2; colour after the tone curve (1 leaves it)
 
@@ -73,10 +75,15 @@ export const CONFIG = {
   borderDetailFull: 80, // km; they have fully taken over by this
   borderFadeMs: 300, // ms to fade in when they arrive later than that
 
+  // Oceans and lakes. Zoomed in, detailed shores take over where the state lines' do
+  showWater: true,
+  waterColor: "#202022",
+  waterFadeMs: 600, // ms to fade in once they have downloaded
+
   // Shaded relief (Natural Earth), under everything and only in the states. Level ground is the background
   showRelief: true,
   reliefShadow: 1, // 0–1; how far the darkest slopes go towards black
-  reliefHighlight: 14, // 0–255; grey added on fully lit slopes
+  reliefHighlight: 34, // 0–255; grey added on fully lit slopes
   reliefFadeFrom: 500, // km; it's fully shown while the view is this tall or taller
   reliefFadeTo: 100, // km; and gone by this
   reliefFadeMs: 600, // ms to fade in once it has downloaded
@@ -124,8 +131,9 @@ export const CONFIG = {
   employerLabelMinJobs: 200000, // at the home view, workplaces with fewer jobs get no label
   employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
   employerLabelSize: 14,   // CSS px
-  employerLabelOffset: 7, // CSS px between a workplace and its label
-  employerLabelColor: "rgb(255 255 255)", // bold italic
+  employerLabelWeight: 500, // 100–900
+  employerLabelOffset: 11, // CSS px between a workplace and its label
+  employerLabelColor: "rgb(255 255 255)",
   employerLabelHalo: "rgb(0 0 0 / 50%)",
   employerLabelHaloWidth: 0, // CSS px; 0 for none
   employerLabelShadow: "rgb(0 0 0 / 90%)",
@@ -134,7 +142,8 @@ export const CONFIG = {
   employerLabelShadowY: 1.5, // CSS px down
 
   // View
-  background: "#131313",
+  background: "#131313", // the land
+  globeFade: 0.1, // 0–1; share of the globe's radius, in from its edge, over which it fades to black
   fieldOfView: 40, // degrees, top to bottom; wider brings the camera closer, so the globe curves away more
   mapFill: 0.94, // share of the map's width or height the state fills at the home view (and the US, zoomed right out)
   maxZoom: 400, // 1 is the home view

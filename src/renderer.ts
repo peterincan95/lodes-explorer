@@ -13,10 +13,11 @@
  */
 import { CONFIG } from "./config.js";
 import { type City, type Lines, type Meta, type Points } from "./data";
-import { Borders, type BorderTile } from "./borders";
 import { createPass, type Pass } from "./gl";
 import { Relief } from "./relief";
-import { altitudeFor, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
+import { Tiles } from "./tiles";
+import { Water } from "./water";
+import { altitudeFor, CENTER_GLSL, focalLength, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setCenter, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
 // no vertex attributes or index buffer, so the GPU holds only 9 bytes a line. Vertex work
@@ -174,16 +175,11 @@ const BASEMAP_VERTEX = `#version 300 es
 precision highp float;
 layout(location = 0) in vec2 a_from; // degrees
 layout(location = 1) in vec2 a_to;
-uniform vec4 u_center; // the camera's centre in degrees: as floats, then what those leave off
 uniform float u_halfWidth;
 out float v_side;
 ${GLOBE_GLSL}
+${CENTER_GLSL}
 const vec2 CORNERS[6] = vec2[6](vec2(0, -1), vec2(0, 1), vec2(1, -1), vec2(1, -1), vec2(0, 1), vec2(1, 1));
-vec2 fromCenter(vec2 place) {
-  vec2 d = (place - u_center.xy) - u_center.zw;
-  d.x -= 360.0 * floor((d.x + 180.0) / 360.0);
-  return radians(d);
-}
 void main() {
   vec2 corner = CORNERS[gl_VertexID];
   vec3 from = onGlobe(fromCenter(a_from));
@@ -230,6 +226,21 @@ void main() {
   float grey = dot(c, vec3(0.2126, 0.7152, 0.0722));
   c = clamp(mix(vec3(grey), c, u_saturation), 0.0, 1.0);
   color = vec4(c, 1.0); // present() screens it over the ground
+}`;
+
+// Darkens what's on screen towards the globe's edge, and blacks out what's past it.
+const EDGE_FRAGMENT = `#version 300 es
+precision highp float;
+uniform vec2 u_middle; // px
+uniform float u_edge;  // px from the middle to the globe's edge
+uniform float u_fade;  // px
+out vec4 color;
+float noise(vec2 p) { return fract(52.9829189 * fract(dot(p, vec2(0.06711056, 0.00583715)))); }
+void main() {
+  float kept = smoothstep(0.0, 1.0, (u_edge - distance(gl_FragCoord.xy, u_middle)) / u_fade);
+  // Noise of about one grey level, at the water's brightness, hides the steps between greys this dark.
+  if (kept > 0.0 && kept < 1.0) kept = clamp(kept + (noise(gl_FragCoord.xy) - 0.5) / 32.0, 0.0, 1.0);
+  color = vec4(0.0, 0.0, 0.0, kept); // present() multiplies the screen by it
 }`;
 
 /** A CSS colour as 0–1 RGBA. */
@@ -292,6 +303,16 @@ function meanLength({ ends, length }: Lines, bounds: Bounds, camera: Camera, siz
   return length && size.height > 0 ? total / length / size.height : 0;
 }
 
+/** Outlines on the GPU: the state lines, or the highways of one rank. */
+interface Outline {
+  buffer: WebGLBuffer;
+  vao: WebGLVertexArrayObject;
+  count: number;
+}
+
+/** A vertex with this latitude ends a line, as in state-outlines.bin. */
+const BREAK = 999;
+
 /** One state on the map: its lines, points and labels, and how far it has faded in. */
 export interface StateLayer {
   meta: Meta;
@@ -346,14 +367,16 @@ export class Renderer {
   private layers: StateLayer[] = [];
   private fadedAt = 0;
   private basemapPass: Pass;
-  private basemap: BorderTile | null = null;
+  private basemap: Outline | null = null;
   private linePass: Pass;
   private tonePass: Pass;
+  private edgePass: Pass;
   private lineVao: WebGLVertexArrayObject;
   private pointPass: Pass;
-  /** Where the light on screen was gathered, and a spare that the settled view gathers in (refine). */
+  /** Where light is gathered: coarsely while the map moves, finer once it's still. `light` is the one on screen. */
+  private movingLight: LightTarget | null = null;
+  private stillLight: LightTarget | null = null;
   private light: LightTarget | null = null;
-  private spareLight: LightTarget | null = null;
   private lightFormat: number;
   private frame = 0;
   /** While the camera moves, frames draw only part of the lines; a full frame follows once it settles. */
@@ -366,10 +389,23 @@ export class Renderer {
   /** Called once the map has been still for CONFIG.settleMs. */
   onSettle?: () => void;
   /** The highways, by scale rank. */
-  private highways: BorderTile[] = [];
+  private highways: Outline[] = [];
   private relief: Relief;
   /** The detailed state lines. */
-  private borders = new Borders((vertices) => this.uploadOutline(vertices), () => this.requestPresent());
+  private borders = new Tiles<Outline>({
+    file: "border-tiles",
+    span: ([first, count]) => [first! * 2, count! * 2],
+    unpack: (packed, _, west, south) => {
+      const vertices = new Float32Array(packed.length);
+      for (let i = 0; i < packed.length; i += 2) {
+        const isBreak = packed[i] === 65535;
+        vertices[i] = isBreak ? 0 : west + packed[i]! / 65534;
+        vertices[i + 1] = isBreak ? BREAK : south + packed[i + 1]! / 65534;
+      }
+      return this.uploadOutline(vertices);
+    },
+  }, () => this.requestPresent());
+  private water: Water;
 
   constructor(private canvas: HTMLCanvasElement, labelCanvas: HTMLCanvasElement, employerLabelCanvas: HTMLCanvasElement) {
     const gl = canvas.getContext("webgl2", { antialias: false, alpha: false, preserveDrawingBuffer: false });
@@ -378,7 +414,7 @@ export class Renderer {
     this.labels = labelCanvas.getContext("2d")!;
     this.employerLabels = employerLabelCanvas.getContext("2d")!;
     // The canvas draws labels with whatever font is loaded, so redraw once Roboto is in.
-    Promise.all([document.fonts.load(`700 12px ${LABEL_FONT}`), document.fonts.load(`italic 700 12px ${LABEL_FONT}`)])
+    Promise.all([document.fonts.load(`700 12px ${LABEL_FONT}`), document.fonts.load(`italic ${CONFIG.employerLabelWeight} 12px ${LABEL_FONT}`)])
       .then(() => this.requestRender())
       .catch(() => {});
     // Half floats need this to be rendered to; without it light clips at 1.
@@ -392,9 +428,11 @@ export class Renderer {
       ...GLOBE_UNIFORMS, "u_origin", "u_span", "u_gain", "u_size", "u_sizeFor", "u_sizePower", "u_sizeMax", "u_alpha", "u_home", "u_work",
     ]);
     this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_saturation"]);
+    this.edgePass = createPass(gl, TONE_VERTEX, EDGE_FRAGMENT, ["u_middle", "u_edge", "u_fade"]);
     this.basemapPass = createPass(gl, BASEMAP_VERTEX, BASEMAP_FRAGMENT, [...GLOBE_UNIFORMS, "u_center", "u_halfWidth", "u_color", "u_isLightest"]);
 
     this.relief = new Relief(gl, () => this.requestPresent());
+    this.water = new Water(gl, () => this.requestPresent());
 
     // An empty vertex array: the line shader reads everything from textures.
     this.lineVao = gl.createVertexArray()!;
@@ -526,14 +564,15 @@ export class Renderer {
     this.requestPresent();
   }
 
-  /** Downloads the detailed state lines around the view, or the relief under it, where it shows them. */
+  /** Downloads the water, and the detailed state lines around the view or the relief under it, where it shows them. */
   loadGround() {
     this.relief.load(this.camera, this.size);
+    this.water.load(this.camera, this.size);
     if (CONFIG.showBasemap) this.borders.load(this.camera, this.size);
   }
 
   /** Hands the GPU outlines: longitude, latitude pairs in degrees, with a break after each line. */
-  private uploadOutline(vertices: Float32Array): BorderTile {
+  private uploadOutline(vertices: Float32Array): Outline {
     const gl = this.gl;
     const vao = gl.createVertexArray()!;
     const buffer = gl.createBuffer()!;
@@ -649,13 +688,15 @@ export class Renderer {
   private refine() {
     const steps = Math.max(1, Math.round(CONFIG.settleSteps));
     const isFading = this.layers.some((l) => l.isClosed || l.shown < 1);
-    if (this.view === "points" || isFading || steps === 1) return this.requestRender();
+    // The light on screen can't be gathered in step by step, as it may be shown again meanwhile.
+    const isOnScreen = this.light === this.stillLight;
+    if (this.view === "points" || isFading || isOnScreen || steps === 1) return this.requestRender();
     let [step, linesDrawn, cpuMs] = [0, 0, 0];
     const next = () => {
       const started = performance.now();
       this.refineFrame = 0;
-      this.spareLight = this.lightTarget(this.spareLight);
-      this.gather(this.spareLight, step === 0, (layer, width, height) => {
+      const light = this.lightTarget();
+      this.gather(light, step === 0, (layer, width, height) => {
         linesDrawn += this.drawLines(layer, width, height, [step / steps, (step + 1) / steps]);
       });
       step += 1;
@@ -664,7 +705,7 @@ export class Renderer {
         this.refineFrame = requestAnimationFrame(next);
         return;
       }
-      [this.light, this.spareLight] = [this.spareLight, this.light];
+      this.light = light;
       this.present();
       this.stats = { cpuMs: cpuMs + performance.now() - started, linesDrawn, pointsDrawn: 0 };
       this.onStats?.(this.stats);
@@ -708,7 +749,7 @@ export class Renderer {
   render(toScreen = true) {
     const started = performance.now();
     this.fade();
-    const light = (this.light = this.lightTarget(this.light));
+    const light = (this.light = this.lightTarget());
     let [linesDrawn, pointsDrawn] = [0, 0];
     this.gather(light, true, (layer, width, height) => {
       if (this.view === "points") pointsDrawn += this.drawPoints(layer, width, height);
@@ -736,12 +777,22 @@ export class Renderer {
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
   }
 
-  /** The target to gather this view's light in: the one given, or a new one if the size has changed. */
-  private lightTarget(light: LightTarget | null): LightTarget {
+  /** The target to gather this view's light in, made again if its size has changed. */
+  private lightTarget(): LightTarget {
+    // A chosen block's lines are few, so they stay sharp while the map moves.
+    const isCoarse = this.isMoving && this.view === "lines" && !this.layer?.isFocused;
+    if (isCoarse) return (this.movingLight = this.sizedLight(this.movingLight, CONFIG.motionLightPixelsMax));
+    return (this.stillLight = this.sizedLight(this.stillLight, CONFIG.lightPixelsMax));
+  }
+
+  /** The target given if it's the right size for this view, of at most `most` million pixels, or a new one. */
+  private sizedLight(light: LightTarget | null, most: number): LightTarget {
     // Light can gather at a lower resolution than the screen: thin lines cost about the
     // same per pixel of length however narrow they are, so this is the main speed lever.
     // Points are few and small, so they gather at full resolution and stay crisp.
-    const resolution = this.view === "points" ? 1 : Math.min(1, Math.max(0.25, CONFIG.lightResolution));
+    // That cost grows faster than the screen does, so past a size it stops growing with it.
+    const capped = Math.sqrt((most * 1e6) / (this.canvas.width * this.canvas.height));
+    const resolution = this.view === "points" ? 1 : Math.min(1, Math.max(0.25, CONFIG.lightResolution), capped);
     const width = Math.max(1, Math.round(this.canvas.width * resolution));
     const height = Math.max(1, Math.round(this.canvas.height * resolution));
     if (light && light.width === width && light.height === height) return light;
@@ -772,6 +823,7 @@ export class Renderer {
     gl.clearColor(red, green, blue, 1);
     gl.clear(gl.COLOR_BUFFER_BIT);
     this.relief.draw(this.camera, this.size, this.canvas.width, this.canvas.height);
+    this.water.draw(this.camera, this.size, this.canvas.width, this.canvas.height);
     // Screened over the ground, so black ground leaves the light as it is.
     gl.enable(gl.BLEND);
     gl.blendFunc(gl.ONE_MINUS_DST_COLOR, gl.ONE);
@@ -788,8 +840,29 @@ export class Renderer {
 
     this.drawHighways();
     this.drawBasemap();
+    this.fadeEdge();
     this.drawOverlay();
     this.onPresent?.();
+  }
+
+  /** Fades the globe to black towards its edge, when that's in view. */
+  private fadeEdge() {
+    const { width, height } = this.canvas;
+    const edge = focalLength(height) / Math.sqrt((1 + this.camera.altitude) ** 2 - 1);
+    const fade = Math.max(1, CONFIG.globeFade * edge);
+    if (Math.hypot(width, height) / 2 <= edge - fade) return;
+    const gl = this.gl;
+    const { program, uniforms: u } = this.edgePass;
+    gl.useProgram(program);
+    gl.uniform2f(u.u_middle!, width / 2, height / 2);
+    gl.uniform1f(u.u_edge!, edge);
+    gl.uniform1f(u.u_fade!, fade);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ZERO, gl.SRC_ALPHA);
+    gl.bindVertexArray(this.lineVao);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    gl.bindVertexArray(null);
+    gl.disable(gl.BLEND);
   }
 
   /**
@@ -917,16 +990,15 @@ export class Renderer {
   /** Readies the shader that draws outlines `lineWidth` CSS px wide on the screen. */
   private startOutlines(lineWidth: number, isLightest = false) {
     const gl = this.gl;
-    const { lon, lat } = this.camera;
     const { program, uniforms: u } = this.basemapPass;
     gl.useProgram(program);
     setGlobe(gl, u, this.camera, this.canvas.width, this.canvas.height);
-    gl.uniform4f(u.u_center!, Math.fround(lon), Math.fround(lat), lon - Math.fround(lon), lat - Math.fround(lat));
+    setCenter(gl, u, this.camera);
     gl.uniform1f(u.u_halfWidth!, (lineWidth * (window.devicePixelRatio || 1)) / 2 + 0.5);
     gl.uniform1i(u.u_isLightest!, isLightest ? 1 : 0);
   }
 
-  private drawOutline({ vao, buffer, count }: BorderTile, red: number, green: number, blue: number, alpha: number) {
+  private drawOutline({ vao, buffer, count }: Outline, red: number, green: number, blue: number, alpha: number) {
     if (count < 2 || alpha <= 0) return;
     const gl = this.gl;
     gl.bindVertexArray(vao);
@@ -1057,7 +1129,7 @@ export class Renderer {
     const minJobs = CONFIG.employerLabelMinJobs / zoom ** CONFIG.employerLabelZoomPower;
     const size = CONFIG.employerLabelSize * dpr;
     const offset = CONFIG.employerLabelOffset * dpr;
-    const employerFont = `italic 700 ${size}px ${LABEL_FONT}`;
+    const employerFont = `italic ${CONFIG.employerLabelWeight} ${size}px ${LABEL_FONT}`;
     ctx.font = employerFont;
     const dot = 3 * dpr; // half the clear square kept around each workplace
     const shown: [string, number, number, number][] = []; // name, x, y, its square in placed
