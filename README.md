@@ -46,6 +46,17 @@ npm run prep:borders
 
 which downloads Census TIGER/Line files (about 300 MB, mostly the water of 383 counties by the sea and the Great Lakes) and writes `public/data/border-tiles.bin` and `border-tiles.json`: 1 degree tiles that the app fetches with Range requests as the view nears them. Borders come from the state file and shores from the county water files, as `scripts/prep_borders.py` explains. The Census server refuses two of the 2025 files, so those counties use 2024's.
 
+### Relief and highways
+
+```powershell
+npm run prep:relief
+npm run prep:highways
+```
+
+The first cuts Natural Earth's shaded relief (`Data/SR_HR_UD/`, about 1.2 km a pixel) into `relief-us.webp`, `relief-ak.webp` and `relief-hi.webp`, with everything outside the states set to level ground, and their areas into `relief.json`. The app downloads each image when the view is first over it, and draws level ground as the background, lit slopes lighter and shaded ones darker (`relief*` in `src/config.js`), fading it out zoomed in.
+
+The second writes `highways.bin`: Natural Earth's expressways and other highways, grouped by scale rank. Each rank comes in at the view where the city labels of that rank do (`maxRank` and `maxView` in `CONFIG.cityLabels`).
+
 ### City labels
 
 City labels come from Natural Earth's populated places (`Populated-Places-Beta2` in `Data/World-Base-Map-Shapefiles/`). Build them once with

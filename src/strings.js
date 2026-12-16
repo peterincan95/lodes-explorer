@@ -79,12 +79,12 @@ export const COPY = {
       "The US Census Bureau's LODES dataset (LEHD Origin-Destination Employment Statistics) models the connections between residences and employers for over 100 million American workers. Use this map to explore connections state by state. The blue end of a line represents a person's home. The orange end is their employer.",
     limitsTitle: "Limitations",
     limits: [
-      "The data connects employee's homes with the location of their employer, which is not necessarily where they commute to work. For example, all the employees of a given school district connect to the district's headquarters, not the school where they work. Likewise, state government employees often all connect to the state capitol",
+      "The data connects employees' homes with the location of their employer, which is not necessarily where they commute to work. For example, all the employees of a given school district connect to the district's headquarters, not the school where they work. Likewise, state government employees often all connect to the state capitol.",
       "Self-employed workers, the military, informal jobs and some federal agencies are not tracked in this dataset.",
       "Locations are partly synthetic to protect privacy, so treat single blocks as approximate.",
       "Commutes across state lines are only shown between neighboring states.",
       "The data is from 2024 with the exception of Alaska (2016) and Michigan (2021).",
-      "The locations of major employers are approximate and are estimated based on employee numbers, sector breakdown and general location",
+      "The locations of major employers are approximate and are estimated based on employee numbers, sector breakdown and general location.",
     ],
   },
   // The two lines at the bottom left
