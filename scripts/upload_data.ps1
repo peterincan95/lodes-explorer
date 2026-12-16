@@ -6,7 +6,7 @@
 # (ca/meta.json) under a folder named by -Version and are cached for a year, so after
 # changing the data, upload to a new folder and point VITE_DATA_URL in
 # .github/workflows/deploy-pages.yml at it. -State uploads those folders only (or
-# state-lines.bin), separated by commas; copies of the script can run at once on different ones.
+# state-outlines.bin), separated by commas; copies of the script can run at once on different ones.
 #
 # Only the line chunks that CONFIG.lineBudget (src/config.js) opens go up: the first one per
 # state at 1,000,000 lines. Raise -LineChunks along with the budget.
@@ -27,7 +27,7 @@ param(
 $ErrorActionPreference = "Stop"
 $env:WRANGLER_HIDE_BANNER = "true"  # it prints as an error, which would stop the script
 
-$ranged = @("links.bin", "fips.bin")
+$ranged = @("links.bin", "fips.bin", "border-tiles.bin")
 $types = @{ ".bin" = "application/octet-stream"; ".json" = "application/json" }
 $source = (Resolve-Path (Join-Path $PSScriptRoot "..\public\data")).Path
 $staging = Join-Path ([System.IO.Path]::GetTempPath()) "lodes-explorer-upload-$PID"

@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "prep": "python -P -u scripts/prep_data.py",
     "prep:basemap": "python -P -u scripts/prep_basemap.py",
+    "prep:borders": "python -P -u scripts/prep_borders.py",
     "prep:cities": "python -P -u scripts/prep_cities.py"
   },
   "dependencies": {
