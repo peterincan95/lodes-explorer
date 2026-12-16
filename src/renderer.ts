@@ -5,8 +5,8 @@
  *
  * Lines add up as light in a half-float framebuffer (order doesn't matter), and a tone
  * pass maps that light back into range, so where thousands of lines meet they bloom
- * towards white rather than clipping flat. The state lines go over that, and the
- * labels on a 2D canvas above.
+ * towards white rather than clipping flat. That goes over the shaded relief; the highways
+ * and state lines go over both, and the labels on a 2D canvas above.
  *
  * Everything is on a globe (see globe.ts). Each state is a layer of its own, so one can fade
  * out while the next fades in.
@@ -15,6 +15,7 @@ import { CONFIG } from "./config.js";
 import { type City, type Lines, type Meta, type Points } from "./data";
 import { Borders, type BorderTile } from "./borders";
 import { createPass, type Pass } from "./gl";
+import { Relief } from "./relief";
 import { altitudeFor, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
 
 // Lines are read from textures by vertex number, six vertices (two triangles) a line, with
@@ -201,9 +202,12 @@ precision highp float;
 in float v_side;
 uniform highp float u_halfWidth;
 uniform vec4 u_color;
+uniform bool u_isLightest;
 out vec4 color;
 void main() {
-  color = vec4(u_color.rgb, u_color.a * clamp(u_halfWidth - abs(v_side), 0.0, 1.0));
+  float cover = clamp(u_halfWidth - abs(v_side), 0.0, 1.0);
+  // Highways keep the lighter of themselves and the map, which takes no notice of alpha.
+  color = u_isLightest ? vec4(u_color.rgb * cover, 1.0) : vec4(u_color.rgb, u_color.a * cover);
 }`;
 
 const TONE_VERTEX = `#version 300 es
@@ -219,15 +223,13 @@ precision highp float;
 in vec2 v_uv;
 uniform sampler2D u_light;
 uniform float u_saturation;
-uniform vec3 u_background;
 out vec4 color;
 void main() {
   vec3 light = texture(u_light, v_uv).rgb;
   vec3 c = 1.0 - exp(-light);
   float grey = dot(c, vec3(0.2126, 0.7152, 0.0722));
   c = clamp(mix(vec3(grey), c, u_saturation), 0.0, 1.0);
-  // Screened over the background, so a black one leaves the light as it is.
-  color = vec4(1.0 - (1.0 - u_background) * (1.0 - c), 1.0);
+  color = vec4(c, 1.0); // present() screens it over the ground
 }`;
 
 /** A CSS colour as 0–1 RGBA. */
@@ -361,6 +363,9 @@ export class Renderer {
   private isHeld = false;
   /** Called once the map has been still for CONFIG.settleMs. */
   onSettle?: () => void;
+  /** The highways, by scale rank. */
+  private highways: BorderTile[] = [];
+  private relief: Relief;
   /** The detailed state lines. */
   private borders = new Borders((vertices) => this.uploadOutline(vertices), () => this.requestPresent());
 
@@ -384,8 +389,10 @@ export class Renderer {
     this.pointPass = createPass(gl, POINT_VERTEX, POINT_FRAGMENT, [
       ...GLOBE_UNIFORMS, "u_origin", "u_span", "u_gain", "u_size", "u_sizeFor", "u_sizePower", "u_sizeMax", "u_alpha", "u_home", "u_work",
     ]);
-    this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_saturation", "u_background"]);
-    this.basemapPass = createPass(gl, BASEMAP_VERTEX, BASEMAP_FRAGMENT, [...GLOBE_UNIFORMS, "u_center", "u_halfWidth", "u_color"]);
+    this.tonePass = createPass(gl, TONE_VERTEX, TONE_FRAGMENT, ["u_light", "u_saturation"]);
+    this.basemapPass = createPass(gl, BASEMAP_VERTEX, BASEMAP_FRAGMENT, [...GLOBE_UNIFORMS, "u_center", "u_halfWidth", "u_color", "u_isLightest"]);
+
+    this.relief = new Relief(gl, () => this.requestPresent());
 
     // An empty vertex array: the line shader reads everything from textures.
     this.lineVao = gl.createVertexArray()!;
@@ -511,8 +518,15 @@ export class Renderer {
     this.requestRender();
   }
 
-  /** Downloads the detailed state lines around the view, if it's close enough in to show them. */
-  loadBorders() {
+  /** Hands the GPU the highways of each scale rank. */
+  setHighways(ranks: Float32Array[]) {
+    this.highways = ranks.map((vertices) => this.uploadOutline(vertices));
+    this.requestPresent();
+  }
+
+  /** Downloads the detailed state lines around the view, or the relief under it, where it shows them. */
+  loadGround() {
+    this.relief.load(this.camera, this.size);
     if (CONFIG.showBasemap) this.borders.load(this.camera, this.size);
   }
 
@@ -680,7 +694,7 @@ export class Renderer {
     });
   }
 
-  /** Redraws only what's over the light (state lines and labels), unless a whole frame is on its way. */
+  /** Redraws only what's around the light (relief, highways, state lines and labels), unless a whole frame is on its way. */
   private requestPresent() {
     this.presentFrame ||= requestAnimationFrame(() => {
       this.presentFrame = 0;
@@ -748,19 +762,29 @@ export class Renderer {
     return { texture, framebuffer, width, height };
   }
 
-  /** Puts the gathered light on screen, then the state lines and labels over it. */
+  /** Puts the gathered light on screen over the relief, then the highways, state lines and labels over it. */
   private present() {
     const gl = this.gl;
     gl.viewport(0, 0, this.canvas.width, this.canvas.height);
+    const [red, green, blue] = rgba(CONFIG.background);
+    gl.clearColor(red, green, blue, 1);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    this.relief.draw(this.camera, this.size, this.canvas.width, this.canvas.height);
+    // Screened over the ground, so black ground leaves the light as it is.
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE_MINUS_DST_COLOR, gl.ONE);
     const { program, uniforms: u } = this.tonePass;
     gl.useProgram(program);
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, this.light!.texture);
     gl.uniform1i(u.u_light!, 0);
     gl.uniform1f(u.u_saturation!, CONFIG.saturation);
-    gl.uniform3f(u.u_background!, ...rgba(CONFIG.background).slice(0, 3) as [number, number, number]);
+    gl.bindVertexArray(this.lineVao);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
+    gl.bindVertexArray(null);
+    gl.disable(gl.BLEND);
 
+    this.drawHighways();
     this.drawBasemap();
     this.drawOverlay();
   }
@@ -842,32 +866,72 @@ export class Renderer {
   private drawBasemap() {
     if (!this.basemap || !CONFIG.showBasemap) return;
     const gl = this.gl;
-    const { width, height } = this.canvas;
-    const dpr = window.devicePixelRatio || 1;
-    const { lon, lat } = this.camera;
     const { tiles, share } = this.borders.step(this.camera, this.size);
-    const { program, uniforms: u } = this.basemapPass;
-    gl.useProgram(program);
-    setGlobe(gl, u, this.camera, width, height);
-    gl.uniform4f(u.u_center!, Math.fround(lon), Math.fround(lat), lon - Math.fround(lon), lat - Math.fround(lat));
-    gl.uniform1f(u.u_halfWidth!, (CONFIG.stateLineWidth * dpr) / 2 + 0.5);
+    this.startOutlines(CONFIG.stateLineWidth);
     gl.enable(gl.BLEND);
     gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
     const [red, green, blue, alpha] = rgba(CONFIG.stateLineColor);
-    const draw = ({ vao, buffer, count }: BorderTile, opacity: number) => {
-      if (count < 2 || opacity <= 0) return;
-      gl.bindVertexArray(vao);
-      gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-      gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
-      gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, 8);
-      gl.uniform4f(u.u_color!, red, green, blue, alpha * opacity);
-      gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
-    };
     // The detailed lines fade in as the basemap's fade out.
-    draw(this.basemap, 1 - share);
-    for (const tile of tiles) draw(tile, share);
+    this.drawOutline(this.basemap, red, green, blue, alpha * (1 - share));
+    for (const tile of tiles) this.drawOutline(tile, red, green, blue, alpha * share);
     gl.bindVertexArray(null);
     gl.disable(gl.BLEND);
+  }
+
+  /**
+   * Draws the highways of every scale rank shown at this view: each comes in with the class of
+   * city labels its rank is in. They only lighten what's darker than they are, so they sink under
+   * the light and don't add up where they cross.
+   */
+  private drawHighways() {
+    if (!CONFIG.showHighways) return;
+    const gl = this.gl;
+    const { metropolis, largeCity, mediumCity, smallTown } = CONFIG.cityLabels;
+    const { highways } = CONFIG;
+    const classes = [
+      { ...metropolis, ...highways.metropolis },
+      { ...largeCity, ...highways.largeCity },
+      { ...mediumCity, ...highways.mediumCity },
+      { ...smallTown, ...highways.smallTown },
+    ];
+    gl.enable(gl.BLEND);
+    gl.blendEquation(gl.MAX);
+    this.highways.forEach((lines, rank) => {
+      const style = classes.find((c) => rank <= c.maxRank);
+      if (!style || lines.count < 2) return;
+      const closer = Math.log(altitudeFor(style.maxView) / this.camera.altitude);
+      if (closer <= 0) return;
+      const share = CONFIG.highwayFade < 1 ? Math.min(1, closer / -Math.log(CONFIG.highwayFade)) : 1;
+      this.startOutlines(style.width, true);
+      const grey = style.brightness * share;
+      this.drawOutline(lines, grey, grey, grey, 1);
+    });
+    gl.bindVertexArray(null);
+    gl.blendEquation(gl.FUNC_ADD);
+    gl.disable(gl.BLEND);
+  }
+
+  /** Readies the shader that draws outlines `lineWidth` CSS px wide on the screen. */
+  private startOutlines(lineWidth: number, isLightest = false) {
+    const gl = this.gl;
+    const { lon, lat } = this.camera;
+    const { program, uniforms: u } = this.basemapPass;
+    gl.useProgram(program);
+    setGlobe(gl, u, this.camera, this.canvas.width, this.canvas.height);
+    gl.uniform4f(u.u_center!, Math.fround(lon), Math.fround(lat), lon - Math.fround(lon), lat - Math.fround(lat));
+    gl.uniform1f(u.u_halfWidth!, (lineWidth * (window.devicePixelRatio || 1)) / 2 + 0.5);
+    gl.uniform1i(u.u_isLightest!, isLightest ? 1 : 0);
+  }
+
+  private drawOutline({ vao, buffer, count }: BorderTile, red: number, green: number, blue: number, alpha: number) {
+    if (count < 2 || alpha <= 0) return;
+    const gl = this.gl;
+    gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
+    gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, 8);
+    gl.uniform4f(this.basemapPass.uniforms.u_color!, red, green, blue, alpha);
+    gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
   }
 
   /** Draws a state's block points into the light buffer (bound, `width` × `height`). Returns how many. */

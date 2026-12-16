@@ -69,6 +69,25 @@ export const CONFIG = {
   borderDetailFull: 80, // km; they have fully taken over by this
   borderFadeMs: 300, // ms to fade in when they arrive later than that
 
+  // Shaded relief (Natural Earth), under everything and only in the states. Level ground is the background
+  showRelief: true,
+  reliefShadow: 1, // 0–1; how far the darkest slopes go towards black
+  reliefHighlight: 14, // 0–255; grey added on fully lit slopes
+  reliefFadeFrom: 500, // km; it's fully shown while the view is this tall or taller
+  reliefFadeTo: 100, // km; and gone by this
+  reliefFadeMs: 600, // ms to fade in once it has downloaded
+
+  // Highways (Natural Earth), which show where the map is darker than they are. They come in by
+  // scale rank at the same views as the city label of that rank (maxRank and maxView in cityLabels)
+  showHighways: true,
+  highways: {
+    metropolis: { width: 1, brightness: 0.25 }, // width in CSS px; brightness 0–1
+    largeCity: { width: 1, brightness: 0.25 },
+    mediumCity: { width: 1, brightness: 0.22 },
+    smallTown: { width: 1, brightness: 0.2 },
+  },
+  highwayFade: 0.7, // 0–1; they're fully shown once the view is this share of the one they start at
+
   // City labels
   // Natural Earth places in four classes by its scale rank, 0 (New York) to 13 (the smallest).
   // Placed by rank, skipping any that would overlap one already placed.

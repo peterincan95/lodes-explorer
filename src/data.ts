@@ -74,6 +74,36 @@ export async function loadBorderTiles(first: number, end: number) {
   return new Uint16Array(await fetchRange("border-tiles.bin", first * 4, end * 4));
 }
 
+/** The relief images' areas as west, north, longitude and latitude spans, in degrees (see prep_relief.py). */
+export interface ReliefInfo {
+  /** The grey of level ground, 0–255. */
+  flat: number;
+  images: Record<string, [number, number, number, number]>;
+}
+
+export async function loadReliefInfo(): Promise<ReliefInfo> {
+  return fetchJson("relief.json");
+}
+
+/** One relief image, shrunk if it's wider than `largest` px. */
+export async function loadReliefImage(name: string, largest: number) {
+  const blob = new Blob([await fetchBuffer(`relief-${name}.webp`)], { type: "image/webp" });
+  const bitmap = await createImageBitmap(blob, { colorSpaceConversion: "none" });
+  return bitmap.width <= largest ? bitmap : createImageBitmap(bitmap, { resizeWidth: largest, resizeQuality: "high" });
+}
+
+/** The highways: longitude, latitude pairs in degrees for each scale rank from 0 (see prep_highways.py). */
+export async function loadHighways() {
+  const buffer = await fetchBuffer("highways.bin");
+  const counts = new Uint32Array(buffer, 0, 16);
+  let at = counts.byteLength;
+  return Array.from(counts, (count) => {
+    const vertices = new Float32Array(buffer, at, count * 2);
+    at += vertices.byteLength;
+    return vertices;
+  });
+}
+
 /** A city label: name, longitude, latitude, Natural Earth scale rank (0 the most important). */
 export type City = [string, number, number, number];
 

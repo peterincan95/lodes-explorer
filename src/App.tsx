@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { CONFIG } from "./config.js";
-import { loaded, loadBlockLines, loadBlocks, loadChunk, loadCities, loadMeta, loadPoints, loadSectors, loadStateLines, type Lines, type Meta, type Points, type Sectors } from "./data";
+import { loaded, loadBlockLines, loadBlocks, loadChunk, loadCities, loadHighways, loadMeta, loadPoints, loadSectors, loadStateLines, type Lines, type Meta, type Points, type Sectors } from "./data";
 import { DevStats } from "./DevStats";
 import { PanZoom } from "./panZoom";
 import { Picker } from "./picker";
@@ -140,7 +140,7 @@ export function App() {
     const element = mapRef.current!;
     const panZoom = new PanZoom(element, (camera) => {
       r.moveCamera(camera);
-      if (!panZoom.isFlying) r.loadBorders();
+      if (!panZoom.isFlying) r.loadGround();
       interact.current.update();
       interact.current.place();
     });
@@ -151,7 +151,7 @@ export function App() {
     // take a moment to unpack, so that waits until the map is still.
     r.onSettle = () => {
       if (r.canPick) ensurePointData.current();
-      r.loadBorders();
+      r.loadGround();
     };
     const observer = new ResizeObserver(() => {
       r.resize();
@@ -328,6 +328,8 @@ export function App() {
     opening.catch(report);
     // The basemap waits for the first state, so it first shows where the camera starts.
     if (isFirst) Promise.all([loadStateLines(), opening]).then(([lines]) => r.setBasemap(lines)).catch(report);
+    if (isFirst) opening.then(() => r.loadGround(), () => {});
+    if (isFirst) Promise.all([loadHighways(), opening]).then(([ranks]) => r.setHighways(ranks)).catch(report);
     if (isFirst) loadCities().then((cities) => r.setCities(cities)).catch(report);
     return () => {
       isCurrent = false;
@@ -511,6 +513,20 @@ export function App() {
           "CONFIG.borderDetailFrom": { min: 10, max: 2000, step: 10, unit: "km" },
           "CONFIG.borderDetailFull": { min: 10, max: 2000, step: 10, unit: "km" },
           "CONFIG.borderFadeMs": { min: 0, max: 2000, step: 50, unit: "ms" },
+          "CONFIG.reliefShadow": { min: 0, max: 1, step: 0.05 },
+          "CONFIG.reliefHighlight": { min: 0, max: 150, step: 1 },
+          "CONFIG.reliefFadeFrom": { min: 10, max: 5000, step: 10, unit: "km" },
+          "CONFIG.reliefFadeTo": { min: 10, max: 5000, step: 10, unit: "km" },
+          "CONFIG.reliefFadeMs": { min: 0, max: 3000, step: 50, unit: "ms" },
+          "CONFIG.highways.metropolis.width": { min: 0.25, max: 6, step: 0.25, unit: "px" },
+          "CONFIG.highways.metropolis.brightness": { min: 0, max: 1, step: 0.01 },
+          "CONFIG.highways.largeCity.width": { min: 0.25, max: 6, step: 0.25, unit: "px" },
+          "CONFIG.highways.largeCity.brightness": { min: 0, max: 1, step: 0.01 },
+          "CONFIG.highways.mediumCity.width": { min: 0.25, max: 6, step: 0.25, unit: "px" },
+          "CONFIG.highways.mediumCity.brightness": { min: 0, max: 1, step: 0.01 },
+          "CONFIG.highways.smallTown.width": { min: 0.25, max: 6, step: 0.25, unit: "px" },
+          "CONFIG.highways.smallTown.brightness": { min: 0, max: 1, step: 0.01 },
+          "CONFIG.highwayFade": { min: 0.1, max: 1, step: 0.05 },
           "CONFIG.cityLabels.metropolis.maxRank": { min: 0, max: 13, step: 1 },
           "CONFIG.cityLabels.metropolis.maxView": { min: 10, max: 20000, step: 10, unit: "km" },
           "CONFIG.cityLabels.metropolis.size": { min: 8, max: 40, step: 0.5, unit: "px" },
