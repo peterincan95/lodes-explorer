@@ -140,9 +140,9 @@ export const COPY = {
     block: "Block {fips}",
     // The popup's totals. {count} is drawn in the map's work or home colour
     workHere: "{count} jobs",
-    oneWorksHere: "{count} jobs",
+    oneWorksHere: "{count} job",
     liveHere: "{count} residences",
-    oneLivesHere: "{count} residences",
+    oneLivesHere: "{count} residence",
     close: "Close",
     // Shows only the block's commutes, switching to the lines view if need be
     showConnections: "Show connections",
