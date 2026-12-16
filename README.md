@@ -30,11 +30,21 @@ The basemap is shared by all states: the US states' outlines, from the shapefile
 npm run prep:basemap
 ```
 
-which writes `public/data/state-lines.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m, and draws each shared border once.
+which writes `public/data/state-outlines.bin` (see `scripts/prep_basemap.py`). It's detailed to about 100 m, and draws each shared border once. The Great Lakes are cut out of the states with Census outlines, which it downloads, so those borders follow the shores.
 
 The map has two views, switched by the toggle at the top left: the lines, or the blocks as points, coloured from `homeColor` to `workColor` by their share of residents and workers, with opacity from the two together. Each view loads its data the first time it's shown. Clicking a block opens a popup of its jobs by sector; in the lines view, its button shows only that block's lines.
 
 Lines are shuffled once (fixed seed) before chunking, so the first N lines are a uniform random sample. The app culls by drawing the first `CONFIG.lineBudget`, and loads only the chunks it needs. Where those would cover more of the view than `CONFIG.coverageMax`, it draws fewer, as covering the view is what takes GPU time. Pairs across a border with a neighbouring state are mixed in, both ways (from the aux OD files of the state and its neighbours, listed in `STATES` in `prep_data.py`); pairs with states further away are left out. Same-block pairs have no line, but count towards the points.
+
+### Detailed state lines
+
+Zoomed in, detailed state lines fade in over the basemap's (`borderDetailFrom` and `borderDetailFull` in `src/config.js`). Build them once, after the basemap, with
+
+```powershell
+npm run prep:borders
+```
+
+which downloads Census TIGER/Line files (about 300 MB, mostly the water of 383 counties by the sea and the Great Lakes) and writes `public/data/border-tiles.bin` and `border-tiles.json`: 1 degree tiles that the app fetches with Range requests as the view nears them. Borders come from the state file and shores from the county water files, as `scripts/prep_borders.py` explains. The Census server refuses two of the 2025 files, so those counties use 2024's.
 
 ### City labels
 

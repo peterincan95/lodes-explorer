@@ -17,6 +17,7 @@ export const CONFIG = {
   coverageMin: 50000, // under this at the home view, the lines are brightened to match
   coverageBoostFade: 0.5, // zoomed in, that brightening shrinks as zoom to this power
   settleMs: 150, // ms after the map stops before all the lines are drawn again
+  settleSteps: 5, // frames that drawing is spread over, so a new drag never waits on it
 
   // Lines
   // Each line runs from home to workplace: homeColor fading out towards the middle, then workColor.
@@ -41,10 +42,10 @@ export const CONFIG = {
   pointSize: 0.7, // CSS px across, at the home view, for a block of pointSizeFor people; under a device pixel, points get fainter instead
   pointSizeFor: 100, // people
   pointSizePower: 0.5, // size grows as people to this power (0.5 makes area follow people)
-  pointGrowth: 0.5, // zoomed in, size grows as zoom to this power
+  pointGrowth: 0.75, // zoomed in, size grows as zoom to this power
   pointSmallView: 400, // km; states whose home view is less tall than this get points as if zoomed in from there
-  pointSizeMax: 24, // CSS px
-  pointOpacity: 0.1, // 0–1; every point, at the home view
+  pointSizeMax: 46.5, // CSS px
+  pointOpacity: 0.4, // 0–1; every point, at the home view
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
   pointExposure: 1.35, // brightness before the tone curve, for points
 
@@ -63,11 +64,15 @@ export const CONFIG = {
   showBasemap: true,
   stateLineColor: "rgb(255 255 255 / 30%)",
   stateLineWidth: 1, // CSS px
+  // Zoomed in, detailed state lines take over
+  borderDetailFrom: 180, // km; they start to fade in once the view is this tall
+  borderDetailFull: 80, // km; they have fully taken over by this
+  borderFadeMs: 300, // ms to fade in when they arrive later than that
 
   // City labels
   // Natural Earth places in four classes by its scale rank, 0 (New York) to 13 (the smallest).
   // Placed by rank, skipping any that would overlap one already placed.
-  showLabels: true, // whether the Labels button starts on
+  showLabels: true, // whether the Labels setting starts on
   cityLabels: {
     metropolis: {
       maxRank: 2, // the last scale rank in this class; the next class starts after it
@@ -93,9 +98,9 @@ export const CONFIG = {
   labelWrapChars: 16, // longer labels wrap onto more lines, at spaces
   labelLineHeight: 1.1, // line spacing of wrapped labels, relative to their size
   // Likely employers at the biggest workplaces (where a state has guesses), in italics
-  employerLabelMinJobs: 500000, // at the home view, workplaces with fewer jobs get no label
+  employerLabelMinJobs: 200000, // at the home view, workplaces with fewer jobs get no label
   employerLabelZoomPower: 1.3, // zoomed in, the minimum shrinks as zoom to this power
-  employerLabelSize: 11.5, // CSS px
+  employerLabelSize: 14,   // CSS px
   employerLabelOffset: 7, // CSS px between a workplace and its label
   employerLabelColor: "rgb(255 255 255)", // bold italic
   employerLabelHalo: "rgb(0 0 0 / 50%)",
