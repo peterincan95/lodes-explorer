@@ -64,16 +64,47 @@ export async function loadStateLines() {
   return new Float32Array(await fetchBuffer("state-outlines.bin"));
 }
 
-/** Where each detailed state-line tile's vertices are in border-tiles.bin: the first, and how many (see prep_borders.py). */
-export type BorderIndex = Record<string, [number, number]>;
+/** The files of tiles: the detailed state lines (see prep_borders.py) and water (prep_water.py). */
+export type TileFile = "border-tiles" | "water-tiles";
 
-export async function loadBorderIndex(): Promise<BorderIndex> {
-  return fetchJson("border-tiles.json");
+/** Where each tile is in its file, and how big; the numbers depend on the file. */
+export type TileIndex = Record<string, number[]>;
+
+export async function loadTileIndex(file: TileFile): Promise<TileIndex> {
+  return fetchJson(`${file}.json`);
 }
 
-/** Vertices [first, end) of border-tiles.bin, two Uint16s each, with a Range request. */
-export async function loadBorderTiles(first: number, end: number) {
-  return new Uint16Array(await fetchRange("border-tiles.bin", first * 4, end * 4));
+/** Uint16s [first, end) of a file of tiles, with a Range request. */
+export async function loadTiles(file: TileFile, first: number, end: number) {
+  return new Uint16Array(await fetchRange(`${file}.bin`, first * 2, end * 2));
+}
+
+/** Degrees across each cell of water.bin. */
+const WATER_CELL = 5;
+
+/** The oceans and lakes of the whole globe: longitude, latitude pairs in degrees, and triangles of them (see prep_water.py). */
+export async function loadWater() {
+  const buffer = await fetchBuffer("water.bin");
+  const [cells] = new Uint32Array(buffer, 0, 1) as unknown as [number];
+  const heads = new Int32Array(buffer, 4, cells * 4); // west, south, vertices, triangles
+  const packed = new Uint16Array(buffer, 4 + heads.byteLength);
+  let [vertices, count] = [0, 0];
+  for (let c = 0; c < heads.length; c += 4) {
+    vertices += heads[c + 2]!;
+    count += heads[c + 3]!;
+  }
+  const places = new Float32Array(vertices * 2);
+  const triangles = new Uint32Array(count * 3);
+  let [at, place, corner] = [0, 0, 0];
+  for (let c = 0; c < heads.length; c += 4) {
+    const first = place / 2;
+    for (const end = place + heads[c + 2]! * 2; place < end; ) {
+      places[place++] = heads[c]! + (packed[at++]! / 65535) * WATER_CELL;
+      places[place++] = heads[c + 1]! + (packed[at++]! / 65535) * WATER_CELL;
+    }
+    for (const end = corner + heads[c + 3]! * 3; corner < end; ) triangles[corner++] = first + packed[at++]!;
+  }
+  return { places, triangles };
 }
 
 /** The relief images' areas as west, north, longitude and latitude spans, in degrees (see prep_relief.py). */

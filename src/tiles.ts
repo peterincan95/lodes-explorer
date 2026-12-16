@@ -1,36 +1,37 @@
 /**
- * The detailed state lines, which take over from the basemap's zoomed in. They come in tiles a
- * degree on a side (see prep_borders.py), each downloaded the first time the view nears it.
+ * Detailed ground that takes over from a rougher copy zoomed in: the state lines, and the water.
+ * It comes in tiles a degree on a side, each downloaded the first time the view nears it.
  */
 import { CONFIG } from "./config.js";
-import { loadBorderIndex, loadBorderTiles, type BorderIndex } from "./data";
+import { loadTileIndex, loadTiles, type TileFile, type TileIndex } from "./data";
 import { altitudeFor, clamp, unproject, type Camera, type Size } from "./globe";
 
-/** A vertex with this latitude ends a line, as in state-outlines.bin. */
-const BREAK = 999;
-/** Tiles further apart than this many vertices in the file are asked for separately. */
-const JOIN_GAP = 4000;
+/** Tiles further apart than this many Uint16s in the file are asked for separately. */
+const JOIN_GAP = 8000;
 /** How far past the view tiles are loaded, as a share of it, so a pan rarely meets a missing one. */
 const MARGIN = 0.4;
 
-export interface BorderTile {
-  buffer: WebGLBuffer;
-  vao: WebGLVertexArrayObject;
-  count: number;
+/** How one file's tiles are laid out. */
+export interface TileKind<T> {
+  file: TileFile;
+  /** Where a tile is in the file, from its entry in the index: its first Uint16, and how many. */
+  span: (entry: number[]) => [number, number];
+  /** A tile ready to draw, from its part of the file and its south-west corner in degrees. */
+  unpack: (packed: Uint16Array, entry: number[], west: number, south: number) => T;
 }
 
-export class Borders {
-  private index: BorderIndex | null = null;
+export class Tiles<T> {
+  private index: TileIndex | null = null;
   private isAsked = false;
   /** Tiles asked for; null until they arrive. */
-  private tiles = new Map<string, BorderTile | null>();
-  /** 0–1: how far the detailed lines have taken over, beyond what the zoom allows. */
+  private tiles = new Map<string, T | null>();
+  /** 0–1: how far the detailed tiles have taken over, beyond what the zoom allows. */
   private ready = 0;
   private steppedAt = 0;
 
-  constructor(private upload: (vertices: Float32Array) => BorderTile, private onChange: () => void) {}
+  constructor(private kind: TileKind<T>, private onChange: () => void) {}
 
-  /** 0–1: how much of the detailed lines the zoom calls for. */
+  /** 0–1: how much of the detail the zoom calls for. */
   private wanted(camera: Camera) {
     const [far, near] = [altitudeFor(CONFIG.borderDetailFrom), altitudeFor(CONFIG.borderDetailFull)];
     if (!(far > near)) return camera.altitude <= near ? 1 : 0;
@@ -39,7 +40,7 @@ export class Borders {
     return t * t * (3 - 2 * t);
   }
 
-  /** The tiles with lines in them that a view covers, with `margin` of its size more on every side. */
+  /** The tiles with anything in them that a view covers, with `margin` of its size more on every side. */
   private around(camera: Camera, size: Size, margin: number) {
     let [west, east, south, north] = [Infinity, -Infinity, Infinity, -Infinity];
     for (const u of [-margin, 0.5, 1 + margin]) {
@@ -66,14 +67,14 @@ export class Borders {
     if (!this.index) {
       if (this.isAsked) return;
       this.isAsked = true;
-      loadBorderIndex().then(
+      loadTileIndex(this.kind.file).then(
         (index) => {
           this.index = index;
           this.load(camera, size);
           this.onChange();
         },
         (e) => {
-          console.error(e); // the basemap's lines stay
+          console.error(e); // the rougher copy stays
           this.isAsked = false;
         },
       );
@@ -82,12 +83,12 @@ export class Borders {
     const index = this.index;
     const missing = this.around(camera, size, MARGIN).filter((key) => !this.tiles.has(key));
     if (!missing.length) return;
-    missing.sort((a, b) => index[a]![0] - index[b]![0]);
+    missing.sort((a, b) => index[a]![0]! - index[b]![0]!);
     // Tiles close together in the file come in one request.
     const runs: string[][] = [];
     let end = -Infinity;
     for (const key of missing) {
-      const [start, count] = index[key]!;
+      const [start, count] = this.kind.span(index[key]!);
       if (start - end > JOIN_GAP) runs.push([]);
       runs.at(-1)!.push(key);
       end = start + count;
@@ -96,23 +97,17 @@ export class Borders {
     for (const run of runs) this.fetch(run, index);
   }
 
-  private async fetch(keys: string[], index: BorderIndex) {
-    const first = index[keys[0]!]![0];
-    const [lastStart, lastCount] = index[keys.at(-1)!]!;
+  private async fetch(keys: string[], index: TileIndex) {
+    const { file, span, unpack } = this.kind;
+    const [first] = span(index[keys[0]!]!);
+    const [lastStart, lastCount] = span(index[keys.at(-1)!]!);
     try {
-      const packed = await loadBorderTiles(first, lastStart + lastCount);
+      const packed = await loadTiles(file, first, lastStart + lastCount);
       for (const key of keys) {
-        const [start, count] = index[key]!;
+        const entry = index[key]!;
+        const [start, count] = span(entry);
         const [column, row] = key.split(",").map(Number) as [number, number];
-        const vertices = new Float32Array(count * 2);
-        for (let i = 0; i < count; i++) {
-          const x = packed[(start - first + i) * 2]!;
-          const y = packed[(start - first + i) * 2 + 1]!;
-          const isBreak = x === 65535;
-          vertices[i * 2] = isBreak ? 0 : column - 180 + x / 65534;
-          vertices[i * 2 + 1] = isBreak ? BREAK : row + y / 65534;
-        }
-        this.tiles.set(key, this.upload(vertices));
+        this.tiles.set(key, unpack(packed.subarray(start - first, start - first + count), entry, column - 180, row));
       }
       this.onChange();
     } catch (e) {
@@ -122,10 +117,10 @@ export class Borders {
   }
 
   /**
-   * What to draw now: the tiles in view, and how far they've taken over from the basemap's
-   * lines (0–1). They only do once every tile in view has arrived, over CONFIG.borderFadeMs.
+   * What to draw now: the tiles in view, and how far they've taken over from the rougher
+   * copy (0–1). They only do once every tile in view has arrived, over CONFIG.borderFadeMs.
    */
-  step(camera: Camera, size: Size): { tiles: BorderTile[]; share: number } {
+  step(camera: Camera, size: Size): { tiles: T[]; share: number } {
     const now = performance.now();
     const elapsed = Math.min(50, now - this.steppedAt);
     this.steppedAt = now;
@@ -135,7 +130,7 @@ export class Borders {
       return { tiles: [], share: 0 };
     }
     const keys = this.index ? this.around(camera, size, 0) : [];
-    const tiles = keys.map((key) => this.tiles.get(key)).filter((tile) => tile != null);
+    const tiles = keys.map((key) => this.tiles.get(key)).filter((tile): tile is NonNullable<typeof tile> => tile != null);
     const target = this.index && tiles.length === keys.length ? 1 : 0;
     if (this.ready !== target) {
       const step = CONFIG.borderFadeMs > 0 ? elapsed / CONFIG.borderFadeMs : 1;

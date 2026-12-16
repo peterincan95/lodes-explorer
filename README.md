@@ -46,6 +46,14 @@ npm run prep:borders
 
 which downloads Census TIGER/Line files (about 300 MB, mostly the water of 383 counties by the sea and the Great Lakes) and writes `public/data/border-tiles.bin` and `border-tiles.json`: 1 degree tiles that the app fetches with Range requests as the view nears them. Borders come from the state file and shores from the county water files, as `scripts/prep_borders.py` explains. The Census server refuses two of the 2025 files, so those counties use 2024's.
 
+### Oceans and lakes
+
+```powershell
+npm run prep:water
+```
+
+Run it after the borders. It writes `water.bin` (the whole globe, its shores cut from the same states as the basemap's outlines) and `water-tiles.bin` with `water-tiles.json` (1 degree tiles with TIGER's shores, which take over where the detailed state lines do). It downloads the water of about 550 more counties, those with a lake on the map. Add `globe` or `tiles` to build only one. The app fills them in `waterColor` over the land's `background` (`src/water.ts`). Dry and intermittent lakes are left out.
+
 ### Relief and highways
 
 ```powershell

@@ -102,7 +102,7 @@ export const COPY = {
     data: "Data: U.S. Census Bureau, Natural Earth",
   },
   // Lines view, after clicking a block: back to the full sample
-  showAllLines: "Show all lines",
+  showAllLines: "Clear filter",
   loadError: "The map data couldn't load. Check your connection and reload the page.",
 
   // The 20 NAICS sectors of the WAC table
@@ -139,10 +139,10 @@ export const COPY = {
     // Under the popup's title, which is the county
     block: "Block {fips}",
     // The popup's totals. {count} is drawn in the map's work or home colour
-    workHere: "{count} people work here",
-    oneWorksHere: "{count} person works here",
-    liveHere: "{count} workers live here",
-    oneLivesHere: "{count} worker lives here",
+    workHere: "{count} jobs",
+    oneWorksHere: "{count} jobs",
+    liveHere: "{count} residences",
+    oneLivesHere: "{count} residences",
     close: "Close",
     // Shows only the block's commutes, switching to the lines view if need be
     showConnections: "Show connections",
