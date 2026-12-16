@@ -53,8 +53,8 @@ def vertices(lines):
     return np.concatenate(out).astype("<f4")
 
 
-def main():
-    print("[basemap] 1/2 state outlines", flush=True)
+def us_states():
+    """The states' polygons without the Great Lakes, and the lakes."""
     states = [shapely.make_valid(shape(r.shape.__geo_interface__)) for r in read("Admin1-Polygons")
               if r.record["ADMIN"].startswith("United States of")]
     # The lakes, and a margin past the border with Canada, but none of the land.
@@ -63,7 +63,12 @@ def main():
     states = [shapely.difference(s, cut) if shapely.intersects(s, lakes) else s for s in states]
     # make_valid can leave stray lines beside a state's polygons, and a mix has no boundary.
     parts = shapely.get_parts(shapely.get_parts(np.array(states, dtype=object)))
-    parts = parts[shapely.get_type_id(parts) == 3]
+    return parts[shapely.get_type_id(parts) == 3], lakes
+
+
+def main():
+    print("[basemap] 1/2 state outlines", flush=True)
+    parts, lakes = us_states()
     scraps = shapely.dwithin(parts, lakes, BEYOND) & (shapely.length(parts) < SMALLEST)
     outlines = shapely.boundary(parts[~scraps])
     lines = shapely.get_parts(shapely.line_merge(shapely.union_all(outlines, grid_size=1e-6)))
