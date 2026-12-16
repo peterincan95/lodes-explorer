@@ -5,6 +5,8 @@ import { DevStats } from "./DevStats";
 import { PanZoom } from "./panZoom";
 import { Picker } from "./picker";
 import { PointPopup, residentsText, sectorsOf, workersText } from "./PointPopup";
+import { InfoWindow } from "./InfoWindow";
+import { SettingsMenu } from "./SettingsMenu";
 import { Renderer, type FrameStats, type StateLayer, type View } from "./renderer";
 import { SECTORS } from "./sectors";
 import { COPY } from "./strings.js";
@@ -129,16 +131,28 @@ export function App() {
   useEffect(() => {
     const r = new Renderer(canvasRef.current!, cityLabelsRef.current!, employerLabelsRef.current!);
     renderer.current = r;
-    if (import.meta.env.DEV) r.onStats = (s) => setStats({ ...s });
+    // Dev only, and a few times a second at most, as each one renders the app again.
+    let statsTimer = 0;
+    if (import.meta.env.DEV) r.onStats = () => (statsTimer ||= window.setTimeout(() => {
+      statsTimer = 0;
+      setStats({ ...r.stats });
+    }, 250));
     const element = mapRef.current!;
     const panZoom = new PanZoom(element, (camera) => {
       r.moveCamera(camera);
-      // The lines view picks blocks too, so it needs their totals once zoomed in enough.
-      if (r.canPick && !panZoom.isFlying) ensurePointData.current();
+      if (!panZoom.isFlying) r.loadBorders();
       interact.current.update();
       interact.current.place();
     });
     panZoomRef.current = panZoom;
+    // A pause in a drag isn't the end of it, so the map only settles once it's let go.
+    panZoom.onHold = (isHeld) => r.setHeld(isHeld);
+    // The lines view picks blocks too, so it needs their totals once zoomed in enough. They
+    // take a moment to unpack, so that waits until the map is still.
+    r.onSettle = () => {
+      if (r.canPick) ensurePointData.current();
+      r.loadBorders();
+    };
     const observer = new ResizeObserver(() => {
       r.resize();
       panZoom.setLayout(element.clientWidth, element.clientHeight, r.layer?.home ?? null);
@@ -227,7 +241,9 @@ export function App() {
     // A click is a press and release that barely moves; drags pan instead.
     let pressed: { x: number; y: number } | null = null;
     const onDown = (event: PointerEvent) => {
-      pressed = event.button === 0 ? { x: event.clientX, y: event.clientY } : null;
+      // A press on the popup can drag the map, but isn't a click on what's under it.
+      const isOnPopup = popup.current!.contains(event.target as Node);
+      pressed = event.button === 0 && !isOnPopup ? { x: event.clientX, y: event.clientY } : null;
     };
     const onUp = (event: PointerEvent) => {
       if (!pressed || document.body.dataset.devEditorMode) return;
@@ -254,13 +270,18 @@ export function App() {
     element.addEventListener("pointerup", onUp);
     element.addEventListener("pointermove", onMove);
     element.addEventListener("pointerleave", onLeave);
-    // The popup sits on the map, so its own presses and wheel mustn't pan, zoom or pick.
-    const keepToPopup = (event: Event) => event.stopPropagation();
+    // The popup's text, list and buttons keep their own presses, and its list the wheel. The
+    // rest of it drags and zooms the map, so the popup is never in the way.
+    const keepToPopup = (event: Event) => {
+      const own = event.type === "wheel" ? ".popup-values" : "button, .popup-values, .popup-block";
+      if (event.type === "pointermove" || (event.target as Element).closest(own)) event.stopPropagation();
+    };
     const popupEvents = ["pointerdown", "pointerup", "pointermove", "wheel"];
     for (const type of popupEvents) popup.current!.addEventListener(type, keepToPopup);
 
     return () => {
       observer.disconnect();
+      clearTimeout(statsTimer);
       panZoom.destroy();
       element.removeEventListener("pointerdown", onDown);
       element.removeEventListener("pointerup", onUp);
@@ -274,7 +295,7 @@ export function App() {
 
   // Open the chosen state: fly to it (or start there, on the first load) and swap the data over.
   useEffect(() => {
-    document.title = withState(COPY.pageTitle, state);
+    document.title = COPY.pageTitle;
     const url = new URL(location.href);
     url.searchParams.set("state", state);
     history.replaceState(null, "", url);
@@ -332,6 +353,19 @@ export function App() {
     setError(false);
   }
 
+  /** Switches views with their buttons, which closes the popup. */
+  function changeView(next: View) {
+    if (next === view) return;
+    setView(next);
+    setSelected(null);
+  }
+
+  /** The popup's button: shows only the selected block's lines, in the lines view, or every line again. */
+  function toggleConnections() {
+    setFocused(view === "lines" && focused === selected ? null : selected);
+    setView("lines");
+  }
+
   /** The count block i's point is sized by: residents + workers. */
   function sizedBy(i: number) {
     const { pointData: data } = live.current;
@@ -344,9 +378,7 @@ export function App() {
     r.showLabels = showLabels;
     r.requestRender();
   }, [showLabels]);
-  // Switching views closes the popup.
   useEffect(() => {
-    setSelected(null);
     interact.current.place();
   }, [view]);
 
@@ -433,7 +465,7 @@ export function App() {
       if (isCancelled) return;
       unregister = editor.register("settings", {
         refresh: () => {
-          document.title = withState(COPY.pageTitle, live.current.state);
+          document.title = COPY.pageTitle;
           setVersion((v) => v + 1); // the legend and popup read colours and copy as they render
           if (renderer.current?.view === "lines") store.current?.ensure(CONFIG.lineBudget);
           const r = renderer.current;
@@ -460,6 +492,7 @@ export function App() {
           "CONFIG.coverageBoostFade": { min: 0, max: 2, step: 0.05 },
           "CONFIG.coverageMin": { min: 0, max: 100000, step: 1000 },
           "CONFIG.settleMs": { min: 0, max: 1000, step: 10, unit: "ms" },
+          "CONFIG.settleSteps": { min: 1, max: 20, step: 1 },
           "CONFIG.homeFadeTo": { min: 0, max: 1, step: 0.01 },
           "CONFIG.workFadeFrom": { min: 0, max: 1, step: 0.01 },
           "CONFIG.midOpacity": { min: 0, max: 1, step: 0.01 },
@@ -475,6 +508,9 @@ export function App() {
           "CONFIG.exposure": { min: 0.1, max: 10, step: 0.05 },
           "CONFIG.saturation": { min: 0, max: 2, step: 0.05 },
           "CONFIG.stateLineWidth": { min: 0.25, max: 4, step: 0.25, unit: "px" },
+          "CONFIG.borderDetailFrom": { min: 10, max: 2000, step: 10, unit: "km" },
+          "CONFIG.borderDetailFull": { min: 10, max: 2000, step: 10, unit: "km" },
+          "CONFIG.borderFadeMs": { min: 0, max: 2000, step: 50, unit: "ms" },
           "CONFIG.cityLabels.metropolis.maxRank": { min: 0, max: 13, step: 1 },
           "CONFIG.cityLabels.metropolis.maxView": { min: 10, max: 20000, step: 10, unit: "km" },
           "CONFIG.cityLabels.metropolis.size": { min: 8, max: 40, step: 0.5, unit: "px" },
@@ -535,11 +571,22 @@ export function App() {
   useEffect(() => {
     if (!import.meta.env.DEV || !stats) return;
     // The better of two runs, as the first can catch the GPU still clocking up from idle.
-    const id = setTimeout(() => {
+    // It holds up the page, so it waits until the pointer has been still for a while too.
+    const time = () => {
       const r = renderer.current;
-      setGpuMs(r ? Math.min(r.measure(5), r.measure(5)) : null);
-    }, 400);
-    return () => clearTimeout(id);
+      setGpuMs(r ? Math.min(r.measure(2), r.measure(2)) : null);
+    };
+    let id = setTimeout(time, 1500);
+    const wait = () => {
+      clearTimeout(id);
+      id = setTimeout(time, 1500);
+    };
+    const events = ["pointermove", "pointerdown", "wheel"];
+    for (const type of events) window.addEventListener(type, wait, { capture: true, passive: true });
+    return () => {
+      clearTimeout(id);
+      for (const type of events) window.removeEventListener(type, wait, { capture: true });
+    };
   }, [stats]);
   useEffect(() => {
     if (!import.meta.env.DEV) return;
@@ -567,11 +614,7 @@ export function App() {
           points={pointData?.points ?? null}
           sectors={pointData?.sectors ?? null}
           onClose={() => setSelected(null)}
-          connections={
-            view === "lines" && selected !== null
-              ? { isShown: focused === selected, toggle: () => setFocused(focused === selected ? null : selected) }
-              : null
-          }
+          connections={{ isShown: view === "lines" && focused !== null && focused === selected, toggle: toggleConnections }}
         />
         <div className="tooltip" ref={tooltip} aria-hidden="true">
           <span className="tooltip-label" />
@@ -593,8 +636,19 @@ export function App() {
             ))}
           </select>
         </div>
-        <div className="view-buttons" role="group" aria-label={COPY.view.label}>
-          <button type="button" className="map-button" aria-pressed={view === "points"} onClick={() => setView("points")}>
+        {view === "lines" && focused !== null && (
+          <button type="button" className="map-button show-all" onClick={() => setFocused(null)}>
+            {COPY.showAllLines}
+          </button>
+        )}
+        <div className="view-switch" role="group" aria-label={COPY.view.label}>
+          <button type="button" aria-pressed={view === "lines"} onClick={() => changeView("lines")}>
+            {COPY.view.lines}
+            <svg viewBox="0 0 20 20" aria-hidden="true" className="stroked">
+              <path d="M1.75 7.8 9.45 15 13.9 5M9.45 15H18.2" />
+            </svg>
+          </button>
+          <button type="button" aria-pressed={view === "points"} onClick={() => changeView("points")}>
             {COPY.view.points}
             <svg viewBox="0 0 20 20" aria-hidden="true">
               <circle cx="12.5" cy="6" r="5.5" />
@@ -602,22 +656,14 @@ export function App() {
               <circle cx="3.5" cy="12.5" r="2.5" />
             </svg>
           </button>
-          <button type="button" className="map-button" aria-pressed={view === "lines"} onClick={() => setView("lines")}>
-            {COPY.view.lines}
-            <svg viewBox="0 0 20 20" aria-hidden="true" className="stroked">
-              <path d="M18.5 10H2.5M9.5 3l-7 7 7 7" />
-            </svg>
-          </button>
         </div>
-        <button type="button" className="map-button" aria-pressed={showLabels} onClick={() => setShowLabels((s) => !s)}>
-          {COPY.labelsButton}
-        </button>
-        {view === "lines" && focused !== null && (
-          <button type="button" className="map-button" onClick={() => setFocused(null)}>
-            {COPY.showAllLines}
-          </button>
-        )}
       </div>
+      <footer className="credits">
+        <p>{COPY.credits.author}</p>
+        <p>{COPY.credits.data}</p>
+      </footer>
+      <InfoWindow />
+      <SettingsMenu showLabels={showLabels} onShowLabels={setShowLabels} />
       {error && <p className="error">{COPY.loadError}</p>}
       {import.meta.env.DEV && <DevStats stats={stats} gpuMs={gpuMs} meta={meta} loadedLines={loadedLines} />}
     </main>

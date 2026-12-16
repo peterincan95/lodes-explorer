@@ -46,6 +46,9 @@ export class PanZoom {
   /** Wheel zoom still to come, as a log of the zoom factor, and where it's centred. */
   private glide = { frame: 0, remaining: 0, x: 0, y: 0, last: 0 };
 
+  /** Called when a drag or pinch takes hold of the map, and when it lets go. */
+  onHold: (isHeld: boolean) => void = () => {};
+
   constructor(private plot: HTMLElement, private onChange: (camera: Camera) => void) {
     plot.addEventListener("wheel", this.onWheel, { passive: false });
     plot.addEventListener("pointerdown", this.onPointerDown);
@@ -261,6 +264,7 @@ export class PanZoom {
     this.wasPinched = this.pointers.size > 1;
     this.trail = [{ ...at, time: event.timeStamp }];
     this.plot.classList.add("panning");
+    this.onHold(true);
   };
 
   private onPointerMove = (event: PointerEvent) => {
@@ -286,6 +290,7 @@ export class PanZoom {
   private onPointerEnd = (event: PointerEvent) => {
     if (!this.pointers.delete(event.pointerId) || this.pointers.size > 0) return;
     this.plot.classList.remove("panning");
+    this.onHold(false);
     const first = this.trail[0];
     const last = this.trail.at(-1);
     // Fingers leave a pinch unevenly, so only a plain drag carries on.

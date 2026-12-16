@@ -13,6 +13,7 @@
  */
 import { CONFIG } from "./config.js";
 import { type City, type Lines, type Meta, type Points } from "./data";
+import { Borders, type BorderTile } from "./borders";
 import { createPass, type Pass } from "./gl";
 import { altitudeFor, GLOBE_GLSL, GLOBE_UNIFORMS, fit, project, setBounds, setGlobe, setReach, type Bounds, type Camera, type Size } from "./globe";
 
@@ -231,18 +232,30 @@ void main() {
 
 /** A CSS colour as 0–1 RGBA. */
 const colorCanvas = document.createElement("canvas").getContext("2d", { willReadFrequently: true })!;
+const parsed = new Map<string, [number, number, number, number]>();
 export function rgba(css: string): [number, number, number, number] {
+  const known = parsed.get(css);
+  if (known) return known;
   colorCanvas.clearRect(0, 0, 1, 1);
   colorCanvas.fillStyle = "#000";
   colorCanvas.fillStyle = css;
   colorCanvas.fillRect(0, 0, 1, 1);
   const [r, g, b, a] = colorCanvas.getImageData(0, 0, 1, 1).data;
-  return [r! / 255, g! / 255, b! / 255, a! / 255];
+  const color: [number, number, number, number] = [r! / 255, g! / 255, b! / 255, a! / 255];
+  parsed.set(css, color);
+  return color;
 }
 
 export type View = "lines" | "points";
 
 const LABEL_FONT = '"Roboto Variable", Roboto, system-ui, sans-serif';
+
+interface LightTarget {
+  texture: WebGLTexture;
+  framebuffer: WebGLFramebuffer;
+  width: number;
+  height: number;
+}
 
 interface LineTextures {
   ends: WebGLTexture;
@@ -312,7 +325,7 @@ export class Renderer {
   view: View = "lines";
   /** Scratch canvas the label halos are drawn on before being laid down (paintLabels). */
   private haloLayer: HTMLCanvasElement | null = null;
-  /** City and town labels, switched by the Labels button. */
+  /** City and town labels, switched in the settings menu. */
   showLabels = CONFIG.showLabels;
   onStats?: (stats: FrameStats) => void;
 
@@ -329,17 +342,27 @@ export class Renderer {
   private layers: StateLayer[] = [];
   private fadedAt = 0;
   private basemapPass: Pass;
-  private basemap: { vao: WebGLVertexArrayObject; buffer: WebGLBuffer; count: number } | null = null;
+  private basemap: BorderTile | null = null;
   private linePass: Pass;
   private tonePass: Pass;
   private lineVao: WebGLVertexArrayObject;
   private pointPass: Pass;
-  private light: { texture: WebGLTexture; framebuffer: WebGLFramebuffer; width: number; height: number } | null = null;
+  /** Where the light on screen was gathered, and a spare that the settled view gathers in (refine). */
+  private light: LightTarget | null = null;
+  private spareLight: LightTarget | null = null;
   private lightFormat: number;
   private frame = 0;
   /** While the camera moves, frames draw only part of the lines; a full frame follows once it settles. */
   private isMoving = false;
   private settleTimer = 0;
+  private refineFrame = 0;
+  private presentFrame = 0;
+  /** Whether a drag has hold of the map; it doesn't settle until that lets go. */
+  private isHeld = false;
+  /** Called once the map has been still for CONFIG.settleMs. */
+  onSettle?: () => void;
+  /** The detailed state lines. */
+  private borders = new Borders((vertices) => this.uploadOutline(vertices), () => this.requestPresent());
 
   constructor(private canvas: HTMLCanvasElement, labelCanvas: HTMLCanvasElement, employerLabelCanvas: HTMLCanvasElement) {
     const gl = canvas.getContext("webgl2", { antialias: false, alpha: false, preserveDrawingBuffer: false });
@@ -484,6 +507,17 @@ export class Renderer {
 
   /** Hands the GPU the state lines. */
   setBasemap(vertices: Float32Array) {
+    this.basemap = this.uploadOutline(vertices);
+    this.requestRender();
+  }
+
+  /** Downloads the detailed state lines around the view, if it's close enough in to show them. */
+  loadBorders() {
+    if (CONFIG.showBasemap) this.borders.load(this.camera, this.size);
+  }
+
+  /** Hands the GPU outlines: longitude, latitude pairs in degrees, with a break after each line. */
+  private uploadOutline(vertices: Float32Array): BorderTile {
     const gl = this.gl;
     const vao = gl.createVertexArray()!;
     const buffer = gl.createBuffer()!;
@@ -495,8 +529,7 @@ export class Renderer {
       gl.vertexAttribDivisor(k, 1);
     }
     gl.bindVertexArray(null);
-    this.basemap = { vao, buffer, count: vertices.length / 2 };
-    this.requestRender();
+    return { vao, buffer, count: vertices.length / 2 };
   }
 
   private upload(target: LineTextures, lines: Lines) {
@@ -571,12 +604,57 @@ export class Renderer {
   moveCamera(camera: Camera) {
     this.camera = camera;
     this.isMoving = true;
+    this.settleLater();
+    this.requestRender();
+  }
+
+  /** Takes hold of the map for a drag, or lets it go. */
+  setHeld(isHeld: boolean) {
+    this.isHeld = isHeld;
+    if (isHeld) clearTimeout(this.settleTimer);
+    else if (this.isMoving) this.settleLater();
+  }
+
+  private settleLater() {
     clearTimeout(this.settleTimer);
+    if (this.isHeld) return;
     this.settleTimer = window.setTimeout(() => {
       this.isMoving = false;
-      this.requestRender();
+      this.refine();
+      this.onSettle?.();
     }, CONFIG.settleMs);
-    this.requestRender();
+  }
+
+  /**
+   * Draws the settled view with all its lines. They're gathered a share at a time, over
+   * CONFIG.settleSteps frames, and shown once they're all in: drawn at once they can hold up the
+   * GPU for several frames, and a drag starting then would stutter. Any other frame cancels it.
+   */
+  private refine() {
+    const steps = Math.max(1, Math.round(CONFIG.settleSteps));
+    const isFading = this.layers.some((l) => l.isClosed || l.shown < 1);
+    if (this.view === "points" || isFading || steps === 1) return this.requestRender();
+    let [step, linesDrawn, cpuMs] = [0, 0, 0];
+    const next = () => {
+      const started = performance.now();
+      this.refineFrame = 0;
+      this.spareLight = this.lightTarget(this.spareLight);
+      this.gather(this.spareLight, step === 0, (layer, width, height) => {
+        linesDrawn += this.drawLines(layer, width, height, [step / steps, (step + 1) / steps]);
+      });
+      step += 1;
+      if (step < steps) {
+        cpuMs += performance.now() - started;
+        this.refineFrame = requestAnimationFrame(next);
+        return;
+      }
+      [this.light, this.spareLight] = [this.spareLight, this.light];
+      this.present();
+      this.stats = { cpuMs: cpuMs + performance.now() - started, linesDrawn, pointsDrawn: 0 };
+      this.onStats?.(this.stats);
+    };
+    cancelAnimationFrame(this.refineFrame);
+    this.refineFrame = requestAnimationFrame(next);
   }
 
   /**
@@ -586,54 +664,98 @@ export class Renderer {
   destroy() {
     cancelAnimationFrame(this.frame);
     this.frame = 0;
+    cancelAnimationFrame(this.refineFrame);
+    cancelAnimationFrame(this.presentFrame);
     clearTimeout(this.settleTimer);
     this.onStats = undefined;
     if (!this.canvas.isConnected) this.gl.getExtension("WEBGL_lose_context")?.loseContext();
   }
 
   requestRender() {
+    cancelAnimationFrame(this.refineFrame);
+    this.refineFrame = 0;
     if (!this.frame) this.frame = requestAnimationFrame(() => {
       this.frame = 0;
       this.render();
     });
   }
 
+  /** Redraws only what's over the light (state lines and labels), unless a whole frame is on its way. */
+  private requestPresent() {
+    this.presentFrame ||= requestAnimationFrame(() => {
+      this.presentFrame = 0;
+      if (!this.frame && this.light) this.present();
+    });
+  }
+
   /** Draws a frame now. `toScreen` false gathers the light only (for measuring). */
   render(toScreen = true) {
     const started = performance.now();
-    const gl = this.gl;
-    const { width, height } = this.canvas;
     this.fade();
+    const light = (this.light = this.lightTarget(this.light));
+    let [linesDrawn, pointsDrawn] = [0, 0];
+    this.gather(light, true, (layer, width, height) => {
+      if (this.view === "points") pointsDrawn += this.drawPoints(layer, width, height);
+      else linesDrawn += this.drawLines(layer, width, height);
+    });
+    if (!toScreen) return;
+    this.present();
+    this.stats = { cpuMs: performance.now() - started, linesDrawn, pointsDrawn };
+    this.onStats?.(this.stats);
+  }
 
+  /** Adds each state's light to a target, emptied first if `isFresh`. */
+  private gather(light: LightTarget, isFresh: boolean, draw: (layer: StateLayer, width: number, height: number) => void) {
+    const gl = this.gl;
+    gl.bindFramebuffer(gl.FRAMEBUFFER, light.framebuffer);
+    gl.viewport(0, 0, light.width, light.height);
+    if (isFresh) {
+      gl.clearColor(0, 0, 0, 0);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+    }
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE);
+    for (const layer of this.layers) if (layer.shown > 0) draw(layer, light.width, light.height);
+    gl.disable(gl.BLEND);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  }
+
+  /** The target to gather this view's light in: the one given, or a new one if the size has changed. */
+  private lightTarget(light: LightTarget | null): LightTarget {
     // Light can gather at a lower resolution than the screen: thin lines cost about the
     // same per pixel of length however narrow they are, so this is the main speed lever.
     // Points are few and small, so they gather at full resolution and stay crisp.
     const resolution = this.view === "points" ? 1 : Math.min(1, Math.max(0.25, CONFIG.lightResolution));
-    const lightWidth = Math.max(1, Math.round(width * resolution));
-    const lightHeight = Math.max(1, Math.round(height * resolution));
-    const light = this.lightTarget(lightWidth, lightHeight);
-    gl.bindFramebuffer(gl.FRAMEBUFFER, light.framebuffer);
-    gl.viewport(0, 0, lightWidth, lightHeight);
-    gl.clearColor(0, 0, 0, 0);
-    gl.clear(gl.COLOR_BUFFER_BIT);
-
-    gl.enable(gl.BLEND);
-    gl.blendFunc(gl.ONE, gl.ONE);
-    let [linesDrawn, pointsDrawn] = [0, 0];
-    for (const layer of this.layers) {
-      if (layer.shown <= 0) continue;
-      if (this.view === "points") pointsDrawn += this.drawPoints(layer, lightWidth, lightHeight);
-      else linesDrawn += this.drawLines(layer, lightWidth, lightHeight);
+    const width = Math.max(1, Math.round(this.canvas.width * resolution));
+    const height = Math.max(1, Math.round(this.canvas.height * resolution));
+    if (light && light.width === width && light.height === height) return light;
+    const gl = this.gl;
+    if (light) {
+      gl.deleteTexture(light.texture);
+      gl.deleteFramebuffer(light.framebuffer);
     }
-    gl.disable(gl.BLEND);
-
+    const texture = gl.createTexture()!;
+    gl.bindTexture(gl.TEXTURE_2D, texture);
+    gl.texStorage2D(gl.TEXTURE_2D, 1, this.lightFormat, width, height);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    const framebuffer = gl.createFramebuffer()!;
+    gl.bindFramebuffer(gl.FRAMEBUFFER, framebuffer);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-    if (!toScreen) return;
-    gl.viewport(0, 0, width, height);
+    return { texture, framebuffer, width, height };
+  }
+
+  /** Puts the gathered light on screen, then the state lines and labels over it. */
+  private present() {
+    const gl = this.gl;
+    gl.viewport(0, 0, this.canvas.width, this.canvas.height);
     const { program, uniforms: u } = this.tonePass;
     gl.useProgram(program);
     gl.activeTexture(gl.TEXTURE0);
-    gl.bindTexture(gl.TEXTURE_2D, light.texture);
+    gl.bindTexture(gl.TEXTURE_2D, this.light!.texture);
     gl.uniform1i(u.u_light!, 0);
     gl.uniform1f(u.u_saturation!, CONFIG.saturation);
     gl.uniform3f(u.u_background!, ...rgba(CONFIG.background).slice(0, 3) as [number, number, number]);
@@ -641,8 +763,6 @@ export class Renderer {
 
     this.drawBasemap();
     this.drawOverlay();
-    this.stats = { cpuMs: performance.now() - started, linesDrawn, pointsDrawn };
-    this.onStats?.(this.stats);
   }
 
   /**
@@ -670,8 +790,11 @@ export class Renderer {
     return { full, light: (boost * atHome) / full };
   }
 
-  /** Draws a state's lines into the light buffer (bound, `width` × `height`). Returns how many. */
-  private drawLines(layer: StateLayer, width: number, height: number) {
+  /**
+   * Draws a state's lines into the light buffer (bound, `width` × `height`), or only the part
+   * of them from one share (0–1) to another. Returns how many.
+   */
+  private drawLines(layer: StateLayer, width: number, height: number, [from, to] = [0, 1]) {
     const gl = this.gl;
     const lines = layer.isFocused ? layer.focus : layer.sample;
     const { full, light } = layer.isFocused ? { full: lines.count, light: 1 } : this.sampleFor(layer);
@@ -680,7 +803,9 @@ export class Renderer {
     // A block's lines are few, so they're all drawn, and at their own opacity.
     const share = this.isMoving && !layer.isFocused ? Math.min(1, Math.max(0.01, CONFIG.motionLineShare)) : 1;
     const count = Math.round(full * share);
-    if (count === 0) return 0;
+    const first = Math.round(count * from!);
+    const drawing = Math.round(count * to!) - first;
+    if (drawing <= 0) return 0;
     const opacity = layer.isFocused ? CONFIG.focusLineOpacity : (CONFIG.lineOpacity * light) / (count / full);
     const wanted = CONFIG.lineWidth * (window.devicePixelRatio || 1) * (width / this.canvas.width);
     const drawn = Math.max(wanted, 1);
@@ -708,9 +833,9 @@ export class Renderer {
     gl.uniform1f(u.u_workFadeFrom!, CONFIG.workFadeFrom);
     gl.uniform1f(u.u_mid!, CONFIG.midOpacity);
     gl.bindVertexArray(this.lineVao);
-    gl.drawArrays(gl.TRIANGLES, 0, count * 6);
+    gl.drawArrays(gl.TRIANGLES, first * 6, drawing * 6);
     gl.bindVertexArray(null);
-    return count;
+    return drawing;
   }
 
   /** Draws the state lines over the map, on the screen. */
@@ -720,21 +845,27 @@ export class Renderer {
     const { width, height } = this.canvas;
     const dpr = window.devicePixelRatio || 1;
     const { lon, lat } = this.camera;
-    const { vao, buffer, count } = this.basemap;
-    if (count < 2) return;
+    const { tiles, share } = this.borders.step(this.camera, this.size);
     const { program, uniforms: u } = this.basemapPass;
     gl.useProgram(program);
     setGlobe(gl, u, this.camera, width, height);
     gl.uniform4f(u.u_center!, Math.fround(lon), Math.fround(lat), lon - Math.fround(lon), lat - Math.fround(lat));
+    gl.uniform1f(u.u_halfWidth!, (CONFIG.stateLineWidth * dpr) / 2 + 0.5);
     gl.enable(gl.BLEND);
     gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-    gl.bindVertexArray(vao);
-    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
-    gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, 8);
-    gl.uniform4f(u.u_color!, ...rgba(CONFIG.stateLineColor));
-    gl.uniform1f(u.u_halfWidth!, (CONFIG.stateLineWidth * dpr) / 2 + 0.5);
-    gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
+    const [red, green, blue, alpha] = rgba(CONFIG.stateLineColor);
+    const draw = ({ vao, buffer, count }: BorderTile, opacity: number) => {
+      if (count < 2 || opacity <= 0) return;
+      gl.bindVertexArray(vao);
+      gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+      gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
+      gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 8, 8);
+      gl.uniform4f(u.u_color!, red, green, blue, alpha * opacity);
+      gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count - 1);
+    };
+    // The detailed lines fade in as the basemap's fade out.
+    draw(this.basemap, 1 - share);
+    for (const tile of tiles) draw(tile, share);
     gl.bindVertexArray(null);
     gl.disable(gl.BLEND);
   }
@@ -790,27 +921,6 @@ export class Renderer {
     this.render();
     this.onStats = onStats;
     return ms;
-  }
-
-  private lightTarget(width: number, height: number) {
-    const gl = this.gl;
-    if (this.light && this.light.width === width && this.light.height === height) return this.light;
-    if (this.light) {
-      gl.deleteTexture(this.light.texture);
-      gl.deleteFramebuffer(this.light.framebuffer);
-    }
-    const texture = gl.createTexture()!;
-    gl.bindTexture(gl.TEXTURE_2D, texture);
-    gl.texStorage2D(gl.TEXTURE_2D, 1, this.lightFormat, width, height);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-    const framebuffer = gl.createFramebuffer()!;
-    gl.bindFramebuffer(gl.FRAMEBUFFER, framebuffer);
-    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
-    this.light = { texture, framebuffer, width, height };
-    return this.light;
   }
 
   /** Draws the city, town and employer labels over the map, each state's fading with it. */

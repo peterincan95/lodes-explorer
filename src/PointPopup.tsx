@@ -44,13 +44,13 @@ interface Props {
   points: Points | null;
   sectors: Sectors | null;
   onClose: () => void;
-  /** Lines view: whether the block's commutes are the ones shown, and the button that toggles them. */
-  connections: { isShown: boolean; toggle: () => void } | null;
+  /** Whether the block's commutes are the ones shown, and the button that toggles them. */
+  connections: { isShown: boolean; toggle: () => void };
 }
 
 /**
  * The clicked block: its FIPS code and county, how many people work and live there, its
- * jobs by sector, and in the lines view a button that shows only its commutes. Always rendered
+ * jobs by sector, and a button that shows only its commutes. Always rendered
  * (hidden when closed) so the map can position it by ref as the view moves.
  */
 export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup({ block, meta, points, sectors, onClose, connections }, ref) {
@@ -81,13 +81,11 @@ export const PointPopup = forwardRef<HTMLDivElement, Props>(function PointPopup(
       {isOpen && (
         <>
           <div className="popup-head">
-            <p className="popup-title">{title}</p>
-            <p className="popup-county">{county || "\u00a0"}</p>
-            {connections && (
-              <button type="button" className="popup-action" aria-pressed={connections.isShown} onClick={connections.toggle}>
-                {COPY.popup.showConnections}
-              </button>
-            )}
+            <p className="popup-title">{county || "\u00a0"}</p>
+            <p className="popup-block">{title}</p>
+            <button type="button" className="popup-action" aria-pressed={connections.isShown} onClick={connections.toggle}>
+              {COPY.popup.showConnections}
+            </button>
             <button type="button" className="popup-close" aria-label={COPY.popup.close} title={COPY.popup.close} onClick={onClose}>
               <svg viewBox="0 0 20 20" aria-hidden="true">
                 <circle cx="10" cy="10" r="10" />

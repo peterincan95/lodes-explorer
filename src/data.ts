@@ -59,7 +59,19 @@ async function fetchBuffer(path: string) {
 
 /** Loads the state lines: longitude, latitude pairs in degrees (see prep_basemap.py). */
 export async function loadStateLines() {
-  return new Float32Array(await fetchBuffer("state-lines.bin"));
+  return new Float32Array(await fetchBuffer("state-outlines.bin"));
+}
+
+/** Where each detailed state-line tile's vertices are in border-tiles.bin: the first, and how many (see prep_borders.py). */
+export type BorderIndex = Record<string, [number, number]>;
+
+export async function loadBorderIndex(): Promise<BorderIndex> {
+  return fetchJson("border-tiles.json");
+}
+
+/** Vertices [first, end) of border-tiles.bin, two Uint16s each, with a Range request. */
+export async function loadBorderTiles(first: number, end: number) {
+  return new Uint16Array(await fetchRange("border-tiles.bin", first * 4, end * 4));
 }
 
 /** A city label: name, longitude, latitude, Natural Earth scale rank (0 the most important). */
