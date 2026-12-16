@@ -420,7 +420,7 @@ body,
   left: 0;
   min-width: 170px;
   padding: 4px 16px;
-  border-radius: 4px 4px 14px 14px;
+  border-radius: 4px 14px 4px 4px;
   font-size: 17px;
   font-weight: 600;
 }
