@@ -277,6 +277,72 @@ body,
   fill: currentColor;
 }
 
+/* Legend, above the buttons at the bottom right. Drags pass through to the map. */
+
+.legend {
+  position: absolute;
+  z-index: 1; /* under the popup and the settings menu */
+  right: 16px;
+  bottom: 74px;
+  width: 182px;
+  padding: 12px 14px 10px;
+  border: var(--panel-outline);
+  border-radius: 4px 4px 14px 14px;
+  font-size: 13px;
+  line-height: 1.2;
+  background: rgb(34 32 36 / 97%); /* nearly solid, so no blocks behind pass for its examples */
+  box-shadow: var(--panel-shadow);
+  pointer-events: none;
+}
+
+/* The settings menu opens over it. */
+.app:has(.settings-menu) .legend {
+  visibility: hidden;
+}
+
+.legend-ramp {
+  height: 10px;
+  border-radius: 2px;
+}
+
+.legend-line {
+  height: 4px;
+  margin: 3px 0;
+}
+
+.legend-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.legend h2 {
+  margin: 10px 0 2px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.legend ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.legend-dot {
+  display: grid;
+  place-items: center;
+  height: 38px;
+}
+
+.legend-dot span {
+  border-radius: 50%;
+  background: var(--text-soft);
+}
+
 /* About the data: its button, beside the settings', and its window */
 
 .info-button {

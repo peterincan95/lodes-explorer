@@ -6,6 +6,7 @@ import { PanZoom } from "./panZoom";
 import { Picker } from "./picker";
 import { PointPopup, residentsText, sectorsOf, workersText } from "./PointPopup";
 import { InfoWindow } from "./InfoWindow";
+import { Legend } from "./Legend";
 import { SettingsMenu } from "./SettingsMenu";
 import { Renderer, type FrameStats, type StateLayer, type View } from "./renderer";
 import { SECTORS } from "./sectors";
@@ -126,11 +127,13 @@ export function App() {
   const popup = useRef<HTMLDivElement>(null);
   /** Redraw the hover tooltip and place the popup; set by the map effect. */
   const interact = useRef({ update: () => {}, place: () => {} });
+  const onPresent = useRef(() => {});
   const [, setVersion] = useState(0);
 
   useEffect(() => {
     const r = new Renderer(canvasRef.current!, cityLabelsRef.current!, employerLabelsRef.current!);
     renderer.current = r;
+    r.onPresent = () => onPresent.current();
     // Dev only, and a few times a second at most, as each one renders the app again.
     let statsTimer = 0;
     if (import.meta.env.DEV) r.onStats = () => (statsTimer ||= window.setTimeout(() => {
@@ -678,6 +681,7 @@ export function App() {
         <p>{COPY.credits.author}</p>
         <p>{COPY.credits.data}</p>
       </footer>
+      <Legend view={view} renderer={renderer} onPresent={onPresent} />
       <InfoWindow />
       <SettingsMenu showLabels={showLabels} onShowLabels={setShowLabels} />
       {error && <p className="error">{COPY.loadError}</p>}

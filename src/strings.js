@@ -87,6 +87,15 @@ export const COPY = {
       "The locations of major employers are approximate and are estimated based on employee numbers, sector breakdown and general location.",
     ],
   },
+  // The legend at the bottom right
+  legend: {
+    label: "Legend",
+    // The ends of the colour ramp, in both views
+    home: "Home",
+    work: "Work",
+    // Blocks view, over the example circles
+    people: "People",
+  },
   // The two lines at the bottom left
   credits: {
     author: "Peter Atwood, 2026",

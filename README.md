@@ -57,6 +57,10 @@ The first cuts Natural Earth's shaded relief (`Data/SR_HR_UD/`, about 1.2 km a p
 
 The second writes `highways.bin`: Natural Earth's expressways and other highways, grouped by scale rank. Each rank comes in at the view where the city labels of that rank do (`maxRank` and `maxView` in `CONFIG.cityLabels`).
 
+### Legend
+
+The legend at the bottom right follows the view: the line colours in Connections, and the block colours and three example sizes in Blocks (`src/Legend.tsx`). Those are worked out as the shaders draw them (`Renderer.pointColor` and `pointDiameter`), so they follow the zoom and the settings. Change the point or tone shaders and those two need the same change.
+
 ### City labels
 
 City labels come from Natural Earth's populated places (`Populated-Places-Beta2` in `Data/World-Base-Map-Shapefiles/`). Build them once with
