@@ -45,7 +45,7 @@ export const CONFIG = {
   pointGrowth: 0.75, // zoomed in, size grows as zoom to this power
   pointSmallView: 400, // km; states whose home view is less tall than this get points as if zoomed in from there
   pointSizeMax: 46.5, // CSS px
-  pointOpacity: 0.4, // 0–1; every point, at the home view
+  pointOpacity: 0.2, // 0–1; every point, at the home view
   pointZoomOpacityPower: 0.4, // zoomed in, points grow more opaque as zoom to this power, as fewer overlap
   pointExposure: 1.35, // brightness before the tone curve, for points
 

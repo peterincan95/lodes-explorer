@@ -330,6 +330,8 @@ export class Renderer {
   /** City and town labels, switched in the settings menu. */
   showLabels = CONFIG.showLabels;
   onStats?: (stats: FrameStats) => void;
+  /** Called each time the screen is redrawn. */
+  onPresent?: () => void;
 
   private gl: WebGL2RenderingContext;
   private labels: CanvasRenderingContext2D;
@@ -602,6 +604,20 @@ export class Renderer {
     return Math.max(css, 1 / dpr);
   }
 
+  /** The CSS colour a lone block is drawn in at this zoom, by its share of workers (as the point and tone shaders work it out). */
+  pointColor(workShare: number) {
+    const zoom = this.layer ? this.pointZoomOf(this.layer) : 1;
+    const strength = CONFIG.pointOpacity * zoom ** CONFIG.pointZoomOpacityPower * CONFIG.pointExposure;
+    const [home, work, background] = [rgba(CONFIG.homeColor), rgba(CONFIG.workColor), rgba(CONFIG.background)];
+    const toned = [0, 1, 2].map((k) => 1 - Math.exp(-(home[k]! + (work[k]! - home[k]!) * workShare) * strength));
+    const grey = toned[0]! * 0.2126 + toned[1]! * 0.7152 + toned[2]! * 0.0722;
+    const shown = toned.map((c, k) => {
+      const saturated = Math.min(1, Math.max(0, grey + (c - grey) * CONFIG.saturation));
+      return Math.round(255 * (1 - (1 - background[k]!) * (1 - saturated)));
+    });
+    return `rgb(${shown.join(" ")})`;
+  }
+
   /** Sizes the canvases to their element and works out each state's home view. */
   resize() {
     const dpr = window.devicePixelRatio || 1;
@@ -787,6 +803,7 @@ export class Renderer {
     this.drawHighways();
     this.drawBasemap();
     this.drawOverlay();
+    this.onPresent?.();
   }
 
   /**

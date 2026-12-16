@@ -21,6 +21,8 @@ export interface Meta {
   lineCount: number;
   jobCount: number;
   maxCount: number;
+  /** The most workers any one block has. */
+  maxWorkers: number;
   /** Entries in sectors.bin. */
   sectorEntries: number;
   chunkSize: number;
