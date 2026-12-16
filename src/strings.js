@@ -65,7 +65,7 @@ export const COPY = {
     lines: "Connections",
     points: "Blocks",
   },
-  // The round button at the bottom right, and its menu
+  // The round button at the bottom left, and its menu
   settings: {
     button: "Settings",
     // Shows and hides the city and employer labels

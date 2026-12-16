@@ -677,13 +677,17 @@ export function App() {
           </button>
         </div>
       </div>
-      <footer className="credits">
-        <p>{COPY.credits.author}</p>
-        <p>{COPY.credits.data}</p>
-      </footer>
+      <div className="corner">
+        <div className="corner-buttons">
+          <InfoWindow />
+          <SettingsMenu showLabels={showLabels} onShowLabels={setShowLabels} />
+        </div>
+        <footer className="credits">
+          <p>{COPY.credits.author}</p>
+          <p>{COPY.credits.data}</p>
+        </footer>
+      </div>
       <Legend view={view} renderer={renderer} onPresent={onPresent} />
-      <InfoWindow />
-      <SettingsMenu showLabels={showLabels} onShowLabels={setShowLabels} />
       {error && <p className="error">{COPY.loadError}</p>}
       {import.meta.env.DEV && <DevStats stats={stats} gpuMs={gpuMs} meta={meta} loadedLines={loadedLines} />}
     </main>

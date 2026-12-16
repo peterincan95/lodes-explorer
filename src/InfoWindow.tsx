@@ -26,16 +26,18 @@ export function InfoWindow() {
         // The window's contents fill it, so a click on the dialog itself is one outside it.
         onClick={(event) => event.target === event.currentTarget && dialog.current?.close()}
       >
-        {/* Takes the focus on opening, so no button starts out highlighted. */}
-        <div className="info-content" tabIndex={-1} autoFocus>
+        <div className="info-content">
           <h1 id="info-title">{COPY.info.title}</h1>
-          <p>{COPY.info.description}</p>
-          <h2>{COPY.info.limitsTitle}</h2>
-          <ul>
-            {COPY.info.limits.map((limit) => (
-              <li key={limit}>{limit}</li>
-            ))}
-          </ul>
+          {/* Takes the focus on opening, so no button starts out highlighted and the arrow keys scroll. */}
+          <div className="info-scroll" tabIndex={-1} autoFocus>
+            <p>{COPY.info.description}</p>
+            <h2>{COPY.info.limitsTitle}</h2>
+            <ul>
+              {COPY.info.limits.map((limit) => (
+                <li key={limit}>{limit}</li>
+              ))}
+            </ul>
+          </div>
           <button type="button" className="popup-close" aria-label={COPY.popup.close} title={COPY.popup.close} onClick={() => dialog.current?.close()}>
             <svg viewBox="0 0 20 20" aria-hidden="true">
               <circle cx="10" cy="10" r="10" />

@@ -1,4 +1,4 @@
-/** The round settings button at the bottom right, and the menu it opens. */
+/** The round settings button at the bottom left, and the menu it opens. */
 import { useEffect, useRef, useState } from "react";
 import { COPY } from "./strings.js";
 
